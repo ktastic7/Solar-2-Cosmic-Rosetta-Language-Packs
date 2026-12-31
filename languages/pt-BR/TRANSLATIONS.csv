@@ -1,0 +1,570 @@
+key,english,translation
+menu_back,Back,Voltar
+menu_okay,OK,OK
+menu_confirm,Confirm,Confirmar
+menu_cancel,Cancel,Cancelar
+menu_complete,Complete,Concluído
+menu_incomplete,Incomplete,Incompleto
+menu_continue,Continue,Continuar
+menu_exit,Exit,Sair
+menu_applyandexit,Apply Settings and Exit,Aplicar configurações e sair
+menu_notdemo,Not available in demo.,Indisponível na versão de demonstração.
+menu_start,Start,Iniciar
+message_select,<Enter> -,<Enter> -
+message_cancel,<Esc> -,<Esc> -
+message_selectx,<A> -,<A> -
+message_cancelx,<B> -,<B> -
+message_selectt,Tap -,Toque -
+message_cancelt,Tap -,Toque -
+message_demosave,Progress cannot be saved in the demo version.,Não é possível salvar o progresso na demonstração.
+missions_timeremaining,Time Remaining:,Tempo restante:
+missions_distancetravelled,Distance Travelled:,Distância percorrida:
+missions_timepopup_over,Mission Time:,Tempo da missão:
+missions_timepopup_under,{0} mins {1} secs,{0} min {1} s
+missions_speedcycle_over,Speed Cycle Time:,Tempo do ciclo de velocidade:
+missions_introcutscene,"If you wish to make an apple pie from scratch, \nyou must first invent the universe. \n                                                                   - Carl Sagan","Se quiser fazer uma torta de maçã do zero,\nvocê precisa primeiro inventar o universo.\n- Carl Sagan"
+missions_godmodeunlocked_1_1,God Options are now fully unlocked.,As opções divinas foram totalmente desbloqueadas.
+missions_godmodeunlocked_1_2,God Options are now almost fully unlocked. \nTo unlock Dark Matter beat the game without god options!,"As opções divinas estão quase totalmente desbloqueadas.\nPara desbloquear a matéria escura, termine o jogo sem usar as opções divinas!"
+missions_godmodeunlocked_2,Need something to do? Try to get all the achievements. \nSee how large you can grow a multi-star system! \nPlenty of Challenge Missions to beat!,Sem nada para fazer? Tente obter todas as conquistas.\nVeja até onde consegue crescer com um sistema de várias estrelas!\nHá muitas missões de desafio para vencer!
+missions_godmodeunlocked_2x,Need something to do? Try to get all the awards. Some are very tough. \nSee how large you can grow a multi-star system! \nPlenty of Challenge Missions to beat!,Sem nada para fazer? Tente obter todas as medalhas. Algumas são bem difíceis.\nVeja até onde consegue crescer com um sistema de várias estrelas!\nHá muitas missões de desafio para vencer!
+missions_godmodeunlocked_cheat,Try completing all the missions without god options! \nThen you'll unlock dark matter in the God Options menu.,Tente concluir todas as missões sem usar as opções divinas!\nAssim você desbloqueará a matéria escura no menu de opções divinas.
+missions_godmodeunlocked_cheatbeaten,Dark Matter now unlocked in God Options.,A matéria escura foi desbloqueada nas opções divinas.
+missions_bigcrunch,"You haven't finished you know, I still have tasks for you to do. \nDo you still want to be a god like me? Prove it. Beat my missions.","Você ainda não terminou, sabia? Tenho mais tarefas para você.\nAinda quer ser um deus como eu? Prove. Vença minhas missões."
+splash_pc,Press <ENTER> or <START>,Pressione <ENTER> ou <START>
+splash_xbox,Press <START>,Pressione <START>
+splash_tablet,Tap to START,Toque para INICIAR
+splash_tabletdemo,Tap to START Demo,Toque para iniciar a demonstração
+safemode_message,"Safe Mode: \nIf the game crashed after the title screen, use safe mode. \nIt will reduce performance, but is otherwise is no different from normal mode.","Modo de segurança:\nSe o jogo travar após a tela de título, use o modo de segurança.\nO desempenho será menor, mas, fora isso, o jogo funciona como no modo normal."
+safemode_activate,Activate Safe Mode,Ativar modo de segurança
+safemode_deactivate,Deactivate Safe Mode,Desativar modo de segurança
+safemode_on,Safe Mode: On,Modo de segurança: ligado
+safemode_off,Safe Mode: Off,Modo de segurança: desligado
+safemode_description,Game not working? Tap here,O jogo não funciona? Toque aqui
+pause_return,Return To Game,Voltar ao jogo
+pause_missions,Missions - Story,Missões - História
+pause_challenge,Missions - Challenges,Missões - Desafios
+pause_savedsystems,Saved Systems,Sistemas salvos
+pause_basicrespawn,Basic Respawn,Reaparecimento básico
+pause_objectives,Achievements,Conquistas
+pause_objectivesx,Awards,Prêmios
+pause_purchase,Get Full Version,Obter versão completa
+pause_controls,Controls,Controles
+pause_physics,God Options,Opções divinas
+pause_options,Options,Opções
+pause_exit,Save and Exit,Salvar e sair
+pause_save,Save Progress,Salvar progresso
+pause_stats,Stats:,Estatísticas:
+pause_statstime,{0} hours {1} mins,{0} h {1} min
+pause_godon,God Options are Active,Opções divinas ativas
+pause_darkon,Dark Matter is Active,Matéria escura ativa
+pause_credits1,Created and Developed by:,Criação e desenvolvimento por:
+pause_credits2,Music and Sounds by:,Música e efeitos sonoros por:
+pause_cannotrespawn,Cannot respawn at this time.,Não é possível reaparecer agora.
+pause_areyousure,Are you sure you want to exit? \nYour current system will be saved.,Tem certeza de que deseja sair?\nSeu sistema atual será salvo.
+pause_saveandexit,Save and Exit,Salvar e sair
+pause_saveprogress,Progress has been saved. \nYou can now exit the game.,Progresso salvo.\nAgora você pode sair do jogo.
+pause_areyouxboxnoprofile,You need to sign back into your account on this controller to save. \nYou can either exit without saving or sign in.,"Para salvar, entre novamente na sua conta neste controle.\nVocê pode sair sem salvar ou entrar na conta."
+pause_exittrial,Progress is not saved during the demo version. \nAre you sure you want to exit?,O progresso não é salvo na demonstração.\nTem certeza de que deseja sair?
+pause_savetrial,Progress is not saved during the demo version.,O progresso não é salvo na demonstração.
+pause_exitnosave,Exit without Saving,Sair sem salvar
+pause_xboxtrialfail,You must be signed in to Xbox LIVE \nand be allowed to purchase games.,É preciso estar conectado ao Xbox LIVE\ne ter permissão para comprar jogos.
+pause_xboxsignin,Sign In,Entrar
+basicrespawn_title,Select an Object to respawn as:,Selecione um objeto para reaparecer como ele:
+basicrespawn_needunlock,You must play as the object ingame to unlock it.,Você precisa jogar como esse objeto para desbloqueá-lo.
+controls_title,Controls:,Controles:
+controls_movement,Movement:,Movimento:
+controls_absorb,Absorb Smallest Object:,Absorver o menor objeto:
+controls_asteroid,Absorb All Asteroids:,Absorver todos os asteroides:
+controls_planet,Absorb Selected Planet:,Absorver o planeta selecionado:
+controls_toggleinterface,Toggle Interface:,Mostrar ou ocultar interface:
+controls_interfaceup,Cycle Interface Up:,Navegar para cima na interface:
+controls_interfacedown,Cycle Interface Down:,Navegar para baixo na interface:
+controls_abort,Abort Mission:,Abortar missão:
+options_title,Options:,Opções:
+options_fullscreen,Fullscreen,Tela cheia
+options_windowed,Windowed,Em janela
+options_borderless,Borderless Windowed,Janela sem bordas
+options_resolution,Resolution,Resolução
+options_displaymode,Display Mode,Modo de exibição
+options_musicvolume,Music Volume,Volume da música
+options_soundvolume,Effects Volume,Volume dos efeitos
+options_rumble,Controller Rumble,Vibração do controle
+options_language,Language,Idioma
+options_tutorials,Reset Tutorials,Reiniciar tutoriais
+options_clearall,Clear All Data,Apagar todos os dados
+options_clearmissions,Clear All Story Mission Progress,Apagar todo o progresso das missões da história
+options_god,Special Options,Opções especiais
+options_relative,Virtual Gamepad,Controle virtual
+options_orientation,Orientation,Orientação
+options_scaling,Interface Scaling,Escala da interface
+options_rumble1,On,Ligado
+options_rumble2,Off,Desligado
+options_relative0,None,Nenhum
+options_relative1,Left,Esquerda
+options_relative2,Right,Direita
+options_resolution_description,Automatic will set the resolution to your current monitor resolution. \nThis is the recommended setting unless you are having performance issues.,"O modo automático ajusta a resolução à do monitor.\nEssa é a configuração recomendada, a menos que haja problemas de desempenho."
+options_displaymode_description,,
+options_musicvolume_description,,
+options_soundvolume_description,,
+options_rumble_description,,
+options_language_description,Choose from currently installed languages. \nYou may need to save and exit then restart the game.,"Escolha entre os idiomas instalados.\nTalvez seja necessário salvar, sair e reiniciar o jogo."
+options_tutorials_description,Select this option if you want to replay all of the ingame tutorials.,Selecione esta opção para repetir todos os tutoriais do jogo.
+options_clearall_description,Clear all of the saved game data and restarts the game.,Apaga todos os dados salvos e reinicia o jogo.
+options_clearmissions_description,Clears all progress on story missions. This does not clear things unlocked through missions.,Apaga o progresso das missões da história. Não apaga o que foi desbloqueado nas missões.
+options_god_description,,
+options_scaling_description,,
+options_relative_description,Use a virtual gamepad instead of touch anywhere. \nSee controls for more instructions.,Use um controle virtual em vez de tocar em qualquer lugar.\nConsulte os controles para mais instruções.
+options_clearareyousure,Are you sure you want to clear all game data? \nIt will be like you just started playing.,Tem certeza de que deseja apagar todos os dados do jogo?\nO jogo voltará ao estado inicial.
+options_clearmissionsareyousure,Are you sure you want to clear all mission progress? \nThis will not clear anything unlocked through missions.,Tem certeza de que deseja apagar o progresso de todas as missões?\nIsso não apaga o que foi desbloqueado nas missões.
+options_cleartutorialsareyousure,Are you sure you want to reset the tutorials?,Tem certeza de que deseja reiniciar os tutoriais?
+options_orientation_description,Set the Landscape Orientation,Definir a orientação da tela no modo paisagem
+options_orientation0,Sensor,Sensor
+options_orientation1,Forced Left,Fixar à esquerda
+options_orientation2,Forced Right,Fixar à direita
+god_title,Special Options:,Opções especiais:
+god_physics,God Options:,Opções divinas:
+god_gravfactor,Gravity Factor,Fator de gravidade
+god_collisiondamage,Collision Damage Factor,Fator de dano por colisão
+god_playerspeed,Player Speed Factor,Fator de velocidade do jogador
+god_lifebuild,Life Build Time Factor,Fator de tempo de construção das formas de vida
+god_lifeships,Life Extra Ships,Naves extras das formas de vida
+god_lifeturrets,Life Extra Turrets,Torretas extras das formas de vida
+god_shipspeed,Ships Speed Factor,Fator de velocidade das naves
+god_clearboss,Clear Boss Mission Progress,Apagar progresso da missão do chefe
+god_starcolor,Star Color Mode,Modo de cor das estrelas
+god_spawnmode,Instant Spawn Menu,Menu de geração instantânea
+god_actionmode,Action Mode,Modo de ação
+god_darkmatter,Dark Matter,Matéria escura
+god_default,Reset to Default,Restaurar padrão
+god_unlock,Unlocks when you first reach {0} % story mission completion.,Desbloqueia quando você atingir pela primeira vez {0} % de progresso nas missões da história.
+god_unlock2,Unlocks when you complete all story missions.,Desbloqueia ao concluir todas as missões da história.
+god_unlock3,Unlocks when you complete all story missions with no cheating.,Desbloqueia ao concluir todas as missões da história sem trapaças.
+god_gravfactor_description,Gravity Multiplier Factor. \n1 is normal gravity. 2 is double strength gravity. Negative values will repel instead of attract.,Multiplicador de gravidade.\n1 é a gravidade normal. 2 dobra a gravidade. Valores negativos repelem em vez de atrair.
+god_collisiondamage_description,Collision Damage Multiplier Factor. \n1 is normal damage. 2 is double damage in collisions. 0 is no damage during collisions.,Multiplicador de dano por colisão.\n1 é o dano normal. 2 dobra o dano. 0 elimina o dano por colisão.
+god_playerspeed_description,Player Speed Multiplier Factor. \n1 is normal player speed. 2 is double player speed.,Multiplicador de velocidade do jogador.\n1 é a velocidade normal. 2 dobra a velocidade.
+god_lifebuild_description,Life Build Time Multiplier Factor. \n1 is normal build time. 0 is no build times (instant).,Multiplicador do tempo de construção da vida.\n1 é o tempo normal. 0 torna a construção instantânea.
+god_lifeships_description,Extra Ship Slots. \nAllows life to build extra ships.,Espaços extras para naves.\nPermite que a vida construa mais naves.
+god_lifeturrets_description,Extra Turret Slots. \nAllows life to build extra turrets.,Espaços extras para torretas.\nPermite que a vida construa mais torretas.
+god_shipspeed_description,Ship Speed Factor. \n1 is normal speed. 2 is double speed.,Fator de velocidade das naves.\n1 é a velocidade normal. 2 dobra a velocidade.
+god_clearboss_description,Clear progress on the boss mission so you can replay it.,Apaga o progresso da missão do chefe para que você possa jogá-la de novo.
+god_default_description,Resets all the variables to their default state.,Restaura todos os valores padrão.
+god_starcolor_description,Graphical options for stars.,Opções gráficas das estrelas.
+god_spawnmode_description,Activate the spawn buttons. Use {0} to cycle through the options. \nUse:{1} and Left Click to spawn.,Ative os botões de geração. Use {0} para alternar as opções.\nUse {1} e o botão esquerdo do mouse para gerar objetos.
+god_spawnmode_descriptiont,"Activate the spawn buttons. \nWith ""Shoot At"" and ""Place At"" use double tap. \nIf the menu overlaps with the virtual gamepad reduce interface scaling in options.","Ative os botões de criação.\nEm ""Atirar em"" e ""Colocar em"", toque duas vezes.\nSe o menu se sobrepuser ao controle virtual, reduza a escala da interface nas opções."
+god_darkmatter_description,Select to respawn as a dark matter asteroid and enter a dangerous new universe.,Selecione para reaparecer como um asteroide de matéria escura e entrar em um novo universo perigoso.
+god_actionmode_description,'Absorb' is normal action. \n'Shoot Outwards' shoots orbiting things when absorb pressed.,'Absorver' é a ação normal.\n'Atirar para fora' lança os objetos em órbita ao pressionar absorver.
+god_defaultareyousure,Are you sure you want to reset all the values?,Tem certeza de que deseja redefinir todos os valores?
+god_darkmatterareyousure,Are you sure you want to spawn as a dark matter asteroid? \nYou will lose your current system.,Tem certeza de que deseja reaparecer como um asteroide de matéria escura?\nVocê perderá seu sistema atual.
+god_clearbossareyousure,Are you sure you want to clear progress on the boss mission? \nGod mode will remain unlocked.,Tem certeza de que deseja apagar o progresso da missão do chefe?\nO modo divino continuará desbloqueado.
+god_starcolor0,Normal,Normal
+god_starcolor1,Cycling Slow,Ciclo lento
+god_starcolor2,Cycling Fast,Ciclo rápido
+god_starcolor3,On Speed,Conforme a velocidade
+god_spawnmode0,Off,Desligado
+god_spawnmode1,Nearby,Nas proximidades
+god_spawnmode2,Shoot,Atirar
+god_spawnmode3,Place At,Colocar em
+god_spawnmode4,Shoot At,Atirar em
+god_spawntitle0,None,Nenhum
+god_spawntitle1,Asteroid,Asteroide
+god_spawntitle2,Dark Matter,Matéria escura
+god_spawntitle3,Planet,Planeta
+god_spawntitle4,Star,Estrela
+god_spawntitle5,Black Hole,Buraco negro
+god_actionmode0,Absorb,Absorver
+god_actionmode1,Shoot Outwards,Atirar para fora
+objectivesscreen_instructions,Achievements are passive and can be completed in your own time.,As conquistas podem ser obtidas a qualquer momento.
+objectivesscreen_instructionsx,Awards are passive and can be completed in your own time.,Os prêmios podem ser obtidos a qualquer momento.
+slots_title,Saved Systems:,Sistemas salvos:
+slots_description,You can save your current system and respawn later. \nYour current system is saved and loaded automatically when you quit and reload the game.,"Você pode salvar seu sistema atual e reaparecer com ele mais tarde.\nAo sair e abrir o jogo de novo, seu sistema atual é salvo e carregado automaticamente."
+slots_empty,Empty,Vazio
+slots_planet,Planet,Planeta
+slots_planets,Planets,Planetas
+slots_stars,Stars,Estrelas
+slots_asteroid,Asteroid,Asteroide
+slots_asteroids,Asteroids,Asteroides
+slots_savecurrent,Save Current System,Salvar sistema atual
+slots_respawn,Respawn as this System,Reaparecer com este sistema
+slots_nosystemtosave,You have no system to save!,Você não tem um sistema para salvar!
+slots_override,Are you sure you want to override this slot? \nYou can't undo this change.,Tem certeza de que deseja substituir este espaço de salvamento?\nNão é possível desfazer essa alteração.
+slots_loadempty,You need to save a system into this slot first!,Primeiro você precisa salvar um sistema neste espaço de salvamento!
+slots_challenge,You cannot save a system during a challenge mission!,Não é possível salvar um sistema durante uma missão de desafio!
+missionscreen_title,Story Missions Progress:,Progresso das missões da história:
+missionscreen_description,Play missions by following mission arrows ingame (turn on the interface). \nSelect a completed mission here to replay it. \nComplete without God Options for green completion!,Jogue as missões seguindo as setas dentro do jogo (ative a interface).\nSelecione aqui uma missão concluída para jogá-la novamente.\nConclua sem as opções divinas para marcar em verde!
+missionscreen_asteroid_title,Asteroid,Asteroide
+missionscreen_planet_title,Planet,Planeta
+missionscreen_star_title,Star,Estrela
+missionscreen_asteroidtree1,Assassin,Assassino
+missionscreen_asteroidtree2,Fun and Games,Diversão e Jogos
+missionscreen_asteroidtree3,Extinction,Extinção
+missionscreen_asteroidtree4,Best Friend,Melhor Amigo
+missionscreen_planettree1,Nomad Love,Amor Nômade
+missionscreen_planettree2,Experiment,Experimento
+missionscreen_planettree3,Fine Art,Belas Artes
+missionscreen_planettree4,Concert,Concerto
+missionscreen_startree1,Duel,Duelo
+missionscreen_startree2,Invaders,Invasores
+missionscreen_startree3,Brethren,Irmandade
+missionscreen_startree4,Heist,Assalto
+missionscreen_areyousure,Are you sure you want to clear progress for this mission?,Tem certeza de que deseja apagar o progresso desta missão?
+missionscreen_wrongbody1,You have to be playing as an asteroid first!,"Primeiro, você precisa jogar como asteroide!"
+missionscreen_wrongbody2,You have to be playing as a planet first!,"Primeiro, você precisa jogar como planeta!"
+missionscreen_wrongbody3,You have to be playing as a star first!,"Primeiro, você precisa jogar como estrela!"
+missionscreen_notcompleted,You have to find and beat the mission first before you can replay it! \nTurn on the interface and follow the arrows!,Você precisa encontrar e vencer a missão antes de jogá-la novamente! \nAtive a interface e siga as setas!
+missionscreen_challenge,Can't start a mission while a challenge mission is active.,Não é possível iniciar uma missão enquanto um desafio estiver ativo.
+missionscreen_no,Can't start a mission right now.,Não é possível iniciar uma missão agora.
+planet_small,Small Planet,Planeta Pequeno
+planet_life,Life Planet,Planeta Vivo
+star_small,Small Star,Estrela Pequena
+star_medium,Medium Star,Estrela Média
+star_large,Large Star,Estrela Grande
+star_neutron,Neutron Star,Estrela de Nêutrons
+asteroid,Asteroid,Asteroide
+black_hole,Black Hole,Buraco Negro
+interface_mass,Mass:,Massa:
+interface_progress,Progress:,Progresso:
+interface_shield,Shield:,Escudo:
+interface_evolution,Evolution:,Evolução:
+interface_xp,Exp:,Exp.:
+interface_kills,Kills:,Abates:
+interface_planets,Planets:,Planetas:
+interface_to,To,Para
+interface_missionapi_presscontinue_pc,Press <ENTER> to continue,Pressione <ENTER> para continuar
+interface_missionapi_presscontinue_xbox,Press <X> to continue,Pressione <X> para continuar
+interface_missionapi_presscontinue_tablet,Tap text to continue,Toque no texto para continuar
+interface_missionapi_yesorno_pc,<Y>: OK     <N>: Cancel,<Y>: OK     <N>: Cancelar
+interface_missionapi_yesorno_xbox,<X>: OK     <Y>: Cancel,<X>: OK     <Y>: Cancelar
+interface_menu,Menu,Menu
+interface_showinterface,Show Interface,Mostrar Interface
+interface_hideinterface,Hide Interface,Ocultar Interface
+interface_abort,Abort Mission,Abortar Missão
+mission_intro_message1,Welcome to the Universe.,Boas-vindas ao Universo.
+mission_intro_message2,"First things first, a tutorial. \nUse the <ARROW KEYS> or <WASD> to move.","Primeiro, um tutorial. \nUse <ARROW KEYS> ou <WASD> para se mover."
+mission_intro_message2x,"First things first, a tutorial. \nUse the {0} to move.","Primeiro, um tutorial. \nUse {0} para se mover."
+mission_intro_message2t,"First things first, a tutorial. Touch the screen and hold to move. \nA virtual gamepad is also available in the Options menu.","Primeiro, um tutorial. Toque e segure a tela para se mover. \nHá também um controle virtual no menu de Opções."
+mission_intro_message4,Press {0} to toggle the interface and monitor your progress. \nYou can also use <Middle Mouse Button>.,Pressione {0} para alternar a interface e acompanhar seu progresso. \nVocê também pode usar <Middle Mouse Button>.
+mission_intro_message4x,Use {2} to toggle the interface on or off.\nOr press {0} or {1} to turn it on. \nPress both at the same time to turn it off.,Use {2} para mostrar ou ocultar a interface.\nOu pressione {0} ou {1} para mostrá-la. \nPressione ambos ao mesmo tempo para ocultá-la.
+mission_intro_message4t,Tap the 'Show/Hide Interface' button above to monitor your progress.,"Toque no botão ""Mostrar/Ocultar Interface"" acima para acompanhar seu progresso."
+mission_intro_message5,Press <ESC> to pause and bring up the menu. Some useful things there.,Pressione <ESC> para pausar e abrir o menu. Há coisas úteis por lá.
+mission_intro_message5x,Press <START> to pause and bring up the menu. Some useful things there.,Pressione <START> para pausar e abrir o menu. Há coisas úteis por lá.
+mission_intro_message5t,Tap the 'Menu' button above to pause the game and bring up the game menu. \nYou can respawn to a different object in the Basic Respawn menu.,"Toque no botão ""Menu"" acima para pausar e abrir o menu do jogo. \nNo menu Reaparecimento Básico, você pode reaparecer como outro objeto."
+mission_intro_message3,"Want to grow? Try smashing hard into other asteroids. \nDo it now, I'll wait.","Quer crescer? Experimente bater com força em outros asteroides. \nFaça isso agora, vou esperar."
+mission_intro_message6,I have many missions for you to do for me. \nJust follow the arrows while the interface is visible.,Tenho muitas missões para você cumprir. \nBasta seguir as setas enquanto a interface estiver visível.
+mission_intro_message7,You can abort a mission with {0}.,Você pode abortar uma missão com {0}.
+mission_intro_message7x,You can abort a mission with {0}.,Você pode abortar uma missão com {0}.
+mission_intro_message7t,"To abort a mission you are currently in, tap the 'Abort Mission' button above. \nYou can also abort tutorials, but I don't recommend it!","Para abortar a missão atual, toque no botão ""Abortar Missão"" acima. \nTambém é possível abortar tutoriais, mas não recomendo!"
+mission_intro_message8,"That should be all the info you need for now! \nFeel free to explore, grow or do my missions. \nBeat all my missions and I'll have a reward for you.","Por enquanto, é tudo o que você precisa saber! \nFique à vontade para explorar, crescer ou cumprir minhas missões. \nVença todas as minhas missões e terá uma recompensa."
+mission_intro_demo1,If you were playing the full version I'd have missions for you. \nOh well... I'll just sit here twiddling my thumbs...,"Se estivesse jogando a versão completa, eu teria missões para você. \nAh, bem... Vou ficar aqui sem fazer nada..."
+mission_intro_demo2,twiddle twiddle \nFeel free to explore around and grow though.,"Sem fazer nada, sem fazer nada... \nMas fique à vontade para explorar e crescer."
+mission_trial_message1,"The demo version is okay.... if you like that sort of thing. \nI'm sure you don't though, you're too handsome for that.",A versão de demonstração é razoável... se você gosta desse tipo de coisa. \nMas tenho certeza de que não gosta. Você é bonito demais para isso.
+mission_trial_message2,New polls are in! Cool people have the full version. \nAre you cool? You could be.,Saíram as novas pesquisas! Gente descolada tem a versão completa. \nVocê é descolado? Poderia ser.
+mission_trial_message3,"Demo demo demo demo demo demo demo demo demo demo. \nStill doesn't feel right, no matter how much I say it.","Demo demo demo demo demo demo demo demo demo. \nAinda soa estranho, não importa quantas vezes eu diga."
+mission_trial_message4,The full version has 150% more awesome. \nHow can you live knowing you aren't fully awesome?,A versão completa é 150% mais incrível. \nComo viver sabendo que você não é totalmente incrível?
+mission_trial_message5,"Fine then, be that way. \nI'd love you forever if you got the full version, but no... \n... Meanie.","Pois bem, seja assim. \nEu amaria você para sempre se pegasse a versão completa, mas não... \n... Que maldade."
+mission_trial_message6,:(,:(
+mission_trial_triedlevelup,"Sorry, you can't grow above a blue star in the demo. \nI'd fix it for you, but I'm far too underpaid...","Desculpe, na demonstração você não pode crescer além de uma estrela azul. \nEu resolveria isso para você, mas me pagam pouco demais..."
+mission_introplanet_message1,Planets will lose mass if they collide with things. \nPlanets need to absorb orbiting asteroids to grow.,"Planetas perdem massa quando colidem com objetos. \nPara crescer, precisam absorver os asteroides em órbita."
+mission_introplanet_message2,Move alongside asteroids to bring them into orbit. \nPress {0} to absorb the smallest. \nPress {1} to absorb them all.,Mova-se ao lado dos asteroides para atraí-los à órbita. \nPressione {0} para absorver o menor. \nPressione {1} para absorver todos.
+mission_introplanet_message2x,Move alongside asteroids to bring them into orbit. \nPress {0} to absorb the smallest. \nPress {1} to absorb them all.,Mova-se ao lado dos asteroides para atraí-los à órbita. \nPressione {0} para absorver o menor. \nPressione {1} para absorver todos.
+mission_introplanet_message2t,Move alongside asteroids to bring them into orbit. \nTap the planet to absorb all asteroids into it.,Mova-se ao lado dos asteroides para atraí-los à órbita. \nToque no planeta para absorver todos os asteroides dele.
+mission_introlife_message1,"Life grows on large enough planets. \nHowever you can't control it, it'll just do its own thing.",A vida surge em planetas grandes o suficiente. \nMas você não pode controlá-la; ela fará o que quiser.
+mission_introlife_message2,Nuture it and grow it and you'll find it's a helpful ally. \nSome times though it'll just be a pest.,"Cuide dela e ajude-a a crescer, e terá uma aliada útil. \nÀs vezes, porém, ela só vai dar trabalho."
+mission_introstar_message1,Move across a planet to pull it into orbit. Takes a bit of practice. \nPress {0} to absorb the smallest object in your system.,Passe por um planeta para atraí-lo à órbita. Exige um pouco de prática. \nPressione {0} para absorver o menor objeto do seu sistema.
+mission_introstar_message1x,Move across a planet to pull it into orbit. Takes a bit of practice. \nPress {0} to absorb the smallest object in your system.,Passe por um planeta para atraí-lo à órbita. Exige um pouco de prática. \nPressione {0} para absorver o menor objeto do seu sistema.
+mission_introstar_message1t,Move across a planet to pull it into orbit. Takes a bit of practice. \nYou can drag a planet into your star to absorb it. \nOr Double tap it!,Passe por um planeta para atraí-lo à órbita. Exige um pouco de prática. \nVocê pode arrastar um planeta até sua estrela para absorvê-lo. \nOu toque nele duas vezes!
+mission_introstar_message2,Press {0} to absorb all the asteroids in your system. \nThat way you won't accidentally absorb a planet.,Pressione {0} para absorver todos os asteroides do seu sistema. \nAssim você não absorve um planeta por acidente.
+mission_introstar_message2x,Press {0} to absorb all the asteroids in your system. \nThat way you won't accidentally absorb a planet.,Pressione {0} para absorver todos os asteroides do seu sistema. \nAssim você não absorve um planeta por acidente.
+mission_introstar_message2t,Tap your star to absorb all asteroids in your system. \nTap a planet to absorb all its asteroids.,Toque na sua estrela para absorver todos os asteroides do sistema. \nToque em um planeta para absorver todos os asteroides dele.
+mission_introstar_message3,Use {0} and {1} to cycle through your system. \nPress {2} to absorb the currently selected planet.,Use {0} e {1} para percorrer seu sistema. \nPressione {2} para absorver o planeta selecionado.
+mission_introstar_message3x,Use {0} and {1} to cycle through your system. \nPress {2} to absorb the currently selected planet.,Use {0} e {1} para percorrer seu sistema. \nPressione {2} para absorver o planeta selecionado.
+mission_introstar_message3t,Tap the interface in the top left to cycle through your system. \nOr just tap an object to select it.,Toque na interface no canto superior esquerdo para percorrer seu sistema. \nOu simplesmente toque em um objeto para selecioná-lo.
+mission_introstar_message4,You can also use <Left Mouse Click> to select an object. \n<Right Mouse Click> on an object to absorb all asteroids or a planet!,Você também pode usar <Left Mouse Click> para selecionar um objeto. \nUse <Right Mouse Click> em um objeto para absorver todos os asteroides ou um planeta!
+mission_introrespawn_message1,If you are destroyed during a mission I'll respawn you to how you were \nwhen you started the mission. I'm nice like that.,"Se você for destruído durante uma missão, vou fazê-lo reaparecer como estava ao começar. \nSou gentil assim."
+mission_introsaved_message1,That's a nice system you got there. \nBe a shame if anything were to happen to it...,Que belo sistema você tem aí. \nSeria uma pena se algo acontecesse com ele...
+mission_introsaved_message2,"You should pause and go to ""Saved Systems"" in the menu. \nThere you can save and reload systems any time! Neat!","Pause o jogo e vá até ""Sistemas Salvos"" no menu. \nLá você pode salvar e recarregar sistemas a qualquer momento! Legal!"
+mission_introblackhole_message1,The only thing that can defeat a black hole is an even bigger black hole! \nBlack holes larger than you will be notified with red arrows.,A única coisa que pode derrotar um buraco negro é um buraco negro ainda maior! \nSetas vermelhas indicarão os buracos negros maiores que você.
+mission_assassin1_message1,I need you to do a bit of dirty work for me. \nSome rogue ships need to be brought down. Here's the first one.,Preciso que faça um trabalho sujo para mim. \nPrecisamos derrubar algumas naves rebeldes. Aqui está a primeira.
+mission_assassin1_success,"Good, good. I'll be in touch.","Bom, muito bom. Entrarei em contato."
+mission_assassin1_dead,"Don't worry, I won't punish you for that. \nJust get back in there and finish the job. \nYou may not be able to kill it directly.","Não se preocupe, não vou puni-lo por isso. \nVolte lá e termine o trabalho. \nTalvez não consiga destruí-la diretamente."
+mission_assassin2_message1,You may need to get a bit more creative this time. \nDestroy this ship any way you can.,Desta vez talvez precise ser um pouco mais criativo. \nDestrua esta nave de qualquer maneira possível.
+mission_assassin2_success,Great work. I think you're ready for the big leagues.,Ótimo trabalho. Acho que está pronto para os grandes desafios.
+mission_assassin2_dead,You may need to lure this ship into danger such as enemy ships. \nGet back in there!,"Talvez precise atrair esta nave para algum perigo, como naves inimigas. \nVolte para lá!"
+mission_assassin3_message1,This is the hard one. Use what you have learned. \nDestroy this miserable little ship.,Esta é a difícil. Use o que aprendeu. \nDestrua essa miserável navezinha.
+mission_assassin3_success,"Excellent, you have done well. \nBut you have outlived your usefulness here.","Excelente, você se saiu bem. \nMas sua utilidade por aqui acabou."
+mission_assassin3_dead,Very unprofessional. But I am a patient individual. \nGet back in there and kill that ship.,Muito pouco profissional. Mas sou uma pessoa paciente. \nVolte lá e destrua aquela nave.
+mission_missileavoider1_message1,"I've thought up a fun little game for you to play. \nIt's called ""don't die when I spawn missiles either side of you in a few seconds"".","Pensei em um joguinho divertido para você. \nChama-se ""não morra quando eu criar mísseis dos dois lados de você daqui a alguns segundos""."
+mission_missileavoider1_success,That was fun wasn't it!,"Foi divertido, não foi?"
+mission_missileavoider1_fail,"No no no, that's not how you play!","Não, não, não! Não é assim que se joga!"
+mission_missileavoider1_popup,Missiles Left:,Mísseis Restantes:
+mission_missileavoider2_message1,"So, that was fun with a few missiles to avoid. \nSo in theory, it'll be HEAPS more fun with HEAPS more missiles! \nLets try.","Então, foi divertido desviar de alguns mísseis. \nEm teoria, será MUITO mais divertido com MUITO mais mísseis! \nVamos tentar."
+mission_missileavoider2_success,Great! I'll think up how to make it even more fun.,Ótimo! Vou pensar em como tornar isso ainda mais divertido.
+mission_missileavoider2_fail,Well that was heaps more fun for me at least.,"Bem, pelo menos para mim foi muito mais divertido."
+mission_stardodger_message1,"Bigger is better, we all know that. \nSo instead of throwing missiles at you, I'll throw stars at you! \nFlawless logic.","Quanto maior, melhor, todos sabemos disso. \nEntão, em vez de mísseis, vou jogar estrelas em você! \nLógica impecável."
+mission_stardodger_success,"Well, until I figure out how to throw universes at you, \nI think we're done here.","Bem, até eu descobrir como jogar universos em você, \nacho que terminamos por aqui."
+mission_stardodger_fail,Most fun ever.,Nunca me diverti tanto.
+mission_kamikaze1_msg1_1,"Oh god, the dinosaurs on that planet have discovered space travel. \nDinosaurs in space? Yeah, we're screwed.","Meu Deus, os dinossauros daquele planeta descobriram as viagens espaciais. \nDinossauros no espaço? É, estamos ferrados."
+mission_kamikaze1_msg1_2,"But wait, there is hope! Their shields are vulnerable to asteroids! \nCrash into that planet and save the universe! Timing is everything.","Mas espere, há esperança! Os escudos deles são vulneráveis a asteroides!\nColida com aquele planeta e salve o universo! O momento certo é tudo."
+mission_kamikaze1_msg2_1,"Heh, looks like they weren't so tough after all. \nBut oh no, another dinosaur planet! Quick, crash into it!","Ha, parece que não eram tão resistentes assim. \nAh, não, outro planeta de dinossauros! Rápido, colida com ele!"
+mission_kamikaze1_success,"The universe is safe once again. \nOn behalf of the 10 quadrillion life forms that live here, thank you.","O universo está seguro mais uma vez. \nEm nome dos 10 quadrilhões de formas de vida que vivem aqui, obrigado."
+mission_kamikaze1_dead,This mission is too important to punish you for death! \nNow get in there and crash into that planet! Timing is everything.,Esta missão é importante demais para puni-lo pela morte!\nAgora volte lá e colida com aquele planeta! O momento certo é tudo.
+mission_kamikaze2_msg1_1,It turns out the dinosaur planet you destroyed before was just a scout. \nWe have now located the dinosaur home system.,Acontece que o planeta de dinossauros que você destruiu antes era só um batedor. \nAgora localizamos o sistema natal dos dinossauros.
+mission_kamikaze2_msg1_2,Head over to the forward command post. \nI'll have more instructions for you when you get there.,Vá até o posto de comando avançado.\nDarei mais instruções quando você chegar lá.
+mission_kamikaze2_msg2_1,"I'll send in the troops to distract the enemy. \nUse our secret weapon, a dark matter asteroid, to destroy the system.","Vou enviar as tropas para distrair o inimigo. \nUse nossa arma secreta, um asteroide de matéria escura, para destruir o sistema."
+mission_kamikaze2_msg2_2,"Be careful, it will destroy anything near it when it is destroyed. \nDestroy the dinosaurs, then return to base.","Cuidado, quando for destruído, ele destruirá tudo que estiver perto. \nDestrua os dinossauros e volte à base."
+mission_kamikaze2_msg3_1,"That's it! Now, back to the command post!",É isso! Agora volte ao posto de comando!
+mission_kamikaze2_success,"It's over, it's finally over. \nNever will the dinosaurs terrorize asteroid kind again.","Acabou, finalmente acabou. \nOs dinossauros nunca mais aterrorizarão os asteroides."
+mission_kamikaze2_dead,This mission is too important to tolerate death. \nCome back when you are ready.,Esta missão é importante demais para tolerar mortes. \nVolte quando estiver pronto.
+mission_bestfriend_message1,Your bestest friend asteroid in the whole wide world is back in town! \nBut they need your help!,Seu melhor amigo asteroide de todo o mundo voltou à cidade! \nMas precisa da sua ajuda!
+mission_bestfriend_message2,Help your friend become a planet. \nIt's the least you can do after all they've done for you in the past.,Ajude seu amigo a se tornar um planeta. \nÉ o mínimo que pode fazer depois de tudo que ele já fez por você.
+mission_bestfriend_success,You are a true friend.,Você é um amigo de verdade.
+mission_bestfriend_dead,"You've let your bestest friend down. \nBut worse, you've let yourself down...","Você decepcionou seu melhor amigo. \nPior ainda, decepcionou a si mesmo..."
+mission_bestfriend_fail2,They trusted you and that is how you repay them... \nYou sir are a monster.,"Eles confiaram em você, e é assim que retribui... \nVocê é um monstro, mesmo."
+mission_bestfriend_popup,Best Friend Mass:,Massa do Melhor Amigo:
+mission_xenosplanet1_message1,Looks like a group of those pesky white nomads are after you. \nDefend yourself!,Parece que um grupo daqueles nômades brancos irritantes está atrás de você. \nDefenda-se!
+mission_xenosplanet1_success,You have such sexy beaches. \nNo wonder they want to 'settle' on you...,"Suas praias são tão atraentes. \nNão é à toa que querem ""se instalar"" em você..."
+mission_xenosplanet1_fail,Looks like they're too rough for you!,Parece que eles são brutos demais para você!
+mission_xenosplanet2_message1,Looks like those ships didn't get the message before. \nWatch out!,Parece que aquelas naves não entenderam a mensagem antes. \nCuidado!
+mission_xenosplanet2_success,"Look at you, flaunting your huge... mountains. \nThey can't help it!",Olhe só você exibindo suas enormes... montanhas. \nEles não conseguem resistir!
+mission_xenosplanet2_fail,More self-defense classes for you I think!,Acho que você precisa de mais aulas de autodefesa!
+mission_xenosplanet3_message1,"Uh oh, those ships are making one last try! \nMake it known that you're already taken!","Ih, aquelas naves estão tentando uma última vez! \nDeixe claro que você já tem alguém!"
+mission_xenosplanet3_success,You're a strong independent planet in a star's world! \nNo one's gonna get you down! Well done!,Você é um planeta forte e independente no mundo das estrelas! \nNinguém vai derrubá-lo! Muito bem!
+mission_xenosplanet3_fail,"Annnnd... now you're pregnant. \n... Wait, what?","Eeee... agora você está grávido. \n... Espere, o quê?"
+mission_duelplanet1_message1,Here is a planet full of skunks. \nI need you to exterminate it.,Aqui está um planeta cheio de cangambás. \nPreciso que o extermine.
+mission_duelplanet1_success,"And they're dead. \nWhat if I told you that there were no skunks, just cute kitties? \nWould you have still killed them?","E eles morreram. \nE se eu disser que não havia cangambás, só gatinhos fofos? \nVocê ainda os teria matado?"
+mission_duelplanet1_fail,"Oh boy, their stench really got to you.","Nossa, o cheiro deles realmente acabou com você."
+mission_duelplanet1_run,"No need to run, they don't smell that bad.","Não precisa fugir, eles nem fedem tanto assim."
+mission_duelplanet2_message1,"Here's a cute kitty star system. But are they really? \nYou have a choice, destroy the planets or run away.",Aqui está um sistema estelar de gatinhos fofos. Mas serão mesmo? \nVocê pode destruir os planetas ou fugir.
+mission_duelplanet2_msgdestroy,"Did you hear that? What was that? \nSounded like a foul, disgusting skunk dying.",Ouviu isso? O que foi? \nParecia um cangambá imundo e nojento morrendo.
+mission_duelplanet2_success,"Can you see what the life actually is? I can't. \nIt's whatever you want it to be I guess, you can never find out at this scale. \nExperiment passed.","Consegue ver o que essa vida realmente é? Eu não consigo. \nAcho que é o que você quiser que seja, nunca dá para descobrir nessa escala. \nExperimento aprovado."
+mission_duelplanet2_fail,Experimental Findings: Inconclusive.,Resultados Experimentais: Inconclusivos.
+mission_duelplanet2_save,"You have saved them! \nWell done, you passed the test.","Você os salvou! \nMuito bem, passou no teste."
+mission_pruning1_message1,This solar system sculpture is over 150 trillion years old. \nIt is a divine example of neo-cosmological design.,Esta escultura do sistema solar tem mais de 150 trilhões de anos. \nÉ um exemplo divino de design neocosmológico.
+mission_pruning1_message2,"Clear all the dirty asteroid moons from this piece. \nBut do not touch anything else, not even slightly.","Remova desta obra todos os asteroides sujos que servem de luas.\nMas não toque em mais nada, nem de leve."
+mission_pruning1_success,"Ahh, a priceless piece restored to perfection. \nThe eyes of many will thank you.","Ah, uma peça inestimável restaurada à perfeição. \nMuitos olhos agradecerão a você."
+mission_pruning1_fail,"Now is not the time for your ""suicide"" performance art!","Agora não é hora da sua arte performática ""suicida""!"
+mission_pruning1_fail_destroyed,How could you? Do you have any idea what the restoration bill will be?,Como pôde? Tem ideia de quanto custará a restauração?
+mission_orbitfixer_message1,I accidentally set up this avant-garde piece wrong. \nAll the orbits need to be going anti-clockwise! Please fix it! \nNo punishment for destroying yourself.,Montei esta peça de vanguarda errado sem querer. \nTodas as órbitas precisam girar no sentido anti-horário! Corrija isso! \nNão há punição por se destruir.
+mission_orbitfixer_success,Interactive art at its finest. \nThank you for participating.,Arte interativa em sua melhor forma. \nObrigado por participar.
+mission_orbitfixer_fail,The world has lost its finest beauty at the hands of an oaf.,O mundo perdeu sua maior beleza nas mãos de um brutamontes.
+mission_pruning2_message1,"Sigh, some philistine lifeforms are at it again. \nThey have taken residence in one of my finest sculptures.",Suspiro... algumas formas de vida sem gosto artístico atacam de novo. \nElas se instalaram em uma das minhas melhores esculturas.
+mission_pruning2_message2,"Quickly, reduce the mass on those planets so no life can live there! \nBut don't destroy or lose anything! This art is irreplaceable!","Rápido, reduza a massa desses planetas para que nenhuma vida possa viver lá! \nMas não destrua nem perca nada! Esta arte é insubstituível!"
+mission_pruning2_success,"Ah, simply divine, the work of the gods!","Ah, simplesmente divino, obra dos deuses!"
+mission_pruning2_fail,How droll.,Que engraçadinho.
+mission_pruning2_fail2,You're one of them aren't you! Fiend! \nAway with you!,"Você é um deles, não é?! Demônio! \nAfaste-se!"
+mission_untouchableplanet_message1,"Good news dude, I've found an audition for you!","Boa notícia, amigo, encontrei um teste de elenco para você!"
+mission_untouchableplanet_message2,"But be careful, don't touch anything or your equipment will break! \nDon't worry about ships though, those scorch marks clean easy.","Mas cuidado, não toque em nada ou seu equipamento vai quebrar! \nNão se preocupe com as naves, porém, essas marcas de queimadura saem fácil."
+mission_untouchableplanet_success,"Alright! You got the gig! You're going to be.... the stage! \nYeah, I know, not the best job, but oh well, better than nothing.","Certo! Conseguiu o trabalho! Você será... o palco! \nEu sei, não é o melhor trabalho, mas é melhor que nada."
+mission_untouchableplanet_fail,"Come on, we can't present you like that!","Ah, não podemos apresentá-lo assim!"
+mission_planetdodger_message1,"Right! All is ready, finish reading this message and start the show! \nWatch out for crazy fans though, they might want to get on the stage!","Certo! Tudo pronto, termine de ler esta mensagem e comece o show! \nCuidado com os fãs malucos, eles podem querer subir no palco!"
+mission_planetdodger_success,"Man, that was so awesome. What a great show. \nNice work.","Cara, foi incrível. Que show maravilhoso. \nBom trabalho."
+mission_planetdodger_fail,"Oh come on, it was just getting good! It's ruined now...","Ah, não, estava ficando bom! Agora estragou tudo..."
+mission_duelstar2_message1,"Okay kid, think you can be the champ? \nTake down this star system. Lets see what you can do.","Certo, garoto, acha que pode ser o campeão? \nDerrote este sistema estelar. Vamos ver o que sabe fazer."
+mission_duelstar2_success,"You have your first victory. But don't get cocky, long road ahead.","Você conseguiu sua primeira vitória. Mas não se ache demais, o caminho é longo."
+mission_duelstar2_fail,That's what I thought.,Foi o que pensei.
+mission_duelstar2_run,You'll never become the champ by running kid.,"Você nunca será campeão fugindo, garoto."
+mission_duelstar3_message1,"Time to go pro, here's your first professional bout. \nMake me proud kid.","Hora de virar profissional, esta é sua primeira luta profissional. \nDeixe-me orgulhoso, garoto."
+mission_duelstar3_success,"Well, you've nearly topped the charts in your weight division. \nNearly...","Bem, você quase liderou sua categoria de peso. \nQuase..."
+mission_duelstar3_fail,"Eh, don't worry about it kid. \nNo one can see your failure in the black.","Ah, não se preocupe, garoto. \nNinguém vê seu fracasso na escuridão do espaço."
+mission_duelstar3_run,"Yeah, go on, keep running... coward.","É, continue fugindo... covarde."
+mission_duelstar4_message1,"Well kid, this is it. Fighting the champion. \nYou think you got what it takes?","Bem, garoto, chegou a hora. Vai enfrentar o campeão. \nAcha que tem o que é preciso?"
+mission_duelstar4_success,All hail the new champion!,Salve o novo campeão!
+mission_duelstar4_fail,You were never gonna win kid. Glad I put money on the other guy.,"Você nunca ia ganhar, garoto. Ainda bem que apostei no outro."
+mission_duelstar4_run,You are a disgrace to the sport. \nWinners don't run.,Você é uma vergonha para o esporte. \nVencedores não fogem.
+mission_xenosstar1_message1,"Watch out, ALIENS!!!!!!!","Cuidado, ALIENÍGENAS!!!!!!!"
+mission_xenosstar1_success,"Phew, that was close. Are they even aliens? I dunno.","Ufa, foi por pouco. Eles são mesmo alienígenas? Sei lá."
+mission_xenosstar1_fail,They got you.,Eles pegaram você.
+mission_xenosstar2_message1,More aliens! They're probably after your resources!,Mais alienígenas! Provavelmente querem seus recursos!
+mission_xenosstar2_success,Mission Accomplished.,Missão Cumprida.
+mission_xenosstar2_fail,Looks like those missiles got to you.,Parece que aqueles mísseis atingiram você.
+mission_xenosstar3_message1,"Wait, the war isn't over! Here they come again!","Espere, a guerra não acabou! Lá vêm eles de novo!"
+mission_xenosstar3_success,"Well, all the aliens are dead. Is that what peace is? \nOh well, whatever works.","Bem, todos os alienígenas morreram. É isso a paz? \nEnfim, o que funcionar."
+mission_xenosstar3_fail,You give in far too easily.,Você se rende fácil demais.
+mission_lifeprotector1_msg1_1,You wish to join the Brethren of the Holy Hole? \nYour first task is that of the missionary.,Você quer se juntar aos Irmãos do Buraco Sagrado?\nSua primeira tarefa é a de missionário.
+mission_lifeprotector1_msg1_2,Convert this small planet by showing you can protect it. \nGo find it now.,Converta este pequeno planeta mostrando que você pode protegê-lo.\nVá encontrá-lo agora.
+mission_lifeprotector1_msg2_1,"Protect that planet, brother star! \nShow it why it should trust you!","Proteja esse planeta, irmão estrela!\nMostre a ele por que deve confiar em você!"
+mission_lifeprotector1_success,You have shown why your way is the righteous way. \nMany a planet will flock to you!,Você mostrou por que seu caminho é o caminho certo.\nMuitos planetas virão até você!
+mission_lifeprotector1_fail,"That is not how you show strength, brother...","Não é assim que se mostra força, irmão..."
+mission_lifeprotector1_deadplanet,How can you be trusted with followers if you cannot protect just one?,Como confiar a você os seguidores se não consegue proteger nem um só?
+mission_untouchablestar_msg1_1,You will need to have at least 4 planet followers \nbefore you can start this mission. Collect them now or abort.,Você precisa de pelo menos 4 planetas seguidores\nantes de iniciar esta missão. Reúna-os agora ou aborte a missão.
+mission_untouchablestar_msg2_1,"Your next test brother star, is that of the pilgrimage. \nYou must travel to far off places and protect your followers.","Seu próximo teste, irmão estrela, é a peregrinação.\nVocê deve viajar para lugares distantes e proteger seus seguidores."
+mission_untouchablestar_msg2_2,"Don't let any asteroids, planets or stars collide with your system. \nIf you ever have less than 4 planet followers, you will fail.","Não deixe nenhum asteroide, planeta ou estrela colidir com seu sistema.\nSe ficar com menos de 4 planetas seguidores, você falhará."
+mission_untouchablestar_success,You have protected your followers and made it to the destination. \nYou have done well brother.,"Você protegeu seus seguidores e chegou ao destino.\nMuito bem, irmão."
+mission_untouchablestar_success10,You managed to protect 10 followers! Remarkable! \nThe holy hole has rewarded you by blessing your followers.,Você conseguiu proteger 10 seguidores! Impressionante!\nO Buraco Sagrado recompensou você abençoando seus seguidores.
+mission_untouchablestar_fail,"You must protect your followers brother, do not let harm come to them!","Você precisa proteger seus seguidores, irmão. Não deixe que sofram nenhum mal!"
+mission_untouchablestar_failmany,Do not attempt to protect more followers than you are able! \nYou are not strong enough to protect so many!,Não tente proteger mais seguidores do que consegue!\nVocê não é forte o bastante para proteger tantos!
+mission_untouchablestar_lostplanet,You need at least 4 followers to complete this mission!,Você precisa de pelo menos 4 seguidores para concluir esta missão!
+mission_stripperstar_message1,You have shown yourself to be worthy. You may now meet the holy hole. \nHonor it by feeding it 6 of your followers. \nYou may need to convert more.,Você se mostrou digno. Agora pode conhecer o Buraco Sagrado.\nHonre-o alimentando-o com 6 de seus seguidores.\nTalvez precise converter mais alguns.
+mission_stripperstar_success,"Your sacrifices have been accepted. \nYou have passed all the tests, brother star. Welcome.","Seus sacrifícios foram aceitos.\nVocê passou em todos os testes, irmão estrela. Bem-vindo."
+mission_stripperstar_fail,You dare fail in front of your god? \nFor shame...,Ousa falhar diante do seu deus?\nQue vergonha...
+mission_stripperstar_fail_hole,........................................................... \n............................................................ \n..............................................................,........................................................... \n............................................................ \n..............................................................
+mission_stripperstar_fail_suck,Do not get too close to our god! His power will consume you!,Não chegue perto demais do nosso deus! O poder dele vai devorar você!
+mission_stripperstar_popup,Sacrifices:,Sacrifícios:
+mission_planetstealer1_msg1_1,I'm planning a big heist and I need you to get something for me. \nA guard has a security swipe card planet that we need.,Estou planejando um grande assalto e preciso que consiga algo para mim.\nUm guarda tem um planeta que funciona como cartão de acesso. Precisamos dele.
+mission_planetstealer1_msg1_2,You'll need to take the swipe card planet quickly. \nAs soon as you take it they'll send in backup.,"Você terá de pegar o planeta-cartão rapidamente.\nAssim que o pegar, eles enviarão reforços."
+mission_planetstealer1_msg2_1,Yes! Now quickly bring it to our scanning facility!,Isso! Agora leve-o depressa à nossa instalação de escaneamento!
+mission_planetstealer1_msg3_1,"Well, you've destroyed all the security. \nNow hurry up!","Bem, você destruiu todas as defesas.\nAgora se apresse!"
+mission_planetstealer1_success,"Great work, we have what we needed. \nWe'll be in touch.","Ótimo trabalho, temos o que precisávamos.\nEntraremos em contato."
+mission_planetstealer1_fail_dead,"Oh well, at least replacing you will be easy.","Bem, pelo menos vai ser fácil substituir você."
+mission_planetstealer1_fail_swipe,You see that thing that you did just there... \nDon't do it again...,Viu aquela coisa que acabou de fazer...\nNão faça de novo...
+mission_planetstealer1_fail_lost,Be careful with it! You must have it in orbit!,Cuidado com ele! Você precisa mantê-lo em órbita!
+mission_planetstealer1_fail_lostcom,"Where is it? You don't have it.... \nLook, just get another swipe card later...","Onde está? Você não está com ele...\nOlhe, consiga outro cartão de acesso depois..."
+mission_planetstealer2_msg1_1,That swipe card planet has given us access to the security center. \nWe will need those passwords and instructions to get any further.,Aquele planeta-cartão nos deu acesso ao centro de segurança.\nPrecisamos das senhas e instruções para avançar.
+mission_planetstealer2_msg1_2,Planets orbiting stars around here have some sort of security mainframe. \nGet any 3 stolen planets in orbit and we'll have all the data we need.,Os planetas que orbitam as estrelas por aqui têm uma espécie de computador central de segurança.\nColoque quaisquer 3 planetas roubados em órbita e teremos todos os dados necessários.
+mission_planetstealer2_success,"Excellent, that's what we needed. The team is all clear to go. \nWe'll need you again soon when we need to escape.","Excelente, era disso que precisávamos. A equipe já pode seguir.\nLogo precisaremos de você de novo para fugir."
+mission_planetstealer2_fail_dead,You've let the team down.,Você decepcionou a equipe.
+mission_planetstealer2_popup,Stolen Planets:,Planetas roubados:
+mission_getaway_message1,"Target has been successfully secured, but this place is alarmed. \nThe police will get here fast, so you'll need to evade them. \nDon't get lost or destroyed!","O alvo foi capturado, mas o alarme disparou por aqui.\nA polícia chegará depressa, então você terá de despistá-la.\nNão se perca nem seja destruído!"
+mission_getaway_success,That's it! We've escaped!! \nWE DID IT DUDE!!!! WE DID IT!!!!!!,"É isso! Escapamos!!\nCONSEGUIMOS, CARA!!!! CONSEGUIMOS!!!!!!"
+mission_getaway_fail,Great.... we've been caught and arrested.... \nIn a few billion years when we've served our jail time we'll try again...,"Ótimo.... fomos pegos e presos....\nDaqui a alguns bilhões de anos, quando cumprirmos a pena, tentaremos de novo..."
+mission_getaway_offroad,"You've evaded them, I guess, but now we're totally lost. \n.........","Acho que você conseguiu despistá-los, mas agora estamos completamente perdidos.\n........."
+mission_finalbossmessage_message1,"Well bugger me, you've done all my tasks.","Ora, quem diria, você fez todas as minhas tarefas."
+mission_finalbossmessage_message2,As a reward I can give you special god powers!,"Como recompensa, posso lhe dar poderes divinos especiais!"
+mission_finalbossmessage_message3,Just step on over to my office and I'll sort you out.,É só vir até meu escritório que eu cuido do resto.
+mission_finalbossmessage_message4,You'll need to be a star first though. \nOnly works for stars.,Mas primeiro você precisa ser uma estrela.\nSó funciona com estrelas.
+mission_finalboss_msg1_1,Yeah.... Turns out giving you special god powers is a lot of paperwork...... \nInstead I'll just destroy you. Easier for us both I'd say.,É.... acontece que dar poderes divinos especiais a você exige papelada demais......\nÉ mais fácil para nós dois se eu simplesmente destruir você.
+mission_finalboss_msg2_1,"Ha, you won't get anywhere doing that!","Ha, assim você não vai chegar a lugar nenhum!"
+mission_finalboss_msg2_2,"Pfft, I didn't even need that star. It was holding me back.","Pfff, eu nem precisava daquela estrela. Ela só me atrapalhava."
+mission_finalboss_msg2_3,sif,Até parece.
+mission_finalboss_msg2_4,"Hey, look over there! Squirrel nuggets!","Ei, olhe ali! Nuggets de esquilo!"
+mission_finalboss_msg2_5,Stop that!,Pare com isso!
+mission_finalboss_msg2_6,Uh oh.,"Ih, não."
+mission_finalboss_fail,"Sorry, my office isn't open to the dead.","Desculpe, meu escritório não atende mortos."
+mission_finalboss_fail2,Running away scared are we? Ha ha ha ha.,"Fugindo de medo, é? Ha ha ha ha."
+mission_finalboss_abort,Lame.,Que fraco.
+mission_finalboss_cheat,No cheating!,Nada de trapaça!
+challenges_title,Challenge Missions:,Missões de desafio:
+challenges_secondtitle,Previous Challenge:,Desafio anterior:
+challenges_asteroid,Asteroid Challenges,Desafios de asteroides
+challenges_planet,Planet Challenges,Desafios de planetas
+challenges_star,Star Challenges,Desafios de estrelas
+challenges_multistar,Multi-Star Challenges,Desafios de múltiplas estrelas
+challenges_blackhole,Black Hole Challenges,Desafios de buracos negros
+challenges_god,God Challenges,Desafios divinos
+challenges_dark,???? Challenges,???? Desafios
+challenges_asteroid_lock,You need to have played as an asteroid first.,Primeiro você precisa ter jogado como asteroide.
+challenges_planet_lock,You need to have played as a planet first.,Primeiro você precisa ter jogado como planeta.
+challenges_star_lock,You need to have played as a star first.,Primeiro você precisa ter jogado como estrela.
+challenges_multistar_lock,You need to have played as a multi-star first.,Primeiro você precisa ter jogado como múltiplas estrelas.
+challenges_blackhole_lock,You need to have played as a black hole first.,Primeiro você precisa ter jogado como buraco negro.
+challenges_god_lock,You need to unlock god options first.,Primeiro você precisa desbloquear as opções divinas.
+challenges_dark_lock,You need to beat the story missions without god options first.,Primeiro conclua as missões da história sem as opções divinas.
+challenges_asteroid_title,Asteroid Challenges:,Desafios de asteroides:
+challenges_planet_title,Planet Challenges:,Desafios de planetas:
+challenges_star_title,Star Challenges:,Desafios de estrelas:
+challenges_multistar_title,Multi-Star Challenges:,Desafios de múltiplas estrelas:
+challenges_blackhole_title,Black Hole Challenges:,Desafios de buracos negros:
+challenges_god_title,God Challenges:,Desafios divinos:
+challenges_dark_title,Dark Matter Challenges:,Desafios de matéria escura:
+challenges_description,Challenges are special scenarios with custom starting systems. \nYou will respawn back as your original system when done. \nGod Options will be ignored.,"Os desafios são cenários especiais com sistemas iniciais próprios.\nAo terminar, você reaparecerá no seu sistema original.\nAs opções divinas serão ignoradas."
+challenges_easy,Easy:,Fácil:
+challenges_medium,Medium:,Médio:
+challenges_hard,Hard:,Difícil:
+challenges_best,Best:,Melhor:
+challenges_incomplete,Incomplete,Incompleto
+challenges_popup,\nAre you sure you want to start this challenge?,\nTem certeza de que quer iniciar este desafio?
+challenges_alreadyinmission,You are already playing a mission! \nFinish or abort it first! (See 'Controls').,Você já está jogando uma missão!\nTermine ou aborte primeiro! (Veja 'Controles').
+challenges_denied,Cannot play challenge missions at this time.,Não é possível jogar missões de desafio agora.
+challenges_triedtosetphysicspopup,Cannot adjust god options during a Challenge Mission.,Não é possível ajustar as opções divinas durante uma missão de desafio.
+challenges_newhighscore,New High Score!,Novo recorde!
+challenges_latestscore,Latest Score:,Pontuação mais recente:
+challenges_latestfail,Fail,Falha
+challenges_abort,Challenge mission aborted. \nRespawning to original player state.,Missão de desafio abortada.\nVoltando ao estado original do jogador.
+challenges_respawn,Manual respawn activated. \nChallenge mission aborted.,Reaparecimento manual ativado.\nMissão de desafio abortada.
+challenges_destroyed,Player destroyed. Mission failed.,Jogador destruído. Missão fracassada.
+challenges_controlchange,No cheating! Stay as the object you started as.,Nada de trapaça! Continue sendo o objeto com que começou.
+challenges_pass,Challenge mission passed!,Missão de desafio concluída!
+challenge_units_hits,Hits,Acertos
+challenge_units_stolen,Stolen,Roubados
+challenge_units_time,Time,Tempo
+challenge_units_timeleft,Time Left,Tempo restante
+challenge_units_kills,Kills,Abates
+challenge_units_damage,Damage,Dano
+challenge_units_collisions,Collisions,Colisões
+challenge_units_points,Points,Pontos
+challenge_cantleavecircle,You can't leave the circle! Mission failed.,Você não pode sair do círculo! Missão fracassada.
+challenge_concertencore_name,Concert Encore,Bis do concerto
+challenge_concertencore_description,The fans demand an encore! Try and take as few hits as possible!,Os fãs pedem bis! Tente receber o mínimo possível de impactos!
+challenge_concertencore_unlock,Beat the story mission 'Concert' to unlock this challenge!,Conclua a missão da história 'Concerto' para desbloquear este desafio!
+challenge_planetsurvival_name,Planet Survival,Sobrevivência planetária
+challenge_planetsurvival_description,Get as many nomad kills as you can in 60 seconds!,Elimine o maior número possível de nômades em 60 segundos!
+challenge_stayyoung_name,Stay Young,Continue jovem
+challenge_stayyoung_description,Don't grow into a planet for as long as possible! \nDon't leave the circle!,Demore o máximo possível para virar um planeta!\nNão saia do círculo!
+challenge_planetstealer_name,Planet Stealer,Ladrão de planetas
+challenge_planetstealer_description,"Explore and steal as many planets as you can from other stars. \nAs soon as you lose a stolen planet, challenge over. \nNo collision damage.","Explore e roube o máximo de planetas que puder de outras estrelas.\nAssim que perder um planeta roubado, o desafio acaba.\nSem dano por colisão."
+challenge_getawayagain_name,Getaway Again,Fuga de novo
+challenge_getawayagain_description,Getaway time again! Try to take as little damage as possible!,Hora de fugir de novo! Tente sofrer o mínimo de dano possível!
+challenge_getawayagain_unlock,Beat the story mission 'Heist' to unlock this challenge!,Conclua a missão da história 'Assalto' para desbloquear este desafio!
+challenge_darkdodger_name,Dark Dodger,Desvie da matéria escura
+challenge_darkdodger_description,Avoid the dark matter asteroids for as long as possible. \nDon't leave the circle!,Evite os asteroides de matéria escura pelo maior tempo possível.\nNão saia do círculo!
+challenge_atom_name,Atom,Átomo
+challenge_atom_description,Knock the red planets out of the circle. \nKeep the blue planets in the circle. \nNo collision damage.,Empurre os planetas vermelhos para fora do círculo.\nMantenha os planetas azuis dentro do círculo.\nSem dano por colisão.
+challenge_atom_fail,Don't let the blue planet out of the circle!,Não deixe o planeta azul sair do círculo!
+challenge_slingshot_name,Slingshot,Estilingue
+challenge_slingshot_description,Travel outwards through a sea of black holes.,Siga para longe atravessando um mar de buracos negros.
+challenge_starduel_name,Chaos Duel,Duelo caótico
+challenge_starduel_description,A duel of epic proportions. \nDestroy the opposing system in the fastest possible time.,Um duelo de proporções épicas.\nDestrua o sistema adversário no menor tempo possível.
+challenge_geometry_name,Zombie Geometry,Geometria zumbi
+challenge_geometry_description,Survive as long as you can.,Sobreviva pelo maior tempo possível.
+challenge_snowfight_name,Snowball Fight,Guerra de bolas de neve
+challenge_snowfight_description,Gain a point by hitting the enemy star with an ice planet. \nLose a point if you get hit by an ice planet! \nFinishes when either star loses all their planets.,Ganhe um ponto ao atingir a estrela inimiga com um planeta de gelo.\nPerca um ponto se for atingido por um planeta de gelo!\nTermina quando uma das estrelas perde todos os seus planetas.
+challenge_snowfight_run,Don't run away!,Não fuja!
+challenge_snowfight_destroy,That's just not sporting now is it.,"Isso não é muito esportivo, não acha?"
+objective_supremacy_name,Supremacy,Supremacia
+objective_supremacy_description,As a star have an orbiting life planet with 100 kills.,"Como estrela, mantenha em órbita um planeta vivo com 100 abates."
+objective_asteroidnursery_name,Asteroid Nursery,Berçário de asteroides
+objective_asteroidnursery_description,Have 15 asteroid moons around your planet.,Tenha 15 asteroides como luas ao redor do seu planeta.
+objective_bigcrunch_name,Big Crunch,Grande Colapso
+objective_bigcrunch_description,Grow so large you absorb the whole universe.,Cresça tanto que possa absorver o universo inteiro.
+objective_betrayal_name,Betrayal,Traição
+objective_betrayal_description,Grow to a black hole from a multi star system.,Cresça até virar um buraco negro a partir de um sistema de múltiplas estrelas.
+objective_entity_name,The Entity,A Entidade
+objective_entity_description,What is the entity?,O que é a entidade?
+objective_superclock_name,Super Clock,Super-relógio
+objective_superclock_description,Get 10 planets in your system orbiting clockwise.,Faça 10 planetas do seu sistema orbitarem no sentido horário.
+objective_overcrowding_name,Overcrowding,Superlotação
+objective_overcrowding_description,Get the maximum possible life in your system.,Obtenha o máximo possível de vida no seu sistema.
+objective_elite_name,Elite,Elite
+objective_elite_description,Make a 6 star system.,Crie um sistema de 6 estrelas.
+objective_speedcycle_name,Speed Cycle,Ciclo de velocidade
+objective_speedcycle_description,Go from Big Bang to Big Crunch in under 20 minutes. No god options or respawning in a menu.,Vá do Big Bang ao Grande Colapso em menos de 20 minutos. Sem opções divinas nem reaparecimento pelo menu.
+objective_flyingblind_name,Flying Blind,Voo às cegas
+objective_flyingblind_description,Go from a brand new black hole to Big Crunch without dying or respawning. No god options.,Vá de um buraco negro recém-criado ao Grande Colapso sem morrer nem reaparecer. Sem opções divinas.
+objective_gentle_name,Gentle But Firm,"Gentil, mas firme"
+objective_gentle_description,"Complete the 2nd part of the ""Fine Art"" mission without dying and without evolved life on your planet or god options.","Conclua a 2ª parte da missão 'Belas Artes' sem morrer, sem vida evoluída no planeta e sem opções divinas."
+objective_ninja_name,Ninja,Ninja
+objective_ninja_description,"Complete each of the ""Assassin"" mission parts without dying and no god options.",Conclua todas as partes da missão 'Assassino' sem morrer e sem opções divinas.
+objective_igotthis_name,I Got This,Deixa comigo
+objective_igotthis_description,"Kill all the attacking ships in the first part of the ""Heist"" mission before completing it. No god options.",Elimine todas as naves atacantes na primeira parte da missão 'Assalto' antes de concluí-la. Sem opções divinas.
+objective_hoboStar_name,Hobo Star,Estrela errante
+objective_hoboStar_description,"Start the 3rd part of the ""Duel"" mission as a single star, no planets, no god options and beat it in under 3 minutes.","Inicie a 3ª parte da missão 'Duelo' como uma única estrela, sem planetas nem opções divinas, e vença em menos de 3 minutos."
+objective_imlate_name,I'm Late!,Estou atrasado!
+objective_imlate_description,"Complete the first part of the ""Concert"" mission in under 1 minute and with no god options.",Conclua a primeira parte da missão 'Concerto' em menos de 1 minuto e sem opções divinas.
+objective_phantom_name,Planetary Soloist,Solista planetário
+objective_phantom_description,"Complete the second part of the ""Concert"" mission with no evolved life on your planet and with no god options.",Conclua a segunda parte da missão 'Concerto' sem vida evoluída no planeta e sem opções divinas.
+objective_kitties_name,Why did you kill me?,Por que me matou?
+objective_kitties_description,Why?,Por quê?
+objective_lost_name,Get Lost,Vá embora
+objective_lost_description,Get Lost.,Vá embora.
+objective_grindstar_name,Grind Star,Estrela do grind
+objective_grindstar_description,Make a 40 star system.,Crie um sistema de 40 estrelas.
+objective_idontsuck_name,"Dude, I Don't Suck!","Cara, eu não sou tão ruim!"
+objective_idontsuck_description,Beat all the missions without using God options.,Conclua todas as missões sem usar opções divinas.
+objective_darkchampion_name,Dark Champion,Campeão das trevas
+objective_darkchampion_description,Beat the final boss as a dark matter star. No god options.,Derrote o chefe final como estrela de matéria escura. Sem opções divinas.
+objective_masterthief_name,Master Thief,Mestre ladrão
+objective_masterthief_description,"Steal 10 planets on the ""Planet Stealer"" challenge mission.",Roube 10 planetas na missão de desafio 'Ladrão de planetas'.
+objective_challengenovice_name,Challenge Novice,Novato nos desafios
+objective_challengenovice_description,Complete every challenge mission with any score.,Conclua todas as missões de desafio com qualquer pontuação.
+objective_challengepro_name,Challenge Pro,Profissional dos desafios
+objective_challengepro_description,Complete every challenge mission with a hard level score.,Conclua todas as missões de desafio com pontuação de nível difícil.
+objective_snowfight_name,Snowflake Star,Estrela de floco de neve
+objective_snowfight_description,"Get 4 points in the star challenge mission ""Snowball Fight"".",Faça 4 pontos na missão de desafio de estrelas 'Guerra de bolas de neve'.
+stat_time_name,Play Time,Tempo de jogo
+stat_traveldistance_name,Distance Travelled,Distância percorrida
+stat_asteroidsdestroyed_name,Asteroids Destroyed,Asteroides destruídos
+stat_planetsdestroyed_name,Planets Destroyed,Planetas destruídos
+stat_starsdestroyed_name,Stars Destroyed,Estrelas destruídas
+stat_shipsdestroyedbyyourlife_name,Ships Destroyed by Your Life,Naves destruídas pela vida do seu planeta
+stat_mostasteroidsaroundplanet_name,Most Asteroids Around your Planet,Máximo de asteroides ao redor do seu planeta
+stat_fastestspeedcycle_name,Fastest Speed Cycle Time,Tempo do ciclo de velocidade mais rápido
+stat_largestMultiStarSystem_name,Largest Multi-Star System,Maior sistema de múltiplas estrelas

@@ -9,6 +9,17 @@
 - [تنزيل الحزمة](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/releases/download/v0.2.0/Solar2-Arabic-Latin-v003.zip)
 - [العودة إلى الإصدارات](../../README.md#language-ar-latn)
 
+## ساعدنا في تحسين العربيزي
+
+نرحب بالناطقين بالعربية، وخصوصاً من يجيدون الإنجليزية أيضاً، لمراجعة صياغة العربيزي ودقة المعنى. يمكن للاعبين تجربة الحزمة والإبلاغ عن مشكلات العرض أو اقتراح لغة جديدة. لا تحتاج إلى خبرة برمجية؛ ويمكنك طلب إدراج اسم المستخدم العام في قائمة المساهمين إن رغبت.
+
+افتح ملف الترجمات وقارن النص الإنجليزي بالترجمة بالحروف اللاتينية. إذا أردت اقتراح تعديل مباشر عبر طلب سحب (Pull Request)، عدّل عمود translation فقط ولا تغيّر عمود key أو عمود english أو الرموز الخاصة أو فواصل الأسطر. حافظ على أسلوب العربيزي المتبع في الحزمة ولا تستبدله بالخط العربي. إذا لم تكن معتاداً على GitHub، يكفي إرسال اقتراح في بلاغ.
+
+- [الاطلاع على ملف الترجمات وتعديله](TRANSLATIONS.csv)
+- [إرسال اقتراح للتصحيح](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/issues/new?template=translation-correction.md)
+- [إرسال تقرير اختبار داخل اللعبة](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/issues/new?template=language-pack-testing.md)
+- [دليل المساهمة (بالإنجليزية)](../../CONTRIBUTING.md)
+
 ## تثبيت العربية بالحروف اللاتينية
 
 Solar 2 — العربية بالحروف اللاتينية v003

@@ -1,0 +1,6 @@
+
+# Locally generated language packages and authorized worker inputs
+/dist/
+/local-worker/
+__pycache__/
+*.py[cod]

@@ -9,6 +9,17 @@ Solar 2 简体中文补丁为游戏菜单、任务说明、对话和界面文字
 - [下载简体中文补丁](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/releases/download/v0.2.0/Solar2-Simplified-Chinese-v003.zip)
 - [所有语言](../../README.md#language-zh-hans)
 
+## 帮助改进简体中文翻译
+
+欢迎中文母语者，特别是同时熟悉英语的朋友，参与审校译文的准确性、自然程度和游戏术语。玩家也可以在游戏中测试语言包、报告显示问题或提出新增语言的建议。无需编程经验；如果愿意，还可以申请将自己的公开用户名列入贡献者名单。
+
+请在译文文件中对照英文原文和现有中文译文。通过拉取请求（Pull Request）直接提交修改时，仅编辑 translation 列，保留键名、英文文本、特殊标记和换行标记。请使用自然的简体中文，不必自行修改字体文件；字体扩展由构建流程处理。不熟悉 GitHub 的话，只需提交一条 issue 说明建议即可。
+
+- [查看和编辑译文文件](TRANSLATIONS.csv)
+- [提出翻译修正建议](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/issues/new?template=translation-correction.md)
+- [提交游戏内测试报告](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/issues/new?template=language-pack-testing.md)
+- [贡献指南（英文）](../../CONTRIBUTING.md)
+
 ## 简体中文补丁安装步骤
 
 Solar 2 — Rosetta 简体中文补丁 v003

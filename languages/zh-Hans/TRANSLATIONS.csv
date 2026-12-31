@@ -1,0 +1,570 @@
+key,english,translation
+menu_back,Back,返回
+menu_okay,OK,确定
+menu_confirm,Confirm,确认
+menu_cancel,Cancel,取消
+menu_complete,Complete,已完成
+menu_incomplete,Incomplete,未完成
+menu_continue,Continue,继续
+menu_exit,Exit,退出
+menu_applyandexit,Apply Settings and Exit,应用设定并退出
+menu_notdemo,Not available in demo.,在试玩版中不可用
+menu_start,Start,开始游戏
+message_select,<Enter> -,<Enter> -
+message_cancel,<Esc> -,<Esc> -
+message_selectx,<A> -,<A> -
+message_cancelx,<B> -,<B> -
+message_selectt,Tap -,Tap -
+message_cancelt,Tap -,Tap -
+message_demosave,Progress cannot be saved in the demo version.,试玩版中无法储存进度
+missions_timeremaining,Time Remaining:,剩余时间：
+missions_distancetravelled,Distance Travelled:,距离传送：
+missions_timepopup_over,Mission Time:,任务时间：
+missions_timepopup_under,{0} mins {1} secs,{0} 分钟 {1} 秒
+missions_speedcycle_over,Speed Cycle Time:,循环速度时间：
+missions_introcutscene,"If you wish to make an apple pie from scratch, \nyou must first invent the universe. \n                                                                   - Carl Sagan",如果你想从零开始做一个苹果派，\n就必须先创造宇宙。\n——卡尔·萨根
+missions_godmodeunlocked_1_1,God Options are now fully unlocked.,选项菜单中的上帝选项已解锁
+missions_godmodeunlocked_1_2,God Options are now almost fully unlocked. \nTo unlock Dark Matter beat the game without god options!,选项菜单中的上帝选项已解锁.\n通过不选择物理/上帝选项完成游戏来解锁暗物质
+missions_godmodeunlocked_2,Need something to do? Try to get all the achievements. \nSee how large you can grow a multi-star system! \nPlenty of Challenge Missions to beat!,没事可做?试试取得所有成就.有些极具挑战.\n看看你能创造多大的星系!\n还有许多挑战任务等你完成!
+missions_godmodeunlocked_2x,Need something to do? Try to get all the awards. Some are very tough. \nSee how large you can grow a multi-star system! \nPlenty of Challenge Missions to beat!,没事可做?试试取得所有奖励.有些极具挑战.\n看看你能创造多大的星系!\n还有许多挑战任务等你完成!
+missions_godmodeunlocked_cheat,Try completing all the missions without god options! \nThen you'll unlock dark matter in the God Options menu.,试着在不使用神力选项的情况下完成所有任务！\n这样就能解锁神力选项菜单中的暗物质。
+missions_godmodeunlocked_cheatbeaten,Dark Matter now unlocked in God Options.,上帝选项中的暗物质已解锁
+missions_bigcrunch,"You haven't finished you know, I still have tasks for you to do. \nDo you still want to be a god like me? Prove it. Beat my missions.",你还没完成呢。我还有任务要交给你。\n你还想成为像我这样的神吗？证明给我看，完成我的任务。
+splash_pc,Press <ENTER> or <START>,按 <ENTER> 或 <START> 开始
+splash_xbox,Press <START>,按 <START> 开始
+splash_tablet,Tap to START,点击开始
+splash_tabletdemo,Tap to START Demo,点击开始演示
+safemode_message,"Safe Mode: \nIf the game crashed after the title screen, use safe mode. \nIt will reduce performance, but is otherwise is no different from normal mode.",安全模式: \n如果游戏在标题画面后崩溃，请使用安全模式 \n它会降低性能，但其他方面和正常模式并无不同
+safemode_activate,Activate Safe Mode,激活安全模式
+safemode_deactivate,Deactivate Safe Mode,停用安全模式
+safemode_on,Safe Mode: On,安全模式：开启
+safemode_off,Safe Mode: Off,安全模式：关闭
+safemode_description,Game not working? Tap here,游戏不起作用？点击这里
+pause_return,Return To Game,回到游戏
+pause_missions,Missions - Story,任务 - 故事模式
+pause_challenge,Missions - Challenges,任务 - 挑战模式
+pause_savedsystems,Saved Systems,星系已保存
+pause_basicrespawn,Basic Respawn,初始重生点
+pause_objectives,Achievements,成就
+pause_objectivesx,Awards,奖励
+pause_purchase,Get Full Version,取得完整版本
+pause_controls,Controls,控制
+pause_physics,God Options,物理选项
+pause_options,Options,选项
+pause_exit,Save and Exit,保存并退出
+pause_save,Save Progress,保存当前关卡进度
+pause_stats,Stats:,统计：
+pause_statstime,{0} hours {1} mins,{0}小时 {1} 分钟
+pause_godon,God Options are Active,物理/上帝选项可用
+pause_darkon,Dark Matter is Active,暗物质可用
+pause_credits1,Created and Developed by:,如何创造发展：
+pause_credits2,Music and Sounds by:,音乐和音效：
+pause_cannotrespawn,Cannot respawn at this time.,现在不能重生
+pause_areyousure,Are you sure you want to exit? \nYour current system will be saved.,确定退出吗?\n你当前的星系将被保存.
+pause_saveandexit,Save and Exit,保存并退出
+pause_saveprogress,Progress has been saved. \nYou can now exit the game.,进度已保存。\n现在可以退出游戏了。
+pause_areyouxboxnoprofile,You need to sign back into your account on this controller to save. \nYou can either exit without saving or sign in.,你需要用控制器退回账户并保存.\n或者你可以退出并不保存或登陆.
+pause_exittrial,Progress is not saved during the demo version. \nAre you sure you want to exit?,在试玩版中没有储存进度.\n你确定要退出吗? want to exit?
+pause_savetrial,Progress is not saved during the demo version.,演示版中不保存进度.
+pause_exitnosave,Exit without Saving,不保存并退出
+pause_xboxtrialfail,You must be signed in to Xbox LIVE \nand be allowed to purchase games.,你必须登陆Xbox LIVE\n并且可以购买游戏.
+pause_xboxsignin,Sign In,登陆
+basicrespawn_title,Select an Object to respawn as:,选择一个目标作为重生点：
+basicrespawn_needunlock,You must play as the object ingame to unlock it.,你需要在游戏里有一个目标
+controls_title,Controls:,控制：
+controls_movement,Movement:,移动：
+controls_absorb,Absorb Smallest Object:,吸收最小的目标：
+controls_asteroid,Absorb All Asteroids:,吸收所有小行星：
+controls_planet,Absorb Selected Planet:,吸收选择的行星：
+controls_toggleinterface,Toggle Interface:,切换界面：
+controls_interfaceup,Cycle Interface Up:,向上循环界面：
+controls_interfacedown,Cycle Interface Down:,向下循环界面：
+controls_abort,Abort Mission:,放弃任务：
+options_title,Options:,选项：
+options_fullscreen,Fullscreen,全屏模式
+options_windowed,Windowed,窗口模式
+options_borderless,Borderless Windowed,无边框全屏
+options_resolution,Resolution,分辨率
+options_displaymode,Display Mode,显示方式
+options_musicvolume,Music Volume,音乐音量
+options_soundvolume,Effects Volume,效果音量
+options_rumble,Controller Rumble,控制器振动
+options_language,Language,语言
+options_tutorials,Reset Tutorials,重置教程
+options_clearall,Clear All Data,清除所有记录
+options_clearmissions,Clear All Story Mission Progress,清除所有故事模式进度
+options_god,Special Options,上帝选项
+options_relative,Virtual Gamepad,虚拟游戏手柄
+options_orientation,Orientation,方向
+options_scaling,Interface Scaling,界面缩放
+options_rumble1,On,开启
+options_rumble2,Off,关闭
+options_relative0,None,无
+options_relative1,Left,左
+options_relative2,Right,右
+options_resolution_description,Automatic will set the resolution to your current monitor resolution. \nThis is the recommended setting unless you are having performance issues.,根据你当前显示器的分辨率来自动设置分辨率.\n如果没有遇到性能问题，建议你这么做.
+options_displaymode_description,,
+options_musicvolume_description,,
+options_soundvolume_description,,
+options_rumble_description,,
+options_language_description,Choose from currently installed languages. \nYou may need to save and exit then restart the game.,选择当前安装的语言.\n你可能需要保存退出并重启游戏.
+options_tutorials_description,Select this option if you want to replay all of the ingame tutorials.,如果你想重放所有游戏教程选择这个选项
+options_clearall_description,Clear all of the saved game data and restarts the game.,清除所有已保存的游戏数据并重启游戏.
+options_clearmissions_description,Clears all progress on story missions. This does not clear things unlocked through missions.,清除所有故事模式的进度.这不会清除任务中解锁的项目.
+options_god_description,,解锁作弊
+options_scaling_description,,
+options_relative_description,Use a virtual gamepad instead of touch anywhere. \nSee controls for more instructions.,"在任何地方使用虚拟游戏手柄代替触摸操作.\n有关更多说明,请参阅控制设置."
+options_clearareyousure,Are you sure you want to clear all game data? \nIt will be like you just started playing.,确定要清除所有游戏数据吗？\n游戏将恢复到刚开始游玩的状态。
+options_clearmissionsareyousure,Are you sure you want to clear all mission progress? \nThis will not clear anything unlocked through missions.,你确定要清除所有任务进度吗?\n这不会清除任务中解锁的项目.
+options_cleartutorialsareyousure,Are you sure you want to reset the tutorials?,你确定要重设教程吗?
+options_orientation_description,Set the Landscape Orientation,设置横向页面方向
+options_orientation0,Sensor,传感器
+options_orientation1,Forced Left,强制左
+options_orientation2,Forced Right,强制右
+god_title,Special Options:,上帝选项：
+god_physics,God Options:,物理选项：
+god_gravfactor,Gravity Factor,重力
+god_collisiondamage,Collision Damage Factor,碰撞伤害
+god_playerspeed,Player Speed Factor,玩家速度
+god_lifebuild,Life Build Time Factor,生命建造时间
+god_lifeships,Life Extra Ships,额外船只
+god_lifeturrets,Life Extra Turrets,额外炮塔
+god_shipspeed,Ships Speed Factor,飞船速度
+god_clearboss,Clear Boss Mission Progress,完成BOSS任务进度
+god_starcolor,Star Color Mode,星球颜色模式
+god_spawnmode,Instant Spawn Menu,瞬间生成模式
+god_actionmode,Action Mode,行动模式
+god_darkmatter,Dark Matter,黑暗物质
+god_default,Reset to Default,回到默认值
+god_unlock,Unlocks when you first reach {0} % story mission completion.,当你完成 {0} %故事模式时解锁
+god_unlock2,Unlocks when you complete all story missions.,完成所有剧情任务后解锁。
+god_unlock3,Unlocks when you complete all story missions with no cheating.,在无作弊情况下完成所有剧情任务后解锁.
+god_gravfactor_description,Gravity Multiplier Factor. \n1 is normal gravity. 2 is double strength gravity. Negative values will repel instead of attract.,重力倍数\n1为普通重力、2为双倍重力.负值则会是物体间相互排斥而不是吸引.
+god_collisiondamage_description,Collision Damage Multiplier Factor. \n1 is normal damage. 2 is double damage in collisions. 0 is no damage during collisions.,碰撞伤害倍数\n1为普通伤害、2为在碰撞中双倍伤害.0则在碰撞中不产生伤害.
+god_playerspeed_description,Player Speed Multiplier Factor. \n1 is normal player speed. 2 is double player speed.,玩家速度倍数\n1为普通玩家速度、2为两倍玩家速度.
+god_lifebuild_description,Life Build Time Multiplier Factor. \n1 is normal build time. 0 is no build times (instant).,生命建造时间倍数\n1为普通建造时间、0为不需要建造时间（瞬间）.
+god_lifeships_description,Extra Ship Slots. \nAllows life to build extra ships.,额外飞船位置.\n允许生命建造更多飞船.
+god_lifeturrets_description,Extra Turret Slots. \nAllows life to build extra turrets.,额外炮塔位置.\n允许生命建造更多炮塔.
+god_shipspeed_description,Ship Speed Factor. \n1 is normal speed. 2 is double speed.,飞船速度\n1为普通速度、2为两倍速度.
+god_clearboss_description,Clear progress on the boss mission so you can replay it.,清除首领任务的进度，以便再次游玩。
+god_default_description,Resets all the variables to their default state.,将所有变量恢复为默认值。
+god_starcolor_description,Graphical options for stars.,恒星的图形选项。
+god_spawnmode_description,Activate the spawn buttons. Use {0} to cycle through the options. \nUse:{1} and Left Click to spawn.,启用生成按钮。使用 {0} 切换选项。\n使用 {1} 和鼠标左键生成物体。
+god_spawnmode_descriptiont,"Activate the spawn buttons. \nWith ""Shoot At"" and ""Place At"" use double tap. \nIf the menu overlaps with the virtual gamepad reduce interface scaling in options.",启用生成按钮。\n使用“射向目标”和“放置到目标”时请轻触两次。\n如果菜单与虚拟手柄重叠，请在选项中调低界面缩放。
+god_darkmatter_description,Select to respawn as a dark matter asteroid and enter a dangerous new universe.,选择后以暗物质小行星的身份重生，进入一个危险的新宇宙。
+god_actionmode_description,'Absorb' is normal action. \n'Shoot Outwards' shoots orbiting things when absorb pressed.,“吸收”为普通操作。\n选择“向外发射”后，按下吸收键会将轨道上的物体射出去。
+god_defaultareyousure,Are you sure you want to reset all the values?,你确定要重置所有值吗?
+god_darkmatterareyousure,Are you sure you want to spawn as a dark matter asteroid? \nYou will lose your current system.,请你确定你是否生成一个暗物质小行星的吗?\n您将失去您目前的行星.
+god_clearbossareyousure,Are you sure you want to clear progress on the boss mission? \nGod mode will remain unlocked.,你确定要清除BOSS任务的进度吗?\n上帝模式会保持可用状态.
+god_starcolor0,Normal,普通
+god_starcolor1,Cycling Slow,慢速循环
+god_starcolor2,Cycling Fast,快速循环
+god_starcolor3,On Speed,达到预定速度
+god_spawnmode0,Off,关
+god_spawnmode1,Nearby,单按键
+god_spawnmode2,Shoot,按住键
+god_spawnmode3,Place At,单按键射击
+god_spawnmode4,Shoot At,按住键射击
+god_spawntitle0,None,无
+god_spawntitle1,Asteroid,小行星
+god_spawntitle2,Dark Matter,暗物质
+god_spawntitle3,Planet,行星
+god_spawntitle4,Star,星星
+god_spawntitle5,Black Hole,黑洞
+god_actionmode0,Absorb,吸收
+god_actionmode1,Shoot Outwards,向外射击
+objectivesscreen_instructions,Achievements are passive and can be completed in your own time.,成就需要你自己花时间完成.
+objectivesscreen_instructionsx,Awards are passive and can be completed in your own time.,奖励需要你自己花时间完成.
+slots_title,Saved Systems:,保存的星系
+slots_description,You can save your current system and respawn later. \nYour current system is saved and loaded automatically when you quit and reload the game.,选择一个储存槽.你可以保存当前的星系并且以后继续.\n你当前的星系会在退出和载入时自动储存读取.
+slots_empty,Empty,空
+slots_planet,Planet,行星
+slots_planets,Planets,一些行星
+slots_stars,Stars,恒星
+slots_asteroid,Asteroid,小行星
+slots_asteroids,Asteroids,一些小行星
+slots_savecurrent,Save Current System,保存当前星系
+slots_respawn,Respawn as this System,在此星系重生
+slots_nosystemtosave,You have no system to save!,没有可保存的星系!
+slots_override,Are you sure you want to override this slot? \nYou can't undo this change.,你确定要覆盖这个存档吗?\n操作不可恢复.
+slots_loadempty,You need to save a system into this slot first!,你需要先在此保存游戏!
+slots_challenge,You cannot save a system during a challenge mission!,你不能在挑战任务中保存一个星系!
+missionscreen_title,Story Missions Progress:,故事任务进度：
+missionscreen_description,Play missions by following mission arrows ingame (turn on the interface). \nSelect a completed mission here to replay it. \nComplete without God Options for green completion!,依据游戏内任务箭头选择任务.\n选择一个任务完成所有进度，才能重玩它.\n不使用上帝模式/选项来完美完成任务.
+missionscreen_asteroid_title,Asteroid,小行星
+missionscreen_planet_title,Planet,行星
+missionscreen_star_title,Star,恒星
+missionscreen_asteroidtree1,Assassin,暗杀
+missionscreen_asteroidtree2,Fun and Games,轻而易举
+missionscreen_asteroidtree3,Extinction,灭绝
+missionscreen_asteroidtree4,Best Friend,挚友
+missionscreen_planettree1,Nomad Love,热爱游牧
+missionscreen_planettree2,Experiment,实验
+missionscreen_planettree3,Fine Art,精致艺术
+missionscreen_planettree4,Concert,音乐会
+missionscreen_startree1,Duel,决斗
+missionscreen_startree2,Invaders,侵略者
+missionscreen_startree3,Brethren,兄弟
+missionscreen_startree4,Heist,抢劫
+missionscreen_areyousure,Are you sure you want to clear progress for this mission?,你确定要清除这个任务的进度吗?
+missionscreen_wrongbody1,You have to be playing as an asteroid first!,你必须先以小行星形态进行游戏
+missionscreen_wrongbody2,You have to be playing as a planet first!,你必须先以星球形态进行游戏
+missionscreen_wrongbody3,You have to be playing as a star first!,你必须先以恒星形态进行游戏
+missionscreen_notcompleted,You have to find and beat the mission first before you can replay it! \nTurn on the interface and follow the arrows!,你要通关这个任务，之后才能重玩!\n开启界面并按箭头指示行动!
+missionscreen_challenge,Can't start a mission while a challenge mission is active.,当挑战任务处于活动状态时，无法开始新任务
+missionscreen_no,Can't start a mission right now.,现在无法开始任务.
+planet_small,Small Planet,小型行星
+planet_life,Life Planet,生命星球
+star_small,Small Star,小型恒星
+star_medium,Medium Star,中型恒星
+star_large,Large Star,大型恒星
+star_neutron,Neutron Star,中子星
+asteroid,Asteroid,小行星
+black_hole,Black Hole,黑洞
+interface_mass,Mass:,质量：
+interface_progress,Progress:,进度：
+interface_shield,Shield:,防御：
+interface_evolution,Evolution:,进化：
+interface_xp,Exp:,经验：
+interface_kills,Kills:,消灭数：
+interface_planets,Planets:,行星：
+interface_to,To,去
+interface_missionapi_presscontinue_pc,Press <ENTER> to continue,按 <ENTER> 继续
+interface_missionapi_presscontinue_xbox,Press <X> to continue,按 <X> 继续
+interface_missionapi_presscontinue_tablet,Tap text to continue,点击文本继续
+interface_missionapi_yesorno_pc,<Y>: OK     <N>: Cancel,<Y>:确定      <N>: 取消
+interface_missionapi_yesorno_xbox,<X>: OK     <Y>: Cancel,<X>: 确定    <Y>:取消
+interface_menu,Menu,菜单
+interface_showinterface,Show Interface,显示界面
+interface_hideinterface,Hide Interface,隐藏界面
+interface_abort,Abort Mission,放弃任务
+mission_intro_message1,Welcome to the Universe.,欢迎来到宇宙
+mission_intro_message2,"First things first, a tutorial. \nUse the <ARROW KEYS> or <WASD> to move.",先来看看教程。\n使用 <ARROW KEYS> 或 <WASD> 移动。
+mission_intro_message2x,"First things first, a tutorial. \nUse the {0} to move.",先来看看教程。\n使用 {0} 移动。
+mission_intro_message2t,"First things first, a tutorial. Touch the screen and hold to move. \nA virtual gamepad is also available in the Options menu.",先来看看教程。触摸并按住屏幕以移动。\n也可以在选项菜单中启用虚拟手柄。
+mission_intro_message4,Press {0} to toggle the interface and monitor your progress. \nYou can also use <Middle Mouse Button>.,按 {0} 切换界面并查看进度。\n也可以使用 <Middle Mouse Button>。
+mission_intro_message4x,Use {2} to toggle the interface on or off.\nOr press {0} or {1} to turn it on. \nPress both at the same time to turn it off.,使用 {2} 打开或关闭界面。\n也可以按 {0} 或 {1} 打开界面。\n同时按下两者即可关闭。
+mission_intro_message4t,Tap the 'Show/Hide Interface' button above to monitor your progress.,点击上方的“显示/隐藏界面”按钮以跟踪您的进度。
+mission_intro_message5,Press <ESC> to pause and bring up the menu. Some useful things there.,按 <ESC> 暂停并打开菜单，里面有一些有用的选项。
+mission_intro_message5x,Press <START> to pause and bring up the menu. Some useful things there.,按 <START> 暂停并打开菜单，里面有一些有用的选项。
+mission_intro_message5t,Tap the 'Menu' button above to pause the game and bring up the game menu. \nYou can respawn to a different object in the Basic Respawn menu.,轻触上方的“菜单”按钮暂停游戏并打开游戏菜单。\n你可以在“基础重生”菜单中选择其他物体重生。
+mission_intro_message3,"Want to grow? Try smashing hard into other asteroids. \nDo it now, I'll wait.",想要长大?试试撞入其他小行星堆.\n现在就做吧，我等着.
+mission_intro_message6,I have many missions for you to do for me. \nJust follow the arrows while the interface is visible.,我有许多任务等你为我做.\n只需当界面出现时跟着箭头.
+mission_intro_message7,You can abort a mission with {0}.,您可以用{0}中止一个任务.
+mission_intro_message7x,You can abort a mission with {0}.,您可以用{0}中止一个任务.
+mission_intro_message7t,"To abort a mission you are currently in, tap the 'Abort Mission' button above. \nYou can also abort tutorials, but I don't recommend it!",要中止当前任务，请轻触上方的“中止任务”按钮。\n你也可以中止教程，不过我不建议这样做！
+mission_intro_message8,"That should be all the info you need for now! \nFeel free to explore, grow or do my missions. \nBeat all my missions and I'll have a reward for you.",这就是你需要的所有信息了!\n自由探索、发展或者完成我的任务.\n完成我的所有任务，你将会获得一个奖励.
+mission_intro_demo1,If you were playing the full version I'd have missions for you. \nOh well... I'll just sit here twiddling my thumbs...,如果你在玩的是完全版我就能给你任务了.\n好吧...坐等你哦...
+mission_intro_demo2,twiddle twiddle \nFeel free to explore around and grow though.,摆弄手指\n自由探索发展吧.
+mission_trial_message1,"The demo version is okay.... if you like that sort of thing. \nI'm sure you don't though, you're too handsome for that.",试玩版也可以啦....如果你喜欢这样的话.\n我肯定你长那么帅不会喜欢的.
+mission_trial_message2,New polls are in! Cool people have the full version. \nAre you cool? You could be.,新的调查结果出来了！酷的人都拥有完整版。\n你够酷吗？你也可以很酷。
+mission_trial_message3,"Demo demo demo demo demo demo demo demo demo demo. \nStill doesn't feel right, no matter how much I say it.",试玩试玩试玩试玩试玩试玩试玩试玩试玩试玩\n不管怎么说还是觉得哪里不对.
+mission_trial_message4,The full version has 150% more awesome. \nHow can you live knowing you aren't fully awesome?,完整版150%棒哦.\n没它你怎么活?
+mission_trial_message5,"Fine then, be that way. \nI'd love you forever if you got the full version, but no... \n... Meanie.",好吧，那样吧.\n你买完整版的话我会爱你一辈子哦~没有的话...\n...小气鬼.
+mission_trial_message6,:(,:(
+mission_trial_triedlevelup,"Sorry, you can't grow above a blue star in the demo. \nI'd fix it for you, but I'm far too underpaid...",抱歉，试玩版中你最多只能长成蓝色恒星。\n我倒是想帮你解决这个问题，可我的工资实在太低了……
+mission_introplanet_message1,Planets will lose mass if they collide with things. \nPlanets need to absorb orbiting asteroids to grow.,行星跟其他东西碰撞会失去质量.\n想要成长的话他们需要吸收轨道上的小行星.
+mission_introplanet_message2,Move alongside asteroids to bring them into orbit. \nPress {0} to absorb the smallest. \nPress {1} to absorb them all.,靠近小行星，将它们引入轨道。\n按 {0} 吸收最小的一颗。\n按 {1} 吸收全部。
+mission_introplanet_message2x,Move alongside asteroids to bring them into orbit. \nPress {0} to absorb the smallest. \nPress {1} to absorb them all.,靠近小行星，将它们引入轨道。\n按 {0} 吸收最小的一颗。\n按 {1} 吸收全部。
+mission_introplanet_message2t,Move alongside asteroids to bring them into orbit. \nTap the planet to absorb all asteroids into it.,靠近小行星，将它们引入轨道。\n轻触行星，将所有小行星吸收进去。
+mission_introlife_message1,"Life grows on large enough planets. \nHowever you can't control it, it'll just do its own thing.",生命将会在足够大的行星上孕育.\n但是你无法主动控制它.
+mission_introlife_message2,Nuture it and grow it and you'll find it's a helpful ally. \nSome times though it'll just be a pest.,滋养他们你会发现他们成为有力的帮手.\n虽然有些时候他们只会是些害虫.
+mission_introstar_message1,Move across a planet to pull it into orbit. Takes a bit of practice. \nPress {0} to absorb the smallest object in your system.,从行星旁掠过，将它拉入轨道。这需要一点练习。\n按 {0} 吸收星系中最小的物体。
+mission_introstar_message1x,Move across a planet to pull it into orbit. Takes a bit of practice. \nPress {0} to absorb the smallest object in your system.,从行星旁掠过，将它拉入轨道。这需要一点练习。\n按 {0} 吸收星系中最小的物体。
+mission_introstar_message1t,Move across a planet to pull it into orbit. Takes a bit of practice. \nYou can drag a planet into your star to absorb it. \nOr Double tap it!,从行星旁掠过，将它拉入轨道。这需要一点练习。\n你可以把行星拖入恒星来吸收它。\n或者双击行星！
+mission_introstar_message2,Press {0} to absorb all the asteroids in your system. \nThat way you won't accidentally absorb a planet.,按 {0} 吸收星系中所有的小行星。\n这样就不会误吸收行星。
+mission_introstar_message2x,Press {0} to absorb all the asteroids in your system. \nThat way you won't accidentally absorb a planet.,按 {0} 吸收星系中所有的小行星。\n这样就不会误吸收行星。
+mission_introstar_message2t,Tap your star to absorb all asteroids in your system. \nTap a planet to absorb all its asteroids.,轻触恒星，吸收星系中所有的小行星。\n轻触行星，吸收该行星的所有小行星。
+mission_introstar_message3,Use {0} and {1} to cycle through your system. \nPress {2} to absorb the currently selected planet.,使用{0}和{1} 切换系统中的行星.\n按下{2}吸收当前选中的行星.
+mission_introstar_message3x,Use {0} and {1} to cycle through your system. \nPress {2} to absorb the currently selected planet.,使用{0}和{1} 切换系统中的行星.\n按下{2}吸收当前选中的行星.
+mission_introstar_message3t,Tap the interface in the top left to cycle through your system. \nOr just tap an object to select it.,点击界面左上角可循环切换系统.\n或点击对象进行选择.
+mission_introstar_message4,You can also use <Left Mouse Click> to select an object. \n<Right Mouse Click> on an object to absorb all asteroids or a planet!,也可以用 <Left Mouse Click> 选择物体。\n对物体使用 <Right Mouse Click> 可以吸收所有小行星或一颗行星！
+mission_introrespawn_message1,If you are destroyed during a mission I'll respawn you to how you were \nwhen you started the mission. I'm nice like that.,如果你在一个任务中被消灭了，我会重生你\n恢复你刚开始任务那样，我很好吧.
+mission_introsaved_message1,That's a nice system you got there. \nBe a shame if anything were to happen to it...,你有一个多棒的星系啊.\n别让它出什么事.
+mission_introsaved_message2,"You should pause and go to ""Saved Systems"" in the menu. \nThere you can save and reload systems any time! Neat!",你应该暂停并在菜单上保存星系.\n这样你就能随时保存读取星系了!方便!
+mission_introblackhole_message1,The only thing that can defeat a black hole is an even bigger black hole! \nBlack holes larger than you will be notified with red arrows.,击败一个黑洞的唯一办法就是需要一个更大的黑洞!\n当红色箭头通知你的时候黑洞会变得更大.
+mission_assassin1_message1,I need you to do a bit of dirty work for me. \nSome rogue ships need to be brought down. Here's the first one.,我需要你帮我做点脏活。\n有些失控的飞船必须被击落。这是第一艘。
+mission_assassin1_success,"Good, good. I'll be in touch.",很好，很好.保持联系.
+mission_assassin1_dead,"Don't worry, I won't punish you for that. \nJust get back in there and finish the job. \nYou may not be able to kill it directly.",别担心，我不会惩罚你的.\n回去完成任务就行了.\n你可能无法直接干掉它.
+mission_assassin2_message1,You may need to get a bit more creative this time. \nDestroy this ship any way you can.,这次你要多点创造力.\n用任何你能想到的方式消灭这艘船.
+mission_assassin2_success,Great work. I think you're ready for the big leagues.,干得好.我想你已经准备好进军更大的联盟了.
+mission_assassin2_dead,You may need to lure this ship into danger such as enemy ships. \nGet back in there!,你需要将这艘船引向危险例如敌舰队.\n开始吧!
+mission_assassin3_message1,This is the hard one. Use what you have learned. \nDestroy this miserable little ship.,这有点难.运用你所学的.\n消灭这艘可怜的小船.
+mission_assassin3_success,"Excellent, you have done well. \nBut you have outlived your usefulness here.",非常好，你做得很好.\n但是这里已经失去时效了.
+mission_assassin3_dead,Very unprofessional. But I am a patient individual. \nGet back in there and kill that ship.,太外行了.但是我是个耐心的人.\n回去干掉那艘船.
+mission_missileavoider1_message1,"I've thought up a fun little game for you to play. \nIt's called ""don't die when I spawn missiles either side of you in a few seconds"".",我想到一个好玩的小游戏给你玩.\n它名字叫“在你两边放导弹你可别死哦”
+mission_missileavoider1_success,That was fun wasn't it!,很有趣不是吗!
+mission_missileavoider1_fail,"No no no, that's not how you play!",不不不，不是你这样玩的.
+mission_missileavoider1_popup,Missiles Left:,导弹剩余：
+mission_missileavoider2_message1,"So, that was fun with a few missiles to avoid. \nSo in theory, it'll be HEAPS more fun with HEAPS more missiles! \nLets try.",看吧，躲导弹多好玩啊.\n按这个理论，更多导弹会更~好~玩~哦!\n来试试吧.
+mission_missileavoider2_success,Great! I'll think up how to make it even more fun.,不错!我要开始想想怎么让它变得更好玩了.
+mission_missileavoider2_fail,Well that was heaps more fun for me at least.,好吧，这只是对我而言更好玩了而已.
+mission_stardodger_message1,"Bigger is better, we all know that. \nSo instead of throwing missiles at you, I'll throw stars at you! \nFlawless logic.",越大越好，我们都知道.\n所以，比起向你扔导弹我现在要向你扔星球!\n多么完美的逻辑.
+mission_stardodger_success,"Well, until I figure out how to throw universes at you, \nI think we're done here.",好吧，在我想出怎么把宇宙扔向你之前，\n我们就先到这里吧。
+mission_stardodger_fail,Most fun ever.,从没那么高兴过.
+mission_kamikaze1_msg1_1,"Oh god, the dinosaurs on that planet have discovered space travel. \nDinosaurs in space? Yeah, we're screwed.",天哪，那个星球上的恐龙都能进行太空旅行了.\n太空恐龙?额，我要晕了.
+mission_kamikaze1_msg1_2,"But wait, there is hope! Their shields are vulnerable to asteroids! \nCrash into that planet and save the universe! Timing is everything.",等等，还有希望！小行星能攻破他们的护盾！\n撞向那颗行星，拯救宇宙！时机至关重要。
+mission_kamikaze1_msg2_1,"Heh, looks like they weren't so tough after all. \nBut oh no, another dinosaur planet! Quick, crash into it!",嘿，看上去他们一点都不坚固.\n但是，哦不!还有其他的恐龙星球!快，撞了它!
+mission_kamikaze1_success,"The universe is safe once again. \nOn behalf of the 10 quadrillion life forms that live here, thank you.",宇宙又恢复了和平.\n我代表一亿亿生命体感谢你.
+mission_kamikaze1_dead,This mission is too important to punish you for death! \nNow get in there and crash into that planet! Timing is everything.,这个任务太重要了失败了就去死吧!\n现在回去撞了那个星球!时机是一切.
+mission_kamikaze2_msg1_1,It turns out the dinosaur planet you destroyed before was just a scout. \nWe have now located the dinosaur home system.,最后恐龙星球刚被发现就被摧毁了.\n我们现在已经定位了恐龙老家星系.
+mission_kamikaze2_msg1_2,Head over to the forward command post. \nI'll have more instructions for you when you get there.,移动到前线指挥所.\n在那里我有更多指示给你.
+mission_kamikaze2_msg2_1,"I'll send in the troops to distract the enemy. \nUse our secret weapon, a dark matter asteroid, to destroy the system.",我会派部队分散敌人.\n用我们的秘密武器，暗物质小行星消灭这个星系.
+mission_kamikaze2_msg2_2,"Be careful, it will destroy anything near it when it is destroyed. \nDestroy the dinosaurs, then return to base.",小心点，它会消灭所有周围靠近它的东西.\n消灭恐龙，然后回到基地.
+mission_kamikaze2_msg3_1,"That's it! Now, back to the command post!",就是这样!现在回到指挥所吧!
+mission_kamikaze2_success,"It's over, it's finally over. \nNever will the dinosaurs terrorize asteroid kind again.",结束了，终于结束了.\n恐龙的恐怖将不会再威胁到小行星了.
+mission_kamikaze2_dead,This mission is too important to tolerate death. \nCome back when you are ready.,这个任务太重要了别计较死亡.\n准备好了再来过吧.
+mission_bestfriend_message1,Your bestest friend asteroid in the whole wide world is back in town! \nBut they need your help!,你最好的小行星朋友从广阔世界回来了!\n但是他们需要你的帮助!
+mission_bestfriend_message2,Help your friend become a planet. \nIt's the least you can do after all they've done for you in the past.,帮助你的朋友成为一颗行星.\n这是你仅能做到的，至少他们以前还帮过你.
+mission_bestfriend_success,You are a true friend.,你是个真正的朋友.
+mission_bestfriend_dead,"You've let your bestest friend down. \nBut worse, you've let yourself down...",你让你最好的朋友失望了.\n但更糟的是你让你自己失望了.
+mission_bestfriend_fail2,They trusted you and that is how you repay them... \nYou sir are a monster.,他们那么相信你，看看你做的.\n你真是个残酷的人.
+mission_bestfriend_popup,Best Friend Mass:,好朋友的质量：
+mission_xenosplanet1_message1,Looks like a group of those pesky white nomads are after you. \nDefend yourself!,看来一群烦人的白色流浪者在追着你.\n保护你自己!
+mission_xenosplanet1_success,You have such sexy beaches. \nNo wonder they want to 'settle' on you...,你有着那么性感的海滩.\n怪不得他们想在你这里靠岸.
+mission_xenosplanet1_fail,Looks like they're too rough for you!,看来他们太粗野了!
+mission_xenosplanet2_message1,Looks like those ships didn't get the message before. \nWatch out!,看来这些飞船没有收到消息.\n当心!
+mission_xenosplanet2_success,"Look at you, flaunting your huge... mountains. \nThey can't help it!",看看你，炫耀着你那些巨大的...山脉.\n他们都受不了了!
+mission_xenosplanet2_fail,More self-defense classes for you I think!,我想你需要提升自我防卫等级!
+mission_xenosplanet3_message1,"Uh oh, those ships are making one last try! \nMake it known that you're already taken!",哦，这些飞船在做最后的尝试!\n让它们知道你已经有主了!
+mission_xenosplanet3_success,You're a strong independent planet in a star's world! \nNo one's gonna get you down! Well done!,瞧你是星球世界中多么强大的独立行星啊!\n没有人能击败你!干得好!
+mission_xenosplanet3_fail,"Annnnd... now you're pregnant. \n... Wait, what?",嗯......现在你不幸怀孕了.\n等等，什么?!
+mission_duelplanet1_message1,Here is a planet full of skunks. \nI need you to exterminate it.,这是个充满臭鼬的行星.\n我需要你净化它.
+mission_duelplanet1_success,"And they're dead. \nWhat if I told you that there were no skunks, just cute kitties? \nWould you have still killed them?",他们都死了.\n如果我告诉你那里并没有臭鼬，只是些可爱的小猫呢?\n你还会杀了他们吗?
+mission_duelplanet1_fail,"Oh boy, their stench really got to you.",噢，孩子，他们的臭味都沾到你身上了.
+mission_duelplanet1_run,"No need to run, they don't smell that bad.",不用逃的，他们没你想象的那么臭.
+mission_duelplanet2_message1,"Here's a cute kitty star system. But are they really? \nYou have a choice, destroy the planets or run away.",这是一个可爱的喵星人星系.但，这是真的吗?\n给你个选择，消灭这些行星或者逃跑.
+mission_duelplanet2_msgdestroy,"Did you hear that? What was that? \nSounded like a foul, disgusting skunk dying.",你听到了吗?这是什么?\n听上去像是肮脏的恶心的臭鼬死去的声音.
+mission_duelplanet2_success,"Can you see what the life actually is? I can't. \nIt's whatever you want it to be I guess, you can never find out at this scale. \nExperiment passed.",你看到了那些到底是什么生物吗?我没看到.\n它会是你想的任何东西，在这个距离什么都看不清.\n别实验了.
+mission_duelplanet2_fail,Experimental Findings: Inconclusive.,实验结果：未知
+mission_duelplanet2_save,"You have saved them! \nWell done, you passed the test.",你救了他们!\n干的好，你通过了测试.
+mission_pruning1_message1,This solar system sculpture is over 150 trillion years old. \nIt is a divine example of neo-cosmological design.,这个太阳系雕塑已经有超过150万亿年历史了.\n现在这是新兴宇宙设计的神圣范本.
+mission_pruning1_message2,"Clear all the dirty asteroid moons from this piece. \nBut do not touch anything else, not even slightly.",清除这块区域的所有肮脏的小卫星.\n但是不要碰其他东西，不小心擦到都不行.
+mission_pruning1_success,"Ahh, a priceless piece restored to perfection. \nThe eyes of many will thank you.",噢，一块无价的宝地被完美修复了.\n无数生命都会感谢你.
+mission_pruning1_fail,"Now is not the time for your ""suicide"" performance art!",现在不是你的“自杀”表演时间!
+mission_pruning1_fail_destroyed,How could you? Do you have any idea what the restoration bill will be?,你怎么敢?你知道修复账单有多少吗?
+mission_orbitfixer_message1,I accidentally set up this avant-garde piece wrong. \nAll the orbits need to be going anti-clockwise! Please fix it! \nNo punishment for destroying yourself.,我不小心把这件先锋艺术作品布置错了。\n所有轨道都得逆时针运行！请修正一下！\n就算你毁了自己也不会受罚。
+mission_orbitfixer_success,Interactive art at its finest. \nThank you for participating.,现在它展现最好的互动艺术了.\n感谢你的参与.
+mission_orbitfixer_fail,The world has lost its finest beauty at the hands of an oaf.,在一个呆子手下这个世界失去了最美的面貌了.
+mission_pruning2_message1,"Sigh, some philistine lifeforms are at it again. \nThey have taken residence in one of my finest sculptures.",叹气，一些俗气的生命形式又出现了.\n他们正住在我一个最美的艺术品上.
+mission_pruning2_message2,"Quickly, reduce the mass on those planets so no life can live there! \nBut don't destroy or lose anything! This art is irreplaceable!",快，减少这些星球的质量，这样就没有生命能生存了!\n但是不要把所有东西都销毁了，这个艺术品是无可取代的!
+mission_pruning2_success,"Ah, simply divine, the work of the gods!",啊，太神了，就像上帝干的!
+mission_pruning2_fail,How droll.,可笑.
+mission_pruning2_fail2,You're one of them aren't you! Fiend! \nAway with you!,你也是它们的一员，对吧！恶棍！\n给我走开！
+mission_untouchableplanet_message1,"Good news dude, I've found an audition for you!",伙计，好消息，我有个试演给你!
+mission_untouchableplanet_message2,"But be careful, don't touch anything or your equipment will break! \nDon't worry about ships though, those scorch marks clean easy.",但是小心，不要碰到任何东西，不然你的装备会损坏!\n不过别担心飞船，这些烧焦的痕迹很容易清洗.
+mission_untouchableplanet_success,"Alright! You got the gig! You're going to be.... the stage! \nYeah, I know, not the best job, but oh well, better than nothing.",好极了！你拿到这份工作了！你要当的就是……舞台！\n是啊，我知道，这工作不怎么样，不过总比没有强。
+mission_untouchableplanet_fail,"Come on, we can't present you like that!",嘿，我们不能展现这样的你!
+mission_planetdodger_message1,"Right! All is ready, finish reading this message and start the show! \nWatch out for crazy fans though, they might want to get on the stage!",好的!所有准备都就绪了，读完这条消息就开始表演吧!\n但是小心那些疯狂的粉丝，他们会想要挤上舞台的!
+mission_planetdodger_success,"Man, that was so awesome. What a great show. \nNice work.",哦朋友，太棒了.完美的演出.\n干得好.
+mission_planetdodger_fail,"Oh come on, it was just getting good! It's ruined now...",哎呀，刚开始有意思呢！现在全毁了……
+mission_duelstar2_message1,"Okay kid, think you can be the champ? \nTake down this star system. Lets see what you can do.",好的我的孩子，觉得自己是最强的?\n拿下这个星系.然我看看你能做什么.
+mission_duelstar2_success,"You have your first victory. But don't get cocky, long road ahead.",你获得了首次的胜利.但是别太骄傲，还有很长的路要走.
+mission_duelstar2_fail,That's what I thought.,我早想到了.
+mission_duelstar2_run,You'll never become the champ by running kid.,孩子，只会逃跑的话永远无法成为最强的.
+mission_duelstar3_message1,"Time to go pro, here's your first professional bout. \nMake me proud kid.",是时候成为专家了，这是你第一次专业的较量.\n让我为你感到自豪吧.
+mission_duelstar3_success,"Well, you've nearly topped the charts in your weight division. \nNearly...",嗯，你差一点就在自己的重量级中登顶了。\n就差一点……
+mission_duelstar3_fail,"Eh, don't worry about it kid. \nNo one can see your failure in the black.",额，别为它担心了.\n没有人会在暗中看到你的失败的.
+mission_duelstar3_run,"Yeah, go on, keep running... coward.",呵，继续呀，逃呀...懦夫.
+mission_duelstar4_message1,"Well kid, this is it. Fighting the champion. \nYou think you got what it takes?",是的，就是这个.打冠军赛.\n你认为你能夺冠吗?
+mission_duelstar4_success,All hail the new champion!,万岁新的冠军!
+mission_duelstar4_fail,You were never gonna win kid. Glad I put money on the other guy.,孩子，你永远都赢不了.还好我把钱押在别人身上了.
+mission_duelstar4_run,You are a disgrace to the sport. \nWinners don't run.,你是运动界的耻辱.\n胜利者从来不会退缩.
+mission_xenosstar1_message1,"Watch out, ALIENS!!!!!!!",当心，外星人!!!!!!!
+mission_xenosstar1_success,"Phew, that was close. Are they even aliens? I dunno.",切，这就结束了.他们真是外星人吗?我不知道.
+mission_xenosstar1_fail,They got you.,他们抓住你了.
+mission_xenosstar2_message1,More aliens! They're probably after your resources!,更多的外星人!他们可能是觊觎你的资源!
+mission_xenosstar2_success,Mission Accomplished.,任务完成.
+mission_xenosstar2_fail,Looks like those missiles got to you.,看来这些导弹打中你了.
+mission_xenosstar3_message1,"Wait, the war isn't over! Here they come again!",等下，战斗还没有结束!他们又来了!
+mission_xenosstar3_success,"Well, all the aliens are dead. Is that what peace is? \nOh well, whatever works.",这样，所有外星人都死了.这就是和平吗?\n算了，能用就行.
+mission_xenosstar3_fail,You give in far too easily.,你太简单就投降了.
+mission_lifeprotector1_msg1_1,You wish to join the Brethren of the Holy Hole? \nYour first task is that of the missionary.,你想加入圣洞兄弟会吗?\n你第一个任务是传教.
+mission_lifeprotector1_msg1_2,Convert this small planet by showing you can protect it. \nGo find it now.,展现你能保护这个小型行星的力量来改变他们的信仰.\n现在就去做.
+mission_lifeprotector1_msg2_1,"Protect that planet, brother star! \nShow it why it should trust you!",保护这个行星，兄弟星球!\n是时候展示为什么他们应该信任你了!
+mission_lifeprotector1_success,You have shown why your way is the righteous way. \nMany a planet will flock to you!,你已经展示了你的正义之道.\n许多行星都会来投靠你的!
+mission_lifeprotector1_fail,"That is not how you show strength, brother...",这不是你应该展示力量的方式，兄弟...
+mission_lifeprotector1_deadplanet,How can you be trusted with followers if you cannot protect just one?,你连一个行星都保护不了怎么让追随者相信你?
+mission_untouchablestar_msg1_1,You will need to have at least 4 planet followers \nbefore you can start this mission. Collect them now or abort.,在你开始这个任务前必须拥有至少4个行星追随者.\n召集他们或者放弃.
+mission_untouchablestar_msg2_1,"Your next test brother star, is that of the pilgrimage. \nYou must travel to far off places and protect your followers.",你将接受下一个试炼，兄弟，这是一个朝圣之旅.\n你必须经过一段长途的旅行并且保护你的追随者.
+mission_untouchablestar_msg2_2,"Don't let any asteroids, planets or stars collide with your system. \nIf you ever have less than 4 planet followers, you will fail.",别让任何小行星、行星或恒星撞上你的星系.\n如果你的行星追随者少于4个，任务将失败.
+mission_untouchablestar_success,You have protected your followers and made it to the destination. \nYou have done well brother.,你保护了你的追随者，并到达了目的地.\n你做得很好.
+mission_untouchablestar_success10,You managed to protect 10 followers! Remarkable! \nThe holy hole has rewarded you by blessing your followers.,你成功保护了10个追随者!让人印象深刻!\n圣洞会将会奖励你，保佑你的追随者.
+mission_untouchablestar_fail,"You must protect your followers brother, do not let harm come to them!",你必须保护你的追随者，兄弟，别让他们受到伤害!
+mission_untouchablestar_failmany,Do not attempt to protect more followers than you are able! \nYou are not strong enough to protect so many!,别尝试保护数量超出你能力范围的追随者!\n你并没有拥有足够的力量!
+mission_untouchablestar_lostplanet,You need at least 4 followers to complete this mission!,你完成任务时需要至少剩余4名追随者.
+mission_stripperstar_message1,You have shown yourself to be worthy. You may now meet the holy hole. \nHonor it by feeding it 6 of your followers. \nYou may need to convert more.,你证明了自己的价值.你可以去见圣洞了.\n献上6个追随者.\n你需要改变更多的信仰.
+mission_stripperstar_success,"Your sacrifices have been accepted. \nYou have passed all the tests, brother star. Welcome.",你的牺牲被接受了.\n你通过了所有的试炼，兄弟星球.欢迎.
+mission_stripperstar_fail,You dare fail in front of your god? \nFor shame...,你竟敢在你的神面前失败?\n太丢脸了...
+mission_stripperstar_fail_hole,........................................................... \n............................................................ \n..............................................................,........................................................... \n............................................................ \n..............................................................
+mission_stripperstar_fail_suck,Do not get too close to our god! His power will consume you!,别太接近我们的神!他的力量会毁灭你!
+mission_stripperstar_popup,Sacrifices:,献出：
+mission_planetstealer1_msg1_1,I'm planning a big heist and I need you to get something for me. \nA guard has a security swipe card planet that we need.,我正在策划一次大规模抢劫，需要你帮我弄样东西。\n一个守卫有颗行星，可以充当我们需要的安全门禁卡。
+mission_planetstealer1_msg1_2,You'll need to take the swipe card planet quickly. \nAs soon as you take it they'll send in backup.,你需要快速带走刷卡行星.\n你带走的同时他们将会带来增援.
+mission_planetstealer1_msg2_1,Yes! Now quickly bring it to our scanning facility!,是的!现在快速把它带到我们的扫描装置!
+mission_planetstealer1_msg3_1,"Well, you've destroyed all the security. \nNow hurry up!",很好，你销毁了所有的保安设施.\n趁现在，快!
+mission_planetstealer1_success,"Great work, we have what we needed. \nWe'll be in touch.",干得好，我们得到了需要的东西.\n再联系.
+mission_planetstealer1_fail_dead,"Oh well, at least replacing you will be easy.",好吧，至少换掉你会变得简单.
+mission_planetstealer1_fail_swipe,You see that thing that you did just there... \nDon't do it again...,你看到了你刚做了什么...\n别再犯了...
+mission_planetstealer1_fail_lost,Be careful with it! You must have it in orbit!,小心!你必须把它留在轨道上!
+mission_planetstealer1_fail_lostcom,"Where is it? You don't have it.... \nLook, just get another swipe card later...",在哪里?你没有带来它....\n好吧，等会儿再带来另一个刷卡星球...
+mission_planetstealer2_msg1_1,That swipe card planet has given us access to the security center. \nWe will need those passwords and instructions to get any further.,这个刷卡星球让我们获得了进入安全中心的权限.\n我们需要密码和指令来更进一步.
+mission_planetstealer2_msg1_2,Planets orbiting stars around here have some sort of security mainframe. \nGet any 3 stolen planets in orbit and we'll have all the data we need.,这里围绕着恒星的行星都多少有安全主机.\n偷3颗行星来，我想我们将能得到所有数据.
+mission_planetstealer2_success,"Excellent, that's what we needed. The team is all clear to go. \nWe'll need you again soon when we need to escape.",非常棒，这就是我们需要的.队伍的前路扫干净了.\n当我们需要逃脱的时候还会马上需要你的.
+mission_planetstealer2_fail_dead,You've let the team down.,你让整个队伍失望了.
+mission_planetstealer2_popup,Stolen Planets:,偷窃的行星：
+mission_getaway_message1,"Target has been successfully secured, but this place is alarmed. \nThe police will get here fast, so you'll need to evade them. \nDon't get lost or destroyed!",成功保护了目标但是警报拉响了.\n警察很快就会赶到了，你必须甩掉他们.\n不要迷路或者被消灭了!
+mission_getaway_success,That's it! We've escaped!! \nWE DID IT DUDE!!!! WE DID IT!!!!!!,哦是的!我们逃脱了!!\n我们做到了伙计!!!!我们做到了!!!!!!!
+mission_getaway_fail,Great.... we've been caught and arrested.... \nIn a few billion years when we've served our jail time we'll try again...,很好....我们被抓住了....\n等过完几十亿年的牢狱生活后我们就能再试一下了...
+mission_getaway_offroad,"You've evaded them, I guess, but now we're totally lost. \n.........",你逃过了他们，我猜，不过现在我们完全迷路了.\n.........
+mission_finalbossmessage_message1,"Well bugger me, you've done all my tasks.",妹的，你完成了所有的任务.
+mission_finalbossmessage_message2,As a reward I can give you special god powers!,作为奖励我讲给你特殊的神的力量!
+mission_finalbossmessage_message3,Just step on over to my office and I'll sort you out.,到我办公室来，我来教你.
+mission_finalbossmessage_message4,You'll need to be a star first though. \nOnly works for stars.,你将需要先成为恒星.\n只有恒星才能胜任.
+mission_finalboss_msg1_1,Yeah.... Turns out giving you special god powers is a lot of paperwork...... \nInstead I'll just destroy you. Easier for us both I'd say.,是啊……原来给你特殊的神力要办一大堆文书手续……\n我还是直接消灭你吧。这样对咱俩都更省事。
+mission_finalboss_msg2_1,"Ha, you won't get anywhere doing that!",哈，你这样做毫无进展!
+mission_finalboss_msg2_2,"Pfft, I didn't even need that star. It was holding me back.",停，我不需要那颗恒星，它会拖我后腿的.
+mission_finalboss_msg2_3,sif,惊
+mission_finalboss_msg2_4,"Hey, look over there! Squirrel nuggets!",嘿，看看那边！松鼠肉块！
+mission_finalboss_msg2_5,Stop that!,阻止它!
+mission_finalboss_msg2_6,Uh oh.,哦不.
+mission_finalboss_fail,"Sorry, my office isn't open to the dead.",对不起，我的办公室不对死人开放.
+mission_finalboss_fail2,Running away scared are we? Ha ha ha ha.,怕了想逃了吗?哈哈哈哈.
+mission_finalboss_abort,Lame.,真逊。
+mission_finalboss_cheat,No cheating!,没有作弊!
+challenges_title,Challenge Missions:,挑战任务：
+challenges_secondtitle,Previous Challenge:,以前的挑战：
+challenges_asteroid,Asteroid Challenges,小行星挑战
+challenges_planet,Planet Challenges,行星挑战
+challenges_star,Star Challenges,恒星挑战
+challenges_multistar,Multi-Star Challenges,多恒星挑战
+challenges_blackhole,Black Hole Challenges,黑洞挑战
+challenges_god,God Challenges,上帝挑战
+challenges_dark,???? Challenges,????挑战
+challenges_asteroid_lock,You need to have played as an asteroid first.,你要先成为小行星
+challenges_planet_lock,You need to have played as a planet first.,你要先成为行星
+challenges_star_lock,You need to have played as a star first.,你要先成为恒星
+challenges_multistar_lock,You need to have played as a multi-star first.,你要先成为多恒星
+challenges_blackhole_lock,You need to have played as a black hole first.,你要先成为黑洞过
+challenges_god_lock,You need to unlock god options first.,你要先解锁上帝选项
+challenges_dark_lock,You need to beat the story missions without god options first.,你需要在没有使用上帝选项或物理选项的情况下完成故事任务.
+challenges_asteroid_title,Asteroid Challenges:,小行星挑战：
+challenges_planet_title,Planet Challenges:,行星挑战：
+challenges_star_title,Star Challenges:,恒星挑战：
+challenges_multistar_title,Multi-Star Challenges:,多恒星挑战：
+challenges_blackhole_title,Black Hole Challenges:,黑洞挑战：
+challenges_god_title,God Challenges:,上帝挑战：
+challenges_dark_title,Dark Matter Challenges:,暗物质挑战：
+challenges_description,Challenges are special scenarios with custom starting systems. \nYou will respawn back as your original system when done. \nGod Options will be ignored.,挑战任务是一些设定好的特定星系场景.\n完成后你将复原到你原来的星系.\n物理和上帝选项不会生效.
+challenges_easy,Easy:,简单：
+challenges_medium,Medium:,中等：
+challenges_hard,Hard:,困难：
+challenges_best,Best:,最佳：
+challenges_incomplete,Incomplete,未完成
+challenges_popup,\nAre you sure you want to start this challenge?,\n你确定要重新开始挑战吗?
+challenges_alreadyinmission,You are already playing a mission! \nFinish or abort it first! (See 'Controls').,你正在进行一项任务!\n先完成或终止任务!（参见“控制”）
+challenges_denied,Cannot play challenge missions at this time.,现在不能玩挑战任务.
+challenges_triedtosetphysicspopup,Cannot adjust god options during a Challenge Mission.,在一个挑战任务中无法调整物理选项.
+challenges_newhighscore,New High Score!,新的最高分!
+challenges_latestscore,Latest Score:,最新分数：
+challenges_latestfail,Fail,失败
+challenges_abort,Challenge mission aborted. \nRespawning to original player state.,挑战任务终止.\n重生到玩家原始状态.
+challenges_respawn,Manual respawn activated. \nChallenge mission aborted.,手动重生激活.\n挑战任务终止.
+challenges_destroyed,Player destroyed. Mission failed.,玩家被消灭.任务失败
+challenges_controlchange,No cheating! Stay as the object you started as.,没有作弊!将物体保持原样.
+challenges_pass,Challenge mission passed!,完成挑战任务!
+challenge_units_hits,Hits,击打
+challenge_units_stolen,Stolen,偷窃
+challenge_units_time,Time,时间
+challenge_units_timeleft,Time Left,时间剩余
+challenge_units_kills,Kills,击杀
+challenge_units_damage,Damage,伤害
+challenge_units_collisions,Collisions,碰撞
+challenge_units_points,Points,点数
+challenge_cantleavecircle,You can't leave the circle! Mission failed.,你不能离开循环圈!任务失败.
+challenge_concertencore_name,Concert Encore,音乐会的安可
+challenge_concertencore_description,The fans demand an encore! Try and take as few hits as possible!,粉丝想要安可!尝试并尽量少受打击!
+challenge_concertencore_unlock,Beat the story mission 'Concert' to unlock this challenge!,完成故事任务“音乐会”来解锁这项挑战!
+challenge_planetsurvival_name,Planet Survival,行星求生
+challenge_planetsurvival_description,Get as many nomad kills as you can in 60 seconds!,在60秒内干掉尽可能多的流浪者!
+challenge_stayyoung_name,Stay Young,保持年轻
+challenge_stayyoung_description,Don't grow into a planet for as long as possible! \nDon't leave the circle!,在尽可能长的时间里不要长成一颗行星!\n不要离开循环圈!
+challenge_planetstealer_name,Planet Stealer,行星偷窃者
+challenge_planetstealer_description,"Explore and steal as many planets as you can from other stars. \nAs soon as you lose a stolen planet, challenge over. \nNo collision damage.",从其他恒星那里探索并偷窃尽可能多的行星.\n当你失去一个偷来的行星的同时，挑战结束.\n没有碰撞伤害.
+challenge_getawayagain_name,Getaway Again,又要逃跑
+challenge_getawayagain_description,Getaway time again! Try to take as little damage as possible!,又是逃跑时间!尝试尽量收到最小的伤害!
+challenge_getawayagain_unlock,Beat the story mission 'Heist' to unlock this challenge!,完成故事任务“抢劫”来解锁此项挑战!
+challenge_darkdodger_name,Dark Dodger,黑暗躲避者
+challenge_darkdodger_description,Avoid the dark matter asteroids for as long as possible. \nDon't leave the circle!,尽可能长时间地回避暗物质小行星.\n不要离开循环圈!
+challenge_atom_name,Atom,原子
+challenge_atom_description,Knock the red planets out of the circle. \nKeep the blue planets in the circle. \nNo collision damage.,将红色行星敲出循环圈.\n保持蓝色行星存在循环圈.\n没有碰撞伤害.
+challenge_atom_fail,Don't let the blue planet out of the circle!,不要让蓝色的行星脱离循环圈!
+challenge_slingshot_name,Slingshot,弹弓
+challenge_slingshot_description,Travel outwards through a sea of black holes.,逃脱黑洞海
+challenge_starduel_name,Chaos Duel,混沌对决
+challenge_starduel_description,A duel of epic proportions. \nDestroy the opposing system in the fastest possible time.,史诗级的决斗\n在最短时间内消灭所有敌对行星
+challenge_geometry_name,Zombie Geometry,僵尸几何学
+challenge_geometry_description,Survive as long as you can.,活得越长越好
+challenge_snowfight_name,Snowball Fight,雪球大战
+challenge_snowfight_description,Gain a point by hitting the enemy star with an ice planet. \nLose a point if you get hit by an ice planet! \nFinishes when either star loses all their planets.,通过用冰冻行星击中敌人来得分.\n被击中的话会丢掉分数!\n任何一方的恒星失去所有行星时挑战结束.
+challenge_snowfight_run,Don't run away!,别逃跑!
+challenge_snowfight_destroy,That's just not sporting now is it.,这波操作有点胜之不武啊.
+objective_supremacy_name,Supremacy,霸权
+objective_supremacy_description,As a star have an orbiting life planet with 100 kills.,作为恒星，让一颗击杀数达到100的生命行星绕着你运行。
+objective_asteroidnursery_name,Asteroid Nursery,小行星温床
+objective_asteroidnursery_description,Have 15 asteroid moons around your planet.,你的行星周围有15颗小行星卫星
+objective_bigcrunch_name,Big Crunch,大坍缩
+objective_bigcrunch_description,Grow so large you absorb the whole universe.,"一直变大,直到把整个宇宙都吸收了."
+objective_betrayal_name,Betrayal,背叛
+objective_betrayal_description,Grow to a black hole from a multi star system.,从多星系统成长为黑洞.
+objective_entity_name,The Entity,神秘存在
+objective_entity_description,What is the entity?,这神秘存在到底是什么?
+objective_superclock_name,Super Clock,超能时钟
+objective_superclock_description,Get 10 planets in your system orbiting clockwise.,在你的星系中放置10颗顺时针绕行的行星.
+objective_overcrowding_name,Overcrowding,人口过剩
+objective_overcrowding_description,Get the maximum possible life in your system.,在你的星系中装满尽可能多的生命体.
+objective_elite_name,Elite,精英
+objective_elite_description,Make a 6 star system.,建造一个有6颗恒星的星系.
+objective_speedcycle_name,Speed Cycle,快速循环
+objective_speedcycle_description,Go from Big Bang to Big Crunch in under 20 minutes. No god options or respawning in a menu.,用不到20分钟从大爆炸发展到大坍缩。不可使用上帝选项，也不可通过菜单重生。
+objective_flyingblind_name,Flying Blind,蒙眼飞行
+objective_flyingblind_description,Go from a brand new black hole to Big Crunch without dying or respawning. No god options.,从一个新生的黑洞发展到大坍缩，全程不可死亡或重生。不可使用上帝选项。
+objective_gentle_name,Gentle But Firm,温和而坚定
+objective_gentle_description,"Complete the 2nd part of the ""Fine Art"" mission without dying and without evolved life on your planet or god options.","在不死亡且行星无进化生命、不用上帝选项的前提下完成""精致艺术""任务第二部分."
+objective_ninja_name,Ninja,忍者
+objective_ninja_description,"Complete each of the ""Assassin"" mission parts without dying and no god options.",在不死亡且不使用上帝选项的情况下完成“暗杀”任务的每个部分。
+objective_igotthis_name,I Got This,我明白了
+objective_igotthis_description,"Kill all the attacking ships in the first part of the ""Heist"" mission before completing it. No god options.","在完成""抢劫""任务第一部分前击毁所有来袭飞船. 不用上帝选项."
+objective_hoboStar_name,Hobo Star,流浪恒星
+objective_hoboStar_description,"Start the 3rd part of the ""Duel"" mission as a single star, no planets, no god options and beat it in under 3 minutes.","以单恒星无行星状态开启""决斗""任务第3部分,不用上帝选项并在3分钟内完成."
+objective_imlate_name,I'm Late!,我迟到了!
+objective_imlate_description,"Complete the first part of the ""Concert"" mission in under 1 minute and with no god options.","1分钟内完成""音乐会""任务第一部分且不用上帝选项."
+objective_phantom_name,Planetary Soloist,行星独奏家
+objective_phantom_description,"Complete the second part of the ""Concert"" mission with no evolved life on your planet and with no god options.","在行星无进化生命且不用上帝选项条件下完成""音乐会""任务第二部分."
+objective_kitties_name,Why did you kill me?,你为什么要杀了我?
+objective_kitties_description,Why?,为什么?
+objective_lost_name,Get Lost,迷失
+objective_lost_description,Get Lost.,消失吧.
+objective_grindstar_name,Grind Star,星球苦工
+objective_grindstar_description,Make a 40 star system.,打造40颗恒星的星系.
+objective_idontsuck_name,"Dude, I Don't Suck!","兄弟,我不菜!"
+objective_idontsuck_description,Beat all the missions without using God options.,全程不用上帝选项通关所有任务.
+objective_darkchampion_name,Dark Champion,暗黑冠军
+objective_darkchampion_description,Beat the final boss as a dark matter star. No god options.,以暗物质星形态击败最终BOSS且不用上帝选项.
+objective_masterthief_name,Master Thief,偷窃大师
+objective_masterthief_description,"Steal 10 planets on the ""Planet Stealer"" challenge mission.","在""行星盗贼""挑战任务中偷取10颗行星."
+objective_challengenovice_name,Challenge Novice,挑战新人
+objective_challengenovice_description,Complete every challenge mission with any score.,以任意评分完成所有挑战任务.
+objective_challengepro_name,Challenge Pro,挑战专家
+objective_challengepro_description,Complete every challenge mission with a hard level score.,以困难难度评分完成所有挑战任务.
+objective_snowfight_name,Snowflake Star,雪花恒星
+objective_snowfight_description,"Get 4 points in the star challenge mission ""Snowball Fight"".",在恒星挑战任务“雪球大战”中获得 4 分。
+stat_time_name,Play Time,游戏时长
+stat_traveldistance_name,Distance Travelled,移动总距离
+stat_asteroidsdestroyed_name,Asteroids Destroyed,摧毁小行星数
+stat_planetsdestroyed_name,Planets Destroyed,摧毁行星数
+stat_starsdestroyed_name,Stars Destroyed,摧毁恒星数
+stat_shipsdestroyedbyyourlife_name,Ships Destroyed by Your Life,己方生命体击毁飞船数
+stat_mostasteroidsaroundplanet_name,Most Asteroids Around your Planet,行星周围小行星最大数量
+stat_fastestspeedcycle_name,Fastest Speed Cycle Time,最快速度循环时间
+stat_largestMultiStarSystem_name,Largest Multi-Star System,最大的星系

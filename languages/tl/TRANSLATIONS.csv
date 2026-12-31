@@ -1,0 +1,570 @@
+key,english,translation
+menu_back,Back,Bumalik
+menu_okay,OK,OK
+menu_confirm,Confirm,Kumpirmahin
+menu_cancel,Cancel,Kanselahin
+menu_complete,Complete,Tapos
+menu_incomplete,Incomplete,Hindi tapos
+menu_continue,Continue,Magpatuloy
+menu_exit,Exit,Lumabas
+menu_applyandexit,Apply Settings and Exit,Ilapat ang mga setting at lumabas
+menu_notdemo,Not available in demo.,Hindi available sa demo.
+menu_start,Start,Simulan
+message_select,<Enter> -,<Enter> -
+message_cancel,<Esc> -,<Esc> -
+message_selectx,<A> -,<A> -
+message_cancelx,<B> -,<B> -
+message_selectt,Tap -,Tap -
+message_cancelt,Tap -,Tap -
+message_demosave,Progress cannot be saved in the demo version.,Hindi mase-save ang progreso sa demo.
+missions_timeremaining,Time Remaining:,Natitirang oras:
+missions_distancetravelled,Distance Travelled:,Distansyang nalakbay:
+missions_timepopup_over,Mission Time:,Oras ng misyon:
+missions_timepopup_under,{0} mins {1} secs,{0} min {1} seg
+missions_speedcycle_over,Speed Cycle Time:,Oras ng speed cycle:
+missions_introcutscene,"If you wish to make an apple pie from scratch, \nyou must first invent the universe. \n                                                                   - Carl Sagan","Kung gusto mong gumawa ng apple pie mula sa simula, \nkailangan mo munang likhain ang uniberso. \n- Carl Sagan"
+missions_godmodeunlocked_1_1,God Options are now fully unlocked.,Na-unlock na ang lahat ng God Options.
+missions_godmodeunlocked_1_2,God Options are now almost fully unlocked. \nTo unlock Dark Matter beat the game without god options!,"Halos lahat ng God Options ay naka-unlock na. \nPara ma-unlock ang Dark Matter, tapusin ang laro nang hindi gumagamit ng God Options!"
+missions_godmodeunlocked_2,Need something to do? Try to get all the achievements. \nSee how large you can grow a multi-star system! \nPlenty of Challenge Missions to beat!,Wala ka bang magawa? Subukang makuha ang lahat ng achievement. \nTingnan kung gaano kalaki ang kaya mong palakihin ang system na may maraming bituin! \nMarami pang Challenge Mission na puwedeng tapusin!
+missions_godmodeunlocked_2x,Need something to do? Try to get all the awards. Some are very tough. \nSee how large you can grow a multi-star system! \nPlenty of Challenge Missions to beat!,Wala ka bang magawa? Subukang makuha ang lahat ng award. Napakahirap makuha ng ilan. \nTingnan kung gaano kalaki ang kaya mong palakihin ang system na may maraming bituin! \nMarami pang Challenge Mission na puwedeng tapusin!
+missions_godmodeunlocked_cheat,Try completing all the missions without god options! \nThen you'll unlock dark matter in the God Options menu.,Subukang tapusin ang lahat ng misyon nang walang God Options! \nMaa-unlock mo ang Dark Matter sa menu ng God Options.
+missions_godmodeunlocked_cheatbeaten,Dark Matter now unlocked in God Options.,Naka-unlock na ang Dark Matter sa God Options.
+missions_bigcrunch,"You haven't finished you know, I still have tasks for you to do. \nDo you still want to be a god like me? Prove it. Beat my missions.","Hindi ka pa tapos, alam mo. May mga gawain pa ako para sa iyo. \nGusto mo pa rin bang maging diyos na tulad ko? Patunayan mo. Tapusin mo ang mga misyon ko."
+splash_pc,Press <ENTER> or <START>,Pindutin ang <ENTER> o <START>
+splash_xbox,Press <START>,Pindutin ang <START>
+splash_tablet,Tap to START,I-tap para MAGSIMULA
+splash_tabletdemo,Tap to START Demo,I-tap para simulan ang demo
+safemode_message,"Safe Mode: \nIf the game crashed after the title screen, use safe mode. \nIt will reduce performance, but is otherwise is no different from normal mode.","Safe Mode: \nKung nag-crash ang laro pagkatapos ng title screen, gamitin ang Safe Mode. \nBababa ang performance, pero pareho lang ito sa normal na mode sa ibang aspeto."
+safemode_activate,Activate Safe Mode,I-activate ang Safe Mode
+safemode_deactivate,Deactivate Safe Mode,I-deactivate ang Safe Mode
+safemode_on,Safe Mode: On,Safe Mode: Naka-on
+safemode_off,Safe Mode: Off,Safe Mode: Naka-off
+safemode_description,Game not working? Tap here,Hindi gumagana ang laro? I-tap dito
+pause_return,Return To Game,Bumalik sa laro
+pause_missions,Missions - Story,Mga misyon - Kuwento
+pause_challenge,Missions - Challenges,Mga misyon - Hamon
+pause_savedsystems,Saved Systems,Mga naka-save na system
+pause_basicrespawn,Basic Respawn,Basic Respawn
+pause_objectives,Achievements,Mga achievement
+pause_objectivesx,Awards,Mga award
+pause_purchase,Get Full Version,Kunin ang buong bersyon
+pause_controls,Controls,Mga kontrol
+pause_physics,God Options,God Options
+pause_options,Options,Mga opsyon
+pause_exit,Save and Exit,I-save at lumabas
+pause_save,Save Progress,I-save ang progreso
+pause_stats,Stats:,Mga estadistika:
+pause_statstime,{0} hours {1} mins,{0} oras {1} min
+pause_godon,God Options are Active,Aktibo ang God Options
+pause_darkon,Dark Matter is Active,Aktibo ang Dark Matter
+pause_credits1,Created and Developed by:,Nilikha at binuo nina:
+pause_credits2,Music and Sounds by:,Musika at mga tunog nina:
+pause_cannotrespawn,Cannot respawn at this time.,Hindi puwedeng mag-respawn sa ngayon.
+pause_areyousure,Are you sure you want to exit? \nYour current system will be saved.,Sigurado ka bang gusto mong lumabas? \nMase-save ang kasalukuyan mong system.
+pause_saveandexit,Save and Exit,I-save at lumabas
+pause_saveprogress,Progress has been saved. \nYou can now exit the game.,Na-save na ang progreso. \nPuwede ka nang lumabas sa laro.
+pause_areyouxboxnoprofile,You need to sign back into your account on this controller to save. \nYou can either exit without saving or sign in.,Kailangan mong mag-sign in ulit sa account mo gamit ang controller na ito para makapag-save. \nPuwede kang lumabas nang hindi nagse-save o mag-sign in.
+pause_exittrial,Progress is not saved during the demo version. \nAre you sure you want to exit?,Hindi nase-save ang progreso sa demo. \nSigurado ka bang gusto mong lumabas?
+pause_savetrial,Progress is not saved during the demo version.,Hindi nase-save ang progreso sa demo.
+pause_exitnosave,Exit without Saving,Lumabas nang hindi nagse-save
+pause_xboxtrialfail,You must be signed in to Xbox LIVE \nand be allowed to purchase games.,Kailangan mong naka-sign in sa Xbox LIVE \nat may pahintulot kang bumili ng mga laro.
+pause_xboxsignin,Sign In,Mag-sign in
+basicrespawn_title,Select an Object to respawn as:,Piliin kung anong object ang gusto mong maging sa pag-respawn:
+basicrespawn_needunlock,You must play as the object ingame to unlock it.,Kailangan mong maglaro bilang object na iyon para ma-unlock ito.
+controls_title,Controls:,Mga kontrol:
+controls_movement,Movement:,Paggalaw:
+controls_absorb,Absorb Smallest Object:,I-absorb ang pinakamaliit na object:
+controls_asteroid,Absorb All Asteroids:,I-absorb ang lahat ng asteroid:
+controls_planet,Absorb Selected Planet:,I-absorb ang napiling planeta:
+controls_toggleinterface,Toggle Interface:,I-on o i-off ang interface:
+controls_interfaceup,Cycle Interface Up:,Lumipat pataas sa mga pagpipilian ng interface:
+controls_interfacedown,Cycle Interface Down:,Lumipat pababa sa mga pagpipilian ng interface:
+controls_abort,Abort Mission:,Ihinto ang misyon:
+options_title,Options:,Mga opsyon:
+options_fullscreen,Fullscreen,Fullscreen
+options_windowed,Windowed,Windowed
+options_borderless,Borderless Windowed,Borderless Windowed
+options_resolution,Resolution,Resolution
+options_displaymode,Display Mode,Display Mode
+options_musicvolume,Music Volume,Lakas ng musika
+options_soundvolume,Effects Volume,Lakas ng sound effects
+options_rumble,Controller Rumble,Vibration ng controller
+options_language,Language,Wika
+options_tutorials,Reset Tutorials,I-reset ang mga tutorial
+options_clearall,Clear All Data,Burahin ang lahat ng data
+options_clearmissions,Clear All Story Mission Progress,Burahin ang lahat ng progreso sa mga misyon ng kuwento
+options_god,Special Options,Mga espesyal na opsyon
+options_relative,Virtual Gamepad,Virtual gamepad
+options_orientation,Orientation,Oryentasyon
+options_scaling,Interface Scaling,Laki ng interface
+options_rumble1,On,Naka-on
+options_rumble2,Off,Naka-off
+options_relative0,None,Wala
+options_relative1,Left,Kaliwa
+options_relative2,Right,Kanan
+options_resolution_description,Automatic will set the resolution to your current monitor resolution. \nThis is the recommended setting unless you are having performance issues.,Itatakda ng Automatic ang resolution sa kasalukuyang resolution ng monitor mo. \nIto ang inirerekomendang setting maliban kung may problema sa performance.
+options_displaymode_description,,
+options_musicvolume_description,,
+options_soundvolume_description,,
+options_rumble_description,,
+options_language_description,Choose from currently installed languages. \nYou may need to save and exit then restart the game.,"Pumili sa mga kasalukuyang naka-install na wika. \nMaaaring kailangan mong mag-save, lumabas, at i-restart ang laro."
+options_tutorials_description,Select this option if you want to replay all of the ingame tutorials.,Piliin ito kung gusto mong ulitin ang lahat ng tutorial sa laro.
+options_clearall_description,Clear all of the saved game data and restarts the game.,Binubura ang lahat ng naka-save na data at nire-restart ang laro.
+options_clearmissions_description,Clears all progress on story missions. This does not clear things unlocked through missions.,Binubura ang lahat ng progreso sa mga misyon ng kuwento. Hindi nito buburahin ang mga na-unlock sa pamamagitan ng mga misyon.
+options_god_description,,
+options_scaling_description,,
+options_relative_description,Use a virtual gamepad instead of touch anywhere. \nSee controls for more instructions.,Gumamit ng virtual gamepad sa halip na pindutin ang kahit saan sa screen. \nTingnan ang mga kontrol para sa iba pang tagubilin.
+options_clearareyousure,Are you sure you want to clear all game data? \nIt will be like you just started playing.,Sigurado ka bang gusto mong burahin ang lahat ng game data? \nPara kang nagsisimula pa lang maglaro.
+options_clearmissionsareyousure,Are you sure you want to clear all mission progress? \nThis will not clear anything unlocked through missions.,Sigurado ka bang gusto mong burahin ang lahat ng progreso sa mga misyon? \nHindi nito buburahin ang anumang na-unlock sa mga misyon.
+options_cleartutorialsareyousure,Are you sure you want to reset the tutorials?,Sigurado ka bang gusto mong i-reset ang mga tutorial?
+options_orientation_description,Set the Landscape Orientation,Itakda ang landscape orientation
+options_orientation0,Sensor,Sensor
+options_orientation1,Forced Left,Laging pakaliwa
+options_orientation2,Forced Right,Laging pakanan
+god_title,Special Options:,Mga espesyal na opsyon:
+god_physics,God Options:,God Options:
+god_gravfactor,Gravity Factor,Gravity factor
+god_collisiondamage,Collision Damage Factor,Collision damage factor
+god_playerspeed,Player Speed Factor,Player speed factor
+god_lifebuild,Life Build Time Factor,Life build time factor
+god_lifeships,Life Extra Ships,Dagdag na ship para sa life
+god_lifeturrets,Life Extra Turrets,Dagdag na turret para sa life
+god_shipspeed,Ships Speed Factor,Ship speed factor
+god_clearboss,Clear Boss Mission Progress,Burahin ang progreso sa misyon ng boss
+god_starcolor,Star Color Mode,Star Color Mode
+god_spawnmode,Instant Spawn Menu,Instant Spawn Menu
+god_actionmode,Action Mode,Action Mode
+god_darkmatter,Dark Matter,Dark Matter
+god_default,Reset to Default,I-reset sa default
+god_unlock,Unlocks when you first reach {0} % story mission completion.,Maa-unlock kapag unang umabot sa {0} % ang nakumpletong mga misyon ng kuwento.
+god_unlock2,Unlocks when you complete all story missions.,Maa-unlock kapag natapos ang lahat ng misyon ng kuwento.
+god_unlock3,Unlocks when you complete all story missions with no cheating.,Maa-unlock kapag natapos ang lahat ng misyon ng kuwento nang walang pandaraya.
+god_gravfactor_description,Gravity Multiplier Factor. \n1 is normal gravity. 2 is double strength gravity. Negative values will repel instead of attract.,"Gravity multiplier. \n1 ang normal na gravity. Doble ang lakas sa 2. Kapag negative, magtutulakan sa halip na maghilahan."
+god_collisiondamage_description,Collision Damage Multiplier Factor. \n1 is normal damage. 2 is double damage in collisions. 0 is no damage during collisions.,Collision damage multiplier. \n1 ang normal na damage. Doble ang damage sa 2. Walang damage sa banggaan kapag 0.
+god_playerspeed_description,Player Speed Multiplier Factor. \n1 is normal player speed. 2 is double player speed.,Player speed multiplier. \n1 ang normal na bilis. Doble ang bilis sa 2.
+god_lifebuild_description,Life Build Time Multiplier Factor. \n1 is normal build time. 0 is no build times (instant).,"Life build time multiplier. \n1 ang normal na oras ng paggawa ng life. Kapag 0, instant ang paggawa."
+god_lifeships_description,Extra Ship Slots. \nAllows life to build extra ships.,Dagdag na puwang para sa mga ship. \nPinapayagan ang life na gumawa ng dagdag na mga ship.
+god_lifeturrets_description,Extra Turret Slots. \nAllows life to build extra turrets.,Dagdag na puwang para sa mga turret. \nPinapayagan ang life na gumawa ng dagdag na mga turret.
+god_shipspeed_description,Ship Speed Factor. \n1 is normal speed. 2 is double speed.,Ship speed factor. \n1 ang normal na bilis. Doble ang bilis sa 2.
+god_clearboss_description,Clear progress on the boss mission so you can replay it.,Burahin ang progreso sa misyon ng boss para maulit ito.
+god_default_description,Resets all the variables to their default state.,Ibinabalik ang lahat ng variable sa default.
+god_starcolor_description,Graphical options for stars.,Mga opsyon sa graphics ng mga bituin.
+god_spawnmode_description,Activate the spawn buttons. Use {0} to cycle through the options. \nUse:{1} and Left Click to spawn.,I-activate ang mga spawn button. Gamitin ang {0} para magpalipat-lipat sa mga opsyon. \nGamitin ang: {1} at left click para mag-spawn.
+god_spawnmode_descriptiont,"Activate the spawn buttons. \nWith ""Shoot At"" and ""Place At"" use double tap. \nIf the menu overlaps with the virtual gamepad reduce interface scaling in options.","I-activate ang mga spawn button. \nSa ""Shoot At"" at ""Place At"", mag-double tap. \nKung nag-o-overlap ang menu at virtual gamepad, bawasan ang laki ng interface sa Options."
+god_darkmatter_description,Select to respawn as a dark matter asteroid and enter a dangerous new universe.,Piliin ito para mag-respawn bilang dark matter asteroid at pumasok sa isang mapanganib na bagong uniberso.
+god_actionmode_description,'Absorb' is normal action. \n'Shoot Outwards' shoots orbiting things when absorb pressed.,"Normal na aksyon ang ""Absorb"". \nItinutulak palabas ng ""Shoot Outwards"" ang mga bagay na nasa orbit kapag pinindot ang Absorb."
+god_defaultareyousure,Are you sure you want to reset all the values?,Sigurado ka bang gusto mong i-reset ang lahat ng value?
+god_darkmatterareyousure,Are you sure you want to spawn as a dark matter asteroid? \nYou will lose your current system.,Sigurado ka bang gusto mong mag-spawn bilang dark matter asteroid? \nMawawala ang kasalukuyan mong system.
+god_clearbossareyousure,Are you sure you want to clear progress on the boss mission? \nGod mode will remain unlocked.,Sigurado ka bang gusto mong burahin ang progreso sa misyon ng boss? \nMananatiling naka-unlock ang God Mode.
+god_starcolor0,Normal,Normal
+god_starcolor1,Cycling Slow,Mabagal na cycle
+god_starcolor2,Cycling Fast,Mabilis na cycle
+god_starcolor3,On Speed,Ayon sa bilis
+god_spawnmode0,Off,Off
+god_spawnmode1,Nearby,Malapit
+god_spawnmode2,Shoot,Shoot
+god_spawnmode3,Place At,Place At
+god_spawnmode4,Shoot At,Shoot At
+god_spawntitle0,None,Wala
+god_spawntitle1,Asteroid,Asteroid
+god_spawntitle2,Dark Matter,Dark Matter
+god_spawntitle3,Planet,Planeta
+god_spawntitle4,Star,Bituin
+god_spawntitle5,Black Hole,Black Hole
+god_actionmode0,Absorb,Absorb
+god_actionmode1,Shoot Outwards,Shoot Outwards
+objectivesscreen_instructions,Achievements are passive and can be completed in your own time.,Hindi kailangang i-activate ang mga achievement at puwede mong tapusin ang mga ito sa panahong gusto mo.
+objectivesscreen_instructionsx,Awards are passive and can be completed in your own time.,Hindi kailangang i-activate ang mga award at puwede mong makuha ang mga ito sa panahong gusto mo.
+slots_title,Saved Systems:,Mga naka-save na system:
+slots_description,You can save your current system and respawn later. \nYour current system is saved and loaded automatically when you quit and reload the game.,Puwede mong i-save ang kasalukuyan mong system at mag-respawn bilang system na iyon sa ibang pagkakataon. \nAwtomatikong nase-save at nala-load ang kasalukuyan mong system kapag lumalabas at muling binubuksan ang laro.
+slots_empty,Empty,Walang laman
+slots_planet,Planet,Planeta
+slots_planets,Planets,Mga planeta
+slots_stars,Stars,Mga bituin
+slots_asteroid,Asteroid,Asteroid
+slots_asteroids,Asteroids,Mga asteroid
+slots_savecurrent,Save Current System,I-save ang kasalukuyang system
+slots_respawn,Respawn as this System,Mag-respawn bilang system na ito
+slots_nosystemtosave,You have no system to save!,Wala kang system na mase-save!
+slots_override,Are you sure you want to override this slot? \nYou can't undo this change.,Sigurado ka bang gusto mong palitan ang laman ng slot na ito? \nHindi na ito maibabalik.
+slots_loadempty,You need to save a system into this slot first!,Kailangan mo munang mag-save ng system sa slot na ito!
+slots_challenge,You cannot save a system during a challenge mission!,Hindi ka puwedeng mag-save ng system habang nasa challenge mission!
+missionscreen_title,Story Missions Progress:,Progreso ng mga misyon sa kuwento:
+missionscreen_description,Play missions by following mission arrows ingame (turn on the interface). \nSelect a completed mission here to replay it. \nComplete without God Options for green completion!,Laruin ang mga misyon sa pagsunod sa mga palaso sa laro (i-on ang interface). \nPumili rito ng natapos na misyon para ulitin ito. \nTapusin nang hindi gumagamit ng God Options para maging berde ang marka!
+missionscreen_asteroid_title,Asteroid,Asteroid
+missionscreen_planet_title,Planet,Planeta
+missionscreen_star_title,Star,Bituin
+missionscreen_asteroidtree1,Assassin,Asesino
+missionscreen_asteroidtree2,Fun and Games,Saya at Laro
+missionscreen_asteroidtree3,Extinction,Pagkalipol
+missionscreen_asteroidtree4,Best Friend,Matalik na Kaibigan
+missionscreen_planettree1,Nomad Love,Pag-ibig ng Nomad
+missionscreen_planettree2,Experiment,Eksperimento
+missionscreen_planettree3,Fine Art,Sining Pino
+missionscreen_planettree4,Concert,Konsiyerto
+missionscreen_startree1,Duel,Duwelo
+missionscreen_startree2,Invaders,Mga Mananalakay
+missionscreen_startree3,Brethren,Magkakapatid
+missionscreen_startree4,Heist,Nakawan
+missionscreen_areyousure,Are you sure you want to clear progress for this mission?,Sigurado ka bang gusto mong burahin ang progreso ng misyong ito?
+missionscreen_wrongbody1,You have to be playing as an asteroid first!,Kailangan mo munang maglaro bilang asteroid!
+missionscreen_wrongbody2,You have to be playing as a planet first!,Kailangan mo munang maglaro bilang planeta!
+missionscreen_wrongbody3,You have to be playing as a star first!,Kailangan mo munang maglaro bilang bituin!
+missionscreen_notcompleted,You have to find and beat the mission first before you can replay it! \nTurn on the interface and follow the arrows!,Kailangan mo munang hanapin at tapusin ang misyon bago ito maulit! \nI-on ang interface at sundan ang mga palaso!
+missionscreen_challenge,Can't start a mission while a challenge mission is active.,Hindi makapagsisimula ng misyon habang may aktibong challenge.
+missionscreen_no,Can't start a mission right now.,Hindi makapagsisimula ng misyon sa ngayon.
+planet_small,Small Planet,Maliit na Planeta
+planet_life,Life Planet,Planetang May Buhay
+star_small,Small Star,Maliit na Bituin
+star_medium,Medium Star,Katamtamang Bituin
+star_large,Large Star,Malaking Bituin
+star_neutron,Neutron Star,Neutron Star
+asteroid,Asteroid,Asteroid
+black_hole,Black Hole,Black Hole
+interface_mass,Mass:,Masa:
+interface_progress,Progress:,Progreso:
+interface_shield,Shield:,Panangga:
+interface_evolution,Evolution:,Ebolusyon:
+interface_xp,Exp:,Exp:
+interface_kills,Kills:,Mga Napatay:
+interface_planets,Planets:,Mga Planeta:
+interface_to,To,Patungo sa
+interface_missionapi_presscontinue_pc,Press <ENTER> to continue,Pindutin ang <ENTER> para magpatuloy
+interface_missionapi_presscontinue_xbox,Press <X> to continue,Pindutin ang <X> para magpatuloy
+interface_missionapi_presscontinue_tablet,Tap text to continue,I-tap ang teksto para magpatuloy
+interface_missionapi_yesorno_pc,<Y>: OK     <N>: Cancel,<Y>: OK     <N>: Kanselahin
+interface_missionapi_yesorno_xbox,<X>: OK     <Y>: Cancel,<X>: OK     <Y>: Kanselahin
+interface_menu,Menu,Menu
+interface_showinterface,Show Interface,Ipakita ang Interface
+interface_hideinterface,Hide Interface,Itago ang Interface
+interface_abort,Abort Mission,Itigil ang Misyon
+mission_intro_message1,Welcome to the Universe.,Maligayang pagdating sa Uniberso.
+mission_intro_message2,"First things first, a tutorial. \nUse the <ARROW KEYS> or <WASD> to move.",Unahin natin ang tutorial. \nGamitin ang <ARROW KEYS> o <WASD> para gumalaw.
+mission_intro_message2x,"First things first, a tutorial. \nUse the {0} to move.",Unahin natin ang tutorial. \nGamitin ang {0} para gumalaw.
+mission_intro_message2t,"First things first, a tutorial. Touch the screen and hold to move. \nA virtual gamepad is also available in the Options menu.",Unahin natin ang tutorial. Pindutin at hawakan ang screen para gumalaw. \nMay virtual gamepad din sa menu ng Mga Opsyon.
+mission_intro_message4,Press {0} to toggle the interface and monitor your progress. \nYou can also use <Middle Mouse Button>.,Pindutin ang {0} para ipakita o itago ang interface at makita ang progreso mo. \nPuwede ring gamitin ang <Middle Mouse Button>.
+mission_intro_message4x,Use {2} to toggle the interface on or off.\nOr press {0} or {1} to turn it on. \nPress both at the same time to turn it off.,Gamitin ang {2} para ipakita o itago ang interface.\nO pindutin ang {0} o {1} para ipakita ito. \nPindutin ang dalawa nang sabay para itago ito.
+mission_intro_message4t,Tap the 'Show/Hide Interface' button above to monitor your progress.,I-tap ang button na 'Ipakita/Itago ang Interface' sa itaas para makita ang progreso mo.
+mission_intro_message5,Press <ESC> to pause and bring up the menu. Some useful things there.,Pindutin ang <ESC> para i-pause at buksan ang menu. May ilang kapaki-pakinabang na bagay doon.
+mission_intro_message5x,Press <START> to pause and bring up the menu. Some useful things there.,Pindutin ang <START> para i-pause at buksan ang menu. May ilang kapaki-pakinabang na bagay doon.
+mission_intro_message5t,Tap the 'Menu' button above to pause the game and bring up the game menu. \nYou can respawn to a different object in the Basic Respawn menu.,I-tap ang button na 'Menu' sa itaas para i-pause ang laro at buksan ang menu. \nPuwede kang muling lumitaw bilang ibang bagay sa menu ng Basic Respawn.
+mission_intro_message3,"Want to grow? Try smashing hard into other asteroids. \nDo it now, I'll wait.","Gusto mo bang lumaki? Subukan mong bumangga nang malakas sa ibang asteroid. \nGawin mo na, hihintayin kita."
+mission_intro_message6,I have many missions for you to do for me. \nJust follow the arrows while the interface is visible.,Marami akong misyon para sa iyo. \nSundan lang ang mga palaso habang nakikita ang interface.
+mission_intro_message7,You can abort a mission with {0}.,Puwede mong itigil ang misyon gamit ang {0}.
+mission_intro_message7x,You can abort a mission with {0}.,Puwede mong itigil ang misyon gamit ang {0}.
+mission_intro_message7t,"To abort a mission you are currently in, tap the 'Abort Mission' button above. \nYou can also abort tutorials, but I don't recommend it!","Para itigil ang kasalukuyang misyon, i-tap ang button na 'Itigil ang Misyon' sa itaas. \nPuwede mo ring itigil ang mga tutorial, pero hindi ko iyon inirerekomenda!"
+mission_intro_message8,"That should be all the info you need for now! \nFeel free to explore, grow or do my missions. \nBeat all my missions and I'll have a reward for you.","Iyan na siguro ang lahat ng kailangan mong malaman sa ngayon! \nMalaya kang mag-explore, lumaki, o gawin ang mga misyon ko. \nMay gantimpala ka kapag natapos mo ang lahat ng misyon ko."
+mission_intro_demo1,If you were playing the full version I'd have missions for you. \nOh well... I'll just sit here twiddling my thumbs...,"Kung buong bersiyon ang nilalaro mo, may mga misyon sana ako para sa iyo. \nHay naku... mauupo na lang ako rito at magpapalipas ng oras..."
+mission_intro_demo2,twiddle twiddle \nFeel free to explore around and grow though.,"Walang magawa... \nPero sige lang, mag-explore at lumaki ka hangga't gusto mo."
+mission_trial_message1,"The demo version is okay.... if you like that sort of thing. \nI'm sure you don't though, you're too handsome for that.","Ayos naman ang demo... kung gusto mo ang ganoon. \nSiguradong hindi mo gusto, napakaguwapo mo para riyan."
+mission_trial_message2,New polls are in! Cool people have the full version. \nAre you cool? You could be.,"May bagong resulta ng mga survey! Ang mga astig, may buong bersiyon. \nAstig ka ba? Puwede kang maging astig."
+mission_trial_message3,"Demo demo demo demo demo demo demo demo demo demo. \nStill doesn't feel right, no matter how much I say it.","Demo demo demo demo demo demo demo demo demo. \nKahit ilang ulit kong sabihin, parang may mali pa rin."
+mission_trial_message4,The full version has 150% more awesome. \nHow can you live knowing you aren't fully awesome?,May 150% pang dagdag na pagkaastig ang buong bersiyon. \nPaano ka nabubuhay na alam mong hindi ka lubos na astig?
+mission_trial_message5,"Fine then, be that way. \nI'd love you forever if you got the full version, but no... \n... Meanie.","Sige, bahala ka. \nMamahalin kita habambuhay kung nakuha mo ang buong bersiyon, pero ayaw mo... \n... Ang sama mo."
+mission_trial_message6,:(,:(
+mission_trial_triedlevelup,"Sorry, you can't grow above a blue star in the demo. \nI'd fix it for you, but I'm far too underpaid...","Pasensya na, hindi ka puwedeng lumampas sa asul na bituin sa demo. \nAayusin ko sana para sa iyo, pero napakaliit ng suweldo ko..."
+mission_introplanet_message1,Planets will lose mass if they collide with things. \nPlanets need to absorb orbiting asteroids to grow.,Nawawalan ng masa ang mga planeta kapag bumabangga sa ibang bagay. \nKailangang sumipsip ng mga asteroid na nasa orbit ang mga planeta para lumaki.
+mission_introplanet_message2,Move alongside asteroids to bring them into orbit. \nPress {0} to absorb the smallest. \nPress {1} to absorb them all.,Gumalaw sa tabi ng mga asteroid para mapasok sila sa orbit. \nPindutin ang {0} para sipsipin ang pinakamaliit. \nPindutin ang {1} para sipsipin silang lahat.
+mission_introplanet_message2x,Move alongside asteroids to bring them into orbit. \nPress {0} to absorb the smallest. \nPress {1} to absorb them all.,Gumalaw sa tabi ng mga asteroid para mapasok sila sa orbit. \nPindutin ang {0} para sipsipin ang pinakamaliit. \nPindutin ang {1} para sipsipin silang lahat.
+mission_introplanet_message2t,Move alongside asteroids to bring them into orbit. \nTap the planet to absorb all asteroids into it.,Gumalaw sa tabi ng mga asteroid para mapasok sila sa orbit. \nI-tap ang planeta para sipsipin ang lahat ng asteroid.
+mission_introlife_message1,"Life grows on large enough planets. \nHowever you can't control it, it'll just do its own thing.","Umusbong ang buhay sa mga planetang sapat ang laki. \nPero hindi mo ito makokontrol, gagawin lang nito ang sarili nitong gusto."
+mission_introlife_message2,Nuture it and grow it and you'll find it's a helpful ally. \nSome times though it'll just be a pest.,"Alagaan at palakihin ito at makikita mong kapaki-pakinabang itong kakampi. \nPero minsan, magiging sagabal lang ito."
+mission_introstar_message1,Move across a planet to pull it into orbit. Takes a bit of practice. \nPress {0} to absorb the smallest object in your system.,Dumaan sa ibabaw ng planeta para hilahin ito sa orbit. Kailangan ng kaunting ensayo. \nPindutin ang {0} para sipsipin ang pinakamaliit na bagay sa sistema mo.
+mission_introstar_message1x,Move across a planet to pull it into orbit. Takes a bit of practice. \nPress {0} to absorb the smallest object in your system.,Dumaan sa ibabaw ng planeta para hilahin ito sa orbit. Kailangan ng kaunting ensayo. \nPindutin ang {0} para sipsipin ang pinakamaliit na bagay sa sistema mo.
+mission_introstar_message1t,Move across a planet to pull it into orbit. Takes a bit of practice. \nYou can drag a planet into your star to absorb it. \nOr Double tap it!,Dumaan sa ibabaw ng planeta para hilahin ito sa orbit. Kailangan ng kaunting ensayo. \nPuwede mong i-drag ang planeta papunta sa bituin mo para sipsipin ito. \nO i-double tap ito!
+mission_introstar_message2,Press {0} to absorb all the asteroids in your system. \nThat way you won't accidentally absorb a planet.,"Pindutin ang {0} para sipsipin ang lahat ng asteroid sa sistema mo. \nSa ganoon, hindi mo aksidenteng masisipsip ang isang planeta."
+mission_introstar_message2x,Press {0} to absorb all the asteroids in your system. \nThat way you won't accidentally absorb a planet.,"Pindutin ang {0} para sipsipin ang lahat ng asteroid sa sistema mo. \nSa ganoon, hindi mo aksidenteng masisipsip ang isang planeta."
+mission_introstar_message2t,Tap your star to absorb all asteroids in your system. \nTap a planet to absorb all its asteroids.,I-tap ang bituin mo para sipsipin ang lahat ng asteroid sa sistema mo. \nI-tap ang isang planeta para sipsipin ang lahat ng asteroid nito.
+mission_introstar_message3,Use {0} and {1} to cycle through your system. \nPress {2} to absorb the currently selected planet.,Gamitin ang {0} at {1} para magpalipat-lipat sa mga bagay sa sistema mo. \nPindutin ang {2} para sipsipin ang napiling planeta.
+mission_introstar_message3x,Use {0} and {1} to cycle through your system. \nPress {2} to absorb the currently selected planet.,Gamitin ang {0} at {1} para magpalipat-lipat sa mga bagay sa sistema mo. \nPindutin ang {2} para sipsipin ang napiling planeta.
+mission_introstar_message3t,Tap the interface in the top left to cycle through your system. \nOr just tap an object to select it.,I-tap ang interface sa kaliwang itaas para magpalipat-lipat sa mga bagay sa sistema mo. \nO i-tap lang ang isang bagay para piliin ito.
+mission_introstar_message4,You can also use <Left Mouse Click> to select an object. \n<Right Mouse Click> on an object to absorb all asteroids or a planet!,Puwede mo ring gamitin ang <Left Mouse Click> para pumili ng bagay. \nGamitin ang <Right Mouse Click> sa isang bagay para sipsipin ang lahat ng asteroid o isang planeta!
+mission_introrespawn_message1,If you are destroyed during a mission I'll respawn you to how you were \nwhen you started the mission. I'm nice like that.,"Kung masira ka habang nasa misyon, ibabalik kita sa kalagayan mo \nnoong simulan mo ang misyon. Ganoon ako kabait."
+mission_introsaved_message1,That's a nice system you got there. \nBe a shame if anything were to happen to it...,Ang ganda ng sistema mo. \nSayang naman kung may mangyari rito...
+mission_introsaved_message2,"You should pause and go to ""Saved Systems"" in the menu. \nThere you can save and reload systems any time! Neat!","Mag-pause ka at pumunta sa 'Mga Naka-save na System' sa menu. \nDoon, puwede kang mag-save at mag-load ng mga sistema anumang oras! Ayos, di ba?"
+mission_introblackhole_message1,The only thing that can defeat a black hole is an even bigger black hole! \nBlack holes larger than you will be notified with red arrows.,Ang tanging makakatalo sa black hole ay mas malaking black hole! \nMga pulang palaso ang magbababala sa iyo tungkol sa mga black hole na mas malaki sa iyo.
+mission_assassin1_message1,I need you to do a bit of dirty work for me. \nSome rogue ships need to be brought down. Here's the first one.,May marumi akong trabahong ipagagawa sa iyo. \nMay mga suwail na barkong kailangang pabagsakin. Heto ang una.
+mission_assassin1_success,"Good, good. I'll be in touch.","Mabuti, mabuti. Makikipag-ugnayan ako sa iyo."
+mission_assassin1_dead,"Don't worry, I won't punish you for that. \nJust get back in there and finish the job. \nYou may not be able to kill it directly.","Huwag kang mag-alala, hindi kita parurusahan dahil doon. \nBumalik ka at tapusin ang trabaho. \nBaka hindi mo ito direktang masira."
+mission_assassin2_message1,You may need to get a bit more creative this time. \nDestroy this ship any way you can.,Baka kailangan mong maging mas maparaan ngayon. \nSirain ang barkong iyon sa anumang paraan.
+mission_assassin2_success,Great work. I think you're ready for the big leagues.,"Magaling. Sa tingin ko, handa ka na sa mas malalaking hamon."
+mission_assassin2_dead,You may need to lure this ship into danger such as enemy ships. \nGet back in there!,"Baka kailangan mong akitin ang barkong ito sa panganib, gaya ng mga barko ng kalaban. \nBumalik ka at subukan ulit!"
+mission_assassin3_message1,This is the hard one. Use what you have learned. \nDestroy this miserable little ship.,Ito ang mahirap. Gamitin mo ang natutuhan mo. \nSirain ang kahabag-habag na maliit na barkong iyon.
+mission_assassin3_success,"Excellent, you have done well. \nBut you have outlived your usefulness here.","Napakahusay, magaling ang ginawa mo. \nPero wala ka nang silbi rito."
+mission_assassin3_dead,Very unprofessional. But I am a patient individual. \nGet back in there and kill that ship.,Hindi propesyonal ang ginawa mo. Pero mahaba ang pasensiya ko. \nBumalik ka at sirain ang barkong iyon.
+mission_missileavoider1_message1,"I've thought up a fun little game for you to play. \nIt's called ""don't die when I spawn missiles either side of you in a few seconds"".","May naisip akong masayang munting laro para sa iyo. \nAng tawag dito ay ""huwag mamatay kapag nagpalitaw ako ng mga missile sa magkabilang panig mo sa loob ng ilang segundo""."
+mission_missileavoider1_success,That was fun wasn't it!,"Ang saya noon, di ba!"
+mission_missileavoider1_fail,"No no no, that's not how you play!","Hindi, hindi, hindi! Hindi ganyan laruin iyon!"
+mission_missileavoider1_popup,Missiles Left:,Natitirang mga Missile:
+mission_missileavoider2_message1,"So, that was fun with a few missiles to avoid. \nSo in theory, it'll be HEAPS more fun with HEAPS more missiles! \nLets try.","Kaya, masaya palang umiwas sa ilang missile. \nKung ganoon, mas MASAYA PA kapag MAS MARAMI pang missile! \nSubukan natin."
+mission_missileavoider2_success,Great! I'll think up how to make it even more fun.,Ayos! Iisipin ko kung paano pa ito gagawing mas masaya.
+mission_missileavoider2_fail,Well that was heaps more fun for me at least.,"Aba, mas masaya iyon para sa akin, kahit paano."
+mission_stardodger_message1,"Bigger is better, we all know that. \nSo instead of throwing missiles at you, I'll throw stars at you! \nFlawless logic.","Alam nating lahat na mas mabuti ang mas malaki. \nKaya sa halip na mga missile, mga bituin ang ibabato ko sa iyo! \nWalang mintis ang lohika."
+mission_stardodger_success,"Well, until I figure out how to throw universes at you, \nI think we're done here.","Buweno, hanggang sa maisip ko kung paano magbato ng mga uniberso sa iyo, \nsa tingin ko, tapos na tayo rito."
+mission_stardodger_fail,Most fun ever.,Ngayon lang ako nagsaya nang ganito.
+mission_kamikaze1_msg1_1,"Oh god, the dinosaurs on that planet have discovered space travel. \nDinosaurs in space? Yeah, we're screwed.","Diyos ko, natuklasan ng mga dinosaur sa planetang iyon ang paglalakbay sa kalawakan. \nMga dinosaur sa kalawakan? Naku, lagot tayo."
+mission_kamikaze1_msg1_2,"But wait, there is hope! Their shields are vulnerable to asteroids! \nCrash into that planet and save the universe! Timing is everything.","Pero teka, may pag-asa! Mahina ang mga panangga nila laban sa mga asteroid! \nBanggain ang planetang iyon at iligtas ang uniberso! Mahalaga ang tamang tiyempo."
+mission_kamikaze1_msg2_1,"Heh, looks like they weren't so tough after all. \nBut oh no, another dinosaur planet! Quick, crash into it!","Ha, mukhang hindi pala sila ganoon katibay. \nPero naku, isa na namang planetang may dinosaur! Bilis, banggain mo!"
+mission_kamikaze1_success,"The universe is safe once again. \nOn behalf of the 10 quadrillion life forms that live here, thank you.",Ligtas na naman ang uniberso. \nSalamat sa ngalan ng 10 kuwadrilyong anyo ng buhay na naninirahan dito.
+mission_kamikaze1_dead,This mission is too important to punish you for death! \nNow get in there and crash into that planet! Timing is everything.,"Napakahalaga ng misyong ito, kaya hindi kita parurusahan kung mamatay ka! \nBumalik ka at banggain ang planetang iyon! Mahalaga ang tamang tiyempo."
+mission_kamikaze2_msg1_1,It turns out the dinosaur planet you destroyed before was just a scout. \nWe have now located the dinosaur home system.,Lumalabas na tagamanman lang ang planetang may dinosaur na sinira mo kanina. \nNahanap na natin ang sistemang pinagmulan ng mga dinosaur.
+mission_kamikaze2_msg1_2,Head over to the forward command post. \nI'll have more instructions for you when you get there.,Pumunta ka sa pasulong na himpilan ng command. \nMay iba pa akong tagubilin pagdating mo roon.
+mission_kamikaze2_msg2_1,"I'll send in the troops to distract the enemy. \nUse our secret weapon, a dark matter asteroid, to destroy the system.","Magpapadala ako ng mga kawal para gambalain ang kalaban. \nGamitin ang lihim nating sandata, isang asteroid na may dark matter, para sirain ang sistema."
+mission_kamikaze2_msg2_2,"Be careful, it will destroy anything near it when it is destroyed. \nDestroy the dinosaurs, then return to base.","Mag-ingat, sisirain nito ang anumang malapit kapag nasira ito. \nWasakin ang mga dinosaur, saka bumalik sa base."
+mission_kamikaze2_msg3_1,"That's it! Now, back to the command post!",Iyon na! Bumalik ka na sa himpilan ng command!
+mission_kamikaze2_success,"It's over, it's finally over. \nNever will the dinosaurs terrorize asteroid kind again.","Tapos na, sa wakas, tapos na. \nHindi na muling pahihirapan ng mga dinosaur ang mga asteroid."
+mission_kamikaze2_dead,This mission is too important to tolerate death. \nCome back when you are ready.,Napakahalaga ng misyong ito. Hindi puwedeng mamatay ka. \nBumalik ka kapag handa ka na.
+mission_bestfriend_message1,Your bestest friend asteroid in the whole wide world is back in town! \nBut they need your help!,Bumalik na ang pinakamatalik mong kaibigang asteroid! \nPero kailangan niya ang tulong mo!
+mission_bestfriend_message2,Help your friend become a planet. \nIt's the least you can do after all they've done for you in the past.,Tulungan mong maging planeta ang kaibigan mo. \nIyan man lang ang magagawa mo matapos ang lahat ng ginawa niya para sa iyo.
+mission_bestfriend_success,You are a true friend.,Tunay kang kaibigan.
+mission_bestfriend_dead,"You've let your bestest friend down. \nBut worse, you've let yourself down...","Binigo mo ang pinakamatalik mong kaibigan. \nAt ang mas masaklap, binigo mo ang sarili mo..."
+mission_bestfriend_fail2,They trusted you and that is how you repay them... \nYou sir are a monster.,Nagtiwala siya sa iyo at ganito mo siya sinuklian... \nHalimaw ka talaga.
+mission_bestfriend_popup,Best Friend Mass:,Masa ng Matalik na Kaibigan:
+mission_xenosplanet1_message1,Looks like a group of those pesky white nomads are after you. \nDefend yourself!,Mukhang hinahabol ka ng grupo ng makukulit na puting nomad. \nIpagtanggol mo ang sarili mo!
+mission_xenosplanet1_success,You have such sexy beaches. \nNo wonder they want to 'settle' on you...,Napakasexy ng mga dalampasigan mo. \nKaya pala gusto nilang 'manirahan' sa iyo...
+mission_xenosplanet1_fail,Looks like they're too rough for you!,Mukhang masyado silang mabagsik para sa iyo!
+mission_xenosplanet2_message1,Looks like those ships didn't get the message before. \nWatch out!,Mukhang hindi nakuha ng mga barkong iyon ang mensahe kanina. \nMag-ingat ka!
+mission_xenosplanet2_success,"Look at you, flaunting your huge... mountains. \nThey can't help it!","Tingnan mo ang sarili mo, ipinagmamalaki ang napakalalaki mong... bundok. \nHindi nila mapigilan ang sarili nila!"
+mission_xenosplanet2_fail,More self-defense classes for you I think!,Kailangan mo pa yata ng mga leksiyon sa pagtatanggol sa sarili!
+mission_xenosplanet3_message1,"Uh oh, those ships are making one last try! \nMake it known that you're already taken!","Naku, huling pagsubok na ng mga barkong iyon! \nIpaalam mong may kapareha ka na!"
+mission_xenosplanet3_success,You're a strong independent planet in a star's world! \nNo one's gonna get you down! Well done!,Isa kang matatag at malayang planeta sa mundo ng isang bituin! \nWalang makakapagpabagsak sa iyo! Magaling!
+mission_xenosplanet3_fail,"Annnnd... now you're pregnant. \n... Wait, what?","At ayan... buntis ka na ngayon. \n... Teka, ano?"
+mission_duelplanet1_message1,Here is a planet full of skunks. \nI need you to exterminate it.,Heto ang planetang puno ng mga skunk. \nKailangan mong lipulin ito.
+mission_duelplanet1_success,"And they're dead. \nWhat if I told you that there were no skunks, just cute kitties? \nWould you have still killed them?","At patay na sila. \nPaano kung sabihin kong walang skunk, puro cute na kuting lang? \nPapatayin mo pa rin ba sila?"
+mission_duelplanet1_fail,"Oh boy, their stench really got to you.","Naku, tinamaan ka talaga ng baho nila."
+mission_duelplanet1_run,"No need to run, they don't smell that bad.","Hindi kailangang tumakbo, hindi naman sila ganoon kabaho."
+mission_duelplanet2_message1,"Here's a cute kitty star system. But are they really? \nYou have a choice, destroy the planets or run away.","Heto ang cute na sistema ng mga bituing may kuting. Pero kuting nga ba talaga sila? \nIkaw ang bahala, sirain ang mga planeta o tumakas."
+mission_duelplanet2_msgdestroy,"Did you hear that? What was that? \nSounded like a foul, disgusting skunk dying.",Narinig mo ba iyon? Ano iyon? \nParang isang mabaho at kasuklam-suklam na skunk na namamatay.
+mission_duelplanet2_success,"Can you see what the life actually is? I can't. \nIt's whatever you want it to be I guess, you can never find out at this scale. \nExperiment passed.","Nakikita mo ba kung ano talaga ang mga anyo ng buhay? Ako, hindi. \nSiguro kung ano ang gusto mong isipin, iyon sila. Hindi mo malalaman sa ganitong laki. \nPumasa ang eksperimento."
+mission_duelplanet2_fail,Experimental Findings: Inconclusive.,Resulta ng Eksperimento: Walang Tiyak na Sagot.
+mission_duelplanet2_save,"You have saved them! \nWell done, you passed the test.","Iniligtas mo sila! \nMagaling, pumasa ka sa pagsubok."
+mission_pruning1_message1,This solar system sculpture is over 150 trillion years old. \nIt is a divine example of neo-cosmological design.,Mahigit 150 trilyong taon na ang eskulturang ito ng solar system. \nIsa itong banal na halimbawa ng neokosmolohikong disenyo.
+mission_pruning1_message2,"Clear all the dirty asteroid moons from this piece. \nBut do not touch anything else, not even slightly.","Alisin sa obrang ito ang lahat ng maruruming asteroid na buwan. \nPero huwag hawakan ang iba, kahit bahagya."
+mission_pruning1_success,"Ahh, a priceless piece restored to perfection. \nThe eyes of many will thank you.","Ah, isang napakahalagang obra na naibalik sa perpekto nitong anyo. \nMarami ang magpapasalamat sa iyo."
+mission_pruning1_fail,"Now is not the time for your ""suicide"" performance art!",Hindi ito ang panahon para sa 'pagpapakamatay' mong performance art!
+mission_pruning1_fail_destroyed,How could you? Do you have any idea what the restoration bill will be?,Paano mo nagawa iyon? Alam mo ba kung magkano ang gagastusin sa pagpapanumbalik nito?
+mission_orbitfixer_message1,I accidentally set up this avant-garde piece wrong. \nAll the orbits need to be going anti-clockwise! Please fix it! \nNo punishment for destroying yourself.,Nagkamali ako sa pagkakaayos ng avant-garde na obrang ito. \nKailangang pakaliwa ang ikot ng lahat ng orbit! Ayusin mo! \nWalang parusa kung masira mo ang sarili mo.
+mission_orbitfixer_success,Interactive art at its finest. \nThank you for participating.,Ito ang pinakamahusay na interactive art. \nSalamat sa pakikilahok.
+mission_orbitfixer_fail,The world has lost its finest beauty at the hands of an oaf.,Nawala sa mundo ang pinakamagandang likha nito dahil sa isang burara.
+mission_pruning2_message1,"Sigh, some philistine lifeforms are at it again. \nThey have taken residence in one of my finest sculptures.","Hay, umulit na naman ang ilang nilalang na walang pagpapahalaga sa sining. \nNanirahan sila sa isa sa pinakamagaganda kong eskultura."
+mission_pruning2_message2,"Quickly, reduce the mass on those planets so no life can live there! \nBut don't destroy or lose anything! This art is irreplaceable!","Bilisan mo, bawasan ang masa ng mga planetang iyon para wala nang mabuhay roon! \nPero huwag sirain o mawala ang kahit ano! Hindi mapapalitan ang sining na ito!"
+mission_pruning2_success,"Ah, simply divine, the work of the gods!","Ah, tunay na kahanga-hanga, gawa ng mga diyos!"
+mission_pruning2_fail,How droll.,Nakakatuwa naman.
+mission_pruning2_fail2,You're one of them aren't you! Fiend! \nAway with you!,"Isa ka sa kanila, hindi ba! Salot! \nLumayas ka rito!"
+mission_untouchableplanet_message1,"Good news dude, I've found an audition for you!","Magandang balita, kaibigan, may nahanap akong audition para sa iyo!"
+mission_untouchableplanet_message2,"But be careful, don't touch anything or your equipment will break! \nDon't worry about ships though, those scorch marks clean easy.","Pero mag-ingat, huwag hawakan ang kahit ano o masisira ang kagamitan mo! \nHuwag kang mag-alala sa mga barko, madaling linisin ang mga bakas ng paso."
+mission_untouchableplanet_success,"Alright! You got the gig! You're going to be.... the stage! \nYeah, I know, not the best job, but oh well, better than nothing.","Ayos! Nakuha mo ang trabaho! Ikaw ang magiging... entablado! \nOo, alam ko, hindi ito ang pinakamagandang trabaho, pero mas mabuti na kaysa wala."
+mission_untouchableplanet_fail,"Come on, we can't present you like that!","Naku, hindi ka namin maihaharap nang ganyan!"
+mission_planetdodger_message1,"Right! All is ready, finish reading this message and start the show! \nWatch out for crazy fans though, they might want to get on the stage!","Sige! Handa na ang lahat, tapusin mo ang pagbabasa nito at simulan ang palabas! \nMag-ingat sa mga baliw na tagahanga, baka gusto nilang umakyat sa entablado!"
+mission_planetdodger_success,"Man, that was so awesome. What a great show. \nNice work.","Grabe, ang galing noon. Napakagandang palabas. \nMagaling ang trabaho mo."
+mission_planetdodger_fail,"Oh come on, it was just getting good! It's ruined now...","Naku naman, gumaganda na sana! Sinira mo na..."
+mission_duelstar2_message1,"Okay kid, think you can be the champ? \nTake down this star system. Lets see what you can do.","Sige, bata, tingin mo kaya mong maging kampeon? \nPabagsakin mo ang sistemang ito ng mga bituin. Tingnan natin ang kaya mo."
+mission_duelstar2_success,"You have your first victory. But don't get cocky, long road ahead.","Nakuha mo ang una mong panalo. Pero huwag kang masyadong mayabang, mahaba pa ang lalakbayin mo."
+mission_duelstar2_fail,That's what I thought.,Akala ko na nga ba.
+mission_duelstar2_run,You'll never become the champ by running kid.,"Hindi ka magiging kampeon kung tatakbo ka palagi, bata."
+mission_duelstar3_message1,"Time to go pro, here's your first professional bout. \nMake me proud kid.","Panahon nang maging propesyonal, heto ang una mong propesyonal na laban. \nBigyan mo ako ng dahilan para ipagmalaki ka, bata."
+mission_duelstar3_success,"Well, you've nearly topped the charts in your weight division. \nNearly...","Buweno, halos nanguna ka na sa kategorya ng timbang mo. \nHalos..."
+mission_duelstar3_fail,"Eh, don't worry about it kid. \nNo one can see your failure in the black.","Hay, huwag kang mag-alala, bata. \nWalang makakakita ng pagkatalo mo sa dilim."
+mission_duelstar3_run,"Yeah, go on, keep running... coward.","Sige, tuloy ka lang sa pagtakbo... duwag."
+mission_duelstar4_message1,"Well kid, this is it. Fighting the champion. \nYou think you got what it takes?","Buweno, bata, ito na iyon. Lalaban ka sa kampeon. \nTingin mo ba kaya mo?"
+mission_duelstar4_success,All hail the new champion!,Mabuhay ang bagong kampeon!
+mission_duelstar4_fail,You were never gonna win kid. Glad I put money on the other guy.,"Hindi ka naman mananalo, bata. Buti na lang sa kabila ako tumaya."
+mission_duelstar4_run,You are a disgrace to the sport. \nWinners don't run.,Kahihiyan ka sa isport. \nHindi tumatakas ang mga nananalo.
+mission_xenosstar1_message1,"Watch out, ALIENS!!!!!!!","Mag-ingat, MGA ALIEN!!!!!!!"
+mission_xenosstar1_success,"Phew, that was close. Are they even aliens? I dunno.","Hay, muntik na iyon. Alien nga ba sila? Ewan ko."
+mission_xenosstar1_fail,They got you.,Nakuha ka nila.
+mission_xenosstar2_message1,More aliens! They're probably after your resources!,Mas marami pang alien! Malamang hinahabol nila ang mga resource mo!
+mission_xenosstar2_success,Mission Accomplished.,Tagumpay ang misyon.
+mission_xenosstar2_fail,Looks like those missiles got to you.,Mukhang tinamaan ka ng mga missile na iyon.
+mission_xenosstar3_message1,"Wait, the war isn't over! Here they come again!","Teka, hindi pa tapos ang digmaan! Heto na naman sila!"
+mission_xenosstar3_success,"Well, all the aliens are dead. Is that what peace is? \nOh well, whatever works.","Buweno, patay na ang lahat ng alien. Iyon na ba ang kapayapaan? \nHay, kung gumagana naman..."
+mission_xenosstar3_fail,You give in far too easily.,Napakadali mong sumuko.
+mission_lifeprotector1_msg1_1,You wish to join the Brethren of the Holy Hole? \nYour first task is that of the missionary.,Gusto mo bang sumali sa Kapatiran ng Sagradong Butas? \nAng una mong tungkulin ay maging misyonero.
+mission_lifeprotector1_msg1_2,Convert this small planet by showing you can protect it. \nGo find it now.,Hikayatin mong sumampalataya sa iyo ang maliit na planetang ito sa pagpapakitang kaya mo itong protektahan. \nHanapin mo na ito.
+mission_lifeprotector1_msg2_1,"Protect that planet, brother star! \nShow it why it should trust you!","Protektahan mo ang planetang iyon, kapatid na bituin! \nIpakita mo kung bakit dapat itong magtiwala sa iyo!"
+mission_lifeprotector1_success,You have shown why your way is the righteous way. \nMany a planet will flock to you!,Naipakita mo kung bakit tama ang iyong landas. \nMaraming planeta ang lalapit sa iyo!
+mission_lifeprotector1_fail,"That is not how you show strength, brother...","Hindi ganyan magpakita ng lakas, kapatid..."
+mission_lifeprotector1_deadplanet,How can you be trusted with followers if you cannot protect just one?,Paano ka namin pagkakatiwalaan ng mga tagasunod kung kahit isa ay hindi mo kayang protektahan?
+mission_untouchablestar_msg1_1,You will need to have at least 4 planet followers \nbefore you can start this mission. Collect them now or abort.,Kailangan mo ng hindi bababa sa 4 na planetang tagasunod \nbago mo masimulan ang misyong ito. Tipunin sila ngayon o itigil ang misyon.
+mission_untouchablestar_msg2_1,"Your next test brother star, is that of the pilgrimage. \nYou must travel to far off places and protect your followers.","Ang susunod mong pagsubok, kapatid na bituin, ay ang paglalakbay bilang peregrino. \nKailangan mong magpunta sa malalayong lugar at protektahan ang mga tagasunod mo."
+mission_untouchablestar_msg2_2,"Don't let any asteroids, planets or stars collide with your system. \nIf you ever have less than 4 planet followers, you will fail.","Huwag hayaang bumangga ang anumang asteroid, planeta o bituin sa sistema mo. \nKapag naging mas kaunti sa 4 ang mga planetang tagasunod mo, mabibigo ka."
+mission_untouchablestar_success,You have protected your followers and made it to the destination. \nYou have done well brother.,"Naprotektahan mo ang mga tagasunod mo at nakarating sa destinasyon. \nMagaling, kapatid."
+mission_untouchablestar_success10,You managed to protect 10 followers! Remarkable! \nThe holy hole has rewarded you by blessing your followers.,Naprotektahan mo ang 10 tagasunod! Kahanga-hanga! \nGinantimpalaan ka ng Sagradong Butas sa pamamagitan ng pagbabasbas sa mga tagasunod mo.
+mission_untouchablestar_fail,"You must protect your followers brother, do not let harm come to them!","Dapat mong protektahan ang mga tagasunod mo, kapatid! Huwag silang hayaang mapahamak!"
+mission_untouchablestar_failmany,Do not attempt to protect more followers than you are able! \nYou are not strong enough to protect so many!,Huwag subukang protektahan ang mas maraming tagasunod kaysa kaya mo! \nHindi sapat ang lakas mo para protektahan ang ganoon karami!
+mission_untouchablestar_lostplanet,You need at least 4 followers to complete this mission!,Kailangan mo ng hindi bababa sa 4 na tagasunod para matapos ang misyon!
+mission_stripperstar_message1,You have shown yourself to be worthy. You may now meet the holy hole. \nHonor it by feeding it 6 of your followers. \nYou may need to convert more.,Pinatunayan mong karapat-dapat ka. Maaari mo nang makilala ang Sagradong Butas. \nParangalan ito sa pagpapakain dito ng 6 sa mga tagasunod mo. \nMaaaring kailanganin mong manghikayat pa.
+mission_stripperstar_success,"Your sacrifices have been accepted. \nYou have passed all the tests, brother star. Welcome.","Tinanggap ang iyong mga sakripisyo. \nNaipasa mo ang lahat ng pagsubok, kapatid na bituin. Maligayang pagdating."
+mission_stripperstar_fail,You dare fail in front of your god? \nFor shame...,Nagpapangahas kang mabigo sa harap ng iyong diyos? \nNakakahiya...
+mission_stripperstar_fail_hole,........................................................... \n............................................................ \n..............................................................,........................................................... \n............................................................ \n..............................................................
+mission_stripperstar_fail_suck,Do not get too close to our god! His power will consume you!,Huwag kang masyadong lumapit sa aming diyos! Uubusin ka ng kapangyarihan niya!
+mission_stripperstar_popup,Sacrifices:,Mga sakripisyo:
+mission_planetstealer1_msg1_1,I'm planning a big heist and I need you to get something for me. \nA guard has a security swipe card planet that we need.,May pinaplano akong malaking pagnanakaw at may kailangan kang kunin para sa akin. \nMay planetang nagsisilbing security swipe card ang isang guwardiya. Kailangan natin iyon.
+mission_planetstealer1_msg1_2,You'll need to take the swipe card planet quickly. \nAs soon as you take it they'll send in backup.,"Kailangan mong makuha agad ang planetang swipe card. \nSa sandaling makuha mo ito, magpapadala sila ng mga dagdag na puwersa."
+mission_planetstealer1_msg2_1,Yes! Now quickly bring it to our scanning facility!,Oo! Dalhin mo na agad sa pasilidad natin para sa pag-scan!
+mission_planetstealer1_msg3_1,"Well, you've destroyed all the security. \nNow hurry up!","Aba, nawasak mo ang lahat ng panseguridad na puwersa. \nBilisan mo na!"
+mission_planetstealer1_success,"Great work, we have what we needed. \nWe'll be in touch.",Magaling! Nasa atin na ang kailangan natin. \nMakikipag-ugnayan kami sa iyo.
+mission_planetstealer1_fail_dead,"Oh well, at least replacing you will be easy.","Hay, kahit paano, madali kang palitan."
+mission_planetstealer1_fail_swipe,You see that thing that you did just there... \nDon't do it again...,Nakita mo ba ang ginawa mo...? \nHuwag mo nang uulitin...
+mission_planetstealer1_fail_lost,Be careful with it! You must have it in orbit!,Ingatan mo iyon! Dapat nasa orbit mo ito!
+mission_planetstealer1_fail_lostcom,"Where is it? You don't have it.... \nLook, just get another swipe card later...","Nasaan na? Wala sa iyo.... \nMakinig ka, kumuha ka na lang ng ibang swipe card mamaya..."
+mission_planetstealer2_msg1_1,That swipe card planet has given us access to the security center. \nWe will need those passwords and instructions to get any further.,Binigyan tayo ng planetang swipe card na iyon ng access sa sentro ng seguridad. \nKailangan natin ang mga password at tagubiling iyon para magpatuloy.
+mission_planetstealer2_msg1_2,Planets orbiting stars around here have some sort of security mainframe. \nGet any 3 stolen planets in orbit and we'll have all the data we need.,May isang uri ng mainframe ng seguridad ang mga planetang umiikot sa mga bituin dito. \nIpaorbit sa iyo ang kahit anong 3 ninakaw na planeta at makukuha natin ang lahat ng kailangang datos.
+mission_planetstealer2_success,"Excellent, that's what we needed. The team is all clear to go. \nWe'll need you again soon when we need to escape.","Mahusay, iyan ang kailangan natin. Handa na ang pangkat. \nKakailanganin ka namin ulit sa pagtakas natin."
+mission_planetstealer2_fail_dead,You've let the team down.,Binigo mo ang pangkat.
+mission_planetstealer2_popup,Stolen Planets:,Mga ninakaw na planeta:
+mission_getaway_message1,"Target has been successfully secured, but this place is alarmed. \nThe police will get here fast, so you'll need to evade them. \nDon't get lost or destroyed!","Nakuha na natin ang pakay, pero may alarma rito. \nMabilis na darating ang pulis, kaya kailangan mong makaiwas sa kanila. \nHuwag kang maligaw o magpawasak!"
+mission_getaway_success,That's it! We've escaped!! \nWE DID IT DUDE!!!! WE DID IT!!!!!!,"Ayun! Nakatakas tayo!! \nNAGAWA NATIN, PARE!!!! NAGAWA NATIN!!!!!!"
+mission_getaway_fail,Great.... we've been caught and arrested.... \nIn a few billion years when we've served our jail time we'll try again...,"Ayos.... nahuli at inaresto tayo.... \nSa loob ng ilang bilyong taon, kapag tapos na ang sentensiya natin, susubok tayo ulit..."
+mission_getaway_offroad,"You've evaded them, I guess, but now we're totally lost. \n.........","Naiwasan mo nga sila, siguro, pero ngayon tuluyan na tayong naligaw. \n........."
+mission_finalbossmessage_message1,"Well bugger me, you've done all my tasks.","Aba, hindi ko akalaing natapos mo ang lahat ng gawain ko."
+mission_finalbossmessage_message2,As a reward I can give you special god powers!,"Bilang gantimpala, maibibigay ko sa iyo ang mga espesyal na kapangyarihan ng diyos!"
+mission_finalbossmessage_message3,Just step on over to my office and I'll sort you out.,Pumunta ka lang sa opisina ko at ako na ang bahala.
+mission_finalbossmessage_message4,You'll need to be a star first though. \nOnly works for stars.,Kailangan mo munang maging bituin. \nGumagana lang ito sa mga bituin.
+mission_finalboss_msg1_1,Yeah.... Turns out giving you special god powers is a lot of paperwork...... \nInstead I'll just destroy you. Easier for us both I'd say.,"Oo.... Napakaraming papeles pala ang kailangan para bigyan ka ng espesyal na kapangyarihan ng diyos...... \nSa halip, sisirain na lang kita. Mas madali para sa ating dalawa, sa palagay ko."
+mission_finalboss_msg2_1,"Ha, you won't get anywhere doing that!","Ha, wala kang mararating sa ganyan!"
+mission_finalboss_msg2_2,"Pfft, I didn't even need that star. It was holding me back.","Pfft, hindi ko naman kailangan ang bituing iyon. Sagabal lang ito sa akin."
+mission_finalboss_msg2_3,sif,Talaga lang.
+mission_finalboss_msg2_4,"Hey, look over there! Squirrel nuggets!","Hoy, tingnan mo roon! Mga nugget na ardilya!"
+mission_finalboss_msg2_5,Stop that!,Itigil mo iyan!
+mission_finalboss_msg2_6,Uh oh.,Naku.
+mission_finalboss_fail,"Sorry, my office isn't open to the dead.","Pasensiya na, hindi bukas ang opisina ko sa mga patay."
+mission_finalboss_fail2,Running away scared are we? Ha ha ha ha.,"Tumatakbo ka palayo dahil takot ka, ha? Ha ha ha ha."
+mission_finalboss_abort,Lame.,Ang hina.
+mission_finalboss_cheat,No cheating!,Bawal mandaya!
+challenges_title,Challenge Missions:,Mga misyon ng hamon:
+challenges_secondtitle,Previous Challenge:,Nakaraang hamon:
+challenges_asteroid,Asteroid Challenges,Mga hamon ng asteroid
+challenges_planet,Planet Challenges,Mga hamon ng planeta
+challenges_star,Star Challenges,Mga hamon ng bituin
+challenges_multistar,Multi-Star Challenges,Mga hamon ng maraming bituin
+challenges_blackhole,Black Hole Challenges,Mga hamon ng black hole
+challenges_god,God Challenges,Mga hamon ng diyos
+challenges_dark,???? Challenges,Mga hamong ????
+challenges_asteroid_lock,You need to have played as an asteroid first.,Kailangan mo munang maglaro bilang asteroid.
+challenges_planet_lock,You need to have played as a planet first.,Kailangan mo munang maglaro bilang planeta.
+challenges_star_lock,You need to have played as a star first.,Kailangan mo munang maglaro bilang bituin.
+challenges_multistar_lock,You need to have played as a multi-star first.,Kailangan mo munang maglaro bilang sistemang may maraming bituin.
+challenges_blackhole_lock,You need to have played as a black hole first.,Kailangan mo munang maglaro bilang black hole.
+challenges_god_lock,You need to unlock god options first.,Kailangan mo munang ma-unlock ang mga opsiyon ng diyos.
+challenges_dark_lock,You need to beat the story missions without god options first.,Kailangan mo munang malampasan ang mga misyon ng kuwento nang walang mga opsiyon ng diyos.
+challenges_asteroid_title,Asteroid Challenges:,Mga hamon ng asteroid:
+challenges_planet_title,Planet Challenges:,Mga hamon ng planeta:
+challenges_star_title,Star Challenges:,Mga hamon ng bituin:
+challenges_multistar_title,Multi-Star Challenges:,Mga hamon ng maraming bituin:
+challenges_blackhole_title,Black Hole Challenges:,Mga hamon ng black hole:
+challenges_god_title,God Challenges:,Mga hamon ng diyos:
+challenges_dark_title,Dark Matter Challenges:,Mga hamon ng dark matter:
+challenges_description,Challenges are special scenarios with custom starting systems. \nYou will respawn back as your original system when done. \nGod Options will be ignored.,"Ang mga hamon ay mga espesyal na senaryo na may sariling panimulang sistema. \nKapag tapos na, babalik ka sa dati mong sistema. \nHindi gagamitin ang mga opsiyon ng diyos."
+challenges_easy,Easy:,Madali:
+challenges_medium,Medium:,Katamtaman:
+challenges_hard,Hard:,Mahirap:
+challenges_best,Best:,Pinakamahusay:
+challenges_incomplete,Incomplete,Hindi pa tapos
+challenges_popup,\nAre you sure you want to start this challenge?,\nSigurado ka bang gusto mong simulan ang hamong ito?
+challenges_alreadyinmission,You are already playing a mission! \nFinish or abort it first! (See 'Controls').,May nilalaro ka nang misyon! \nTapusin o itigil muna ito! (Tingnan ang 'Mga Kontrol').
+challenges_denied,Cannot play challenge missions at this time.,Hindi makalaro ng mga misyon ng hamon sa ngayon.
+challenges_triedtosetphysicspopup,Cannot adjust god options during a Challenge Mission.,Hindi maaaring baguhin ang mga opsiyon ng diyos habang nasa misyon ng hamon.
+challenges_newhighscore,New High Score!,Bagong pinakamataas na puntos!
+challenges_latestscore,Latest Score:,Pinakahuling puntos:
+challenges_latestfail,Fail,Bigo
+challenges_abort,Challenge mission aborted. \nRespawning to original player state.,Itinigil ang misyon ng hamon. \nIbabalik ang dating kalagayan ng manlalaro.
+challenges_respawn,Manual respawn activated. \nChallenge mission aborted.,Na-activate ang manu-manong respawn. \nItinigil ang misyon ng hamon.
+challenges_destroyed,Player destroyed. Mission failed.,Nawasak ang manlalaro. Nabigo ang misyon.
+challenges_controlchange,No cheating! Stay as the object you started as.,Bawal mandaya! Manatili bilang bagay na sinimulan mo.
+challenges_pass,Challenge mission passed!,Naipasa ang misyon ng hamon!
+challenge_units_hits,Hits,Mga tama
+challenge_units_stolen,Stolen,Ninakaw
+challenge_units_time,Time,Oras
+challenge_units_timeleft,Time Left,Natitirang oras
+challenge_units_kills,Kills,Mga napatay
+challenge_units_damage,Damage,Pinsala
+challenge_units_collisions,Collisions,Mga banggaan
+challenge_units_points,Points,Mga puntos
+challenge_cantleavecircle,You can't leave the circle! Mission failed.,Hindi ka puwedeng lumabas sa bilog! Nabigo ang misyon.
+challenge_concertencore_name,Concert Encore,Encore sa konsiyerto
+challenge_concertencore_description,The fans demand an encore! Try and take as few hits as possible!,Humihingi pa ng isa ang mga tagahanga! Sikaping makatanggap ng pinakakaunting tama hangga't maaari!
+challenge_concertencore_unlock,Beat the story mission 'Concert' to unlock this challenge!,Tapusin ang misyon ng kuwento na 'Konsiyerto' para ma-unlock ang hamong ito!
+challenge_planetsurvival_name,Planet Survival,Survival ng planeta
+challenge_planetsurvival_description,Get as many nomad kills as you can in 60 seconds!,Pumatay ng pinakamaraming nomad na kaya mo sa loob ng 60 segundo!
+challenge_stayyoung_name,Stay Young,Manatiling bata
+challenge_stayyoung_description,Don't grow into a planet for as long as possible! \nDon't leave the circle!,Huwag lumaki at maging planeta hangga't kaya! \nHuwag lumabas sa bilog!
+challenge_planetstealer_name,Planet Stealer,Magnanakaw ng planeta
+challenge_planetstealer_description,"Explore and steal as many planets as you can from other stars. \nAs soon as you lose a stolen planet, challenge over. \nNo collision damage.","Maglakbay at magnakaw ng pinakamaraming planeta mula sa ibang bituin. \nKapag nawala ang isang ninakaw na planeta, tapos na ang hamon. \nWalang pinsala sa banggaan."
+challenge_getawayagain_name,Getaway Again,Makatakas muli
+challenge_getawayagain_description,Getaway time again! Try to take as little damage as possible!,Oras na namang tumakas! Sikaping makatanggap ng kaunting pinsala hangga't maaari!
+challenge_getawayagain_unlock,Beat the story mission 'Heist' to unlock this challenge!,Tapusin ang misyon ng kuwento na 'Pagnanakaw' para ma-unlock ang hamong ito!
+challenge_darkdodger_name,Dark Dodger,Iwas sa dilim
+challenge_darkdodger_description,Avoid the dark matter asteroids for as long as possible. \nDon't leave the circle!,Iwasan ang mga asteroid ng dark matter hangga't kaya. \nHuwag lumabas sa bilog!
+challenge_atom_name,Atom,Atomo
+challenge_atom_description,Knock the red planets out of the circle. \nKeep the blue planets in the circle. \nNo collision damage.,Itulak palabas ng bilog ang mga pulang planeta. \nPanatilihin sa bilog ang mga asul na planeta. \nWalang pinsala sa banggaan.
+challenge_atom_fail,Don't let the blue planet out of the circle!,Huwag hayaang lumabas sa bilog ang asul na planeta!
+challenge_slingshot_name,Slingshot,Tirador
+challenge_slingshot_description,Travel outwards through a sea of black holes.,Maglakbay palabas sa dagat ng mga black hole.
+challenge_starduel_name,Chaos Duel,Magulong duwelo
+challenge_starduel_description,A duel of epic proportions. \nDestroy the opposing system in the fastest possible time.,Isang duwelong napakalaki ng saklaw. \nWasakin ang kalabang sistema sa pinakamaikling oras.
+challenge_geometry_name,Zombie Geometry,Heometriyang zombie
+challenge_geometry_description,Survive as long as you can.,Mag-survive hangga't kaya.
+challenge_snowfight_name,Snowball Fight,Labanan ng mga bolang niyebe
+challenge_snowfight_description,Gain a point by hitting the enemy star with an ice planet. \nLose a point if you get hit by an ice planet! \nFinishes when either star loses all their planets.,Makakuha ng isang punto kapag tinamaan mo ng planetang yelo ang bituin ng kalaban. \nMawawalan ka ng isang punto kapag tinamaan ka ng planetang yelo! \nMatatapos kapag nawala ang lahat ng planeta ng isa sa mga bituin.
+challenge_snowfight_run,Don't run away!,Huwag tumakbo palayo!
+challenge_snowfight_destroy,That's just not sporting now is it.,"Hindi naman patas iyan sa laro, di ba?"
+objective_supremacy_name,Supremacy,Supremasya
+objective_supremacy_description,As a star have an orbiting life planet with 100 kills.,"Bilang bituin, magkaroon ng planetang may buhay sa orbit na may 100 kill."
+objective_asteroidnursery_name,Asteroid Nursery,Pugad ng mga asteroid
+objective_asteroidnursery_description,Have 15 asteroid moons around your planet.,Magkaroon ng 15 asteroid na satelayt sa paligid ng planeta mo.
+objective_bigcrunch_name,Big Crunch,Big Crunch
+objective_bigcrunch_description,Grow so large you absorb the whole universe.,Lumaki hanggang ma-absorb mo ang buong uniberso.
+objective_betrayal_name,Betrayal,Pagtataksil
+objective_betrayal_description,Grow to a black hole from a multi star system.,"Mula sa sistemang may maraming bituin, lumaki hanggang maging black hole."
+objective_entity_name,The Entity,Ang Entidad
+objective_entity_description,What is the entity?,Ano ang entidad?
+objective_superclock_name,Super Clock,Super Orasan
+objective_superclock_description,Get 10 planets in your system orbiting clockwise.,Paikutin nang pakanan ang 10 planeta sa sistema mo.
+objective_overcrowding_name,Overcrowding,Sobrang dami
+objective_overcrowding_description,Get the maximum possible life in your system.,Magkaroon ng pinakamaraming posibleng buhay sa sistema mo.
+objective_elite_name,Elite,Elita
+objective_elite_description,Make a 6 star system.,Bumuo ng sistemang may 6 na bituin.
+objective_speedcycle_name,Speed Cycle,Siklo ng bilis
+objective_speedcycle_description,Go from Big Bang to Big Crunch in under 20 minutes. No god options or respawning in a menu.,Mula sa Big Bang hanggang sa Big Crunch sa loob ng wala pang 20 minuto. Bawal ang mga opsiyon ng diyos o respawn sa menu.
+objective_flyingblind_name,Flying Blind,Lipad nang bulag
+objective_flyingblind_description,Go from a brand new black hole to Big Crunch without dying or respawning. No god options.,Mula sa bagong black hole hanggang sa Big Crunch nang hindi namamatay o nagre-respawn. Bawal ang mga opsiyon ng diyos.
+objective_gentle_name,Gentle But Firm,Marahan pero matatag
+objective_gentle_description,"Complete the 2nd part of the ""Fine Art"" mission without dying and without evolved life on your planet or god options.","Tapusin ang ika-2 bahagi ng misyon na 'Pinong Sining' nang hindi namamatay, walang umunlad na anyo ng buhay sa planeta mo, at walang mga opsiyon ng diyos."
+objective_ninja_name,Ninja,Ninja
+objective_ninja_description,"Complete each of the ""Assassin"" mission parts without dying and no god options.",Tapusin ang bawat bahagi ng misyon na 'Asesino' nang hindi namamatay at walang mga opsiyon ng diyos.
+objective_igotthis_name,I Got This,Ako na ang bahala
+objective_igotthis_description,"Kill all the attacking ships in the first part of the ""Heist"" mission before completing it. No god options.",Wasakin ang lahat ng umaatakeng barko sa unang bahagi ng misyon na 'Pagnanakaw' bago ito matapos. Bawal ang mga opsiyon ng diyos.
+objective_hoboStar_name,Hobo Star,Bituing palaboy
+objective_hoboStar_description,"Start the 3rd part of the ""Duel"" mission as a single star, no planets, no god options and beat it in under 3 minutes.","Simulan ang ika-3 bahagi ng misyon na 'Duwelo' bilang nag-iisang bituin, walang planeta o mga opsiyon ng diyos, at tapusin ito sa loob ng wala pang 3 minuto."
+objective_imlate_name,I'm Late!,Huli na ako!
+objective_imlate_description,"Complete the first part of the ""Concert"" mission in under 1 minute and with no god options.",Tapusin ang unang bahagi ng misyon na 'Konsiyerto' sa loob ng wala pang 1 minuto at walang mga opsiyon ng diyos.
+objective_phantom_name,Planetary Soloist,Solistang planeta
+objective_phantom_description,"Complete the second part of the ""Concert"" mission with no evolved life on your planet and with no god options.",Tapusin ang ikalawang bahagi ng misyon na 'Konsiyerto' nang walang umunlad na buhay sa planeta mo at walang mga opsiyon ng diyos.
+objective_kitties_name,Why did you kill me?,Bakit mo ako pinatay?
+objective_kitties_description,Why?,Bakit?
+objective_lost_name,Get Lost,Lumayas ka
+objective_lost_description,Get Lost.,Lumayas ka.
+objective_grindstar_name,Grind Star,Bituin ng tiyaga
+objective_grindstar_description,Make a 40 star system.,Bumuo ng sistemang may 40 bituin.
+objective_idontsuck_name,"Dude, I Don't Suck!","Pare, hindi ako ganoon kahina!"
+objective_idontsuck_description,Beat all the missions without using God options.,Tapusin ang lahat ng misyon nang hindi gumagamit ng mga opsiyon ng diyos.
+objective_darkchampion_name,Dark Champion,Madilim na kampeon
+objective_darkchampion_description,Beat the final boss as a dark matter star. No god options.,Talunin ang huling boss bilang bituin ng dark matter. Bawal ang mga opsiyon ng diyos.
+objective_masterthief_name,Master Thief,Dalubhasang magnanakaw
+objective_masterthief_description,"Steal 10 planets on the ""Planet Stealer"" challenge mission.",Magnakaw ng 10 planeta sa misyon ng hamon na 'Magnanakaw ng planeta'.
+objective_challengenovice_name,Challenge Novice,Baguhan sa hamon
+objective_challengenovice_description,Complete every challenge mission with any score.,Tapusin ang bawat misyon ng hamon sa anumang puntos.
+objective_challengepro_name,Challenge Pro,Eksperto sa hamon
+objective_challengepro_description,Complete every challenge mission with a hard level score.,Tapusin ang bawat misyon ng hamon na may puntos sa antas na mahirap.
+objective_snowfight_name,Snowflake Star,Bituing snowflake
+objective_snowfight_description,"Get 4 points in the star challenge mission ""Snowball Fight"".",Makakuha ng 4 na puntos sa hamon ng bituin na 'Labanan ng mga bolang niyebe'.
+stat_time_name,Play Time,Oras ng paglalaro
+stat_traveldistance_name,Distance Travelled,Layong nalakbay
+stat_asteroidsdestroyed_name,Asteroids Destroyed,Mga nawasak na asteroid
+stat_planetsdestroyed_name,Planets Destroyed,Mga nawasak na planeta
+stat_starsdestroyed_name,Stars Destroyed,Mga nawasak na bituin
+stat_shipsdestroyedbyyourlife_name,Ships Destroyed by Your Life,Mga barkong nawasak ng mga nilalang mo
+stat_mostasteroidsaroundplanet_name,Most Asteroids Around your Planet,Pinakamaraming asteroid sa paligid ng planeta mo
+stat_fastestspeedcycle_name,Fastest Speed Cycle Time,Pinakamaikling oras ng siklo ng bilis
+stat_largestMultiStarSystem_name,Largest Multi-Star System,Pinakamalaking sistema ng maraming bituin

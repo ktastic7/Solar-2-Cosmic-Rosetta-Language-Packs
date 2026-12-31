@@ -1,0 +1,570 @@
+key,english,translation
+menu_back,Back,ফিরে যান
+menu_okay,OK,ঠিক আছে
+menu_confirm,Confirm,নিশ্চিত করুন
+menu_cancel,Cancel,বাতিল
+menu_complete,Complete,সম্পূর্ণ
+menu_incomplete,Incomplete,অসম্পূর্ণ
+menu_continue,Continue,চালিয়ে যান
+menu_exit,Exit,বের হন
+menu_applyandexit,Apply Settings and Exit,সেটিংস প্রয়োগ করে বের হন
+menu_notdemo,Not available in demo.,ডেমো সংস্করণে পাওয়া যাবে না।
+menu_start,Start,শুরু করুন
+message_select,<Enter> -,<Enter> -
+message_cancel,<Esc> -,<Esc> -
+message_selectx,<A> -,<A> -
+message_cancelx,<B> -,<B> -
+message_selectt,Tap -,ট্যাপ করুন -
+message_cancelt,Tap -,ট্যাপ করুন -
+message_demosave,Progress cannot be saved in the demo version.,ডেমো সংস্করণে অগ্রগতি সংরক্ষণ করা যায় না।
+missions_timeremaining,Time Remaining:,বাকি সময়:
+missions_distancetravelled,Distance Travelled:,অতিক্রান্ত দূরত্ব:
+missions_timepopup_over,Mission Time:,মিশনের সময়:
+missions_timepopup_under,{0} mins {1} secs,{0} মিনিট {1} সেকেন্ড
+missions_speedcycle_over,Speed Cycle Time:,গতিচক্রের সময়:
+missions_introcutscene,"If you wish to make an apple pie from scratch, \nyou must first invent the universe. \n                                                                   - Carl Sagan","একেবারে শুরু থেকে আপেল পাই বানাতে চাইলে,\nআগে মহাবিশ্ব সৃষ্টি করতে হবে।\n- কার্ল সেগান"
+missions_godmodeunlocked_1_1,God Options are now fully unlocked.,ঈশ্বরের বিকল্পগুলো এখন পুরোপুরি আনলক হয়েছে।
+missions_godmodeunlocked_1_2,God Options are now almost fully unlocked. \nTo unlock Dark Matter beat the game without god options!,ঈশ্বরের বিকল্পগুলো প্রায় পুরোপুরি আনলক হয়েছে।\nডার্ক ম্যাটার আনলক করতে ঈশ্বরের বিকল্প ব্যবহার না করে গেমটি শেষ করুন!
+missions_godmodeunlocked_2,Need something to do? Try to get all the achievements. \nSee how large you can grow a multi-star system! \nPlenty of Challenge Missions to beat!,কিছু করার খুঁজছেন? সব অর্জন পাওয়ার চেষ্টা করুন।\nএকাধিক নক্ষত্রের ব্যবস্থা কত বড় করতে পারেন দেখুন!\nজেতার মতো অনেক চ্যালেঞ্জ মিশন আছে!
+missions_godmodeunlocked_2x,Need something to do? Try to get all the awards. Some are very tough. \nSee how large you can grow a multi-star system! \nPlenty of Challenge Missions to beat!,কিছু করার খুঁজছেন? সব পুরস্কার পাওয়ার চেষ্টা করুন। কিছু বেশ কঠিন।\nএকাধিক নক্ষত্রের ব্যবস্থা কত বড় করতে পারেন দেখুন!\nজেতার মতো অনেক চ্যালেঞ্জ মিশন আছে!
+missions_godmodeunlocked_cheat,Try completing all the missions without god options! \nThen you'll unlock dark matter in the God Options menu.,ঈশ্বরের বিকল্প ব্যবহার না করে সব মিশন শেষ করার চেষ্টা করুন!\nতাহলে ঈশ্বরের বিকল্প মেনুতে ডার্ক ম্যাটার আনলক হবে।
+missions_godmodeunlocked_cheatbeaten,Dark Matter now unlocked in God Options.,ঈশ্বরের বিকল্পে ডার্ক ম্যাটার এখন আনলক হয়েছে।
+missions_bigcrunch,"You haven't finished you know, I still have tasks for you to do. \nDo you still want to be a god like me? Prove it. Beat my missions.","জানেন তো, আপনার কাজ এখনও শেষ হয়নি। আপনার জন্য আমার আরও কাজ আছে।\nআমার মতো ঈশ্বর হতে চান? প্রমাণ করুন। আমার মিশনগুলো জিতুন।"
+splash_pc,Press <ENTER> or <START>,<ENTER> বা <START> চাপুন
+splash_xbox,Press <START>,<START> চাপুন
+splash_tablet,Tap to START,শুরু করতে ট্যাপ করুন
+splash_tabletdemo,Tap to START Demo,ডেমো শুরু করতে ট্যাপ করুন
+safemode_message,"Safe Mode: \nIf the game crashed after the title screen, use safe mode. \nIt will reduce performance, but is otherwise is no different from normal mode.","নিরাপদ মোড:\nশিরোনাম পর্দার পর গেম ক্র্যাশ করলে নিরাপদ মোড ব্যবহার করুন।\nএতে কর্মক্ষমতা কমবে, তবে অন্যথায় এটি স্বাভাবিক মোডের মতোই।"
+safemode_activate,Activate Safe Mode,নিরাপদ মোড চালু করুন
+safemode_deactivate,Deactivate Safe Mode,নিরাপদ মোড বন্ধ করুন
+safemode_on,Safe Mode: On,নিরাপদ মোড: চালু
+safemode_off,Safe Mode: Off,নিরাপদ মোড: বন্ধ
+safemode_description,Game not working? Tap here,গেম চলছে না? এখানে ট্যাপ করুন
+pause_return,Return To Game,গেমে ফিরুন
+pause_missions,Missions - Story,মিশন - কাহিনি
+pause_challenge,Missions - Challenges,মিশন - চ্যালেঞ্জ
+pause_savedsystems,Saved Systems,সংরক্ষিত ব্যবস্থা
+pause_basicrespawn,Basic Respawn,প্রাথমিক পুনরাবির্ভাব
+pause_objectives,Achievements,অর্জন
+pause_objectivesx,Awards,পুরস্কার
+pause_purchase,Get Full Version,পূর্ণ সংস্করণ নিন
+pause_controls,Controls,নিয়ন্ত্রণ
+pause_physics,God Options,ঈশ্বরের বিকল্প
+pause_options,Options,বিকল্প
+pause_exit,Save and Exit,সংরক্ষণ করে বের হন
+pause_save,Save Progress,অগ্রগতি সংরক্ষণ করুন
+pause_stats,Stats:,পরিসংখ্যান:
+pause_statstime,{0} hours {1} mins,{0} ঘণ্টা {1} মিনিট
+pause_godon,God Options are Active,ঈশ্বরের বিকল্প চালু আছে
+pause_darkon,Dark Matter is Active,ডার্ক ম্যাটার সক্রিয় আছে
+pause_credits1,Created and Developed by:,নির্মাণ ও উন্নয়নে:
+pause_credits2,Music and Sounds by:,সংগীত ও শব্দে:
+pause_cannotrespawn,Cannot respawn at this time.,এখন পুনরারম্ভ করা যাবে না।
+pause_areyousure,Are you sure you want to exit? \nYour current system will be saved.,নিশ্চিতভাবে বের হতে চান?\nআপনার বর্তমান ব্যবস্থা সংরক্ষিত হবে।
+pause_saveandexit,Save and Exit,সংরক্ষণ করে বের হন
+pause_saveprogress,Progress has been saved. \nYou can now exit the game.,অগ্রগতি সংরক্ষিত হয়েছে।\nএখন গেম থেকে বের হতে পারেন।
+pause_areyouxboxnoprofile,You need to sign back into your account on this controller to save. \nYou can either exit without saving or sign in.,সংরক্ষণ করতে এই কন্ট্রোলারে আবার আপনার অ্যাকাউন্টে সাইন ইন করতে হবে।\nসংরক্ষণ না করে বের হতে পারেন অথবা সাইন ইন করতে পারেন।
+pause_exittrial,Progress is not saved during the demo version. \nAre you sure you want to exit?,ডেমো সংস্করণে অগ্রগতি সংরক্ষিত হয় না।\nনিশ্চিতভাবে বের হতে চান?
+pause_savetrial,Progress is not saved during the demo version.,ডেমো সংস্করণে অগ্রগতি সংরক্ষিত হয় না।
+pause_exitnosave,Exit without Saving,সংরক্ষণ না করে বের হন
+pause_xboxtrialfail,You must be signed in to Xbox LIVE \nand be allowed to purchase games.,Xbox LIVE-এ সাইন ইন করা থাকতে হবে\nএবং গেম কেনার অনুমতি থাকতে হবে।
+pause_xboxsignin,Sign In,সাইন ইন
+basicrespawn_title,Select an Object to respawn as:,পুনরাবির্ভাবের জন্য একটি বস্তু বেছে নিন:
+basicrespawn_needunlock,You must play as the object ingame to unlock it.,বস্তুটি আনলক করতে গেমে সেটি হিসেবে খেলতে হবে।
+controls_title,Controls:,নিয়ন্ত্রণ:
+controls_movement,Movement:,চলাচল:
+controls_absorb,Absorb Smallest Object:,সবচেয়ে ছোট বস্তু শোষণ:
+controls_asteroid,Absorb All Asteroids:,সব গ্রহাণু শোষণ:
+controls_planet,Absorb Selected Planet:,নির্বাচিত গ্রহ শোষণ:
+controls_toggleinterface,Toggle Interface:,ইন্টারফেস দেখান বা লুকান:
+controls_interfaceup,Cycle Interface Up:,ইন্টারফেসে ওপরের দিকে যান:
+controls_interfacedown,Cycle Interface Down:,ইন্টারফেসে নিচের দিকে যান:
+controls_abort,Abort Mission:,মিশন বাতিল:
+options_title,Options:,বিকল্প:
+options_fullscreen,Fullscreen,পূর্ণপর্দা
+options_windowed,Windowed,উইন্ডোতে
+options_borderless,Borderless Windowed,সীমানাহীন উইন্ডো
+options_resolution,Resolution,রেজল্যুশন
+options_displaymode,Display Mode,প্রদর্শন মোড
+options_musicvolume,Music Volume,সংগীতের শব্দমাত্রা
+options_soundvolume,Effects Volume,প্রভাবের শব্দমাত্রা
+options_rumble,Controller Rumble,কন্ট্রোলারের কম্পন
+options_language,Language,ভাষা
+options_tutorials,Reset Tutorials,টিউটোরিয়াল পুনরায় চালু করুন
+options_clearall,Clear All Data,সব তথ্য মুছুন
+options_clearmissions,Clear All Story Mission Progress,সব কাহিনি মিশনের অগ্রগতি মুছুন
+options_god,Special Options,বিশেষ বিকল্প
+options_relative,Virtual Gamepad,ভার্চুয়াল গেমপ্যাড
+options_orientation,Orientation,অভিমুখ
+options_scaling,Interface Scaling,ইন্টারফেসের আকার
+options_rumble1,On,চালু
+options_rumble2,Off,বন্ধ
+options_relative0,None,কোনোটিই নয়
+options_relative1,Left,বাঁয়ে
+options_relative2,Right,ডানে
+options_resolution_description,Automatic will set the resolution to your current monitor resolution. \nThis is the recommended setting unless you are having performance issues.,স্বয়ংক্রিয়ভাবে আপনার মনিটরের বর্তমান রেজল্যুশন সেট করবে।\nকর্মক্ষমতার সমস্যা না থাকলে এই সেটিংই প্রস্তাবিত।
+options_displaymode_description,,
+options_musicvolume_description,,
+options_soundvolume_description,,
+options_rumble_description,,
+options_language_description,Choose from currently installed languages. \nYou may need to save and exit then restart the game.,বর্তমানে ইনস্টল করা ভাষাগুলো থেকে বেছে নিন।\nসংরক্ষণ করে বেরিয়ে গেম আবার চালু করতে হতে পারে।
+options_tutorials_description,Select this option if you want to replay all of the ingame tutorials.,গেমের সব টিউটোরিয়াল আবার খেলতে এই বিকল্পটি বেছে নিন।
+options_clearall_description,Clear all of the saved game data and restarts the game.,গেমের সব সংরক্ষিত তথ্য মুছে গেমটি পুনরায় চালু করে।
+options_clearmissions_description,Clears all progress on story missions. This does not clear things unlocked through missions.,কাহিনি মিশনের সব অগ্রগতি মুছে দেয়। মিশনের মাধ্যমে আনলক করা জিনিস মুছবে না।
+options_god_description,,
+options_scaling_description,,
+options_relative_description,Use a virtual gamepad instead of touch anywhere. \nSee controls for more instructions.,যেকোনো জায়গায় স্পর্শ করার বদলে ভার্চুয়াল গেমপ্যাড ব্যবহার করুন।\nআরও নির্দেশনার জন্য নিয়ন্ত্রণ দেখুন।
+options_clearareyousure,Are you sure you want to clear all game data? \nIt will be like you just started playing.,নিশ্চিতভাবে গেমের সব তথ্য মুছতে চান?\nগেমটি এমন অবস্থায় ফিরবে যেন সবে খেলা শুরু করেছেন।
+options_clearmissionsareyousure,Are you sure you want to clear all mission progress? \nThis will not clear anything unlocked through missions.,নিশ্চিতভাবে সব মিশনের অগ্রগতি মুছতে চান?\nমিশনের মাধ্যমে আনলক করা কিছু মুছবে না।
+options_cleartutorialsareyousure,Are you sure you want to reset the tutorials?,নিশ্চিতভাবে টিউটোরিয়ালগুলো রিসেট করতে চান?
+options_orientation_description,Set the Landscape Orientation,ল্যান্ডস্কেপ অভিমুখ নির্ধারণ করুন
+options_orientation0,Sensor,সেন্সর
+options_orientation1,Forced Left,স্থিরভাবে বাঁয়ে
+options_orientation2,Forced Right,স্থিরভাবে ডানে
+god_title,Special Options:,বিশেষ বিকল্প:
+god_physics,God Options:,ঈশ্বরের বিকল্প:
+god_gravfactor,Gravity Factor,মহাকর্ষের গুণক
+god_collisiondamage,Collision Damage Factor,সংঘর্ষের ক্ষতির গুণক
+god_playerspeed,Player Speed Factor,খেলোয়াড়ের গতির গুণক
+god_lifebuild,Life Build Time Factor,জীবের নির্মাণ সময়ের গুণক
+god_lifeships,Life Extra Ships,জীবদের অতিরিক্ত মহাকাশযান
+god_lifeturrets,Life Extra Turrets,জীবদের অতিরিক্ত টারেট
+god_shipspeed,Ships Speed Factor,মহাকাশযানের গতির গুণক
+god_clearboss,Clear Boss Mission Progress,বস মিশনের অগ্রগতি মুছুন
+god_starcolor,Star Color Mode,নক্ষত্রের রঙের মোড
+god_spawnmode,Instant Spawn Menu,তাৎক্ষণিক সৃষ্টির মেনু
+god_actionmode,Action Mode,কাজের মোড
+god_darkmatter,Dark Matter,ডার্ক ম্যাটার
+god_default,Reset to Default,ডিফল্টে ফেরান
+god_unlock,Unlocks when you first reach {0} % story mission completion.,কাহিনি মিশনে প্রথমবার {0} % অগ্রগতিতে পৌঁছালে আনলক হবে।
+god_unlock2,Unlocks when you complete all story missions.,সব কাহিনি মিশন শেষ করলে আনলক হবে।
+god_unlock3,Unlocks when you complete all story missions with no cheating.,চিট ব্যবহার না করে সব কাহিনি মিশন শেষ করলে আনলক হবে।
+god_gravfactor_description,Gravity Multiplier Factor. \n1 is normal gravity. 2 is double strength gravity. Negative values will repel instead of attract.,মহাকর্ষের গুণক।\n১ মানে স্বাভাবিক মহাকর্ষ। ২ মানে দ্বিগুণ। ঋণাত্মক মান আকর্ষণের বদলে বিকর্ষণ ঘটাবে।
+god_collisiondamage_description,Collision Damage Multiplier Factor. \n1 is normal damage. 2 is double damage in collisions. 0 is no damage during collisions.,সংঘর্ষের ক্ষতির গুণক।\n১ মানে স্বাভাবিক ক্ষতি। ২ মানে দ্বিগুণ ক্ষতি। ০ মানে সংঘর্ষে কোনো ক্ষতি নেই।
+god_playerspeed_description,Player Speed Multiplier Factor. \n1 is normal player speed. 2 is double player speed.,খেলোয়াড়ের গতির গুণক।\n১ মানে স্বাভাবিক গতি। ২ মানে দ্বিগুণ গতি।
+god_lifebuild_description,Life Build Time Multiplier Factor. \n1 is normal build time. 0 is no build times (instant).,জীবের নির্মাণ সময়ের গুণক।\n১ মানে স্বাভাবিক সময়। ০ মানে সঙ্গে সঙ্গে নির্মাণ।
+god_lifeships_description,Extra Ship Slots. \nAllows life to build extra ships.,অতিরিক্ত মহাকাশযানের স্থান।\nজীবদের অতিরিক্ত মহাকাশযান তৈরির সুযোগ দেয়।
+god_lifeturrets_description,Extra Turret Slots. \nAllows life to build extra turrets.,অতিরিক্ত টারেটের স্থান।\nজীবদের অতিরিক্ত টারেট তৈরির সুযোগ দেয়।
+god_shipspeed_description,Ship Speed Factor. \n1 is normal speed. 2 is double speed.,মহাকাশযানের গতির গুণক।\n১ মানে স্বাভাবিক গতি। ২ মানে দ্বিগুণ গতি।
+god_clearboss_description,Clear progress on the boss mission so you can replay it.,আবার খেলার জন্য বস মিশনের অগ্রগতি মুছে দেয়।
+god_default_description,Resets all the variables to their default state.,সব চলক ডিফল্ট অবস্থায় ফেরায়।
+god_starcolor_description,Graphical options for stars.,নক্ষত্রের গ্রাফিক্সের বিকল্প।
+god_spawnmode_description,Activate the spawn buttons. Use {0} to cycle through the options. \nUse:{1} and Left Click to spawn.,সৃষ্টির বোতামগুলো সক্রিয় করুন। বিকল্প বদলাতে {0} ব্যবহার করুন।\nতৈরি করতে {1} এবং মাউসের বাঁ বোতাম ব্যবহার করুন।
+god_spawnmode_descriptiont,"Activate the spawn buttons. \nWith ""Shoot At"" and ""Place At"" use double tap. \nIf the menu overlaps with the virtual gamepad reduce interface scaling in options.","সৃষ্টির বোতামগুলো সক্রিয় করুন।\n""সেখানে ছুড়ুন"" ও ""সেখানে রাখুন"" ব্যবহারে দুবার ট্যাপ করুন।\nমেনু ভার্চুয়াল গেমপ্যাডের ওপর পড়লে বিকল্পে ইন্টারফেসের আকার কমান।"
+god_darkmatter_description,Select to respawn as a dark matter asteroid and enter a dangerous new universe.,ডার্ক ম্যাটারের গ্রহাণু হিসেবে পুনরারম্ভ করে বিপজ্জনক নতুন মহাবিশ্বে যেতে বেছে নিন।
+god_actionmode_description,'Absorb' is normal action. \n'Shoot Outwards' shoots orbiting things when absorb pressed.,'শোষণ' স্বাভাবিক কাজ।\n'বাইরে ছুড়ুন' বাছলে শোষণ চাপার সময় কক্ষপথের বস্তুগুলো বাইরে ছুড়ে দেয়।
+god_defaultareyousure,Are you sure you want to reset all the values?,নিশ্চিতভাবে সব মান রিসেট করতে চান?
+god_darkmatterareyousure,Are you sure you want to spawn as a dark matter asteroid? \nYou will lose your current system.,ডার্ক ম্যাটারের গ্রহাণু হিসেবে পুনরাবির্ভূত হতে চাও?\nবর্তমান ব্যবস্থা হারাবে।
+god_clearbossareyousure,Are you sure you want to clear progress on the boss mission? \nGod mode will remain unlocked.,নিশ্চিতভাবে বস মিশনের অগ্রগতি মুছতে চান?\nঈশ্বর মোড আনলকই থাকবে।
+god_starcolor0,Normal,স্বাভাবিক
+god_starcolor1,Cycling Slow,ধীরে পরিবর্তন
+god_starcolor2,Cycling Fast,দ্রুত পরিবর্তন
+god_starcolor3,On Speed,গতি অনুযায়ী
+god_spawnmode0,Off,বন্ধ
+god_spawnmode1,Nearby,কাছাকাছি
+god_spawnmode2,Shoot,ছুড়ুন
+god_spawnmode3,Place At,সেখানে রাখুন
+god_spawnmode4,Shoot At,সেখানে ছুড়ুন
+god_spawntitle0,None,কোনোটিই নয়
+god_spawntitle1,Asteroid,গ্রহাণু
+god_spawntitle2,Dark Matter,ডার্ক ম্যাটার
+god_spawntitle3,Planet,গ্রহ
+god_spawntitle4,Star,নক্ষত্র
+god_spawntitle5,Black Hole,কৃষ্ণগহ্বর
+god_actionmode0,Absorb,শোষণ
+god_actionmode1,Shoot Outwards,বাইরে ছুড়ুন
+objectivesscreen_instructions,Achievements are passive and can be completed in your own time.,অর্জনের জন্য আলাদা করে কিছু চালু করতে হয় না। নিজের সুবিধামতো সেগুলো সম্পন্ন করা যায়।
+objectivesscreen_instructionsx,Awards are passive and can be completed in your own time.,পুরস্কার পেতে আলাদা করে কিছু চালু করতে হয় না। নিজের সুবিধামতো শর্তগুলো পূরণ করা যায়।
+slots_title,Saved Systems:,সংরক্ষিত ব্যবস্থা:
+slots_description,You can save your current system and respawn later. \nYour current system is saved and loaded automatically when you quit and reload the game.,বর্তমান ব্যবস্থা সংরক্ষণ করে পরে তাতে পুনরারম্ভ করতে পারেন।\nগেম থেকে বের হয়ে আবার চালু করলে বর্তমান ব্যবস্থা স্বয়ংক্রিয়ভাবে সংরক্ষিত ও লোড হয়।
+slots_empty,Empty,খালি
+slots_planet,Planet,গ্রহ
+slots_planets,Planets,গ্রহসমূহ
+slots_stars,Stars,নক্ষত্রসমূহ
+slots_asteroid,Asteroid,গ্রহাণু
+slots_asteroids,Asteroids,গ্রহাণুসমূহ
+slots_savecurrent,Save Current System,বর্তমান ব্যবস্থা সংরক্ষণ
+slots_respawn,Respawn as this System,এই ব্যবস্থায় পুনরারম্ভ
+slots_nosystemtosave,You have no system to save!,সংরক্ষণ করার মতো কোনো ব্যবস্থা নেই!
+slots_override,Are you sure you want to override this slot? \nYou can't undo this change.,নিশ্চিতভাবে এই স্লট প্রতিস্থাপন করতে চান?\nএই পরিবর্তন ফিরিয়ে নেওয়া যাবে না।
+slots_loadempty,You need to save a system into this slot first!,আগে এই স্লটে একটি ব্যবস্থা সংরক্ষণ করতে হবে!
+slots_challenge,You cannot save a system during a challenge mission!,চ্যালেঞ্জ মিশনের সময় ব্যবস্থা সংরক্ষণ করা যাবে না!
+missionscreen_title,Story Missions Progress:,গল্পের মিশনের অগ্রগতি:
+missionscreen_description,Play missions by following mission arrows ingame (turn on the interface). \nSelect a completed mission here to replay it. \nComplete without God Options for green completion!,গেমের ভেতরে মিশনের তীরচিহ্ন অনুসরণ করে মিশন খেলুন (ইন্টারফেস চালু করুন)। \nআবার খেলতে এখানে একটি সম্পন্ন মিশন বেছে নিন। \nঈশ্বরের বিকল্পগুলো ব্যবহার না করে শেষ করলে সবুজ দেখাবে!
+missionscreen_asteroid_title,Asteroid,গ্রহাণু
+missionscreen_planet_title,Planet,গ্রহ
+missionscreen_star_title,Star,নক্ষত্র
+missionscreen_asteroidtree1,Assassin,ঘাতক
+missionscreen_asteroidtree2,Fun and Games,আনন্দ আর খেলা
+missionscreen_asteroidtree3,Extinction,বিলুপ্তি
+missionscreen_asteroidtree4,Best Friend,সবচেয়ে ভালো বন্ধু
+missionscreen_planettree1,Nomad Love,যাযাবরের ভালোবাসা
+missionscreen_planettree2,Experiment,পরীক্ষা
+missionscreen_planettree3,Fine Art,চারুশিল্প
+missionscreen_planettree4,Concert,সংগীতানুষ্ঠান
+missionscreen_startree1,Duel,দ্বন্দ্বযুদ্ধ
+missionscreen_startree2,Invaders,অনুপ্রবেশকারী
+missionscreen_startree3,Brethren,ভ্রাতৃগণ
+missionscreen_startree4,Heist,ডাকাতি
+missionscreen_areyousure,Are you sure you want to clear progress for this mission?,আপনি কি নিশ্চিত যে এই মিশনের অগ্রগতি মুছতে চান?
+missionscreen_wrongbody1,You have to be playing as an asteroid first!,আগে আপনাকে গ্রহাণু হিসেবে খেলতে হবে!
+missionscreen_wrongbody2,You have to be playing as a planet first!,আগে আপনাকে গ্রহ হিসেবে খেলতে হবে!
+missionscreen_wrongbody3,You have to be playing as a star first!,আগে আপনাকে নক্ষত্র হিসেবে খেলতে হবে!
+missionscreen_notcompleted,You have to find and beat the mission first before you can replay it! \nTurn on the interface and follow the arrows!,আবার খেলার আগে মিশনটি খুঁজে বের করে জিততে হবে! \nইন্টারফেস চালু করে তীরচিহ্ন অনুসরণ করুন!
+missionscreen_challenge,Can't start a mission while a challenge mission is active.,চ্যালেঞ্জ মিশন চলার সময় আরেকটি মিশন শুরু করা যাবে না।
+missionscreen_no,Can't start a mission right now.,এখন মিশন শুরু করা যাবে না।
+planet_small,Small Planet,ছোট গ্রহ
+planet_life,Life Planet,প্রাণের গ্রহ
+star_small,Small Star,ছোট নক্ষত্র
+star_medium,Medium Star,মাঝারি নক্ষত্র
+star_large,Large Star,বড় নক্ষত্র
+star_neutron,Neutron Star,নিউট্রন নক্ষত্র
+asteroid,Asteroid,গ্রহাণু
+black_hole,Black Hole,কৃষ্ণগহ্বর
+interface_mass,Mass:,ভর:
+interface_progress,Progress:,অগ্রগতি:
+interface_shield,Shield:,ঢাল:
+interface_evolution,Evolution:,বিবর্তন:
+interface_xp,Exp:,অভিজ্ঞতা:
+interface_kills,Kills:,ধ্বংসের সংখ্যা:
+interface_planets,Planets:,গ্রহসমূহ:
+interface_to,To,পর্যন্ত
+interface_missionapi_presscontinue_pc,Press <ENTER> to continue,চালিয়ে যেতে <ENTER> চাপুন
+interface_missionapi_presscontinue_xbox,Press <X> to continue,চালিয়ে যেতে <X> চাপুন
+interface_missionapi_presscontinue_tablet,Tap text to continue,চালিয়ে যেতে লেখায় আলতো চাপুন
+interface_missionapi_yesorno_pc,<Y>: OK     <N>: Cancel,<Y>: ঠিক আছে     <N>: বাতিল
+interface_missionapi_yesorno_xbox,<X>: OK     <Y>: Cancel,<X>: ঠিক আছে     <Y>: বাতিল
+interface_menu,Menu,মেনু
+interface_showinterface,Show Interface,ইন্টারফেস দেখান
+interface_hideinterface,Hide Interface,ইন্টারফেস লুকান
+interface_abort,Abort Mission,মিশন বাতিল করুন
+mission_intro_message1,Welcome to the Universe.,মহাবিশ্বে স্বাগতম।
+mission_intro_message2,"First things first, a tutorial. \nUse the <ARROW KEYS> or <WASD> to move.",আগে একটি প্রশিক্ষণ নেওয়া যাক। \nচলতে <ARROW KEYS> বা <WASD> ব্যবহার করুন।
+mission_intro_message2x,"First things first, a tutorial. \nUse the {0} to move.",আগে একটি প্রশিক্ষণ নেওয়া যাক। \nচলতে {0} ব্যবহার করুন।
+mission_intro_message2t,"First things first, a tutorial. Touch the screen and hold to move. \nA virtual gamepad is also available in the Options menu.",আগে একটি প্রশিক্ষণ নেওয়া যাক। চলতে পর্দায় চেপে ধরে রাখুন। \nবিকল্পগুলোর মেনুতে ভার্চুয়াল গেমপ্যাডও আছে।
+mission_intro_message4,Press {0} to toggle the interface and monitor your progress. \nYou can also use <Middle Mouse Button>.,ইন্টারফেস চালু বা বন্ধ করে অগ্রগতি দেখতে {0} চাপুন। \n<Middle Mouse Button> দিয়েও করতে পারেন।
+mission_intro_message4x,Use {2} to toggle the interface on or off.\nOr press {0} or {1} to turn it on. \nPress both at the same time to turn it off.,ইন্টারফেস চালু বা বন্ধ করতে {2} ব্যবহার করুন।\nঅথবা চালু করতে {0} বা {1} চাপুন। \nবন্ধ করতে দুটো একসঙ্গে চাপুন।
+mission_intro_message4t,Tap the 'Show/Hide Interface' button above to monitor your progress.,অগ্রগতি দেখতে ওপরের ‘ইন্টারফেস দেখান/লুকান’ বোতামে আলতো চাপুন।
+mission_intro_message5,Press <ESC> to pause and bring up the menu. Some useful things there.,খেলা থামিয়ে মেনু খুলতে <ESC> চাপুন। সেখানে কিছু কাজের জিনিস আছে।
+mission_intro_message5x,Press <START> to pause and bring up the menu. Some useful things there.,খেলা থামিয়ে মেনু খুলতে <START> চাপুন। সেখানে কিছু কাজের জিনিস আছে।
+mission_intro_message5t,Tap the 'Menu' button above to pause the game and bring up the game menu. \nYou can respawn to a different object in the Basic Respawn menu.,খেলা থামিয়ে মেনু খুলতে ওপরের ‘মেনু’ বোতামে আলতো চাপুন।\nপ্রাথমিক পুনরাবির্ভাব মেনু থেকে অন্য বস্তু হিসেবে পুনরাবির্ভূত হতে পারেন।
+mission_intro_message3,"Want to grow? Try smashing hard into other asteroids. \nDo it now, I'll wait.","বড় হতে চান? অন্য গ্রহাণুর সঙ্গে জোরে ধাক্কা দিন। \nএখনই করুন, আমি অপেক্ষা করছি।"
+mission_intro_message6,I have many missions for you to do for me. \nJust follow the arrows while the interface is visible.,আমার হয়ে করার মতো অনেক মিশন আছে আপনার জন্য। \nইন্টারফেস দেখা গেলে শুধু তীরচিহ্নগুলো অনুসরণ করুন।
+mission_intro_message7,You can abort a mission with {0}.,{0} দিয়ে মিশন বাতিল করতে পারেন।
+mission_intro_message7x,You can abort a mission with {0}.,{0} দিয়ে মিশন বাতিল করতে পারেন।
+mission_intro_message7t,"To abort a mission you are currently in, tap the 'Abort Mission' button above. \nYou can also abort tutorials, but I don't recommend it!","বর্তমান মিশন বাতিল করতে ওপরের ‘মিশন বাতিল’ বোতামে আলতো চাপুন। \nপ্রশিক্ষণও বাতিল করা যায়, তবে তা না করাই ভালো!"
+mission_intro_message8,"That should be all the info you need for now! \nFeel free to explore, grow or do my missions. \nBeat all my missions and I'll have a reward for you.","এখন আপাতত এই তথ্যগুলোই যথেষ্ট! \nইচ্ছেমতো ঘুরে দেখুন, বড় হন বা আমার মিশনগুলো সম্পন্ন করুন। \nআমার সব মিশন জিতলে আপনার জন্য পুরস্কার থাকবে।"
+mission_intro_demo1,If you were playing the full version I'd have missions for you. \nOh well... I'll just sit here twiddling my thumbs...,পুরো সংস্করণ খেললে আপনার জন্য আমার মিশন থাকত। \nআচ্ছা... আমি এখানেই বসে বুড়ো আঙুল নাড়তে থাকি...
+mission_intro_demo2,twiddle twiddle \nFeel free to explore around and grow though.,"আঙুল ঘোরাই, আঙুল ঘোরাই \nতবে চাইলে ঘুরে দেখুন আর বড় হন।"
+mission_trial_message1,"The demo version is okay.... if you like that sort of thing. \nI'm sure you don't though, you're too handsome for that.","পরীক্ষামূলক সংস্করণটা মন্দ নয়... যদি এমন জিনিস পছন্দ করেন। \nতবে আপনি নিশ্চয়ই করেন না, আপনার চেহারা তো তার চেয়ে বেশি সুন্দর।"
+mission_trial_message2,New polls are in! Cool people have the full version. \nAre you cool? You could be.,নতুন জরিপের ফল এসেছে! কুল লোকেদের কাছে পুরো সংস্করণ আছে।\nআপনিও কি তেমন? চাইলে হতে পারেন।
+mission_trial_message3,"Demo demo demo demo demo demo demo demo demo demo. \nStill doesn't feel right, no matter how much I say it.","ডেমো ডেমো ডেমো ডেমো ডেমো ডেমো ডেমো ডেমো। \nযতই বলি, শব্দটা ঠিক শোনায় না।"
+mission_trial_message4,The full version has 150% more awesome. \nHow can you live knowing you aren't fully awesome?,"পুরো সংস্করণে মজা 150% বেশি। \nআপনি যে পুরোপুরি দুর্দান্ত নন, জেনেও বাঁচেন কী করে?"
+mission_trial_message5,"Fine then, be that way. \nI'd love you forever if you got the full version, but no... \n... Meanie.","বেশ, যেমন ইচ্ছা থাকুন। \nপুরো সংস্করণ নিলে চিরকাল ভালোবাসতাম, কিন্তু না... \n... কী নিষ্ঠুর।"
+mission_trial_message6,:(,:(
+mission_trial_triedlevelup,"Sorry, you can't grow above a blue star in the demo. \nI'd fix it for you, but I'm far too underpaid...","দুঃখিত, ডেমোতে নীল নক্ষত্রের চেয়ে বড় হওয়া যায় না। \nআপনার জন্য ঠিক করে দিতাম, কিন্তু আমার বেতন যে বড্ড কম..."
+mission_introplanet_message1,Planets will lose mass if they collide with things. \nPlanets need to absorb orbiting asteroids to grow.,কোনো কিছুর সঙ্গে ধাক্কা লাগলে গ্রহের ভর কমে। \nবড় হতে গ্রহকে কক্ষপথের গ্রহাণু শোষণ করতে হয়।
+mission_introplanet_message2,Move alongside asteroids to bring them into orbit. \nPress {0} to absorb the smallest. \nPress {1} to absorb them all.,"গ্রহাণুর পাশ দিয়ে চলুন, যাতে সেগুলো কক্ষপথে আসে। \nসবচেয়ে ছোটটি শোষণ করতে {0} চাপুন। \nসবগুলো শোষণ করতে {1} চাপুন।"
+mission_introplanet_message2x,Move alongside asteroids to bring them into orbit. \nPress {0} to absorb the smallest. \nPress {1} to absorb them all.,"গ্রহাণুর পাশ দিয়ে চলুন, যাতে সেগুলো কক্ষপথে আসে। \nসবচেয়ে ছোটটি শোষণ করতে {0} চাপুন। \nসবগুলো শোষণ করতে {1} চাপুন।"
+mission_introplanet_message2t,Move alongside asteroids to bring them into orbit. \nTap the planet to absorb all asteroids into it.,"গ্রহাণুর পাশ দিয়ে চলুন, যাতে সেগুলো কক্ষপথে আসে। \nসব গ্রহাণু শোষণ করতে গ্রহটিতে আলতো চাপুন।"
+mission_introlife_message1,"Life grows on large enough planets. \nHowever you can't control it, it'll just do its own thing.","যথেষ্ট বড় গ্রহে প্রাণের বিকাশ ঘটে। \nতবে আপনি তাকে নিয়ন্ত্রণ করতে পারবেন না, সে নিজের মতোই চলবে।"
+mission_introlife_message2,Nuture it and grow it and you'll find it's a helpful ally. \nSome times though it'll just be a pest.,তার যত্ন নিয়ে বড় করলে দেখবেন সে সহায়ক মিত্র। \nযদিও মাঝে মাঝে সে বিরক্তির কারণ হবে।
+mission_introstar_message1,Move across a planet to pull it into orbit. Takes a bit of practice. \nPress {0} to absorb the smallest object in your system.,গ্রহের পাশ দিয়ে গেলে সেটি কক্ষপথে টেনে আসে। একটু অনুশীলন লাগে। \nআপনার ব্যবস্থার সবচেয়ে ছোট বস্তুটি শোষণ করতে {0} চাপুন।
+mission_introstar_message1x,Move across a planet to pull it into orbit. Takes a bit of practice. \nPress {0} to absorb the smallest object in your system.,গ্রহের পাশ দিয়ে গেলে সেটি কক্ষপথে টেনে আসে। একটু অনুশীলন লাগে। \nআপনার ব্যবস্থার সবচেয়ে ছোট বস্তুটি শোষণ করতে {0} চাপুন।
+mission_introstar_message1t,Move across a planet to pull it into orbit. Takes a bit of practice. \nYou can drag a planet into your star to absorb it. \nOr Double tap it!,গ্রহের পাশ দিয়ে গেলে সেটি কক্ষপথে টেনে আসে। একটু অনুশীলন লাগে। \nগ্রহটিকে টেনে আপনার নক্ষত্রে এনে শোষণ করতে পারেন। \nঅথবা দুবার আলতো চাপুন!
+mission_introstar_message2,Press {0} to absorb all the asteroids in your system. \nThat way you won't accidentally absorb a planet.,ব্যবস্থার সব গ্রহাণু শোষণ করতে {0} চাপুন। \nএভাবে ভুল করে কোনো গ্রহ শোষণ করবেন না।
+mission_introstar_message2x,Press {0} to absorb all the asteroids in your system. \nThat way you won't accidentally absorb a planet.,ব্যবস্থার সব গ্রহাণু শোষণ করতে {0} চাপুন। \nএভাবে ভুল করে কোনো গ্রহ শোষণ করবেন না।
+mission_introstar_message2t,Tap your star to absorb all asteroids in your system. \nTap a planet to absorb all its asteroids.,ব্যবস্থার সব গ্রহাণু শোষণ করতে নক্ষত্রে আলতো চাপুন। \nকোনো গ্রহের সব গ্রহাণু শোষণ করতে সেই গ্রহে আলতো চাপুন।
+mission_introstar_message3,Use {0} and {1} to cycle through your system. \nPress {2} to absorb the currently selected planet.,আপনার ব্যবস্থায় একের পর এক যেতে {0} ও {1} ব্যবহার করুন। \nনির্বাচিত গ্রহ শোষণ করতে {2} চাপুন।
+mission_introstar_message3x,Use {0} and {1} to cycle through your system. \nPress {2} to absorb the currently selected planet.,আপনার ব্যবস্থায় একের পর এক যেতে {0} ও {1} ব্যবহার করুন। \nনির্বাচিত গ্রহ শোষণ করতে {2} চাপুন।
+mission_introstar_message3t,Tap the interface in the top left to cycle through your system. \nOr just tap an object to select it.,ব্যবস্থার বস্তুগুলো একে একে দেখতে বাঁ দিকের ওপরের ইন্টারফেসে আলতো চাপুন। \nঅথবা কোনো বস্তু বেছে নিতে সেটিতে আলতো চাপুন।
+mission_introstar_message4,You can also use <Left Mouse Click> to select an object. \n<Right Mouse Click> on an object to absorb all asteroids or a planet!,কোনো বস্তু বেছে নিতে <Left Mouse Click> ব্যবহার করতে পারেন। \nসব গ্রহাণু বা একটি গ্রহ শোষণ করতে বস্তুটির ওপর <Right Mouse Click> করুন!
+mission_introrespawn_message1,If you are destroyed during a mission I'll respawn you to how you were \nwhen you started the mission. I'm nice like that.,মিশনের সময় ধ্বংস হলে মিশন শুরুর অবস্থায় আপনাকে ফিরিয়ে আনব। \nআমি এমনই দয়ালু।
+mission_introsaved_message1,That's a nice system you got there. \nBe a shame if anything were to happen to it...,বেশ সুন্দর ব্যবস্থা আপনার। \nএর কিছু হয়ে গেলে বড়ই দুঃখের ব্যাপার হবে...
+mission_introsaved_message2,"You should pause and go to ""Saved Systems"" in the menu. \nThere you can save and reload systems any time! Neat!","খেলা থামিয়ে মেনুর ‘সংরক্ষিত ব্যবস্থা’ বিভাগে যান। \nসেখানে যেকোনো সময় ব্যবস্থা সংরক্ষণ ও আবার চালু করতে পারবেন! চমৎকার, তাই না?"
+mission_introblackhole_message1,The only thing that can defeat a black hole is an even bigger black hole! \nBlack holes larger than you will be notified with red arrows.,কৃষ্ণগহ্বরকে হারাতে পারে শুধু আরও বড় কৃষ্ণগহ্বর! \nআপনার চেয়ে বড় কৃষ্ণগহ্বর লাল তীর দিয়ে চিহ্নিত হবে।
+mission_assassin1_message1,I need you to do a bit of dirty work for me. \nSome rogue ships need to be brought down. Here's the first one.,আমার হয়ে একটু নোংরা কাজ করতে হবে। \nকিছু বিদ্রোহী জাহাজ নামাতে হবে। এই হলো প্রথমটি।
+mission_assassin1_success,"Good, good. I'll be in touch.","ভালো, খুব ভালো। আবার যোগাযোগ করব।"
+mission_assassin1_dead,"Don't worry, I won't punish you for that. \nJust get back in there and finish the job. \nYou may not be able to kill it directly.","চিন্তা করবেন না, এ জন্য শাস্তি দেব না। \nআবার ফিরে গিয়ে কাজটা শেষ করুন। \nসরাসরি ওটাকে ধ্বংস করতে না-ও পারেন।"
+mission_assassin2_message1,You may need to get a bit more creative this time. \nDestroy this ship any way you can.,এবার একটু বুদ্ধি খাটাতে হতে পারে। \nযেভাবেই পারেন জাহাজটি ধ্বংস করুন।
+mission_assassin2_success,Great work. I think you're ready for the big leagues.,দারুণ কাজ। মনে হয় এবার বড় মঞ্চের জন্য তৈরি।
+mission_assassin2_dead,You may need to lure this ship into danger such as enemy ships. \nGet back in there!,জাহাজটিকে শত্রুর জাহাজের মতো কোনো বিপদের দিকে টেনে নিতে হতে পারে। \nআবার ফিরে যান!
+mission_assassin3_message1,This is the hard one. Use what you have learned. \nDestroy this miserable little ship.,এটাই কঠিন কাজ। যা শিখেছেন কাজে লাগান। \nএই হতচ্ছাড়া ছোট জাহাজটি ধ্বংস করুন।
+mission_assassin3_success,"Excellent, you have done well. \nBut you have outlived your usefulness here.","চমৎকার, ভালো করেছেন। \nকিন্তু এখানে আপনার কাজ ফুরিয়েছে।"
+mission_assassin3_dead,Very unprofessional. But I am a patient individual. \nGet back in there and kill that ship.,একেবারেই পেশাদারসুলভ নয়। তবে আমি ধৈর্যশীল। \nআবার ফিরে গিয়ে জাহাজটি ধ্বংস করুন।
+mission_missileavoider1_message1,"I've thought up a fun little game for you to play. \nIt's called ""don't die when I spawn missiles either side of you in a few seconds"".",আপনার জন্য মজার ছোট্ট একটা খেলা ভেবেছি। \nনাম হলো ‘কয়েক সেকেন্ড পর আপনার দুপাশে ক্ষেপণাস্ত্র হাজির করলে বেঁচে থাকুন’।
+mission_missileavoider1_success,That was fun wasn't it!,"বেশ মজা হলো, তাই না!"
+mission_missileavoider1_fail,"No no no, that's not how you play!","না না না, এভাবে খেলতে হয় না!"
+mission_missileavoider1_popup,Missiles Left:,বাকি ক্ষেপণাস্ত্র:
+mission_missileavoider2_message1,"So, that was fun with a few missiles to avoid. \nSo in theory, it'll be HEAPS more fun with HEAPS more missiles! \nLets try.",অল্প কয়েকটি ক্ষেপণাস্ত্র এড়াতে বেশ মজা হলো। \nতাহলে তত্ত্ব অনুযায়ী অনেক বেশি ক্ষেপণাস্ত্রে অনেক বেশি মজা হবে! \nচলুন চেষ্টা করি।
+mission_missileavoider2_success,Great! I'll think up how to make it even more fun.,দারুণ! আরও মজা করার উপায় ভাবব।
+mission_missileavoider2_fail,Well that was heaps more fun for me at least.,"আচ্ছা, অন্তত আমার কাছে অনেক বেশি মজা হলো।"
+mission_stardodger_message1,"Bigger is better, we all know that. \nSo instead of throwing missiles at you, I'll throw stars at you! \nFlawless logic.","বড় মানেই ভালো, সবাই জানি। \nতাই ক্ষেপণাস্ত্রের বদলে আপনার দিকে নক্ষত্র ছুড়ব! \nযুক্তিতে কোনো ভুল নেই।"
+mission_stardodger_success,"Well, until I figure out how to throw universes at you, \nI think we're done here.","আচ্ছা, কীভাবে আপনার দিকে মহাবিশ্ব ছোড়া যায় তা বের করার আগ পর্যন্ত, \nমনে হয় এখানে আমাদের কাজ শেষ।"
+mission_stardodger_fail,Most fun ever.,এত মজা কখনো হয়নি।
+mission_kamikaze1_msg1_1,"Oh god, the dinosaurs on that planet have discovered space travel. \nDinosaurs in space? Yeah, we're screwed.","হায় ঈশ্বর, ওই গ্রহের ডাইনোসররা মহাকাশ ভ্রমণ শিখেছে। \nমহাকাশে ডাইনোসর? হ্যাঁ, আমরা শেষ।"
+mission_kamikaze1_msg1_2,"But wait, there is hope! Their shields are vulnerable to asteroids! \nCrash into that planet and save the universe! Timing is everything.","কিন্তু দাঁড়ান, এখনও আশা আছে! গ্রহাণুর কাছে ওদের ঢাল দুর্বল! \nগ্রহটিতে ধাক্কা দিয়ে মহাবিশ্ব বাঁচান! সময়জ্ঞানই আসল।"
+mission_kamikaze1_msg2_1,"Heh, looks like they weren't so tough after all. \nBut oh no, another dinosaur planet! Quick, crash into it!","হা, ওরা ততটা শক্তিশালী ছিল না। \nকিন্তু না, আরেকটা ডাইনোসর গ্রহ! তাড়াতাড়ি ধাক্কা দিন!"
+mission_kamikaze1_success,"The universe is safe once again. \nOn behalf of the 10 quadrillion life forms that live here, thank you.",মহাবিশ্ব আবার নিরাপদ। \nএখানে বসবাসকারী 10 কোয়াড্রিলিয়ন প্রাণের পক্ষ থেকে আপনাকে ধন্যবাদ।
+mission_kamikaze1_dead,This mission is too important to punish you for death! \nNow get in there and crash into that planet! Timing is everything.,এই মিশন এত গুরুত্বপূর্ণ যে মৃত্যুর জন্য শাস্তি দেওয়া যাবে না! \nএবার গিয়ে ওই গ্রহে ধাক্কা দিন! সময়জ্ঞানই আসল।
+mission_kamikaze2_msg1_1,It turns out the dinosaur planet you destroyed before was just a scout. \nWe have now located the dinosaur home system.,দেখা গেল আগে যে ডাইনোসর গ্রহটি ধ্বংস করেছিলে সেটি শুধু অনুসন্ধানী গ্রহ ছিল।\nএবার তাদের মূল ব্যবস্থা খুঁজে পেয়েছি।
+mission_kamikaze2_msg1_2,Head over to the forward command post. \nI'll have more instructions for you when you get there.,সামনের কমান্ড পোস্টে যান। \nসেখানে পৌঁছালে আরও নির্দেশ দেব।
+mission_kamikaze2_msg2_1,"I'll send in the troops to distract the enemy. \nUse our secret weapon, a dark matter asteroid, to destroy the system.","শত্রুকে ব্যস্ত রাখতে সৈন্য পাঠাব। \nআমাদের গোপন অস্ত্র, ডার্ক ম্যাটারের গ্রহাণু দিয়ে ব্যবস্থাটি ধ্বংস করুন।"
+mission_kamikaze2_msg2_2,"Be careful, it will destroy anything near it when it is destroyed. \nDestroy the dinosaurs, then return to base.","সাবধান, ওটা ধ্বংস হলে আশপাশের সবকিছু ধ্বংস করবে। \nডাইনোসরদের ধ্বংস করে ঘাঁটিতে ফিরুন।"
+mission_kamikaze2_msg3_1,"That's it! Now, back to the command post!",হয়ে গেছে! এবার কমান্ড পোস্টে ফিরুন!
+mission_kamikaze2_success,"It's over, it's finally over. \nNever will the dinosaurs terrorize asteroid kind again.","শেষ, অবশেষে শেষ। \nডাইনোসররা আর কখনো গ্রহাণুদের আতঙ্কিত করবে না।"
+mission_kamikaze2_dead,This mission is too important to tolerate death. \nCome back when you are ready.,এই মিশন এত গুরুত্বপূর্ণ যে মৃত্যু সহ্য করা যাবে না। \nপ্রস্তুত হলে ফিরে আসুন।
+mission_bestfriend_message1,Your bestest friend asteroid in the whole wide world is back in town! \nBut they need your help!,দুনিয়ার সবচেয়ে ভালো গ্রহাণু বন্ধু আবার ফিরে এসেছে! \nকিন্তু তার আপনার সাহায্য দরকার!
+mission_bestfriend_message2,Help your friend become a planet. \nIt's the least you can do after all they've done for you in the past.,"বন্ধুকে গ্রহ হতে সাহায্য করুন। \nসে আগে আপনার জন্য যা করেছে, তার পর এটুকু তো করতেই পারেন।"
+mission_bestfriend_success,You are a true friend.,আপনি সত্যিই ভালো বন্ধু।
+mission_bestfriend_dead,"You've let your bestest friend down. \nBut worse, you've let yourself down...","আপনি আপনার সবচেয়ে ভালো বন্ধুকে হতাশ করেছেন। \nআরও খারাপ হলো, নিজেকেও হতাশ করেছেন..."
+mission_bestfriend_fail2,They trusted you and that is how you repay them... \nYou sir are a monster.,"ওরা আপনাকে বিশ্বাস করেছিল, আর এভাবেই তার প্রতিদান দিলেন... \nআপনি তো এক দানব।"
+mission_bestfriend_popup,Best Friend Mass:,সেরা বন্ধুর ভর:
+mission_xenosplanet1_message1,Looks like a group of those pesky white nomads are after you. \nDefend yourself!,মনে হচ্ছে ওই বিরক্তিকর সাদা যাযাবরের দল আপনার পেছনে লেগেছে। \nনিজেকে রক্ষা করুন!
+mission_xenosplanet1_success,You have such sexy beaches. \nNo wonder they want to 'settle' on you...,"আপনার সৈকতগুলো বেশ আকর্ষণীয়। \nওরা যে আপনার ওপর ‘বসতি’ গড়তে চায়, তাতে আর আশ্চর্য কী..."
+mission_xenosplanet1_fail,Looks like they're too rough for you!,মনে হয় ওরা আপনার জন্য বড্ড কঠিন প্রতিপক্ষ!
+mission_xenosplanet2_message1,Looks like those ships didn't get the message before. \nWatch out!,মনে হচ্ছে জাহাজগুলো আগের বার বার্তা বোঝেনি। \nসাবধান!
+mission_xenosplanet2_success,"Look at you, flaunting your huge... mountains. \nThey can't help it!",নিজের বিশাল... পাহাড়গুলো দেখাচ্ছেন দেখছি। \nওরা নিজেদের সামলাতে পারছে না!
+mission_xenosplanet2_fail,More self-defense classes for you I think!,মনে হয় আত্মরক্ষার আরও ক্লাস করতে হবে আপনাকে!
+mission_xenosplanet3_message1,"Uh oh, those ships are making one last try! \nMake it known that you're already taken!","ওহ, জাহাজগুলো শেষবারের মতো চেষ্টা করছে! \nওদের জানিয়ে দিন যে আপনি আগেই কারও সঙ্গে জুটি বেঁধেছেন!"
+mission_xenosplanet3_success,You're a strong independent planet in a star's world! \nNo one's gonna get you down! Well done!,নক্ষত্রের জগতে আপনি এক শক্তিশালী স্বাধীন গ্রহ! \nকেউ আপনাকে হারাতে পারবে না! সাবাশ!
+mission_xenosplanet3_fail,"Annnnd... now you're pregnant. \n... Wait, what?","এবং... এখন আপনি গর্ভবতী। \n... দাঁড়ান, কী?"
+mission_duelplanet1_message1,Here is a planet full of skunks. \nI need you to exterminate it.,এখানে স্কাঙ্কে ভরা একটা গ্রহ আছে। \nওটাকে নির্মূল করতে হবে।
+mission_duelplanet1_success,"And they're dead. \nWhat if I told you that there were no skunks, just cute kitties? \nWould you have still killed them?","আর ওরা মারা গেল। \nযদি বলি সেখানে স্কাঙ্ক ছিল না, ছিল শুধু মিষ্টি বিড়ালছানা? \nতাহলেও কি ওদের মারতেন?"
+mission_duelplanet1_fail,"Oh boy, their stench really got to you.","বাপরে, ওদের দুর্গন্ধ আপনাকে বেশ কাবু করেছে।"
+mission_duelplanet1_run,"No need to run, they don't smell that bad.","পালানোর দরকার নেই, ওদের গন্ধ অতটা খারাপ নয়।"
+mission_duelplanet2_message1,"Here's a cute kitty star system. But are they really? \nYou have a choice, destroy the planets or run away.","এই যে মিষ্টি বিড়ালছানাদের নক্ষত্রব্যবস্থা। কিন্তু ওরা কি সত্যিই তাই? \nআপনার পছন্দ আছে, গ্রহগুলো ধ্বংস করুন অথবা পালান।"
+mission_duelplanet2_msgdestroy,"Did you hear that? What was that? \nSounded like a foul, disgusting skunk dying.",ওটা শুনলেন? কী ছিল ওটা? \nমনে হলো একটা জঘন্য স্কাঙ্ক মরছে।
+mission_duelplanet2_success,"Can you see what the life actually is? I can't. \nIt's whatever you want it to be I guess, you can never find out at this scale. \nExperiment passed.","প্রাণগুলো আসলে কী, দেখতে পাচ্ছেন? আমি তো পারি না। \nআপনি যা ভাবেন তা-ই বোধহয়, এই মাপে কখনোই জানা যাবে না। \nপরীক্ষায় উত্তীর্ণ।"
+mission_duelplanet2_fail,Experimental Findings: Inconclusive.,পরীক্ষার ফলাফল: অনির্ণীত।
+mission_duelplanet2_save,"You have saved them! \nWell done, you passed the test.","আপনি ওদের বাঁচিয়েছেন! \nসাবাশ, পরীক্ষায় উত্তীর্ণ হয়েছেন।"
+mission_pruning1_message1,This solar system sculpture is over 150 trillion years old. \nIt is a divine example of neo-cosmological design.,এই সৌরজগতের ভাস্কর্যের বয়স 150 ট্রিলিয়ন বছরেরও বেশি।\nএটি নতুন মহাজাগতিক নকশার এক দেবতুল্য নিদর্শন।
+mission_pruning1_message2,"Clear all the dirty asteroid moons from this piece. \nBut do not touch anything else, not even slightly.","এই শিল্পকর্ম থেকে সব নোংরা গ্রহাণু-উপগ্রহ সরিয়ে দিন। \nকিন্তু আর কিছু ছোঁবেন না, একটুও না।"
+mission_pruning1_success,"Ahh, a priceless piece restored to perfection. \nThe eyes of many will thank you.","আহা, অমূল্য শিল্পকর্মটি আবার নিখুঁত হলো। \nঅনেক দর্শকের চোখ আপনাকে ধন্যবাদ দেবে।"
+mission_pruning1_fail,"Now is not the time for your ""suicide"" performance art!",এখন আপনার ‘আত্মঘাতী’ পারফরম্যান্স আর্টের সময় নয়!
+mission_pruning1_fail_destroyed,How could you? Do you have any idea what the restoration bill will be?,কী করে পারলেন? মেরামতের খরচ কত হবে জানেন?
+mission_orbitfixer_message1,I accidentally set up this avant-garde piece wrong. \nAll the orbits need to be going anti-clockwise! Please fix it! \nNo punishment for destroying yourself.,ভুল করে এই অগ্রগামী শিল্পকর্মটি ভুলভাবে সাজিয়েছি। \nসব কক্ষপথ ঘড়ির কাঁটার উল্টো দিকে চলা চাই! ঠিক করে দিন! \nনিজেকে ধ্বংস করলে কোনো শাস্তি নেই।
+mission_orbitfixer_success,Interactive art at its finest. \nThank you for participating.,অংশগ্রহণমূলক শিল্পের চমৎকার উদাহরণ। \nঅংশ নেওয়ার জন্য ধন্যবাদ।
+mission_orbitfixer_fail,The world has lost its finest beauty at the hands of an oaf.,এক মূর্খের হাতে পৃথিবী তার সবচেয়ে সুন্দর শিল্পকর্ম হারাল।
+mission_pruning2_message1,"Sigh, some philistine lifeforms are at it again. \nThey have taken residence in one of my finest sculptures.","উফ, কিছু শিল্পবোধহীন প্রাণী আবার শুরু করেছে। \nআমার সেরা ভাস্কর্যগুলোর একটিতে বাসা বেঁধেছে।"
+mission_pruning2_message2,"Quickly, reduce the mass on those planets so no life can live there! \nBut don't destroy or lose anything! This art is irreplaceable!","তাড়াতাড়ি ওই গ্রহগুলোর ভর কমান, যাতে সেখানে প্রাণ থাকতে না পারে! \nকিন্তু কিছু ধ্বংস বা হারাবেন না! এই শিল্পের বিকল্প নেই!"
+mission_pruning2_success,"Ah, simply divine, the work of the gods!","আহা, একেবারে দেবতাদের কাজ!"
+mission_pruning2_fail,How droll.,বেশ মজার তো।
+mission_pruning2_fail2,You're one of them aren't you! Fiend! \nAway with you!,"আপনিও ওদের একজন, তাই না! শয়তান! \nদূর হোন!"
+mission_untouchableplanet_message1,"Good news dude, I've found an audition for you!","সুখবর বন্ধু, আপনার জন্য একটা অডিশন খুঁজে পেয়েছি!"
+mission_untouchableplanet_message2,"But be careful, don't touch anything or your equipment will break! \nDon't worry about ships though, those scorch marks clean easy.","কিন্তু সাবধান, কিছু ছোঁবেন না, নইলে যন্ত্রপাতি ভেঙে যাবে! \nজাহাজ নিয়ে ভাববেন না, পোড়া দাগ সহজেই পরিষ্কার হয়।"
+mission_untouchableplanet_success,"Alright! You got the gig! You're going to be.... the stage! \nYeah, I know, not the best job, but oh well, better than nothing.","বেশ! কাজটা পেয়েছেন! আপনি হবেন... মঞ্চ! \nজানি, সেরা কাজ নয়, তবে কিছু না থাকার চেয়ে ভালো।"
+mission_untouchableplanet_fail,"Come on, we can't present you like that!","আরে, এভাবে তো আপনাকে উপস্থাপন করা যায় না!"
+mission_planetdodger_message1,"Right! All is ready, finish reading this message and start the show! \nWatch out for crazy fans though, they might want to get on the stage!","ঠিক আছে! সব তৈরি, বার্তাটি পড়া শেষ করে অনুষ্ঠান শুরু করুন! \nপাগল ভক্তদের থেকে সাবধান, তারা হয়তো মঞ্চে উঠতে চাইবে!"
+mission_planetdodger_success,"Man, that was so awesome. What a great show. \nNice work.","বাহ, কী অসাধারণ! কী দারুণ অনুষ্ঠান। \nভালো কাজ করেছেন।"
+mission_planetdodger_fail,"Oh come on, it was just getting good! It's ruined now...","আরে, ঠিক জমে উঠছিল! এখন সব নষ্ট হলো..."
+mission_duelstar2_message1,"Okay kid, think you can be the champ? \nTake down this star system. Lets see what you can do.","আচ্ছা খুদে, নিজেকে চ্যাম্পিয়ন ভাবছেন? \nএই নক্ষত্রব্যবস্থা হারিয়ে দেখান কী পারেন।"
+mission_duelstar2_success,"You have your first victory. But don't get cocky, long road ahead.","প্রথম জয় পেয়েছেন। তবে বেশি আত্মবিশ্বাসী হবেন না, পথ অনেক বাকি।"
+mission_duelstar2_fail,That's what I thought.,তাই তো ভেবেছিলাম।
+mission_duelstar2_run,You'll never become the champ by running kid.,পালিয়ে চ্যাম্পিয়ন হওয়া যায় না খুদে।
+mission_duelstar3_message1,"Time to go pro, here's your first professional bout. \nMake me proud kid.","এবার পেশাদার হওয়ার সময়, এই হলো প্রথম পেশাদার ম্যাচ। \nআমাকে গর্বিত করুন খুদে।"
+mission_duelstar3_success,"Well, you've nearly topped the charts in your weight division. \nNearly...",নিজের ওজন বিভাগে প্রায় শীর্ষে উঠেছিলেন। \nপ্রায়...
+mission_duelstar3_fail,"Eh, don't worry about it kid. \nNo one can see your failure in the black.","আহা, ভাববেন না খুদে। \nমহাশূন্যের অন্ধকারে আপনার ব্যর্থতা কেউ দেখবে না।"
+mission_duelstar3_run,"Yeah, go on, keep running... coward.","হ্যাঁ, যান, পালাতেই থাকুন... কাপুরুষ।"
+mission_duelstar4_message1,"Well kid, this is it. Fighting the champion. \nYou think you got what it takes?","আচ্ছা খুদে, এবার আসল লড়াই। চ্যাম্পিয়নের মুখোমুখি হবেন। \nমনে হয় পারবেন?"
+mission_duelstar4_success,All hail the new champion!,নতুন চ্যাম্পিয়নের জয় হোক!
+mission_duelstar4_fail,You were never gonna win kid. Glad I put money on the other guy.,আপনার জেতার কোনো সম্ভাবনাই ছিল না খুদে। ভাগ্যিস অন্যজনের পক্ষে বাজি ধরেছি।
+mission_duelstar4_run,You are a disgrace to the sport. \nWinners don't run.,আপনি এই খেলার কলঙ্ক। \nবিজয়ীরা পালায় না।
+mission_xenosstar1_message1,"Watch out, ALIENS!!!!!!!","সাবধান, ভিনগ্রহীরা!!!!!!!"
+mission_xenosstar1_success,"Phew, that was close. Are they even aliens? I dunno.","উফ, অল্পের জন্য বাঁচা গেল। ওরা কি আদৌ ভিনগ্রহী? জানি না।"
+mission_xenosstar1_fail,They got you.,ওরা আপনাকে ধরে ফেলেছে।
+mission_xenosstar2_message1,More aliens! They're probably after your resources!,আরও ভিনগ্রহী! সম্ভবত আপনার সম্পদ চায়!
+mission_xenosstar2_success,Mission Accomplished.,মিশন সম্পন্ন।
+mission_xenosstar2_fail,Looks like those missiles got to you.,মনে হয় ওই ক্ষেপণাস্ত্রগুলো আপনাকে আঘাত করেছে।
+mission_xenosstar3_message1,"Wait, the war isn't over! Here they come again!","দাঁড়ান, যুদ্ধ এখনও শেষ হয়নি! ওরা আবার আসছে!"
+mission_xenosstar3_success,"Well, all the aliens are dead. Is that what peace is? \nOh well, whatever works.","বেশ, সব ভিনগ্রহী মারা গেছে। এটাই কি শান্তি? \nযাক গে, যেভাবেই হোক কাজ তো হলো।"
+mission_xenosstar3_fail,You give in far too easily.,আপনি বড্ড সহজেই হাল ছেড়ে দেন।
+mission_lifeprotector1_msg1_1,You wish to join the Brethren of the Holy Hole? \nYour first task is that of the missionary.,তুমি কি পবিত্র কৃষ্ণগহ্বরের ভ্রাতৃসংঘে যোগ দিতে চাও?\nতোমার প্রথম কাজ ধর্মপ্রচারকের।
+mission_lifeprotector1_msg1_2,Convert this small planet by showing you can protect it. \nGo find it now.,এই ছোট গ্রহটিকে বোঝাও যে তুমি তাকে রক্ষা করতে পারো।\nএখনই তাকে খুঁজে বের করো।
+mission_lifeprotector1_msg2_1,"Protect that planet, brother star! \nShow it why it should trust you!","ওই গ্রহটিকে রক্ষা করো, ভাই নক্ষত্র!\nতাকে দেখাও কেন তোমাকে বিশ্বাস করা উচিত!"
+mission_lifeprotector1_success,You have shown why your way is the righteous way. \nMany a planet will flock to you!,তুমি দেখিয়েছ কেন তোমার পথই সঠিক পথ।\nঅনেক গ্রহ তোমার কাছে ছুটে আসবে!
+mission_lifeprotector1_fail,"That is not how you show strength, brother...","শক্তি দেখানোর এ কোনো উপায় নয়, ভাই..."
+mission_lifeprotector1_deadplanet,How can you be trusted with followers if you cannot protect just one?,একটি গ্রহকেও রক্ষা করতে না পারলে তোমার হাতে অনুসারীদের দায়িত্ব দেওয়া যায় কী করে?
+mission_untouchablestar_msg1_1,You will need to have at least 4 planet followers \nbefore you can start this mission. Collect them now or abort.,"এই মিশন শুরু করার আগে তোমার অন্তত 4টি অনুসারী গ্রহ লাগবে।\nএখনই তাদের জড়ো করো, নইলে মিশন বাতিল করো।"
+mission_untouchablestar_msg2_1,"Your next test brother star, is that of the pilgrimage. \nYou must travel to far off places and protect your followers.","ভাই নক্ষত্র, তোমার পরের পরীক্ষা হলো তীর্থযাত্রা।\nদূরদূরান্তে যেতে হবে আর অনুসারীদের রক্ষা করতে হবে।"
+mission_untouchablestar_msg2_2,"Don't let any asteroids, planets or stars collide with your system. \nIf you ever have less than 4 planet followers, you will fail.","কোনো গ্রহাণু, গ্রহ বা নক্ষত্রকে তোমার সিস্টেমে ধাক্কা দিতে দিয়ো না।\nঅনুসারী গ্রহের সংখ্যা কখনো 4টির কম হলে তুমি ব্যর্থ হবে।"
+mission_untouchablestar_success,You have protected your followers and made it to the destination. \nYou have done well brother.,"তুমি অনুসারীদের রক্ষা করে গন্তব্যে পৌঁছেছ।\nভালোই করেছ, ভাই।"
+mission_untouchablestar_success10,You managed to protect 10 followers! Remarkable! \nThe holy hole has rewarded you by blessing your followers.,তুমি 10 জন অনুসারীকে রক্ষা করেছ! অসাধারণ!\nপবিত্র কৃষ্ণগহ্বর তোমার অনুসারীদের আশীর্বাদ দিয়ে তোমাকে পুরস্কৃত করেছে।
+mission_untouchablestar_fail,"You must protect your followers brother, do not let harm come to them!","ভাই, তোমার অনুসারীদের রক্ষা করতেই হবে। তাদের কোনো ক্ষতি হতে দিয়ো না!"
+mission_untouchablestar_failmany,Do not attempt to protect more followers than you are able! \nYou are not strong enough to protect so many!,সামর্থ্যের চেয়ে বেশি অনুসারীকে রক্ষা করতে যেয়ো না!\nএতজনকে রক্ষা করার মতো শক্তি তোমার নেই!
+mission_untouchablestar_lostplanet,You need at least 4 followers to complete this mission!,এই মিশন শেষ করতে অন্তত 4 জন অনুসারী চাই!
+mission_stripperstar_message1,You have shown yourself to be worthy. You may now meet the holy hole. \nHonor it by feeding it 6 of your followers. \nYou may need to convert more.,তুমি নিজেকে যোগ্য প্রমাণ করেছ। এবার পবিত্র কৃষ্ণগহ্বরের সঙ্গে দেখা করতে পারো।\nতোমার 6 জন অনুসারীকে খাইয়ে তাকে সম্মান জানাও।\nআরও অনুসারীকে দলে আনতে হতে পারে।
+mission_stripperstar_success,"Your sacrifices have been accepted. \nYou have passed all the tests, brother star. Welcome.","তোমার বলিদান গৃহীত হয়েছে।\nসব পরীক্ষা পাস করেছ, ভাই নক্ষত্র। স্বাগতম।"
+mission_stripperstar_fail,You dare fail in front of your god? \nFor shame...,তুমি তোমার ঈশ্বরের সামনে ব্যর্থ হওয়ার সাহস করো?\nলজ্জা হওয়া উচিত...
+mission_stripperstar_fail_hole,........................................................... \n............................................................ \n..............................................................,........................................................... \n............................................................ \n..............................................................
+mission_stripperstar_fail_suck,Do not get too close to our god! His power will consume you!,আমাদের ঈশ্বরের খুব কাছে যেয়ো না! তাঁর শক্তি তোমাকে গ্রাস করবে!
+mission_stripperstar_popup,Sacrifices:,বলিদান:
+mission_planetstealer1_msg1_1,I'm planning a big heist and I need you to get something for me. \nA guard has a security swipe card planet that we need.,"আমি বড়সড় এক চুরির পরিকল্পনা করছি, তোমার সাহায্য চাই।\nএক প্রহরীর কাছে এমন একটি নিরাপত্তা-কার্ড গ্রহ আছে যা আমাদের দরকার।"
+mission_planetstealer1_msg1_2,You'll need to take the swipe card planet quickly. \nAs soon as you take it they'll send in backup.,কার্ড গ্রহটিকে দ্রুত দখল করতে হবে।\nনেওয়ামাত্র ওরা অতিরিক্ত বাহিনী পাঠাবে।
+mission_planetstealer1_msg2_1,Yes! Now quickly bring it to our scanning facility!,হ্যাঁ! এবার তাড়াতাড়ি ওটাকে আমাদের স্ক্যানিং কেন্দ্রে নিয়ে চলো!
+mission_planetstealer1_msg3_1,"Well, you've destroyed all the security. \nNow hurry up!","বেশ, তুমি সব প্রহরীকে ধ্বংস করেছ।\nএবার তাড়াতাড়ি করো!"
+mission_planetstealer1_success,"Great work, we have what we needed. \nWe'll be in touch.","দারুণ কাজ, যা দরকার ছিল পেয়েছি।\nআমরা যোগাযোগ করব।"
+mission_planetstealer1_fail_dead,"Oh well, at least replacing you will be easy.","আচ্ছা, অন্তত তোমার বদলি খুঁজতে অসুবিধা হবে না।"
+mission_planetstealer1_fail_swipe,You see that thing that you did just there... \nDon't do it again...,"এইমাত্র যা করলে, সেটা দেখলে তো...\nআবার কোরো না..."
+mission_planetstealer1_fail_lost,Be careful with it! You must have it in orbit!,ওটাকে সাবধানে রেখো! ওটাকে তোমার কক্ষপথে রাখতে হবে!
+mission_planetstealer1_fail_lostcom,"Where is it? You don't have it.... \nLook, just get another swipe card later...","ওটা কোথায়? তোমার কাছে তো নেই...\nথাক, পরে আরেকটা কার্ড জোগাড় করো..."
+mission_planetstealer2_msg1_1,That swipe card planet has given us access to the security center. \nWe will need those passwords and instructions to get any further.,ওই কার্ড গ্রহ আমাদের নিরাপত্তা কেন্দ্রে ঢোকার সুযোগ দিয়েছে।\nএগোতে হলে সেই পাসওয়ার্ড আর নির্দেশগুলো লাগবে।
+mission_planetstealer2_msg1_2,Planets orbiting stars around here have some sort of security mainframe. \nGet any 3 stolen planets in orbit and we'll have all the data we need.,"এখানকার নক্ষত্রগুলোকে ঘিরে ঘোরা গ্রহে একরকম নিরাপত্তা মেইনফ্রেম আছে।\nচুরি করা যেকোনো 3টি গ্রহকে কক্ষপথে আনো, তাহলেই দরকারি সব তথ্য পাব।"
+mission_planetstealer2_success,"Excellent, that's what we needed. The team is all clear to go. \nWe'll need you again soon when we need to escape.","চমৎকার, এটাই দরকার ছিল। দল এবার এগোতে পারবে।\nশিগগিরই পালানোর সময় আবার তোমাকে লাগবে।"
+mission_planetstealer2_fail_dead,You've let the team down.,তুমি দলকে হতাশ করেছ।
+mission_planetstealer2_popup,Stolen Planets:,চুরি করা গ্রহ:
+mission_getaway_message1,"Target has been successfully secured, but this place is alarmed. \nThe police will get here fast, so you'll need to evade them. \nDon't get lost or destroyed!","লক্ষ্য সফলভাবে কবজায় এসেছে, কিন্তু এখানে অ্যালার্ম আছে।\nপুলিশ দ্রুত এসে পড়বে, তাই ওদের এড়িয়ে চলতে হবে।\nপথ হারিয়ো না, ধ্বংসও হয়ো না!"
+mission_getaway_success,That's it! We've escaped!! \nWE DID IT DUDE!!!! WE DID IT!!!!!!,এই তো! আমরা পালিয়েছি!!\nপেরেছি বন্ধু!!!! আমরা পেরেছি!!!!!!
+mission_getaway_fail,Great.... we've been caught and arrested.... \nIn a few billion years when we've served our jail time we'll try again...,চমৎকার.... ওরা আমাদের ধরে গ্রেপ্তার করেছে....\nকয়েক শ কোটি বছর পর জেল খাটা শেষ হলে আবার চেষ্টা করব...
+mission_getaway_offroad,"You've evaded them, I guess, but now we're totally lost. \n.........","মনে হয় ওদের এড়াতে পেরেছ, কিন্তু এখন আমরা একেবারে পথ হারিয়েছি।\n........."
+mission_finalbossmessage_message1,"Well bugger me, you've done all my tasks.","বাহ, বিশ্বাসই হচ্ছে না, আমার সব কাজ শেষ করেছ।"
+mission_finalbossmessage_message2,As a reward I can give you special god powers!,পুরস্কার হিসেবে তোমাকে বিশেষ ঈশ্বরীয় শক্তি দিতে পারি!
+mission_finalbossmessage_message3,Just step on over to my office and I'll sort you out.,"শুধু আমার দপ্তরে চলে এসো, বাকিটা আমি দেখব।"
+mission_finalbossmessage_message4,You'll need to be a star first though. \nOnly works for stars.,তবে আগে তোমাকে নক্ষত্র হতে হবে।\nএটা শুধু নক্ষত্রদের জন্য।
+mission_finalboss_msg1_1,Yeah.... Turns out giving you special god powers is a lot of paperwork...... \nInstead I'll just destroy you. Easier for us both I'd say.,হ্যাঁ.... দেখা যাচ্ছে তোমাকে বিশেষ শক্তি দিতে অনেক কাগজপত্র পূরণ করতে হবে......\nতার চেয়ে তোমাকে ধ্বংসই করি। দুজনের পক্ষেই সহজ হবে।
+mission_finalboss_msg2_1,"Ha, you won't get anywhere doing that!","হা, এভাবে কিছুই করতে পারবে না!"
+mission_finalboss_msg2_2,"Pfft, I didn't even need that star. It was holding me back.","ধুর, ওই নক্ষত্রটা আমার দরকারই ছিল না। ওটাই আমাকে আটকে রেখেছিল।"
+mission_finalboss_msg2_3,sif,যেন তাই!
+mission_finalboss_msg2_4,"Hey, look over there! Squirrel nuggets!","এই, ওদিকে দেখো! কাঠবিড়ালির নাগেট!"
+mission_finalboss_msg2_5,Stop that!,ওটা বন্ধ করো!
+mission_finalboss_msg2_6,Uh oh.,ওহ না।
+mission_finalboss_fail,"Sorry, my office isn't open to the dead.","দুঃখিত, মৃতদের জন্য আমার দপ্তর খোলা নেই।"
+mission_finalboss_fail2,Running away scared are we? Ha ha ha ha.,ভয়ে পালাচ্ছ নাকি? হা হা হা হা।
+mission_finalboss_abort,Lame.,বাজে।
+mission_finalboss_cheat,No cheating!,প্রতারণা চলবে না!
+challenges_title,Challenge Missions:,চ্যালেঞ্জ মিশন:
+challenges_secondtitle,Previous Challenge:,আগের চ্যালেঞ্জ:
+challenges_asteroid,Asteroid Challenges,গ্রহাণুর চ্যালেঞ্জ
+challenges_planet,Planet Challenges,গ্রহের চ্যালেঞ্জ
+challenges_star,Star Challenges,নক্ষত্রের চ্যালেঞ্জ
+challenges_multistar,Multi-Star Challenges,একাধিক নক্ষত্রের চ্যালেঞ্জ
+challenges_blackhole,Black Hole Challenges,কৃষ্ণগহ্বরের চ্যালেঞ্জ
+challenges_god,God Challenges,ঈশ্বরীয় চ্যালেঞ্জ
+challenges_dark,???? Challenges,???? চ্যালেঞ্জ
+challenges_asteroid_lock,You need to have played as an asteroid first.,আগে গ্রহাণু হিসেবে খেলতে হবে।
+challenges_planet_lock,You need to have played as a planet first.,আগে গ্রহ হিসেবে খেলতে হবে।
+challenges_star_lock,You need to have played as a star first.,আগে নক্ষত্র হিসেবে খেলতে হবে।
+challenges_multistar_lock,You need to have played as a multi-star first.,আগে একাধিক নক্ষত্র হিসেবে খেলতে হবে।
+challenges_blackhole_lock,You need to have played as a black hole first.,আগে কৃষ্ণগহ্বর হিসেবে খেলতে হবে।
+challenges_god_lock,You need to unlock god options first.,আগে ঈশ্বরীয় বিকল্পগুলো আনলক করতে হবে।
+challenges_dark_lock,You need to beat the story missions without god options first.,আগে ঈশ্বরীয় বিকল্প ব্যবহার না করে কাহিনির মিশনগুলো শেষ করতে হবে।
+challenges_asteroid_title,Asteroid Challenges:,গ্রহাণুর চ্যালেঞ্জ:
+challenges_planet_title,Planet Challenges:,গ্রহের চ্যালেঞ্জ:
+challenges_star_title,Star Challenges:,নক্ষত্রের চ্যালেঞ্জ:
+challenges_multistar_title,Multi-Star Challenges:,একাধিক নক্ষত্রের চ্যালেঞ্জ:
+challenges_blackhole_title,Black Hole Challenges:,কৃষ্ণগহ্বরের চ্যালেঞ্জ:
+challenges_god_title,God Challenges:,ঈশ্বরীয় চ্যালেঞ্জ:
+challenges_dark_title,Dark Matter Challenges:,অন্ধকার পদার্থের চ্যালেঞ্জ:
+challenges_description,Challenges are special scenarios with custom starting systems. \nYou will respawn back as your original system when done. \nGod Options will be ignored.,"চ্যালেঞ্জ হলো বিশেষ পরিস্থিতি, যেখানে শুরুর সিস্টেম আলাদা।\nশেষ হলে আগের সিস্টেমে ফিরে আসবে।\nঈশ্বরীয় বিকল্পগুলো কার্যকর থাকবে না।"
+challenges_easy,Easy:,সহজ:
+challenges_medium,Medium:,মাঝারি:
+challenges_hard,Hard:,কঠিন:
+challenges_best,Best:,সেরা:
+challenges_incomplete,Incomplete,অসম্পূর্ণ
+challenges_popup,\nAre you sure you want to start this challenge?,\nতুমি কি নিশ্চিত যে এই চ্যালেঞ্জ শুরু করতে চাও?
+challenges_alreadyinmission,You are already playing a mission! \nFinish or abort it first! (See 'Controls').,তুমি ইতিমধ্যে একটি মিশন খেলছ!\nআগে সেটা শেষ করো বা বাতিল করো! ('নিয়ন্ত্রণ' দেখো)।
+challenges_denied,Cannot play challenge missions at this time.,এখন চ্যালেঞ্জ মিশন খেলা যাবে না।
+challenges_triedtosetphysicspopup,Cannot adjust god options during a Challenge Mission.,চ্যালেঞ্জ মিশনের সময় ঈশ্বরীয় বিকল্প বদলানো যাবে না।
+challenges_newhighscore,New High Score!,নতুন সর্বোচ্চ স্কোর!
+challenges_latestscore,Latest Score:,সর্বশেষ স্কোর:
+challenges_latestfail,Fail,ব্যর্থ
+challenges_abort,Challenge mission aborted. \nRespawning to original player state.,চ্যালেঞ্জ মিশন বাতিল হয়েছে।\nআগের খেলোয়াড় অবস্থায় ফিরে যাচ্ছ।
+challenges_respawn,Manual respawn activated. \nChallenge mission aborted.,ম্যানুয়াল পুনরাবির্ভাব চালু হয়েছে।\nচ্যালেঞ্জ মিশন বাতিল হয়েছে।
+challenges_destroyed,Player destroyed. Mission failed.,খেলোয়াড় ধ্বংস হয়েছে। মিশন ব্যর্থ।
+challenges_controlchange,No cheating! Stay as the object you started as.,"প্রতারণা নয়! যে বস্তু হিসেবে শুরু করেছিলে, সেটিই থাকো।"
+challenges_pass,Challenge mission passed!,চ্যালেঞ্জ মিশন সফল!
+challenge_units_hits,Hits,আঘাত
+challenge_units_stolen,Stolen,চুরি করা
+challenge_units_time,Time,সময়
+challenge_units_timeleft,Time Left,বাকি সময়
+challenge_units_kills,Kills,হত্যা
+challenge_units_damage,Damage,ক্ষতি
+challenge_units_collisions,Collisions,সংঘর্ষ
+challenge_units_points,Points,পয়েন্ট
+challenge_cantleavecircle,You can't leave the circle! Mission failed.,বৃত্তের বাইরে যেতে পারবে না! মিশন ব্যর্থ।
+challenge_concertencore_name,Concert Encore,কনসার্ট আবার
+challenge_concertencore_description,The fans demand an encore! Try and take as few hits as possible!,ভক্তরা আবার অনুষ্ঠান চায়! যত কম সম্ভব আঘাত পাওয়ার চেষ্টা করো!
+challenge_concertencore_unlock,Beat the story mission 'Concert' to unlock this challenge!,এই চ্যালেঞ্জ খুলতে কাহিনির 'কনসার্ট' মিশন শেষ করো!
+challenge_planetsurvival_name,Planet Survival,গ্রহের টিকে থাকা
+challenge_planetsurvival_description,Get as many nomad kills as you can in 60 seconds!,60 সেকেন্ডে যত বেশি সম্ভব যাযাবরকে ধ্বংস করো!
+challenge_stayyoung_name,Stay Young,তরুণই থাকো
+challenge_stayyoung_description,Don't grow into a planet for as long as possible! \nDon't leave the circle!,যতক্ষণ সম্ভব গ্রহে পরিণত হওয়া এড়াও!\nবৃত্তের বাইরে যেয়ো না!
+challenge_planetstealer_name,Planet Stealer,গ্রহচোর
+challenge_planetstealer_description,"Explore and steal as many planets as you can from other stars. \nAs soon as you lose a stolen planet, challenge over. \nNo collision damage.",ঘুরে দেখো আর অন্য নক্ষত্রদের কাছ থেকে যত বেশি সম্ভব গ্রহ চুরি করো।\nচুরি করা কোনো গ্রহ হারালেই চ্যালেঞ্জ শেষ।\nসংঘর্ষে ক্ষতি হবে না।
+challenge_getawayagain_name,Getaway Again,আবার পলায়ন
+challenge_getawayagain_description,Getaway time again! Try to take as little damage as possible!,আবার পালানোর সময়! যত কম সম্ভব ক্ষতি পাওয়ার চেষ্টা করো!
+challenge_getawayagain_unlock,Beat the story mission 'Heist' to unlock this challenge!,এই চ্যালেঞ্জ আনলক করতে কাহিনির ‘ডাকাতি’ মিশন শেষ করো!
+challenge_darkdodger_name,Dark Dodger,অন্ধকার এড়িয়ে চলো
+challenge_darkdodger_description,Avoid the dark matter asteroids for as long as possible. \nDon't leave the circle!,যতক্ষণ সম্ভব অন্ধকার পদার্থের গ্রহাণুগুলো এড়িয়ে চলো।\nবৃত্তের বাইরে যেয়ো না!
+challenge_atom_name,Atom,পরমাণু
+challenge_atom_description,Knock the red planets out of the circle. \nKeep the blue planets in the circle. \nNo collision damage.,লাল গ্রহগুলোকে বৃত্ত থেকে বের করে দাও।\nনীল গ্রহগুলোকে বৃত্তের মধ্যে রাখো।\nসংঘর্ষে ক্ষতি হবে না।
+challenge_atom_fail,Don't let the blue planet out of the circle!,নীল গ্রহটিকে বৃত্তের বাইরে যেতে দিয়ো না!
+challenge_slingshot_name,Slingshot,গুলতি
+challenge_slingshot_description,Travel outwards through a sea of black holes.,কৃষ্ণগহ্বরের সমুদ্র পেরিয়ে বাইরের দিকে এগোও।
+challenge_starduel_name,Chaos Duel,বিশৃঙ্খলার দ্বন্দ্ব
+challenge_starduel_description,A duel of epic proportions. \nDestroy the opposing system in the fastest possible time.,এক মহাকাব্যিক দ্বন্দ্ব।\nযত দ্রুত সম্ভব প্রতিপক্ষের সিস্টেম ধ্বংস করো।
+challenge_geometry_name,Zombie Geometry,জম্বি জ্যামিতি
+challenge_geometry_description,Survive as long as you can.,যতক্ষণ সম্ভব টিকে থাকো।
+challenge_snowfight_name,Snowball Fight,তুষারগোলকের লড়াই
+challenge_snowfight_description,Gain a point by hitting the enemy star with an ice planet. \nLose a point if you get hit by an ice planet! \nFinishes when either star loses all their planets.,বরফের গ্রহ দিয়ে শত্রু নক্ষত্রকে আঘাত করে এক পয়েন্ট পাও।\nবরফের গ্রহের আঘাত পেলে এক পয়েন্ট হারাবে!\nযেকোনো এক নক্ষত্রের সব গ্রহ হারালে খেলা শেষ।
+challenge_snowfight_run,Don't run away!,পালিয়ো না!
+challenge_snowfight_destroy,That's just not sporting now is it.,"এটা তো মোটেই খেলোয়াড়সুলভ হলো না, তাই না?"
+objective_supremacy_name,Supremacy,আধিপত্য
+objective_supremacy_description,As a star have an orbiting life planet with 100 kills.,নক্ষত্র হয়ে 100টি হত্যার রেকর্ড আছে এমন একটি জীবন্ত গ্রহকে কক্ষপথে রাখো।
+objective_asteroidnursery_name,Asteroid Nursery,গ্রহাণুর আঁতুড়ঘর
+objective_asteroidnursery_description,Have 15 asteroid moons around your planet.,তোমার গ্রহের চারপাশে 15টি গ্রহাণুকে উপগ্রহ হিসেবে রাখো।
+objective_bigcrunch_name,Big Crunch,মহাসংকোচন
+objective_bigcrunch_description,Grow so large you absorb the whole universe.,এত বড় হও যে পুরো মহাবিশ্বকে গ্রাস করতে পারো।
+objective_betrayal_name,Betrayal,বিশ্বাসঘাতকতা
+objective_betrayal_description,Grow to a black hole from a multi star system.,একাধিক নক্ষত্রের সিস্টেম থেকে বেড়ে কৃষ্ণগহ্বর হও।
+objective_entity_name,The Entity,সেই সত্তা
+objective_entity_description,What is the entity?,সেই সত্তাটি কী?
+objective_superclock_name,Super Clock,সুপার ঘড়ি
+objective_superclock_description,Get 10 planets in your system orbiting clockwise.,তোমার সিস্টেমের 10টি গ্রহকে ঘড়ির কাঁটার দিকে ঘোরাও।
+objective_overcrowding_name,Overcrowding,অতিরিক্ত ভিড়
+objective_overcrowding_description,Get the maximum possible life in your system.,তোমার সিস্টেমে যতটা সম্ভব বেশি জীবনের বিকাশ ঘটাও।
+objective_elite_name,Elite,অভিজাত
+objective_elite_description,Make a 6 star system.,6টি নক্ষত্র নিয়ে একটি সিস্টেম তৈরি করো।
+objective_speedcycle_name,Speed Cycle,গতির চক্র
+objective_speedcycle_description,Go from Big Bang to Big Crunch in under 20 minutes. No god options or respawning in a menu.,মহাবিস্ফোরণ থেকে মহাসংকোচনে পৌঁছাও 20 মিনিটের কম সময়ে। ঈশ্বরীয় বিকল্প বা মেনু থেকে পুনরাবির্ভাব চলবে না।
+objective_flyingblind_name,Flying Blind,অন্ধ উড়ান
+objective_flyingblind_description,Go from a brand new black hole to Big Crunch without dying or respawning. No god options.,নতুন কৃষ্ণগহ্বর থেকে মৃত্যু বা পুনরাবির্ভাব ছাড়া মহাসংকোচনে পৌঁছাও। ঈশ্বরীয় বিকল্প চলবে না।
+objective_gentle_name,Gentle But Firm,কোমল কিন্তু দৃঢ়
+objective_gentle_description,"Complete the 2nd part of the ""Fine Art"" mission without dying and without evolved life on your planet or god options.","মৃত্যু, গ্রহে বিবর্তিত জীবন বা ঈশ্বরীয় বিকল্প ছাড়া ‘চারুশিল্প’ মিশনের 2য় অংশ শেষ করো।"
+objective_ninja_name,Ninja,নিনজা
+objective_ninja_description,"Complete each of the ""Assassin"" mission parts without dying and no god options.",মৃত্যু বা ঈশ্বরীয় বিকল্প ছাড়া 'ঘাতক' মিশনের প্রতিটি অংশ শেষ করো।
+objective_igotthis_name,I Got This,আমি পারব
+objective_igotthis_description,"Kill all the attacking ships in the first part of the ""Heist"" mission before completing it. No god options.",ঈশ্বরীয় বিকল্প ছাড়া ‘ডাকাতি’ মিশনের প্রথম অংশ শেষ করার আগে সব আক্রমণকারী মহাকাশযান ধ্বংস করো।
+objective_hoboStar_name,Hobo Star,যাযাবর নক্ষত্র
+objective_hoboStar_description,"Start the 3rd part of the ""Duel"" mission as a single star, no planets, no god options and beat it in under 3 minutes.","একটি নক্ষত্র হয়ে, গ্রহ ও ঈশ্বরীয় বিকল্প ছাড়া 'দ্বন্দ্ব' মিশনের 3য় অংশ শুরু করে 3 মিনিটের কম সময়ে জেতো।"
+objective_imlate_name,I'm Late!,আমার দেরি হয়ে গেছে!
+objective_imlate_description,"Complete the first part of the ""Concert"" mission in under 1 minute and with no god options.",ঈশ্বরীয় বিকল্প ছাড়া 1 মিনিটের কম সময়ে 'কনসার্ট' মিশনের প্রথম অংশ শেষ করো।
+objective_phantom_name,Planetary Soloist,গ্রহের একক শিল্পী
+objective_phantom_description,"Complete the second part of the ""Concert"" mission with no evolved life on your planet and with no god options.",গ্রহে বিবর্তিত জীবন ও ঈশ্বরীয় বিকল্প ছাড়া 'কনসার্ট' মিশনের দ্বিতীয় অংশ শেষ করো।
+objective_kitties_name,Why did you kill me?,আমাকে মারলে কেন?
+objective_kitties_description,Why?,কেন?
+objective_lost_name,Get Lost,দূর হও
+objective_lost_description,Get Lost.,দূর হও।
+objective_grindstar_name,Grind Star,গ্রাইন্ড স্টার
+objective_grindstar_description,Make a 40 star system.,40টি নক্ষত্রের একটি সিস্টেম তৈরি করো।
+objective_idontsuck_name,"Dude, I Don't Suck!","আরে, আমি এতটাও খারাপ নই!"
+objective_idontsuck_description,Beat all the missions without using God options.,ঈশ্বরীয় বিকল্প ব্যবহার না করে সব মিশন শেষ করো।
+objective_darkchampion_name,Dark Champion,অন্ধকারের চ্যাম্পিয়ন
+objective_darkchampion_description,Beat the final boss as a dark matter star. No god options.,ঈশ্বরীয় বিকল্প ছাড়া অন্ধকার পদার্থের নক্ষত্র হয়ে শেষ বসকে হারাও।
+objective_masterthief_name,Master Thief,ওস্তাদ চোর
+objective_masterthief_description,"Steal 10 planets on the ""Planet Stealer"" challenge mission.",গ্রহচোর চ্যালেঞ্জ মিশনে 10টি গ্রহ চুরি করো।
+objective_challengenovice_name,Challenge Novice,চ্যালেঞ্জে নবীন
+objective_challengenovice_description,Complete every challenge mission with any score.,যেকোনো স্কোরে প্রতিটি চ্যালেঞ্জ মিশন শেষ করো।
+objective_challengepro_name,Challenge Pro,চ্যালেঞ্জে পাকা খেলোয়াড়
+objective_challengepro_description,Complete every challenge mission with a hard level score.,কঠিন স্তরের স্কোর নিয়ে প্রতিটি চ্যালেঞ্জ মিশন শেষ করো।
+objective_snowfight_name,Snowflake Star,তুষারকণা নক্ষত্র
+objective_snowfight_description,"Get 4 points in the star challenge mission ""Snowball Fight"".",নক্ষত্রের 'তুষারগোলকের লড়াই' চ্যালেঞ্জ মিশনে 4 পয়েন্ট পাও।
+stat_time_name,Play Time,খেলার সময়
+stat_traveldistance_name,Distance Travelled,অতিক্রান্ত দূরত্ব
+stat_asteroidsdestroyed_name,Asteroids Destroyed,ধ্বংস করা গ্রহাণু
+stat_planetsdestroyed_name,Planets Destroyed,ধ্বংস করা গ্রহ
+stat_starsdestroyed_name,Stars Destroyed,ধ্বংস করা নক্ষত্র
+stat_shipsdestroyedbyyourlife_name,Ships Destroyed by Your Life,তোমার জীবেরা যে মহাকাশযানগুলো ধ্বংস করেছে
+stat_mostasteroidsaroundplanet_name,Most Asteroids Around your Planet,তোমার গ্রহের চারপাশে সর্বাধিক গ্রহাণু
+stat_fastestspeedcycle_name,Fastest Speed Cycle Time,সবচেয়ে দ্রুত গতিচক্রের সময়
+stat_largestMultiStarSystem_name,Largest Multi-Star System,বৃহত্তম বহু-নক্ষত্র সিস্টেম

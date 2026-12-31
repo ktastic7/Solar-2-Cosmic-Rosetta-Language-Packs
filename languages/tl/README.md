@@ -9,6 +9,17 @@ Hanapin ang Tagalog pack sa listahan ng mga release at i-download ang ZIP. Bago 
 - [I-download ang Tagalog patch](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/releases/download/v0.2.0/Solar2-Tagalog-v002.zip)
 - [Lahat ng wika](../../README.md#language-tl)
 
+## Tumulong sa pagpapahusay ng salin
+
+Inaanyayahan namin ang mga katutubong nagsasalita ng Tagalog, lalo na ang mahusay din sa English, na suriin ang kawastuhan at natural na daloy ng salin. Makakatulong din ang mga manlalaro sa pagsubok ng pack, pag-uulat ng problema sa pagpapakita ng teksto, o pagmumungkahi ng bagong wika. Hindi kailangang marunong mag-program; kung gusto mo, maaari mong hilinging maisama sa credits ang iyong pampublikong username.
+
+Sa translation file, ihambing ang English na teksto sa kasalukuyang salin sa Tagalog. Para direktang magmungkahi ng pagbabago sa pamamagitan ng pull request, i-edit lamang ang column na translation at panatilihin ang mga key, English na teksto, espesyal na marker at line break. Kung hindi ka pamilyar sa GitHub, sapat nang magbukas ng issue na naglalaman ng mungkahi mo.
+
+- [Tingnan at i-edit ang translation file](TRANSLATIONS.csv)
+- [Magmungkahi ng pagwawasto](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/issues/new?template=translation-correction.md)
+- [Magpadala ng ulat ng pagsubok sa laro](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/issues/new?template=language-pack-testing.md)
+- [Gabay sa pag-aambag (English)](../../CONTRIBUTING.md)
+
 ## Pag-install ng Tagalog patch
 
 Solar 2 — Tagalog Rosetta patch v002

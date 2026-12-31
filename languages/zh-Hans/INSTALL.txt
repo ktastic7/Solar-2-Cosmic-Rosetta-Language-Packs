@@ -1,0 +1,14 @@
+Solar 2 — Rosetta 简体中文补丁 v003
+
+本指南仅适用于已测试的 Windows 构建版本。此补丁为实验性预览，已通过数据和字体图集检查，游戏内显示、排版、不同 GPU 上的加载表现及母语审校仍待验证。请保留备份。
+
+1. 退出游戏。在 Documents\My Games\Solar2 中找到 config.txt。“文档”文件夹可能已移动或重定向，例如移到 OneDrive，请按实际位置查找。
+2. 备份 config.txt。如果 Content\Languages\strung.zh.txt 已存在，也请先备份该文件。
+3. 不要叠加安装简体中文、阿拉伯语文字版或孟加拉语这三种字体包。如果已安装其他字体包，请先移除该补丁并从可靠备份恢复原始四个字体。然后在 Solar2.exe 所在目录下，备份 Content\Fonts 中原始的 Venus_10.xnb、Venus_12.xnb、Venus_14.xnb 和 Venus_30.xnb，再安装本包。
+4. 解压 ZIP，将 Content 文件夹与 Solar2.exe 旁的 Content 文件夹合并。按提示替换四个 Venus 字体文件，保留 Content\Languages\strung.en.txt。
+5. 打开 config.txt，在现有 AvailableLanguages 列表中加入 zh，保留 en 和其他已有代码。如果原来只有英语，可写为 AvailableLanguages=en,zh
+6. 启动游戏，在设置中选择中文并应用。如果未生效，退出游戏，将现有 Language 项改为 Language=zh，保存后重新启动游戏。
+7. 如果没有中文选项，检查 config.txt 是否位于实际使用的文档目录、列表中是否有 zh，以及 strung.zh.txt 是否位于正在运行的游戏的 Content\Languages 下。若出现方框、错位或加载失败，请检查四个字体是否均已替换且未混用其他字体包，并记录显卡型号与问题画面。
+8. 卸载时先退出游戏。恢复备份的四个字体文件，并恢复原有的 strung.zh.txt；若安装前没有该文件，则删除补丁中的 strung.zh.txt。选择英语或将现有的 Language 项改为 Language=en。仅在不再需要中文时从 AvailableLanguages 删除 zh，保留其他代码。也可从备份恢复 config.txt 以找回之前的设置。
+
+本补丁基于用户提供的社区中文译稿。

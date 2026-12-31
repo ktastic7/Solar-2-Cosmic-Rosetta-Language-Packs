@@ -1,0 +1,570 @@
+key,english,translation
+menu_back,Back,رجوع
+menu_okay,OK,موافق
+menu_confirm,Confirm,تأكيد
+menu_cancel,Cancel,إلغاء
+menu_complete,Complete,مكتمل
+menu_incomplete,Incomplete,غير مكتمل
+menu_continue,Continue,متابعة
+menu_exit,Exit,خروج
+menu_applyandexit,Apply Settings and Exit,تطبيق الإعدادات والخروج
+menu_notdemo,Not available in demo.,غير متاح في النسخة التجريبية.
+menu_start,Start,ابدأ
+message_select,<Enter> -,<Enter> -
+message_cancel,<Esc> -,<Esc> -
+message_selectx,<A> -,<A> -
+message_cancelx,<B> -,<B> -
+message_selectt,Tap -,لمس -
+message_cancelt,Tap -,لمس -
+message_demosave,Progress cannot be saved in the demo version.,لا يمكن حفظ التقدم في النسخة التجريبية.
+missions_timeremaining,Time Remaining:,الوقت المتبقي:
+missions_distancetravelled,Distance Travelled:,المسافة المقطوعة:
+missions_timepopup_over,Mission Time:,وقت المهمة:
+missions_timepopup_under,{0} mins {1} secs,{0} د {1} ث
+missions_speedcycle_over,Speed Cycle Time:,زمن دورة السرعة:
+missions_introcutscene,"If you wish to make an apple pie from scratch, \nyou must first invent the universe. \n                                                                   - Carl Sagan",إذا أردت صنع فطيرة تفاح من الصفر،\nفعليك أولا أن تبتكر الكون.\n- كارل ساغان
+missions_godmodeunlocked_1_1,God Options are now fully unlocked.,تم فتح خيارات الإله بالكامل.
+missions_godmodeunlocked_1_2,God Options are now almost fully unlocked. \nTo unlock Dark Matter beat the game without god options!,أصبحت خيارات الإله مفتوحة بالكامل تقريبا.\nلفتح المادة المظلمة، أنه اللعبة دون استخدام خيارات الإله!
+missions_godmodeunlocked_2,Need something to do? Try to get all the achievements. \nSee how large you can grow a multi-star system! \nPlenty of Challenge Missions to beat!,هل تبحث عن شيء تفعله؟ حاول الحصول على كل الإنجازات.\nشاهد إلى أي حجم يمكنك تنمية نظام متعدد النجوم!\nهناك الكثير من مهام التحدي لتنجزها!
+missions_godmodeunlocked_2x,Need something to do? Try to get all the awards. Some are very tough. \nSee how large you can grow a multi-star system! \nPlenty of Challenge Missions to beat!,هل تبحث عن شيء تفعله؟ حاول الحصول على كل الجوائز. بعضها صعب جدا.\nشاهد إلى أي حجم يمكنك تنمية نظام متعدد النجوم!\nهناك الكثير من مهام التحدي لتنجزها!
+missions_godmodeunlocked_cheat,Try completing all the missions without god options! \nThen you'll unlock dark matter in the God Options menu.,حاول إكمال جميع المهام دون استخدام خيارات الإله!\nستفتح عندها المادة المظلمة في قائمة خيارات الإله.
+missions_godmodeunlocked_cheatbeaten,Dark Matter now unlocked in God Options.,تم فتح المادة المظلمة في خيارات الإله.
+missions_bigcrunch,"You haven't finished you know, I still have tasks for you to do. \nDo you still want to be a god like me? Prove it. Beat my missions.",لم تنته بعد، فما زالت لدي مهام لك.\nأتريد أن تصبح إلها مثلي؟ أثبت ذلك وأكمل مهامي.
+splash_pc,Press <ENTER> or <START>,اضغط <ENTER> أو <START>
+splash_xbox,Press <START>,اضغط <START>
+splash_tablet,Tap to START,المس للبدء
+splash_tabletdemo,Tap to START Demo,المس لبدء النسخة التجريبية
+safemode_message,"Safe Mode: \nIf the game crashed after the title screen, use safe mode. \nIt will reduce performance, but is otherwise is no different from normal mode.",الوضع الآمن:\nإذا تعطلت اللعبة بعد شاشة العنوان، فاستخدم الوضع الآمن.\nسيقلل الأداء، لكنه لا يغير اللعبة خلاف ذلك.
+safemode_activate,Activate Safe Mode,تفعيل الوضع الآمن
+safemode_deactivate,Deactivate Safe Mode,إيقاف الوضع الآمن
+safemode_on,Safe Mode: On,الوضع الآمن: مفعل
+safemode_off,Safe Mode: Off,الوضع الآمن: متوقف
+safemode_description,Game not working? Tap here,اللعبة لا تعمل؟ المس هنا
+pause_return,Return To Game,العودة إلى اللعبة
+pause_missions,Missions - Story,المهام - القصة
+pause_challenge,Missions - Challenges,المهام - التحديات
+pause_savedsystems,Saved Systems,الأنظمة المحفوظة
+pause_basicrespawn,Basic Respawn,إعادة الظهور الأساسية
+pause_objectives,Achievements,الإنجازات
+pause_objectivesx,Awards,الجوائز
+pause_purchase,Get Full Version,احصل على النسخة الكاملة
+pause_controls,Controls,عناصر التحكم
+pause_physics,God Options,خيارات الإله
+pause_options,Options,الخيارات
+pause_exit,Save and Exit,حفظ وخروج
+pause_save,Save Progress,حفظ التقدم
+pause_stats,Stats:,الإحصاءات:
+pause_statstime,{0} hours {1} mins,{0} ساعة {1} دقيقة
+pause_godon,God Options are Active,خيارات الإله مفعلة
+pause_darkon,Dark Matter is Active,المادة المظلمة مفعلة
+pause_credits1,Created and Developed by:,إنشاء وتطوير:
+pause_credits2,Music and Sounds by:,الموسيقى والأصوات:
+pause_cannotrespawn,Cannot respawn at this time.,لا يمكن إعادة الظهور الآن.
+pause_areyousure,Are you sure you want to exit? \nYour current system will be saved.,هل تريد الخروج؟\nسيتم حفظ نظامك الحالي.
+pause_saveandexit,Save and Exit,حفظ وخروج
+pause_saveprogress,Progress has been saved. \nYou can now exit the game.,تم حفظ التقدم.\nيمكنك الآن الخروج من اللعبة.
+pause_areyouxboxnoprofile,You need to sign back into your account on this controller to save. \nYou can either exit without saving or sign in.,عليك تسجيل الدخول مجددا إلى حسابك على وحدة التحكم للحفظ.\nيمكنك الخروج دون حفظ أو تسجيل الدخول.
+pause_exittrial,Progress is not saved during the demo version. \nAre you sure you want to exit?,لا يحفظ التقدم في النسخة التجريبية.\nهل تريد الخروج؟
+pause_savetrial,Progress is not saved during the demo version.,لا يحفظ التقدم في النسخة التجريبية.
+pause_exitnosave,Exit without Saving,الخروج دون حفظ
+pause_xboxtrialfail,You must be signed in to Xbox LIVE \nand be allowed to purchase games.,يجب تسجيل الدخول إلى Xbox LIVE\nوالسماح لك بشراء الألعاب.
+pause_xboxsignin,Sign In,تسجيل الدخول
+basicrespawn_title,Select an Object to respawn as:,اختر جسما لتظهر على هيئته:
+basicrespawn_needunlock,You must play as the object ingame to unlock it.,عليك اللعب على هيئة هذا الجسم داخل اللعبة لفتحه.
+controls_title,Controls:,عناصر التحكم:
+controls_movement,Movement:,الحركة:
+controls_absorb,Absorb Smallest Object:,امتصاص أصغر جسم:
+controls_asteroid,Absorb All Asteroids:,امتصاص كل الكويكبات:
+controls_planet,Absorb Selected Planet:,امتصاص الكوكب المحدد:
+controls_toggleinterface,Toggle Interface:,إظهار أو إخفاء الواجهة:
+controls_interfaceup,Cycle Interface Up:,التنقل لأعلى في الواجهة:
+controls_interfacedown,Cycle Interface Down:,التنقل لأسفل في الواجهة:
+controls_abort,Abort Mission:,إلغاء المهمة:
+options_title,Options:,الخيارات:
+options_fullscreen,Fullscreen,ملء الشاشة
+options_windowed,Windowed,في نافذة
+options_borderless,Borderless Windowed,نافذة بلا حدود
+options_resolution,Resolution,الدقة
+options_displaymode,Display Mode,وضع العرض
+options_musicvolume,Music Volume,مستوى صوت الموسيقى
+options_soundvolume,Effects Volume,مستوى صوت المؤثرات
+options_rumble,Controller Rumble,اهتزاز وحدة التحكم
+options_language,Language,اللغة
+options_tutorials,Reset Tutorials,إعادة ضبط الدروس
+options_clearall,Clear All Data,مسح كل البيانات
+options_clearmissions,Clear All Story Mission Progress,مسح تقدم جميع مهام القصة
+options_god,Special Options,الخيارات الخاصة
+options_relative,Virtual Gamepad,وحدة تحكم افتراضية
+options_orientation,Orientation,الاتجاه
+options_scaling,Interface Scaling,حجم الواجهة
+options_rumble1,On,تشغيل
+options_rumble2,Off,إيقاف
+options_relative0,None,بلا
+options_relative1,Left,يسار
+options_relative2,Right,يمين
+options_resolution_description,Automatic will set the resolution to your current monitor resolution. \nThis is the recommended setting unless you are having performance issues.,تضبط الدقة تلقائيا على دقة شاشتك الحالية.\nيوصى بهذا الإعداد ما لم تواجه مشكلات في الأداء.
+options_displaymode_description,,
+options_musicvolume_description,,
+options_soundvolume_description,,
+options_rumble_description,,
+options_language_description,Choose from currently installed languages. \nYou may need to save and exit then restart the game.,اختر من اللغات المثبتة حاليا.\nقد تحتاج إلى حفظ اللعبة والخروج ثم تشغيلها مجددا.
+options_tutorials_description,Select this option if you want to replay all of the ingame tutorials.,اختر هذا الخيار لإعادة جميع الدروس داخل اللعبة.
+options_clearall_description,Clear all of the saved game data and restarts the game.,يمسح كل بيانات اللعبة المحفوظة ويعيد تشغيلها.
+options_clearmissions_description,Clears all progress on story missions. This does not clear things unlocked through missions.,يمسح تقدم جميع مهام القصة دون مسح ما فتحته عبر المهام.
+options_god_description,,
+options_scaling_description,,
+options_relative_description,Use a virtual gamepad instead of touch anywhere. \nSee controls for more instructions.,استخدم وحدة تحكم افتراضية بدلا من لمس أي مكان.\nراجع عناصر التحكم لمزيد من التعليمات.
+options_clearareyousure,Are you sure you want to clear all game data? \nIt will be like you just started playing.,هل تريد مسح كل بيانات اللعبة؟\nستعود اللعبة إلى حالتها عند بدء اللعب.
+options_clearmissionsareyousure,Are you sure you want to clear all mission progress? \nThis will not clear anything unlocked through missions.,هل تريد مسح تقدم جميع المهام؟\nلن يمسح ذلك ما فتحته عبر المهام.
+options_cleartutorialsareyousure,Are you sure you want to reset the tutorials?,هل تريد إعادة ضبط الدروس؟
+options_orientation_description,Set the Landscape Orientation,اضبط اتجاه الشاشة على الوضع الأفقي
+options_orientation0,Sensor,المستشعر
+options_orientation1,Forced Left,يسار إجباري
+options_orientation2,Forced Right,يمين إجباري
+god_title,Special Options:,الخيارات الخاصة:
+god_physics,God Options:,خيارات الإله:
+god_gravfactor,Gravity Factor,معامل الجاذبية
+god_collisiondamage,Collision Damage Factor,معامل ضرر الاصطدام
+god_playerspeed,Player Speed Factor,معامل سرعة اللاعب
+god_lifebuild,Life Build Time Factor,معامل زمن البناء لدى الكائنات الحية
+god_lifeships,Life Extra Ships,سفن إضافية للكائنات الحية
+god_lifeturrets,Life Extra Turrets,أبراج دفاعية إضافية للكائنات الحية
+god_shipspeed,Ships Speed Factor,معامل سرعة السفن
+god_clearboss,Clear Boss Mission Progress,مسح تقدم مهمة الزعيم
+god_starcolor,Star Color Mode,وضع لون النجم
+god_spawnmode,Instant Spawn Menu,قائمة التوليد الفوري
+god_actionmode,Action Mode,وضع التصرف
+god_darkmatter,Dark Matter,المادة المظلمة
+god_default,Reset to Default,استعادة الافتراضيات
+god_unlock,Unlocks when you first reach {0} % story mission completion.,يفتح عند بلوغ {0} ٪ من تقدم مهام القصة.
+god_unlock2,Unlocks when you complete all story missions.,يفتح عند إكمال كل مهام القصة.
+god_unlock3,Unlocks when you complete all story missions with no cheating.,يفتح عند إكمال كل مهام القصة دون غش.
+god_gravfactor_description,Gravity Multiplier Factor. \n1 is normal gravity. 2 is double strength gravity. Negative values will repel instead of attract.,معامل الجاذبية.\n1 للجاذبية العادية و2 لضعفها. القيم السالبة تسبب التنافر.
+god_collisiondamage_description,Collision Damage Multiplier Factor. \n1 is normal damage. 2 is double damage in collisions. 0 is no damage during collisions.,معامل ضرر الاصطدام.\n1 للضرر العادي و2 لضعفه و0 لمنع ضرر الاصطدام.
+god_playerspeed_description,Player Speed Multiplier Factor. \n1 is normal player speed. 2 is double player speed.,معامل سرعة اللاعب.\n1 للسرعة العادية و2 لضعفها.
+god_lifebuild_description,Life Build Time Multiplier Factor. \n1 is normal build time. 0 is no build times (instant).,معامل زمن البناء لدى الكائنات الحية.\n1 للزمن العادي و0 للبناء الفوري.
+god_lifeships_description,Extra Ship Slots. \nAllows life to build extra ships.,خانات سفن إضافية.\nتسمح للكائنات الحية ببناء سفن إضافية.
+god_lifeturrets_description,Extra Turret Slots. \nAllows life to build extra turrets.,خانات أبراج دفاعية إضافية.\nتسمح للكائنات الحية ببناء أبراج دفاعية إضافية.
+god_shipspeed_description,Ship Speed Factor. \n1 is normal speed. 2 is double speed.,معامل سرعة السفن.\n1 للسرعة العادية و2 لضعفها.
+god_clearboss_description,Clear progress on the boss mission so you can replay it.,يمسح تقدم مهمة الزعيم لتتمكن من لعبها مجددا.
+god_default_description,Resets all the variables to their default state.,يعيد كل المتغيرات إلى قيمها الافتراضية.
+god_starcolor_description,Graphical options for stars.,خيارات رسومات النجوم.
+god_spawnmode_description,Activate the spawn buttons. Use {0} to cycle through the options. \nUse:{1} and Left Click to spawn.,فعل أزرار التوليد. استخدم {0} للتنقل بين الخيارات.\nاستخدم {1} وزر الفأرة الأيسر للتوليد.
+god_spawnmode_descriptiont,"Activate the spawn buttons. \nWith ""Shoot At"" and ""Place At"" use double tap. \nIf the menu overlaps with the virtual gamepad reduce interface scaling in options.",فعل أزرار التوليد.\nالمس مرتين مع «إطلاق نحو» و«وضع عند».\nإذا تداخلت القائمة مع وحدة التحكم الافتراضية، قلل حجم الواجهة في الخيارات.
+god_darkmatter_description,Select to respawn as a dark matter asteroid and enter a dangerous new universe.,اختر الظهور مجددا ككويكب من المادة المظلمة ودخول كون خطير جديد.
+god_actionmode_description,'Absorb' is normal action. \n'Shoot Outwards' shoots orbiting things when absorb pressed.,«الامتصاص» هو الإجراء العادي.\n«الإطلاق للخارج» يطلق الأجسام المدارية عند الضغط على الامتصاص.
+god_defaultareyousure,Are you sure you want to reset all the values?,هل تريد إعادة كل القيم؟
+god_darkmatterareyousure,Are you sure you want to spawn as a dark matter asteroid? \nYou will lose your current system.,هل تريد الظهور ككويكب من المادة المظلمة؟\nستفقد نظامك الحالي.
+god_clearbossareyousure,Are you sure you want to clear progress on the boss mission? \nGod mode will remain unlocked.,هل تريد مسح تقدم مهمة الزعيم؟\nسيظل وضع الإله مفتوحا.
+god_starcolor0,Normal,عادي
+god_starcolor1,Cycling Slow,تغير بطيء
+god_starcolor2,Cycling Fast,تغير سريع
+god_starcolor3,On Speed,حسب السرعة
+god_spawnmode0,Off,متوقف
+god_spawnmode1,Nearby,قريب
+god_spawnmode2,Shoot,إطلاق
+god_spawnmode3,Place At,وضع عند
+god_spawnmode4,Shoot At,إطلاق نحو
+god_spawntitle0,None,لا شيء
+god_spawntitle1,Asteroid,كويكب
+god_spawntitle2,Dark Matter,المادة المظلمة
+god_spawntitle3,Planet,كوكب
+god_spawntitle4,Star,نجم
+god_spawntitle5,Black Hole,ثقب أسود
+god_actionmode0,Absorb,امتصاص
+god_actionmode1,Shoot Outwards,إطلاق للخارج
+objectivesscreen_instructions,Achievements are passive and can be completed in your own time.,الإنجازات لا تحتاج إلى تفعيل ويمكن إكمالها في وقتك الخاص.
+objectivesscreen_instructionsx,Awards are passive and can be completed in your own time.,يمكن نيل الجوائز في أي وقت دون الحاجة إلى تفعيلها.
+slots_title,Saved Systems:,الأنظمة المحفوظة:
+slots_description,You can save your current system and respawn later. \nYour current system is saved and loaded automatically when you quit and reload the game.,يمكنك حفظ نظامك الحالي والظهور به لاحقا.\nيحفظ نظامك تلقائيا عند الخروج ويستعاد عند تشغيل اللعبة مجددا.
+slots_empty,Empty,فارغ
+slots_planet,Planet,كوكب
+slots_planets,Planets,كواكب
+slots_stars,Stars,نجوم
+slots_asteroid,Asteroid,كويكب
+slots_asteroids,Asteroids,كويكبات
+slots_savecurrent,Save Current System,حفظ النظام الحالي
+slots_respawn,Respawn as this System,الظهور مجددا على هيئة هذا النظام
+slots_nosystemtosave,You have no system to save!,ليس لديك نظام لحفظه!
+slots_override,Are you sure you want to override this slot? \nYou can't undo this change.,هل تريد استبدال هذا الموضع؟\nلا يمكنك التراجع عن التغيير.
+slots_loadempty,You need to save a system into this slot first!,عليك حفظ نظام في هذا الموضع أولا!
+slots_challenge,You cannot save a system during a challenge mission!,لا يمكنك حفظ نظام أثناء مهمة تحدي!
+missionscreen_title,Story Missions Progress:,تقدم مهام القصة:
+missionscreen_description,Play missions by following mission arrows ingame (turn on the interface). \nSelect a completed mission here to replay it. \nComplete without God Options for green completion!,العب المهام باتباع أسهم المهام داخل اللعبة بعد إظهار الواجهة.\nاختر مهمة مكتملة لإعادة لعبها.\nأكملها دون خيارات الإله لتظهر باللون الأخضر!
+missionscreen_asteroid_title,Asteroid,كويكب
+missionscreen_planet_title,Planet,كوكب
+missionscreen_star_title,Star,نجم
+missionscreen_asteroidtree1,Assassin,القاتل
+missionscreen_asteroidtree2,Fun and Games,المرح والألعاب
+missionscreen_asteroidtree3,Extinction,الانقراض
+missionscreen_asteroidtree4,Best Friend,أفضل صديق
+missionscreen_planettree1,Nomad Love,حب التائهين
+missionscreen_planettree2,Experiment,تجربة
+missionscreen_planettree3,Fine Art,فن جميل
+missionscreen_planettree4,Concert,حفل موسيقي
+missionscreen_startree1,Duel,مبارزة
+missionscreen_startree2,Invaders,الغزاة
+missionscreen_startree3,Brethren,الإخوة
+missionscreen_startree4,Heist,السطو
+missionscreen_areyousure,Are you sure you want to clear progress for this mission?,هل تريد مسح تقدم هذه المهمة؟
+missionscreen_wrongbody1,You have to be playing as an asteroid first!,عليك اللعب ككويكب أولا!
+missionscreen_wrongbody2,You have to be playing as a planet first!,عليك اللعب ككوكب أولا!
+missionscreen_wrongbody3,You have to be playing as a star first!,عليك اللعب كنجم أولا!
+missionscreen_notcompleted,You have to find and beat the mission first before you can replay it! \nTurn on the interface and follow the arrows!,عليك العثور على المهمة وإكمالها قبل إعادتها!\nأظهر الواجهة واتبع الأسهم!
+missionscreen_challenge,Can't start a mission while a challenge mission is active.,لا يمكنك بدء مهمة أثناء نشاط مهمة تحدي.
+missionscreen_no,Can't start a mission right now.,لا يمكنك بدء مهمة الآن.
+planet_small,Small Planet,كوكب صغير
+planet_life,Life Planet,كوكب حي
+star_small,Small Star,نجم صغير
+star_medium,Medium Star,نجم متوسط
+star_large,Large Star,نجم كبير
+star_neutron,Neutron Star,نجم نيوتروني
+asteroid,Asteroid,كويكب
+black_hole,Black Hole,ثقب أسود
+interface_mass,Mass:,الكتلة:
+interface_progress,Progress:,التقدم:
+interface_shield,Shield:,الدرع:
+interface_evolution,Evolution:,التطور:
+interface_xp,Exp:,الخبرة:
+interface_kills,Kills:,القتلى:
+interface_planets,Planets:,الكواكب:
+interface_to,To,إلى
+interface_missionapi_presscontinue_pc,Press <ENTER> to continue,اضغط <ENTER> للمتابعة
+interface_missionapi_presscontinue_xbox,Press <X> to continue,اضغط <X> للمتابعة
+interface_missionapi_presscontinue_tablet,Tap text to continue,المس النص للمتابعة
+interface_missionapi_yesorno_pc,<Y>: OK     <N>: Cancel,<Y>: موافق     <N>: إلغاء
+interface_missionapi_yesorno_xbox,<X>: OK     <Y>: Cancel,<X>: موافق     <Y>: إلغاء
+interface_menu,Menu,القائمة
+interface_showinterface,Show Interface,إظهار الواجهة
+interface_hideinterface,Hide Interface,إخفاء الواجهة
+interface_abort,Abort Mission,إيقاف المهمة
+mission_intro_message1,Welcome to the Universe.,مرحبا بك في الكون.
+mission_intro_message2,"First things first, a tutorial. \nUse the <ARROW KEYS> or <WASD> to move.",لنبدأ بدرس تعليمي.\nاستخدم <ARROW KEYS> أو <WASD> للتحرك.
+mission_intro_message2x,"First things first, a tutorial. \nUse the {0} to move.",لنبدأ بدرس تعليمي.\nاستخدم {0} للتحرك.
+mission_intro_message2t,"First things first, a tutorial. Touch the screen and hold to move. \nA virtual gamepad is also available in the Options menu.",لنبدأ بدرس تعليمي. المس الشاشة مع الاستمرار للتحرك.\nتتوفر وحدة تحكم افتراضية في الخيارات.
+mission_intro_message4,Press {0} to toggle the interface and monitor your progress. \nYou can also use <Middle Mouse Button>.,اضغط {0} لتبديل الواجهة ومراقبة تقدمك.\nيمكنك أيضا استخدام <Middle Mouse Button>.
+mission_intro_message4x,Use {2} to toggle the interface on or off.\nOr press {0} or {1} to turn it on. \nPress both at the same time to turn it off.,استخدم {2} لإظهار الواجهة أو إخفائها.\nأو اضغط {0} أو {1} لإظهارها.\nاضغط الاثنين معا لإخفائها.
+mission_intro_message4t,Tap the 'Show/Hide Interface' button above to monitor your progress.,المس زر «إظهار أو إخفاء الواجهة» أعلاه لمراقبة تقدمك.
+mission_intro_message5,Press <ESC> to pause and bring up the menu. Some useful things there.,اضغط <ESC> للإيقاف المؤقت وفتح القائمة. فيها أشياء مفيدة.
+mission_intro_message5x,Press <START> to pause and bring up the menu. Some useful things there.,اضغط <START> للإيقاف المؤقت وفتح القائمة. فيها أشياء مفيدة.
+mission_intro_message5t,Tap the 'Menu' button above to pause the game and bring up the game menu. \nYou can respawn to a different object in the Basic Respawn menu.,المس زر «القائمة» أعلاه لإيقاف اللعبة مؤقتا وفتح القائمة.\nيمكنك الظهور بجسم آخر من قائمة إعادة الظهور الأساسية.
+mission_intro_message3,"Want to grow? Try smashing hard into other asteroids. \nDo it now, I'll wait.",تريد أن تكبر؟ اصطدم بكويكبات أخرى بقوة.\nافعل ذلك الآن، سأنتظر.
+mission_intro_message6,I have many missions for you to do for me. \nJust follow the arrows while the interface is visible.,لدي مهام كثيرة لتنجزها لي.\nاتبع الأسهم حين تكون الواجهة ظاهرة.
+mission_intro_message7,You can abort a mission with {0}.,يمكنك إيقاف المهمة باستخدام {0}.
+mission_intro_message7x,You can abort a mission with {0}.,يمكنك إيقاف المهمة باستخدام {0}.
+mission_intro_message7t,"To abort a mission you are currently in, tap the 'Abort Mission' button above. \nYou can also abort tutorials, but I don't recommend it!",لإيقاف المهمة الحالية، المس زر «إيقاف المهمة» أعلاه.\nيمكنك أيضا إيقاف الدروس، لكنني لا أنصح بذلك!
+mission_intro_message8,"That should be all the info you need for now! \nFeel free to explore, grow or do my missions. \nBeat all my missions and I'll have a reward for you.",هذه كل المعلومات التي تحتاجها الآن!\nاستكشف أو كبر أو نفذ مهامي كما تشاء.\nأكمل كل مهامي وسأمنحك مكافأة.
+mission_intro_demo1,If you were playing the full version I'd have missions for you. \nOh well... I'll just sit here twiddling my thumbs...,لو كنت تلعب النسخة الكاملة لكانت لدي مهام لك.\nحسنا... سأجلس هنا وأحرك إبهامي من الملل...
+mission_intro_demo2,twiddle twiddle \nFeel free to explore around and grow though.,أحرك إبهامي، أحرك إبهامي...\nلا بأس، استكشف واكبر كما تشاء.
+mission_trial_message1,"The demo version is okay.... if you like that sort of thing. \nI'm sure you don't though, you're too handsome for that.",النسخة التجريبية لا بأس بها... إن كنت تحب هذا النوع من الأشياء.\nأظنك لا تحبه، فأنت وسيم أكثر من اللازم.
+mission_trial_message2,New polls are in! Cool people have the full version. \nAre you cool? You could be.,ظهرت نتائج الاستطلاع! الرائعون يملكون النسخة الكاملة.\nهل أنت رائع؟ يمكنك أن تكون كذلك.
+mission_trial_message3,"Demo demo demo demo demo demo demo demo demo demo. \nStill doesn't feel right, no matter how much I say it.",ديمو ديمو ديمو ديمو ديمو ديمو ديمو ديمو ديمو.\nما زالت الكلمة لا تبدو صحيحة مهما كررتها.
+mission_trial_message4,The full version has 150% more awesome. \nHow can you live knowing you aren't fully awesome?,النسخة الكاملة أروع بنسبة 150%.\nكيف تعيش وأنت تعلم أنك لست رائعا بالكامل؟
+mission_trial_message5,"Fine then, be that way. \nI'd love you forever if you got the full version, but no... \n... Meanie.",حسنا كما تريد.\nكنت سأحبك إلى الأبد لو حصلت على النسخة الكاملة، لكن لا...\nيا قاسي القلب.
+mission_trial_message6,:(,:(
+mission_trial_triedlevelup,"Sorry, you can't grow above a blue star in the demo. \nI'd fix it for you, but I'm far too underpaid...",آسف، لا يمكنك تجاوز حجم النجم الأزرق في النسخة التجريبية.\nكنت سأصلح ذلك لك، لكن راتبي ضئيل جدا...
+mission_introplanet_message1,Planets will lose mass if they collide with things. \nPlanets need to absorb orbiting asteroids to grow.,تفقد الكواكب كتلتها عند الاصطدام بالأشياء.\nتحتاج الكواكب إلى امتصاص الكويكبات المدارية لكي تكبر.
+mission_introplanet_message2,Move alongside asteroids to bring them into orbit. \nPress {0} to absorb the smallest. \nPress {1} to absorb them all.,تحرك بجوار الكويكبات لإدخالها في المدار.\nاضغط {0} لامتصاص أصغرها.\nاضغط {1} لامتصاصها كلها.
+mission_introplanet_message2x,Move alongside asteroids to bring them into orbit. \nPress {0} to absorb the smallest. \nPress {1} to absorb them all.,تحرك بجوار الكويكبات لإدخالها في المدار.\nاضغط {0} لامتصاص أصغرها.\nاضغط {1} لامتصاصها كلها.
+mission_introplanet_message2t,Move alongside asteroids to bring them into orbit. \nTap the planet to absorb all asteroids into it.,تحرك بجوار الكويكبات لإدخالها في المدار.\nالمس الكوكب لامتصاص كل الكويكبات إليه.
+mission_introlife_message1,"Life grows on large enough planets. \nHowever you can't control it, it'll just do its own thing.",تنمو الحياة على الكواكب الكبيرة بما يكفي.\nلكن لا يمكنك التحكم بها، فهي تفعل ما تشاء.
+mission_introlife_message2,Nuture it and grow it and you'll find it's a helpful ally. \nSome times though it'll just be a pest.,اعتن بها وساعدها على النمو وستجدها حليفا مفيدا.\nلكنها أحيانا تصبح مصدر إزعاج.
+mission_introstar_message1,Move across a planet to pull it into orbit. Takes a bit of practice. \nPress {0} to absorb the smallest object in your system.,مر فوق كوكب لجذبه إلى المدار. يتطلب ذلك بعض التدريب.\nاضغط {0} لامتصاص أصغر جسم في نظامك.
+mission_introstar_message1x,Move across a planet to pull it into orbit. Takes a bit of practice. \nPress {0} to absorb the smallest object in your system.,مر فوق كوكب لجذبه إلى المدار. يتطلب ذلك بعض التدريب.\nاضغط {0} لامتصاص أصغر جسم في نظامك.
+mission_introstar_message1t,Move across a planet to pull it into orbit. Takes a bit of practice. \nYou can drag a planet into your star to absorb it. \nOr Double tap it!,مر فوق كوكب لجذبه إلى المدار. يتطلب ذلك بعض التدريب.\nاسحب الكوكب إلى نجمك لامتصاصه.\nأو المسه مرتين!
+mission_introstar_message2,Press {0} to absorb all the asteroids in your system. \nThat way you won't accidentally absorb a planet.,اضغط {0} لامتصاص كل الكويكبات في نظامك.\nبهذا لا تمتص كوكبا بالخطأ.
+mission_introstar_message2x,Press {0} to absorb all the asteroids in your system. \nThat way you won't accidentally absorb a planet.,اضغط {0} لامتصاص كل الكويكبات في نظامك.\nبهذا لا تمتص كوكبا بالخطأ.
+mission_introstar_message2t,Tap your star to absorb all asteroids in your system. \nTap a planet to absorb all its asteroids.,المس نجمك لامتصاص كل الكويكبات في نظامك.\nالمس كوكبا لامتصاص كل كويكباته.
+mission_introstar_message3,Use {0} and {1} to cycle through your system. \nPress {2} to absorb the currently selected planet.,استخدم {0} و{1} للتنقل في نظامك.\nاضغط {2} لامتصاص الكوكب المحدد.
+mission_introstar_message3x,Use {0} and {1} to cycle through your system. \nPress {2} to absorb the currently selected planet.,استخدم {0} و{1} للتنقل في نظامك.\nاضغط {2} لامتصاص الكوكب المحدد.
+mission_introstar_message3t,Tap the interface in the top left to cycle through your system. \nOr just tap an object to select it.,المس الواجهة أعلى اليسار للتنقل في نظامك.\nأو المس جسما لتحديده.
+mission_introstar_message4,You can also use <Left Mouse Click> to select an object. \n<Right Mouse Click> on an object to absorb all asteroids or a planet!,يمكنك أيضا استخدام <Left Mouse Click> لتحديد جسم.\nاستخدم <Right Mouse Click> على جسم لامتصاص كل الكويكبات أو كوكب!
+mission_introrespawn_message1,If you are destroyed during a mission I'll respawn you to how you were \nwhen you started the mission. I'm nice like that.,إذا دمرت أثناء مهمة فسأعيدك إلى حالتك عند بدء المهمة.\nأنا لطيف إلى هذا الحد.
+mission_introsaved_message1,That's a nice system you got there. \nBe a shame if anything were to happen to it...,لديك نظام جميل هنا.\nسيكون من المؤسف أن يحدث له شيء...
+mission_introsaved_message2,"You should pause and go to ""Saved Systems"" in the menu. \nThere you can save and reload systems any time! Neat!",أوقف اللعبة مؤقتا واذهب إلى «الأنظمة المحفوظة» في القائمة.\nهناك يمكنك حفظ الأنظمة واستعادتها في أي وقت! رائع!
+mission_introblackhole_message1,The only thing that can defeat a black hole is an even bigger black hole! \nBlack holes larger than you will be notified with red arrows.,لا يهزم الثقب الأسود إلا ثقب أسود أكبر منه!\nتشير الأسهم الحمراء إلى الثقوب السوداء الأكبر منك.
+mission_assassin1_message1,I need you to do a bit of dirty work for me. \nSome rogue ships need to be brought down. Here's the first one.,أحتاج منك أن تقوم ببعض الأعمال القذرة من أجلي.\nعلينا إسقاط بعض السفن المارقة. هذه أولها.
+mission_assassin1_success,"Good, good. I'll be in touch.",جيد، جيد. سأتواصل معك.
+mission_assassin1_dead,"Don't worry, I won't punish you for that. \nJust get back in there and finish the job. \nYou may not be able to kill it directly.",لا تقلق، لن أعاقبك على ذلك.\nعد إلى هناك وأنه العمل.\nقد لا تستطيع تدميرها مباشرة.
+mission_assassin2_message1,You may need to get a bit more creative this time. \nDestroy this ship any way you can.,قد تحتاج هذه المرة إلى شيء من الابتكار.\nدمر هذه السفينة بأي طريقة تستطيعها.
+mission_assassin2_success,Great work. I think you're ready for the big leagues.,عمل رائع. أظنك مستعدا للمنافسات الكبرى.
+mission_assassin2_dead,You may need to lure this ship into danger such as enemy ships. \nGet back in there!,قد تحتاج إلى استدراج السفينة إلى الخطر، مثل سفن الأعداء.\nعد إلى هناك!
+mission_assassin3_message1,This is the hard one. Use what you have learned. \nDestroy this miserable little ship.,هذه هي المهمة الصعبة. استخدم ما تعلمته.\nدمر هذه السفينة الصغيرة البائسة.
+mission_assassin3_success,"Excellent, you have done well. \nBut you have outlived your usefulness here.",ممتاز، أحسنت العمل.\nلكن فائدتك هنا انتهت.
+mission_assassin3_dead,Very unprofessional. But I am a patient individual. \nGet back in there and kill that ship.,تصرف غير احترافي. لكنني شخص صبور.\nعد إلى هناك ودمر تلك السفينة.
+mission_missileavoider1_message1,"I've thought up a fun little game for you to play. \nIt's called ""don't die when I spawn missiles either side of you in a few seconds"".",فكرت في لعبة صغيرة مسلية لك.\nاسمها «لا تمت عندما أظهر صواريخ على جانبيك بعد ثوان قليلة».
+mission_missileavoider1_success,That was fun wasn't it!,كان ذلك ممتعا، أليس كذلك؟
+mission_missileavoider1_fail,"No no no, that's not how you play!",لا، لا، لا! هكذا لا تلعبها!
+mission_missileavoider1_popup,Missiles Left:,الصواريخ المتبقية:
+mission_missileavoider2_message1,"So, that was fun with a few missiles to avoid. \nSo in theory, it'll be HEAPS more fun with HEAPS more missiles! \nLets try.",كان تجنب بضعة صواريخ ممتعا.\nإذن نظريا سيصبح الأمر أمتع بكثير مع صواريخ أكثر بكثير!\nلنجرب.
+mission_missileavoider2_success,Great! I'll think up how to make it even more fun.,رائع! سأفكر في طريقة لجعلها أمتع.
+mission_missileavoider2_fail,Well that was heaps more fun for me at least.,حسنا، كان ذلك أمتع لي على الأقل.
+mission_stardodger_message1,"Bigger is better, we all know that. \nSo instead of throwing missiles at you, I'll throw stars at you! \nFlawless logic.",الأكبر أفضل، هذا معروف.\nلذا بدلا من رمي الصواريخ عليك، سأرمي النجوم!\nمنطق لا يخطئ.
+mission_stardodger_success,"Well, until I figure out how to throw universes at you, \nI think we're done here.",حسنا، إلى أن أكتشف كيف أرمي الأكوان عليك،\nأظن أننا انتهينا هنا.
+mission_stardodger_fail,Most fun ever.,أمتع وقت على الإطلاق.
+mission_kamikaze1_msg1_1,"Oh god, the dinosaurs on that planet have discovered space travel. \nDinosaurs in space? Yeah, we're screwed.",يا إلهي، ديناصورات ذلك الكوكب اكتشفت السفر الفضائي!\nديناصورات في الفضاء؟ نعم، نحن في ورطة.
+mission_kamikaze1_msg1_2,"But wait, there is hope! Their shields are vulnerable to asteroids! \nCrash into that planet and save the universe! Timing is everything.",لكن انتظر، هناك أمل! دروعهم ضعيفة أمام الكويكبات!\nاصطدم بالكوكب وأنقذ الكون! التوقيت هو كل شيء.
+mission_kamikaze1_msg2_1,"Heh, looks like they weren't so tough after all. \nBut oh no, another dinosaur planet! Quick, crash into it!",يبدو أنهم لم يكونوا بتلك القوة.\nلكن لا، كوكب ديناصورات آخر! أسرع واصطدم به!
+mission_kamikaze1_success,"The universe is safe once again. \nOn behalf of the 10 quadrillion life forms that live here, thank you.",الكون آمن مجددا.\nشكرا نيابة عن 10 كوادريليونات من أشكال الحياة التي تسكنه.
+mission_kamikaze1_dead,This mission is too important to punish you for death! \nNow get in there and crash into that planet! Timing is everything.,هذه المهمة أهم من أن أعاقبك على الموت!\nعد واصطدم بالكوكب! التوقيت مهم.
+mission_kamikaze2_msg1_1,It turns out the dinosaur planet you destroyed before was just a scout. \nWe have now located the dinosaur home system.,اتضح أن كوكب الديناصورات الذي دمرته كان مجرد كشاف.\nحددنا الآن موقع نظامهم الأصلي.
+mission_kamikaze2_msg1_2,Head over to the forward command post. \nI'll have more instructions for you when you get there.,توجه إلى مركز القيادة الأمامي.\nسأعطيك تعليمات إضافية حين تصل.
+mission_kamikaze2_msg2_1,"I'll send in the troops to distract the enemy. \nUse our secret weapon, a dark matter asteroid, to destroy the system.",سأرسل القوات لتشتيت العدو.\nاستخدم سلاحنا السري، كويكب المادة المظلمة، لتدمير النظام.
+mission_kamikaze2_msg2_2,"Be careful, it will destroy anything near it when it is destroyed. \nDestroy the dinosaurs, then return to base.",احذر، سيدمر كل شيء قريب منه عندما يدمر.\nدمر الديناصورات ثم عد إلى القاعدة.
+mission_kamikaze2_msg3_1,"That's it! Now, back to the command post!",هذا هو! الآن عد إلى مركز القيادة!
+mission_kamikaze2_success,"It's over, it's finally over. \nNever will the dinosaurs terrorize asteroid kind again.",انتهى الأمر، انتهى أخيرا.\nلن ترهب الديناصورات الكويكبات مجددا.
+mission_kamikaze2_dead,This mission is too important to tolerate death. \nCome back when you are ready.,هذه المهمة أهم من أن أسمح بموتك.\nعد حين تكون مستعدا.
+mission_bestfriend_message1,Your bestest friend asteroid in the whole wide world is back in town! \nBut they need your help!,أعز صديق لك من الكويكبات عاد إلى المدينة!\nلكنه يحتاج إلى مساعدتك!
+mission_bestfriend_message2,Help your friend become a planet. \nIt's the least you can do after all they've done for you in the past.,ساعد صديقك على أن يصبح كوكبا.\nهذا أقل ما تفعله بعد كل ما قدمه لك سابقا.
+mission_bestfriend_success,You are a true friend.,أنت صديق حقيقي.
+mission_bestfriend_dead,"You've let your bestest friend down. \nBut worse, you've let yourself down...",خذلت أعز صديق لك.\nوالأسوأ أنك خذلت نفسك...
+mission_bestfriend_fail2,They trusted you and that is how you repay them... \nYou sir are a monster.,لقد وثق بك صديقك وهكذا ترد له الجميل...\nأنت وحش حقا.
+mission_bestfriend_popup,Best Friend Mass:,كتلة الصديق:
+mission_xenosplanet1_message1,Looks like a group of those pesky white nomads are after you. \nDefend yourself!,يبدو أن مجموعة من الرحل البيض المزعجين تطاردك.\nدافع عن نفسك!
+mission_xenosplanet1_success,You have such sexy beaches. \nNo wonder they want to 'settle' on you...,لديك شواطئ جذابة جدا.\nلا عجب أنهم يريدون «الاستقرار» عليك...
+mission_xenosplanet1_fail,Looks like they're too rough for you!,يبدو أنهم أقسى مما تحتمل!
+mission_xenosplanet2_message1,Looks like those ships didn't get the message before. \nWatch out!,يبدو أن تلك السفن لم تفهم الرسالة سابقا.\nاحذر!
+mission_xenosplanet2_success,"Look at you, flaunting your huge... mountains. \nThey can't help it!",انظر إليك تستعرض جبالك الهائلة...\nلا يستطيعون مقاومة الإغراء!
+mission_xenosplanet2_fail,More self-defense classes for you I think!,أظنك تحتاج إلى مزيد من دروس الدفاع عن النفس!
+mission_xenosplanet3_message1,"Uh oh, those ships are making one last try! \nMake it known that you're already taken!",أوه، تلك السفن تحاول للمرة الأخيرة!\nأخبرهم بأنك مرتبط بالفعل!
+mission_xenosplanet3_success,You're a strong independent planet in a star's world! \nNo one's gonna get you down! Well done!,أنت كوكب قوي ومستقل في عالم نجم!\nلن يهزمك أحد! أحسنت!
+mission_xenosplanet3_fail,"Annnnd... now you're pregnant. \n... Wait, what?",وها أنت الآن... حامل.\n... لحظة، ماذا؟
+mission_duelplanet1_message1,Here is a planet full of skunks. \nI need you to exterminate it.,ها هو كوكب مليء بالظربان.\nأريدك أن تقضي عليه.
+mission_duelplanet1_success,"And they're dead. \nWhat if I told you that there were no skunks, just cute kitties? \nWould you have still killed them?",وها قد ماتوا.\nماذا لو قلت لك إنه لم يكن هناك ظربان بل قطط لطيفة؟\nهل كنت ستقتلها أيضا؟
+mission_duelplanet1_fail,"Oh boy, their stench really got to you.",يا إلهي، رائحتهم أثرت فيك حقا.
+mission_duelplanet1_run,"No need to run, they don't smell that bad.",لا داعي للهرب، رائحتهم ليست بتلك السوء.
+mission_duelplanet2_message1,"Here's a cute kitty star system. But are they really? \nYou have a choice, destroy the planets or run away.",هذا نظام نجمي لقطط لطيفة. لكن هل هي كذلك حقا؟\nلديك خيار، دمر الكواكب أو اهرب.
+mission_duelplanet2_msgdestroy,"Did you hear that? What was that? \nSounded like a foul, disgusting skunk dying.",هل سمعت ذلك؟ ما كان ذلك؟\nبدا كصوت ظربان قذر يموت.
+mission_duelplanet2_success,"Can you see what the life actually is? I can't. \nIt's whatever you want it to be I guess, you can never find out at this scale. \nExperiment passed.",هل تستطيع رؤية ماهية الحياة حقا؟ أنا لا أستطيع.\nأظن أنها ما تريدها أن تكون، لا يمكنك معرفة ذلك بهذا الحجم.\nنجحت التجربة.
+mission_duelplanet2_fail,Experimental Findings: Inconclusive.,نتائج التجربة غير حاسمة.
+mission_duelplanet2_save,"You have saved them! \nWell done, you passed the test.",لقد أنقذتهم!\nأحسنت، اجتزت الاختبار.
+mission_pruning1_message1,This solar system sculpture is over 150 trillion years old. \nIt is a divine example of neo-cosmological design.,عمر منحوتة النظام الشمسي هذه أكثر من 150 تريليون سنة.\nإنها مثال إلهي للتصميم الكوني الجديد.
+mission_pruning1_message2,"Clear all the dirty asteroid moons from this piece. \nBut do not touch anything else, not even slightly.",أزل كل الأقمار الكويكبية القذرة من هذه القطعة.\nلكن لا تلمس أي شيء آخر، ولو قليلا.
+mission_pruning1_success,"Ahh, a priceless piece restored to perfection. \nThe eyes of many will thank you.",آه، تحفة لا تقدر بثمن عادت إلى كمالها.\nستشكرك عيون كثيرة.
+mission_pruning1_fail,"Now is not the time for your ""suicide"" performance art!",ليس هذا وقت فن الأداء «الانتحاري»!
+mission_pruning1_fail_destroyed,How could you? Do you have any idea what the restoration bill will be?,كيف استطعت؟ هل تعرف كم ستكلف عملية الترميم؟
+mission_orbitfixer_message1,I accidentally set up this avant-garde piece wrong. \nAll the orbits need to be going anti-clockwise! Please fix it! \nNo punishment for destroying yourself.,أعددت هذه التحفة الطليعية بشكل خاطئ.\nيجب أن تدور كل المدارات عكس عقارب الساعة! أصلحها!\nلا عقوبة على تدمير نفسك.
+mission_orbitfixer_success,Interactive art at its finest. \nThank you for participating.,الفن التفاعلي في أبهى صوره.\nشكرا على مشاركتك.
+mission_orbitfixer_fail,The world has lost its finest beauty at the hands of an oaf.,فقد العالم أجمل تحفه على يد أحمق.
+mission_pruning2_message1,"Sigh, some philistine lifeforms are at it again. \nThey have taken residence in one of my finest sculptures.",آه، عادت بعض الكائنات التي لا تقدر الفن إلى فعلتها.\nاتخذت من إحدى أجمل منحوتاتي منزلا.
+mission_pruning2_message2,"Quickly, reduce the mass on those planets so no life can live there! \nBut don't destroy or lose anything! This art is irreplaceable!",بسرعة، قلل كتلة تلك الكواكب حتى لا تتمكن أي حياة من العيش عليها!\nلكن لا تدمر أو تفقد شيئا! هذا الفن لا يعوض!
+mission_pruning2_success,"Ah, simply divine, the work of the gods!",آه، عمل الآلهة بكل بساطة!
+mission_pruning2_fail,How droll.,يا لها من دعابة.
+mission_pruning2_fail2,You're one of them aren't you! Fiend! \nAway with you!,أنت واحد منهم، أليس كذلك؟ أيها الشرير!\nابتعد عني!
+mission_untouchableplanet_message1,"Good news dude, I've found an audition for you!",خبر سار يا صديقي، وجدت لك تجربة أداء!
+mission_untouchableplanet_message2,"But be careful, don't touch anything or your equipment will break! \nDon't worry about ships though, those scorch marks clean easy.",لكن احذر، لا تلمس شيئا وإلا تعطلت معداتك!\nأما السفن فلا تقلق بشأنها، فآثار الحروق التي تتركها سهلة التنظيف.
+mission_untouchableplanet_success,"Alright! You got the gig! You're going to be.... the stage! \nYeah, I know, not the best job, but oh well, better than nothing.",حسنا! حصلت على الدور! ستكون... المسرح!\nأعرف، ليس أفضل عمل، لكنه أفضل من لا شيء.
+mission_untouchableplanet_fail,"Come on, we can't present you like that!",هيا، لا يمكننا تقديمك بهذا الشكل!
+mission_planetdodger_message1,"Right! All is ready, finish reading this message and start the show! \nWatch out for crazy fans though, they might want to get on the stage!",كل شيء جاهز! أكمل قراءة الرسالة وابدأ العرض!\nاحذر المعجبين المجانين، فقد يريدون الصعود إلى المسرح!
+mission_planetdodger_success,"Man, that was so awesome. What a great show. \nNice work.",يا له من عرض مذهل.\nعمل رائع.
+mission_planetdodger_fail,"Oh come on, it was just getting good! It's ruined now...",هيا، كان العرض قد بدأ يتحسن! أفسدته الآن...
+mission_duelstar2_message1,"Okay kid, think you can be the champ? \nTake down this star system. Lets see what you can do.",حسنا يا فتى، أتظن أنك تستطيع أن تصبح البطل؟\nاهزم هذا النظام النجمي ولنر ما تستطيع فعله.
+mission_duelstar2_success,"You have your first victory. But don't get cocky, long road ahead.",حققت أول انتصار. لا تغتر، الطريق طويل.
+mission_duelstar2_fail,That's what I thought.,هذا ما ظننته.
+mission_duelstar2_run,You'll never become the champ by running kid.,لن تصبح بطلا بالهرب يا فتى.
+mission_duelstar3_message1,"Time to go pro, here's your first professional bout. \nMake me proud kid.",حان وقت الاحتراف، هذه أول مباراة احترافية لك.\nاجعلني فخورا بك.
+mission_duelstar3_success,"Well, you've nearly topped the charts in your weight division. \nNearly...",كدت تتصدر فئة وزنك.\nكدت فقط...
+mission_duelstar3_fail,"Eh, don't worry about it kid. \nNo one can see your failure in the black.",لا تقلق يا فتى.\nلا أحد يرى فشلك في ظلمة الفضاء.
+mission_duelstar3_run,"Yeah, go on, keep running... coward.",نعم، واصل الهرب... أيها الجبان.
+mission_duelstar4_message1,"Well kid, this is it. Fighting the champion. \nYou think you got what it takes?",حسنا يا فتى، حان وقت مواجهة البطل.\nأتظن أنك قادر على ذلك؟
+mission_duelstar4_success,All hail the new champion!,تحية للبطل الجديد!
+mission_duelstar4_fail,You were never gonna win kid. Glad I put money on the other guy.,لم تكن لتفوز أبدا يا فتى. سعيد بأنني راهنت على خصمك.
+mission_duelstar4_run,You are a disgrace to the sport. \nWinners don't run.,أنت عار على الرياضة.\nالفائزون لا يهربون.
+mission_xenosstar1_message1,"Watch out, ALIENS!!!!!!!",احذر، كائنات فضائية!!!!!!!
+mission_xenosstar1_success,"Phew, that was close. Are they even aliens? I dunno.",كان ذلك قريبا. هل هم فضائيون فعلا؟ لا أدري.
+mission_xenosstar1_fail,They got you.,لقد أمسكوا بك.
+mission_xenosstar2_message1,More aliens! They're probably after your resources!,مزيد من الفضائيين! لعلهم يريدون مواردك!
+mission_xenosstar2_success,Mission Accomplished.,تمت المهمة.
+mission_xenosstar2_fail,Looks like those missiles got to you.,يبدو أن تلك الصواريخ أصابتك.
+mission_xenosstar3_message1,"Wait, the war isn't over! Here they come again!",انتظر، الحرب لم تنته! ها هم يعودون!
+mission_xenosstar3_success,"Well, all the aliens are dead. Is that what peace is? \nOh well, whatever works.",حسنا، مات كل الفضائيين. أهذا هو السلام؟\nعلى كل حال، أي شيء ينفع.
+mission_xenosstar3_fail,You give in far too easily.,تستسلم بسهولة شديدة.
+mission_lifeprotector1_msg1_1,You wish to join the Brethren of the Holy Hole? \nYour first task is that of the missionary.,أتريد الانضمام إلى إخوة الثقب المقدس؟\nمهمتك الأولى هي العمل التبشيري.
+mission_lifeprotector1_msg1_2,Convert this small planet by showing you can protect it. \nGo find it now.,اجعل هذا الكوكب الصغير ينضم إليك بإظهار قدرتك على حمايته. \nاذهب وابحث عنه الآن.
+mission_lifeprotector1_msg2_1,"Protect that planet, brother star! \nShow it why it should trust you!",احم ذلك الكوكب يا أخي النجم!\nأره لماذا ينبغي أن يثق بك!
+mission_lifeprotector1_success,You have shown why your way is the righteous way. \nMany a planet will flock to you!,أظهرت أن طريقك هو الطريق القويم.\nستتهافت عليك كواكب كثيرة!
+mission_lifeprotector1_fail,"That is not how you show strength, brother...",هكذا لا تظهر القوة يا أخي...
+mission_lifeprotector1_deadplanet,How can you be trusted with followers if you cannot protect just one?,كيف نأتمنك على الأتباع إن لم تستطع حماية واحد فقط؟
+mission_untouchablestar_msg1_1,You will need to have at least 4 planet followers \nbefore you can start this mission. Collect them now or abort.,تحتاج إلى أربعة كواكب تابعة على الأقل\nقبل بدء المهمة. اجمعها الآن أو أوقف المهمة.
+mission_untouchablestar_msg2_1,"Your next test brother star, is that of the pilgrimage. \nYou must travel to far off places and protect your followers.",اختبارك التالي يا أخي النجم هو الحج.\nعليك السفر إلى أماكن بعيدة وحماية أتباعك.
+mission_untouchablestar_msg2_2,"Don't let any asteroids, planets or stars collide with your system. \nIf you ever have less than 4 planet followers, you will fail.",لا تدع كويكبات أو كواكب أو نجوما تصطدم بنظامك.\nإذا قل عدد أتباعك عن أربعة فستفشل.
+mission_untouchablestar_success,You have protected your followers and made it to the destination. \nYou have done well brother.,حميت أتباعك ووصلت إلى وجهتك.\nأحسنت يا أخي.
+mission_untouchablestar_success10,You managed to protect 10 followers! Remarkable! \nThe holy hole has rewarded you by blessing your followers.,تمكنت من حماية 10 أتباع! مذهل!\nكافأك الثقب المقدس بمباركة أتباعك.
+mission_untouchablestar_fail,"You must protect your followers brother, do not let harm come to them!",عليك حماية أتباعك يا أخي، لا تدع الأذى يصيبهم!
+mission_untouchablestar_failmany,Do not attempt to protect more followers than you are able! \nYou are not strong enough to protect so many!,لا تحاول حماية أكثر مما تستطيع!\nلست قويا بما يكفي لحماية هذا العدد!
+mission_untouchablestar_lostplanet,You need at least 4 followers to complete this mission!,تحتاج إلى أربعة أتباع على الأقل لإكمال المهمة!
+mission_stripperstar_message1,You have shown yourself to be worthy. You may now meet the holy hole. \nHonor it by feeding it 6 of your followers. \nYou may need to convert more.,أثبت أنك جدير. يمكنك الآن لقاء الثقب المقدس.\nأكرمه بإطعامه 6 من أتباعك.\nقد تحتاج إلى إقناع المزيد.
+mission_stripperstar_success,"Your sacrifices have been accepted. \nYou have passed all the tests, brother star. Welcome.",قبلت قرابينك.\nاجتزت كل الاختبارات يا أخي النجم. أهلا بك.
+mission_stripperstar_fail,You dare fail in front of your god? \nFor shame...,أتجرؤ على الفشل أمام إلهك؟\nيا للعار...
+mission_stripperstar_fail_hole,........................................................... \n............................................................ \n..............................................................,........................................................... \n............................................................ \n..............................................................
+mission_stripperstar_fail_suck,Do not get too close to our god! His power will consume you!,لا تقترب كثيرا من إلهنا! ستلتهمك قوته!
+mission_stripperstar_popup,Sacrifices:,القرابين:
+mission_planetstealer1_msg1_1,I'm planning a big heist and I need you to get something for me. \nA guard has a security swipe card planet that we need.,أخطط لعملية سطو كبيرة وأحتاج منك شيئا.\nلدى أحد الحراس كوكب بطاقة مرور أمنية نحتاجه.
+mission_planetstealer1_msg1_2,You'll need to take the swipe card planet quickly. \nAs soon as you take it they'll send in backup.,عليك أخذ كوكب البطاقة بسرعة.\nما إن تأخذه حتى يرسلوا التعزيزات.
+mission_planetstealer1_msg2_1,Yes! Now quickly bring it to our scanning facility!,نعم! أسرع وأحضره إلى منشأة الفحص!
+mission_planetstealer1_msg3_1,"Well, you've destroyed all the security. \nNow hurry up!",حسنا، لقد دمرت كل الحراسة.\nأسرع الآن!
+mission_planetstealer1_success,"Great work, we have what we needed. \nWe'll be in touch.",عمل رائع، حصلنا على ما نحتاجه.\nسنتواصل معك.
+mission_planetstealer1_fail_dead,"Oh well, at least replacing you will be easy.",حسنا، على الأقل سيكون استبدالك سهلا.
+mission_planetstealer1_fail_swipe,You see that thing that you did just there... \nDon't do it again...,أتذكر ما فعلته للتو؟\nلا تفعله مجددا...
+mission_planetstealer1_fail_lost,Be careful with it! You must have it in orbit!,احذر عليه! يجب أن يبقى في مدارك!
+mission_planetstealer1_fail_lostcom,"Where is it? You don't have it.... \nLook, just get another swipe card later...",أين هو؟ ليس معك...\nحسنا، احصل على بطاقة أخرى لاحقا...
+mission_planetstealer2_msg1_1,That swipe card planet has given us access to the security center. \nWe will need those passwords and instructions to get any further.,أتاح لنا كوكب البطاقة الدخول إلى المركز الأمني.\nنحتاج إلى كلمات السر والتعليمات لنواصل.
+mission_planetstealer2_msg1_2,Planets orbiting stars around here have some sort of security mainframe. \nGet any 3 stolen planets in orbit and we'll have all the data we need.,الكواكب التي تدور حول النجوم هنا تملك حاسوبا أمنيا مركزيا.\nاجعل أي 3 كواكب مسروقة تدور حولك لنحصل على كل البيانات.
+mission_planetstealer2_success,"Excellent, that's what we needed. The team is all clear to go. \nWe'll need you again soon when we need to escape.",ممتاز، هذا ما احتجناه. الفريق مستعد للانطلاق.\nسنحتاجك مجددا قريبا للهرب.
+mission_planetstealer2_fail_dead,You've let the team down.,لقد خذلت الفريق.
+mission_planetstealer2_popup,Stolen Planets:,الكواكب المسروقة:
+mission_getaway_message1,"Target has been successfully secured, but this place is alarmed. \nThe police will get here fast, so you'll need to evade them. \nDon't get lost or destroyed!",أمنا الهدف بنجاح، لكن الإنذار يعمل هنا.\nستصل الشرطة بسرعة، لذا عليك تفاديها.\nلا تضل الطريق ولا تدعها تدمرُك!
+mission_getaway_success,That's it! We've escaped!! \nWE DID IT DUDE!!!! WE DID IT!!!!!!,هذا كل شيء! هربنا!!\nفعلناها يا صديقي!!!! فعلناها!!!!!!
+mission_getaway_fail,Great.... we've been caught and arrested.... \nIn a few billion years when we've served our jail time we'll try again...,رائع... قبضوا علينا واعتقلونا...\nبعد بضعة مليارات من السنين حين ننهي العقوبة سنحاول مجددا...
+mission_getaway_offroad,"You've evaded them, I guess, but now we're totally lost. \n.........",أظنك أفلت منهم، لكننا ضللنا الطريق تماما.\n.........
+mission_finalbossmessage_message1,"Well bugger me, you've done all my tasks.",يا للعجب، أنجزت كل مهامي.
+mission_finalbossmessage_message2,As a reward I can give you special god powers!,كمكافأة يمكنني منحك قوى إلهية خاصة!
+mission_finalbossmessage_message3,Just step on over to my office and I'll sort you out.,تعال إلى مكتبي وسأرتب لك الأمر.
+mission_finalbossmessage_message4,You'll need to be a star first though. \nOnly works for stars.,عليك أن تصبح نجما أولا.\nهذا لا يعمل إلا للنجوم.
+mission_finalboss_msg1_1,Yeah.... Turns out giving you special god powers is a lot of paperwork...... \nInstead I'll just destroy you. Easier for us both I'd say.,نعم... اتضح أن منحك قوى إلهية يتطلب الكثير من الأوراق......\nسأدمرك بدلا من ذلك. أسهل لكلينا.
+mission_finalboss_msg2_1,"Ha, you won't get anywhere doing that!",ها، لن تصل إلى شيء هكذا!
+mission_finalboss_msg2_2,"Pfft, I didn't even need that star. It was holding me back.",لم أكن أحتاج ذلك النجم أصلا. كان يعيقني.
+mission_finalboss_msg2_3,sif,وكأنني كنت أحتاج إليه!
+mission_finalboss_msg2_4,"Hey, look over there! Squirrel nuggets!",مهلا، انظر هناك! لقيمات السنجاب!
+mission_finalboss_msg2_5,Stop that!,توقف عن ذلك!
+mission_finalboss_msg2_6,Uh oh.,أوه لا.
+mission_finalboss_fail,"Sorry, my office isn't open to the dead.",آسف، مكتبي غير مفتوح للموتى.
+mission_finalboss_fail2,Running away scared are we? Ha ha ha ha.,تهرب خوفا؟ ها ها ها ها.
+mission_finalboss_abort,Lame.,بائس.
+mission_finalboss_cheat,No cheating!,لا غش!
+challenges_title,Challenge Missions:,مهام التحدي:
+challenges_secondtitle,Previous Challenge:,التحدي السابق:
+challenges_asteroid,Asteroid Challenges,تحديات الكويكبات
+challenges_planet,Planet Challenges,تحديات الكواكب
+challenges_star,Star Challenges,تحديات النجوم
+challenges_multistar,Multi-Star Challenges,تحديات النجوم المتعددة
+challenges_blackhole,Black Hole Challenges,تحديات الثقوب السوداء
+challenges_god,God Challenges,التحديات الإلهية
+challenges_dark,???? Challenges,تحديات ؟؟؟؟
+challenges_asteroid_lock,You need to have played as an asteroid first.,عليك اللعب ككويكب أولا.
+challenges_planet_lock,You need to have played as a planet first.,عليك اللعب ككوكب أولا.
+challenges_star_lock,You need to have played as a star first.,عليك اللعب كنجم أولا.
+challenges_multistar_lock,You need to have played as a multi-star first.,عليك اللعب كنظام متعدد النجوم أولا.
+challenges_blackhole_lock,You need to have played as a black hole first.,عليك اللعب كثقب أسود أولا.
+challenges_god_lock,You need to unlock god options first.,عليك فتح خيارات الإله أولا.
+challenges_dark_lock,You need to beat the story missions without god options first.,عليك إكمال مهام القصة دون خيارات الإله أولا.
+challenges_asteroid_title,Asteroid Challenges:,تحديات الكويكبات:
+challenges_planet_title,Planet Challenges:,تحديات الكواكب:
+challenges_star_title,Star Challenges:,تحديات النجوم:
+challenges_multistar_title,Multi-Star Challenges:,تحديات النجوم المتعددة:
+challenges_blackhole_title,Black Hole Challenges:,تحديات الثقوب السوداء:
+challenges_god_title,God Challenges:,التحديات الإلهية:
+challenges_dark_title,Dark Matter Challenges:,تحديات المادة المظلمة:
+challenges_description,Challenges are special scenarios with custom starting systems. \nYou will respawn back as your original system when done. \nGod Options will be ignored.,التحديات سيناريوهات خاصة بأنظمة بداية مخصصة.\nستعاود الظهور بنظامك الأصلي عند الانتهاء.\nسيتم تجاهل خيارات الإله.
+challenges_easy,Easy:,سهل:
+challenges_medium,Medium:,متوسط:
+challenges_hard,Hard:,صعب:
+challenges_best,Best:,الأفضل:
+challenges_incomplete,Incomplete,غير مكتمل
+challenges_popup,\nAre you sure you want to start this challenge?,\nهل تريد بدء هذا التحدي؟
+challenges_alreadyinmission,You are already playing a mission! \nFinish or abort it first! (See 'Controls').,أنت تلعب مهمة بالفعل!\nأنهها أو أوقفها أولا! (راجع عناصر التحكم).
+challenges_denied,Cannot play challenge missions at this time.,لا يمكن لعب مهام التحدي الآن.
+challenges_triedtosetphysicspopup,Cannot adjust god options during a Challenge Mission.,لا يمكن تعديل خيارات الإله أثناء مهمة تحدي.
+challenges_newhighscore,New High Score!,رقم قياسي جديد!
+challenges_latestscore,Latest Score:,أحدث نتيجة:
+challenges_latestfail,Fail,فشل
+challenges_abort,Challenge mission aborted. \nRespawning to original player state.,أوقفت مهمة التحدي.\nستعود إلى حالتك الأصلية.
+challenges_respawn,Manual respawn activated. \nChallenge mission aborted.,تم تفعيل إعادة الظهور اليدوية.\nتم إيقاف مهمة التحدي.
+challenges_destroyed,Player destroyed. Mission failed.,تم تدمير اللاعب. فشلت المهمة.
+challenges_controlchange,No cheating! Stay as the object you started as.,لا غش! ابق بالجسم الذي بدأت به.
+challenges_pass,Challenge mission passed!,اجتزت مهمة التحدي!
+challenge_units_hits,Hits,إصابات
+challenge_units_stolen,Stolen,المسروقات
+challenge_units_time,Time,الوقت
+challenge_units_timeleft,Time Left,الوقت المتبقي
+challenge_units_kills,Kills,عدد القتلى
+challenge_units_damage,Damage,الضرر
+challenge_units_collisions,Collisions,الاصطدامات
+challenge_units_points,Points,النقاط
+challenge_cantleavecircle,You can't leave the circle! Mission failed.,لا يمكنك مغادرة الدائرة! فشلت المهمة.
+challenge_concertencore_name,Concert Encore,إعادة الحفل
+challenge_concertencore_description,The fans demand an encore! Try and take as few hits as possible!,المعجبون يطالبون بعرض آخر! حاول تلقي أقل عدد ممكن من الضربات.
+challenge_concertencore_unlock,Beat the story mission 'Concert' to unlock this challenge!,أكمل مهمة القصة «الحفل الموسيقي» لفتح التحدي!
+challenge_planetsurvival_name,Planet Survival,نجاة الكوكب
+challenge_planetsurvival_description,Get as many nomad kills as you can in 60 seconds!,اقتل أكبر عدد ممكن من التائهين في 60 ثانية!
+challenge_stayyoung_name,Stay Young,ابق صغيرا
+challenge_stayyoung_description,Don't grow into a planet for as long as possible! \nDon't leave the circle!,تجنب النمو إلى كوكب لأطول وقت ممكن!\nلا تغادر الدائرة!
+challenge_planetstealer_name,Planet Stealer,سارق الكواكب
+challenge_planetstealer_description,"Explore and steal as many planets as you can from other stars. \nAs soon as you lose a stolen planet, challenge over. \nNo collision damage.",استكشف واسرق أكبر عدد من الكواكب من النجوم الأخرى.\nبمجرد فقدان كوكب مسروق ينتهي التحدي.\nلا ضرر من الاصطدام.
+challenge_getawayagain_name,Getaway Again,هروب مجددا
+challenge_getawayagain_description,Getaway time again! Try to take as little damage as possible!,حان وقت الهرب مجددا! حاول تلقي أقل ضرر ممكن.
+challenge_getawayagain_unlock,Beat the story mission 'Heist' to unlock this challenge!,أكمل مهمة القصة «السطو» لفتح التحدي!
+challenge_darkdodger_name,Dark Dodger,متفادي الظلام
+challenge_darkdodger_description,Avoid the dark matter asteroids for as long as possible. \nDon't leave the circle!,تفاد كويكبات المادة المظلمة لأطول وقت ممكن.\nلا تغادر الدائرة!
+challenge_atom_name,Atom,الذرة
+challenge_atom_description,Knock the red planets out of the circle. \nKeep the blue planets in the circle. \nNo collision damage.,أخرج الكواكب الحمراء من الدائرة.\nأبق الكواكب الزرقاء داخلها.\nلا ضرر من الاصطدام.
+challenge_atom_fail,Don't let the blue planet out of the circle!,لا تدع الكوكب الأزرق يخرج من الدائرة!
+challenge_slingshot_name,Slingshot,المقلاع
+challenge_slingshot_description,Travel outwards through a sea of black holes.,سافر إلى الخارج عبر بحر من الثقوب السوداء.
+challenge_starduel_name,Chaos Duel,مبارزة الفوضى
+challenge_starduel_description,A duel of epic proportions. \nDestroy the opposing system in the fastest possible time.,مبارزة ملحمية.\nدمر النظام المنافس بأسرع وقت ممكن.
+challenge_geometry_name,Zombie Geometry,هندسة الزومبي
+challenge_geometry_description,Survive as long as you can.,انج لأطول وقت ممكن.
+challenge_snowfight_name,Snowball Fight,معركة كرات الثلج
+challenge_snowfight_description,Gain a point by hitting the enemy star with an ice planet. \nLose a point if you get hit by an ice planet! \nFinishes when either star loses all their planets.,اكسب نقطة بضرب النجم العدو بكوكب جليدي.\nاخسر نقطة إذا أصابك كوكب جليدي!\nينتهي التحدي عندما يفقد أحد النجمين كل كواكبه.
+challenge_snowfight_run,Don't run away!,لا تهرب!
+challenge_snowfight_destroy,That's just not sporting now is it.,هذا ليس تصرفا رياضيا، أليس كذلك؟
+objective_supremacy_name,Supremacy,السيادة
+objective_supremacy_description,As a star have an orbiting life planet with 100 kills.,كن نجما يدور حوله كوكب حي حقق 100 عملية قتل.
+objective_asteroidnursery_name,Asteroid Nursery,حضانة الكويكبات
+objective_asteroidnursery_description,Have 15 asteroid moons around your planet.,اجعل 15 كويكبا تدور حول كوكبك كأقمار.
+objective_bigcrunch_name,Big Crunch,الانسحاق العظيم
+objective_bigcrunch_description,Grow so large you absorb the whole universe.,ازدد حجما حتى تمتص الكون كله.
+objective_betrayal_name,Betrayal,الخيانة
+objective_betrayal_description,Grow to a black hole from a multi star system.,ازدد حجما حتى تصبح ثقبا أسود انطلاقا من نظام متعدد النجوم.
+objective_entity_name,The Entity,الكيان
+objective_entity_description,What is the entity?,ما هو الكيان؟
+objective_superclock_name,Super Clock,الساعة الفائقة
+objective_superclock_description,Get 10 planets in your system orbiting clockwise.,اجعل 10 كواكب في نظامك تدور مع عقارب الساعة.
+objective_overcrowding_name,Overcrowding,الاكتظاظ
+objective_overcrowding_description,Get the maximum possible life in your system.,حقق أقصى قدر ممكن من الحياة في نظامك.
+objective_elite_name,Elite,النخبة
+objective_elite_description,Make a 6 star system.,أنشئ نظاما من 6 نجوم.
+objective_speedcycle_name,Speed Cycle,دورة السرعة
+objective_speedcycle_description,Go from Big Bang to Big Crunch in under 20 minutes. No god options or respawning in a menu.,انتقل من الانفجار العظيم إلى الانسحاق العظيم في أقل من 20 دقيقة. دون خيارات الإله أو إعادة ظهور من القائمة.
+objective_flyingblind_name,Flying Blind,الطيران الأعمى
+objective_flyingblind_description,Go from a brand new black hole to Big Crunch without dying or respawning. No god options.,انتقل من ثقب أسود جديد إلى الانسحاق العظيم دون موت أو إعادة ظهور. دون خيارات الإله.
+objective_gentle_name,Gentle But Firm,لطيف وحازم
+objective_gentle_description,"Complete the 2nd part of the ""Fine Art"" mission without dying and without evolved life on your planet or god options.",أكمل الجزء الثاني من مهمة «فن جميل» دون موت أو حياة متطورة على كوكبك أو خيارات الإله.
+objective_ninja_name,Ninja,نينجا
+objective_ninja_description,"Complete each of the ""Assassin"" mission parts without dying and no god options.",أكمل كل أجزاء مهمة «القاتل» دون موت أو خيارات الإله.
+objective_igotthis_name,I Got This,سأتولى الأمر
+objective_igotthis_description,"Kill all the attacking ships in the first part of the ""Heist"" mission before completing it. No god options.",اقض على كل السفن المهاجمة في الجزء الأول من مهمة «السطو» قبل إكمالها. دون خيارات الإله.
+objective_hoboStar_name,Hobo Star,النجم التائه
+objective_hoboStar_description,"Start the 3rd part of the ""Duel"" mission as a single star, no planets, no god options and beat it in under 3 minutes.",ابدأ الجزء الثالث من مهمة «مبارزة» كنجم واحد دون كواكب أو خيارات الإله، وأنهه في أقل من 3 دقائق.
+objective_imlate_name,I'm Late!,تأخرت!
+objective_imlate_description,"Complete the first part of the ""Concert"" mission in under 1 minute and with no god options.",أكمل الجزء الأول من مهمة «حفل موسيقي» في أقل من دقيقة دون خيارات الإله.
+objective_phantom_name,Planetary Soloist,عازف الكوكب المنفرد
+objective_phantom_description,"Complete the second part of the ""Concert"" mission with no evolved life on your planet and with no god options.",أكمل الجزء الثاني من مهمة «حفل موسيقي» دون حياة متطورة على كوكبك أو خيارات الإله.
+objective_kitties_name,Why did you kill me?,لماذا قتلتني؟
+objective_kitties_description,Why?,لماذا؟
+objective_lost_name,Get Lost,اغرب عن وجهي
+objective_lost_description,Get Lost.,اغرب عن وجهي.
+objective_grindstar_name,Grind Star,نجم المثابرة
+objective_grindstar_description,Make a 40 star system.,أنشئ نظاما من 40 نجما.
+objective_idontsuck_name,"Dude, I Don't Suck!",يا رجل، أنا لست سيئا!
+objective_idontsuck_description,Beat all the missions without using God options.,أكمل كل المهام دون استخدام خيارات الإله.
+objective_darkchampion_name,Dark Champion,بطل الظلام
+objective_darkchampion_description,Beat the final boss as a dark matter star. No god options.,اهزم الزعيم الأخير كنجم من المادة المظلمة. دون خيارات الإله.
+objective_masterthief_name,Master Thief,سيد اللصوص
+objective_masterthief_description,"Steal 10 planets on the ""Planet Stealer"" challenge mission.",اسرق 10 كواكب في مهمة تحدي «سارق الكواكب».
+objective_challengenovice_name,Challenge Novice,مبتدئ التحديات
+objective_challengenovice_description,Complete every challenge mission with any score.,أكمل كل مهام التحدي بأي نتيجة.
+objective_challengepro_name,Challenge Pro,محترف التحديات
+objective_challengepro_description,Complete every challenge mission with a hard level score.,أكمل كل مهام التحدي بنتيجة المستوى الصعب.
+objective_snowfight_name,Snowflake Star,نجم ندفة الثلج
+objective_snowfight_description,"Get 4 points in the star challenge mission ""Snowball Fight"".",حقق 4 نقاط في تحدي النجوم «معركة كرات الثلج».
+stat_time_name,Play Time,وقت اللعب
+stat_traveldistance_name,Distance Travelled,المسافة المقطوعة
+stat_asteroidsdestroyed_name,Asteroids Destroyed,الكويكبات المدمرة
+stat_planetsdestroyed_name,Planets Destroyed,الكواكب المدمرة
+stat_starsdestroyed_name,Stars Destroyed,النجوم المدمرة
+stat_shipsdestroyedbyyourlife_name,Ships Destroyed by Your Life,السفن التي دمرتها الكائنات الحية لديك
+stat_mostasteroidsaroundplanet_name,Most Asteroids Around your Planet,أكبر عدد من الكويكبات حول كوكبك
+stat_fastestspeedcycle_name,Fastest Speed Cycle Time,أسرع زمن لدورة السرعة
+stat_largestMultiStarSystem_name,Largest Multi-Star System,أكبر نظام متعدد النجوم

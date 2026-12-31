@@ -1,0 +1,11 @@
+Solar 2 — Tagalog Rosetta patch v002
+
+Para lamang sa sinuring build ng Windows ang gabay na ito. Pumasa sa mga pagsusuri ang text loader at saklaw ng orihinal na mga font. Hindi pa nasusubukan ang pag-render at layout sa mismong laro, ang paggana sa iba't ibang GPU, o ang pagsusuri ng mga katutubong nagsasalita.
+
+1. Isara ang laro. Hanapin ang config.txt sa Documents\My Games\Solar2. Maaaring nasa ibang lokasyon ang Documents kung inilipat o ni-redirect ito, halimbawa sa OneDrive.
+2. Gumawa ng backup ng config.txt. Sa folder na may Solar2.exe, tingnan kung mayroon nang Content\Languages\strung.tl.txt. Kung mayroon, i-backup ito bago palitan.
+3. I-extract ang ZIP at pagsamahin ang Content folder mula sa archive at ang Content folder sa tabi ng Solar2.exe. Panatilihin ang Content\Languages\strung.en.txt. Hindi pinapalitan ng patch ang mga orihinal na font.
+4. Sa config.txt, idagdag ang tl sa kasalukuyang listahan ng AvailableLanguages. Panatilihin ang en at ang iba pang code. Kung English lang ang nakalista, halimbawa ang AvailableLanguages=en,tl
+5. Buksan ang laro, piliin ang Tagalog sa Settings, at ilapat ang pagbabago. Kung kailangan, isara ang laro at baguhin ang kasalukuyang entry sa Language=tl. I-save ang config.txt at buksang muli ang laro.
+6. Kung walang pagpipiliang Tagalog, tiyaking nasa tamang folder ng laro ang strung.tl.txt at tama ang config.txt na binabago mo. Suriin ang pagkakasulat ng tl at tiyaking iisa lang ang entry na AvailableLanguages. Kung mali ang lumalabas na teksto, itala ang bahagi ng laro at kumuha ng screenshot.
+7. Para alisin ang patch, isara ang laro. Ibalik ang dating strung.tl.txt mula sa backup o burahin ito kung wala noon. Piliin ang English sa Settings o gamitin ang Language=en sa config.txt habang sarado ang laro. Alisin lang ang tl sa AvailableLanguages kung hindi na kailangan, at panatilihin ang ibang code. Maaari ring ibalik ang backup ng config.txt para sa dating mga setting.

@@ -1,0 +1,22 @@
+name: Validate translations
+
+on:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate translation sources
+        run: python tools/rosetta.py validate
+      - name: Run structural validation tests
+        run: python -m unittest discover -s tools -p 'test_*.py'

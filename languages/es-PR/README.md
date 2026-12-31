@@ -9,6 +9,17 @@ Para instalarla en Windows, extrae el paquete y combina la carpeta Content con l
 - [Descargar traducción](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/releases/download/v0.2.0/Solar2-Spanish-PuertoRico-v002.zip)
 - [Volver a las traducciones](../../README.md#language-es-pr)
 
+## Ayuda a mejorar la traducción
+
+Invitamos a hablantes nativos del español de Puerto Rico, especialmente a quienes también dominan el inglés, a revisar la precisión del significado y la naturalidad de la traducción. Los jugadores también pueden probar el paquete, reportar problemas de visualización o proponer un idioma nuevo. No necesitas saber programar; si deseas, puedes pedir que tu nombre de usuario público aparezca en los créditos.
+
+Compara el texto en inglés con la traducción actual en el archivo de traducciones. Para proponer cambios directamente mediante un pull request, edita solo la columna translation; conserva las claves, el texto en inglés, los marcadores especiales y los saltos de línea. Si no tienes experiencia con GitHub, basta con abrir un reporte (issue) con tu propuesta.
+
+- [Ver y editar el archivo de traducción](TRANSLATIONS.csv)
+- [Sugerir una corrección](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/issues/new?template=translation-correction.md)
+- [Enviar un reporte de pruebas en el juego](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/issues/new?template=language-pack-testing.md)
+- [Guía de contribución (en inglés)](../../CONTRIBUTING.md)
+
 ## Cómo instalar
 
 Solar 2 en español de Puerto Rico v002

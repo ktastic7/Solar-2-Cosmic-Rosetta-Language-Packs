@@ -9,6 +9,17 @@ Para instalar no Windows, extraia o arquivo e mescle a pasta Content com a da in
 - [Baixar tradução](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/releases/download/v0.2.0/Solar2-Portuguese-Brazil-v002.zip)
 - [Voltar às traduções](../../README.md#language-pt-br)
 
+## Ajude a melhorar a tradução
+
+Convidamos falantes nativos de português do Brasil, sobretudo quem também domina inglês, a revisar o sentido e a naturalidade da tradução. Jogadores também podem testar o pacote, relatar problemas de exibição ou sugerir um novo idioma. Você não precisa saber programar; se quiser, pode pedir que seu nome de usuário público apareça nos créditos.
+
+No arquivo de tradução, compare o texto em inglês com a versão atual em português. Para propor alterações diretamente em um pull request, edite apenas a coluna translation; mantenha as chaves, o texto em inglês, os marcadores especiais e as quebras de linha. Se não tiver experiência com GitHub, basta abrir uma issue explicando sua sugestão.
+
+- [Ver e editar o arquivo de tradução](TRANSLATIONS.csv)
+- [Sugerir uma correção](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/issues/new?template=translation-correction.md)
+- [Enviar um relato de teste no jogo](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/issues/new?template=language-pack-testing.md)
+- [Guia de contribuição (em inglês)](../../CONTRIBUTING.md)
+
 ## Como instalar
 
 Solar 2 em português do Brasil v002

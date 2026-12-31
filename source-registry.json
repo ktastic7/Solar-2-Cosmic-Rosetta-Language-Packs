@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "reference_path": "reference/English/STRINGS.csv",
+  "reference_count": 569,
+  "locales": [
+    {
+      "locale": "ar-Latn",
+      "source_path": "languages/ar-Latn/TRANSLATIONS.csv",
+      "game_code": "ar",
+      "build_mode": "direct",
+      "archive_prefix": "Solar2-Arabic-Latin",
+      "current_version": "v003"
+    },
+    {
+      "locale": "ar",
+      "source_path": "languages/ar/TRANSLATIONS.csv",
+      "game_code": "ar",
+      "build_mode": "arabic-visual",
+      "archive_prefix": "Solar2-Arabic-Script",
+      "current_version": "v003"
+    },
+    {
+      "locale": "bn-BD",
+      "source_path": "languages/bn-BD/TRANSLATIONS.csv",
+      "game_code": "bn",
+      "build_mode": "bengali-word-atlas",
+      "archive_prefix": "Solar2-Bengali-Bangladesh",
+      "current_version": "v002"
+    },
+    {
+      "locale": "pt-BR",
+      "source_path": "languages/pt-BR/TRANSLATIONS.csv",
+      "game_code": "pt",
+      "build_mode": "direct",
+      "archive_prefix": "Solar2-Portuguese-Brazil",
+      "current_version": "v002"
+    },
+    {
+      "locale": "ru",
+      "source_path": "languages/ru/TRANSLATIONS.csv",
+      "game_code": "ru",
+      "build_mode": "direct",
+      "archive_prefix": "Solar2-Russian",
+      "current_version": "v002"
+    },
+    {
+      "locale": "es-MX",
+      "source_path": "languages/es-MX/TRANSLATIONS.csv",
+      "game_code": "es",
+      "build_mode": "direct",
+      "archive_prefix": "Solar2-Spanish-Mexico",
+      "current_version": "v002"
+    },
+    {
+      "locale": "es-PR",
+      "source_path": "languages/es-PR/TRANSLATIONS.csv",
+      "game_code": "es",
+      "build_mode": "direct",
+      "archive_prefix": "Solar2-Spanish-PuertoRico",
+      "current_version": "v002"
+    },
+    {
+      "locale": "tl",
+      "source_path": "languages/tl/TRANSLATIONS.csv",
+      "game_code": "tl",
+      "build_mode": "direct",
+      "archive_prefix": "Solar2-Tagalog",
+      "current_version": "v002"
+    },
+    {
+      "locale": "zh-Hans",
+      "source_path": "languages/zh-Hans/TRANSLATIONS.csv",
+      "game_code": "zh",
+      "build_mode": "chinese-font",
+      "archive_prefix": "Solar2-Simplified-Chinese",
+      "current_version": "v003"
+    }
+  ]
+}

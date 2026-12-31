@@ -1,0 +1,570 @@
+key,english,translation
+menu_back,Back,Назад
+menu_okay,OK,ОК
+menu_confirm,Confirm,Подтвердить
+menu_cancel,Cancel,Отмена
+menu_complete,Complete,Завершено
+menu_incomplete,Incomplete,Не завершено
+menu_continue,Continue,Продолжить
+menu_exit,Exit,Выход
+menu_applyandexit,Apply Settings and Exit,Применить настройки и выйти
+menu_notdemo,Not available in demo.,Недоступно в демоверсии.
+menu_start,Start,Начать
+message_select,<Enter> -,<Enter> -
+message_cancel,<Esc> -,<Esc> -
+message_selectx,<A> -,<A> -
+message_cancelx,<B> -,<B> -
+message_selectt,Tap -,Касание -
+message_cancelt,Tap -,Касание -
+message_demosave,Progress cannot be saved in the demo version.,В демоверсии нельзя сохранять прогресс.
+missions_timeremaining,Time Remaining:,Осталось времени:
+missions_distancetravelled,Distance Travelled:,Пройденное расстояние:
+missions_timepopup_over,Mission Time:,Время миссии:
+missions_timepopup_under,{0} mins {1} secs,{0} мин {1} с
+missions_speedcycle_over,Speed Cycle Time:,Время скоростного цикла:
+missions_introcutscene,"If you wish to make an apple pie from scratch, \nyou must first invent the universe. \n                                                                   - Carl Sagan","Если хотите испечь яблочный пирог с нуля,\nсначала создайте Вселенную.\n- Карл Саган"
+missions_godmodeunlocked_1_1,God Options are now fully unlocked.,Божественные настройки полностью разблокированы.
+missions_godmodeunlocked_1_2,God Options are now almost fully unlocked. \nTo unlock Dark Matter beat the game without god options!,"Божественные настройки почти полностью разблокированы.\nЧтобы открыть тёмную материю, пройдите игру без божественных настроек!"
+missions_godmodeunlocked_2,Need something to do? Try to get all the achievements. \nSee how large you can grow a multi-star system! \nPlenty of Challenge Missions to beat!,"Нечем заняться? Попробуйте получить все достижения.\nПосмотрите, насколько большой можно вырастить систему из нескольких звёзд!\nВас ждёт множество испытаний!"
+missions_godmodeunlocked_2x,Need something to do? Try to get all the awards. Some are very tough. \nSee how large you can grow a multi-star system! \nPlenty of Challenge Missions to beat!,"Нечем заняться? Попробуйте получить все награды. Некоторые очень сложны.\nПосмотрите, насколько большой можно вырастить систему из нескольких звёзд!\nВас ждёт множество испытаний!"
+missions_godmodeunlocked_cheat,Try completing all the missions without god options! \nThen you'll unlock dark matter in the God Options menu.,Попробуйте пройти все миссии без божественных настроек!\nТогда в меню божественных настроек откроется тёмная материя.
+missions_godmodeunlocked_cheatbeaten,Dark Matter now unlocked in God Options.,Тёмная материя открыта в божественных настройках.
+missions_bigcrunch,"You haven't finished you know, I still have tasks for you to do. \nDo you still want to be a god like me? Prove it. Beat my missions.","Вы ещё не закончили, знаете ли. У меня есть для вас задания.\nВсё ещё хотите стать богом, как я? Докажите это. Пройдите мои миссии."
+splash_pc,Press <ENTER> or <START>,Нажмите <ENTER> или <START>
+splash_xbox,Press <START>,Нажмите <START>
+splash_tablet,Tap to START,"Коснитесь, чтобы начать"
+splash_tabletdemo,Tap to START Demo,"Коснитесь, чтобы начать демоверсию"
+safemode_message,"Safe Mode: \nIf the game crashed after the title screen, use safe mode. \nIt will reduce performance, but is otherwise is no different from normal mode.","Безопасный режим:\nЕсли игра вылетает после титульного экрана, включите безопасный режим.\nПроизводительность снизится, но в остальном режим ничем не отличается от обычного."
+safemode_activate,Activate Safe Mode,Включить безопасный режим
+safemode_deactivate,Deactivate Safe Mode,Выключить безопасный режим
+safemode_on,Safe Mode: On,Безопасный режим: вкл.
+safemode_off,Safe Mode: Off,Безопасный режим: выкл.
+safemode_description,Game not working? Tap here,Игра не работает? Нажмите сюда
+pause_return,Return To Game,Вернуться в игру
+pause_missions,Missions - Story,Миссии — сюжет
+pause_challenge,Missions - Challenges,Миссии — испытания
+pause_savedsystems,Saved Systems,Сохранённые системы
+pause_basicrespawn,Basic Respawn,Базовое возрождение
+pause_objectives,Achievements,Достижения
+pause_objectivesx,Awards,Награды
+pause_purchase,Get Full Version,Получить полную версию
+pause_controls,Controls,Управление
+pause_physics,God Options,Божественные настройки
+pause_options,Options,Настройки
+pause_exit,Save and Exit,Сохранить и выйти
+pause_save,Save Progress,Сохранить прогресс
+pause_stats,Stats:,Статистика:
+pause_statstime,{0} hours {1} mins,{0} ч {1} мин
+pause_godon,God Options are Active,Божественные настройки активны
+pause_darkon,Dark Matter is Active,Тёмная материя активна
+pause_credits1,Created and Developed by:,Создание и разработка:
+pause_credits2,Music and Sounds by:,Музыка и звуки:
+pause_cannotrespawn,Cannot respawn at this time.,Сейчас нельзя возродиться.
+pause_areyousure,Are you sure you want to exit? \nYour current system will be saved.,"Вы уверены, что хотите выйти?\nТекущая система будет сохранена."
+pause_saveandexit,Save and Exit,Сохранить и выйти
+pause_saveprogress,Progress has been saved. \nYou can now exit the game.,Прогресс сохранён.\nТеперь можно выйти из игры.
+pause_areyouxboxnoprofile,You need to sign back into your account on this controller to save. \nYou can either exit without saving or sign in.,"Чтобы сохранить игру, снова войдите в свою учётную запись на этом контроллере.\nМожно выйти без сохранения или войти в учётную запись."
+pause_exittrial,Progress is not saved during the demo version. \nAre you sure you want to exit?,"В демоверсии прогресс не сохраняется.\nВы уверены, что хотите выйти?"
+pause_savetrial,Progress is not saved during the demo version.,В демоверсии прогресс не сохраняется.
+pause_exitnosave,Exit without Saving,Выйти без сохранения
+pause_xboxtrialfail,You must be signed in to Xbox LIVE \nand be allowed to purchase games.,Необходимо войти в Xbox LIVE\nи иметь разрешение на покупку игр.
+pause_xboxsignin,Sign In,Войти
+basicrespawn_title,Select an Object to respawn as:,"Выберите, в виде какого объекта возродиться:"
+basicrespawn_needunlock,You must play as the object ingame to unlock it.,"Чтобы открыть объект, нужно сыграть за него в игре."
+controls_title,Controls:,Управление:
+controls_movement,Movement:,Движение:
+controls_absorb,Absorb Smallest Object:,Поглотить самый маленький объект:
+controls_asteroid,Absorb All Asteroids:,Поглотить все астероиды:
+controls_planet,Absorb Selected Planet:,Поглотить выбранную планету:
+controls_toggleinterface,Toggle Interface:,Переключить интерфейс:
+controls_interfaceup,Cycle Interface Up:,Переключить выбор в интерфейсе вверх:
+controls_interfacedown,Cycle Interface Down:,Переключить выбор в интерфейсе вниз:
+controls_abort,Abort Mission:,Прервать миссию:
+options_title,Options:,Настройки:
+options_fullscreen,Fullscreen,Полный экран
+options_windowed,Windowed,Оконный режим
+options_borderless,Borderless Windowed,Окно без рамки
+options_resolution,Resolution,Разрешение
+options_displaymode,Display Mode,Режим отображения
+options_musicvolume,Music Volume,Громкость музыки
+options_soundvolume,Effects Volume,Громкость эффектов
+options_rumble,Controller Rumble,Вибрация контроллера
+options_language,Language,Язык
+options_tutorials,Reset Tutorials,Сбросить обучение
+options_clearall,Clear All Data,Удалить все данные
+options_clearmissions,Clear All Story Mission Progress,Удалить весь прогресс сюжетных миссий
+options_god,Special Options,Особые настройки
+options_relative,Virtual Gamepad,Виртуальный геймпад
+options_orientation,Orientation,Ориентация
+options_scaling,Interface Scaling,Масштаб интерфейса
+options_rumble1,On,Вкл.
+options_rumble2,Off,Выкл.
+options_relative0,None,Нет
+options_relative1,Left,Слева
+options_relative2,Right,Справа
+options_resolution_description,Automatic will set the resolution to your current monitor resolution. \nThis is the recommended setting unless you are having performance issues.,"Автоматически установит текущее разрешение монитора.\nЭтот вариант рекомендуется, если нет проблем с производительностью."
+options_displaymode_description,,
+options_musicvolume_description,,
+options_soundvolume_description,,
+options_rumble_description,,
+options_language_description,Choose from currently installed languages. \nYou may need to save and exit then restart the game.,"Выберите один из установленных языков.\nВозможно, потребуется сохранить игру, выйти и запустить её заново."
+options_tutorials_description,Select this option if you want to replay all of the ingame tutorials.,"Выберите этот пункт, чтобы повторить все уроки в игре."
+options_clearall_description,Clear all of the saved game data and restarts the game.,Удаляет все сохранённые данные и перезапускает игру.
+options_clearmissions_description,Clears all progress on story missions. This does not clear things unlocked through missions.,Удаляет весь прогресс сюжетных миссий. Ничего из открытого за миссии не удалится.
+options_god_description,,
+options_scaling_description,,
+options_relative_description,Use a virtual gamepad instead of touch anywhere. \nSee controls for more instructions.,Использовать виртуальный геймпад вместо касаний в любом месте.\nПодробнее см. в разделе управления.
+options_clearareyousure,Are you sure you want to clear all game data? \nIt will be like you just started playing.,"Вы уверены, что хотите удалить все игровые данные?\nИгра вернётся к состоянию, как в начале."
+options_clearmissionsareyousure,Are you sure you want to clear all mission progress? \nThis will not clear anything unlocked through missions.,"Вы уверены, что хотите удалить прогресс всех миссий?\nОткрытые за миссии возможности сохранятся."
+options_cleartutorialsareyousure,Are you sure you want to reset the tutorials?,"Вы уверены, что хотите сбросить обучение?"
+options_orientation_description,Set the Landscape Orientation,Задать ориентацию в альбомном режиме
+options_orientation0,Sensor,Датчик
+options_orientation1,Forced Left,Принудительно влево
+options_orientation2,Forced Right,Принудительно вправо
+god_title,Special Options:,Особые настройки:
+god_physics,God Options:,Божественные настройки:
+god_gravfactor,Gravity Factor,Коэффициент гравитации
+god_collisiondamage,Collision Damage Factor,Коэффициент урона при столкновении
+god_playerspeed,Player Speed Factor,Коэффициент скорости игрока
+god_lifebuild,Life Build Time Factor,Коэффициент времени строительства для жизни
+god_lifeships,Life Extra Ships,Дополнительные корабли живых планет
+god_lifeturrets,Life Extra Turrets,Дополнительные турели живых планет
+god_shipspeed,Ships Speed Factor,Коэффициент скорости кораблей
+god_clearboss,Clear Boss Mission Progress,Удалить прогресс миссии с боссом
+god_starcolor,Star Color Mode,Режим цвета звёзд
+god_spawnmode,Instant Spawn Menu,Меню мгновенного создания
+god_actionmode,Action Mode,Режим действия
+god_darkmatter,Dark Matter,Тёмная материя
+god_default,Reset to Default,Вернуть по умолчанию
+god_unlock,Unlocks when you first reach {0} % story mission completion.,"Откроется, когда вы впервые достигнете {0} % прогресса сюжетных миссий."
+god_unlock2,Unlocks when you complete all story missions.,Откроется после завершения всех сюжетных миссий.
+god_unlock3,Unlocks when you complete all story missions with no cheating.,Откроется после завершения всех сюжетных миссий без читов.
+god_gravfactor_description,Gravity Multiplier Factor. \n1 is normal gravity. 2 is double strength gravity. Negative values will repel instead of attract.,"Множитель гравитации.\n1 — обычная гравитация, 2 — двойная. Отрицательные значения вызывают отталкивание."
+god_collisiondamage_description,Collision Damage Multiplier Factor. \n1 is normal damage. 2 is double damage in collisions. 0 is no damage during collisions.,"Множитель урона при столкновении.\n1 — обычный урон, 2 — двойной, 0 — без урона при столкновениях."
+god_playerspeed_description,Player Speed Multiplier Factor. \n1 is normal player speed. 2 is double player speed.,"Множитель скорости игрока.\n1 — обычная скорость, 2 — двойная."
+god_lifebuild_description,Life Build Time Multiplier Factor. \n1 is normal build time. 0 is no build times (instant).,"Множитель времени строительства для жизни.\n1 — обычное время, 0 — мгновенное развитие."
+god_lifeships_description,Extra Ship Slots. \nAllows life to build extra ships.,Дополнительные места для кораблей.\nПозволяет жизни строить больше кораблей.
+god_lifeturrets_description,Extra Turret Slots. \nAllows life to build extra turrets.,Дополнительные места для турелей.\nПозволяет жизни строить больше турелей.
+god_shipspeed_description,Ship Speed Factor. \n1 is normal speed. 2 is double speed.,"Множитель скорости кораблей.\n1 — обычная скорость, 2 — двойная."
+god_clearboss_description,Clear progress on the boss mission so you can replay it.,"Удаляет прогресс миссии с боссом, чтобы её можно было пройти снова."
+god_default_description,Resets all the variables to their default state.,Возвращает все переменные к значениям по умолчанию.
+god_starcolor_description,Graphical options for stars.,Графические настройки звёзд.
+god_spawnmode_description,Activate the spawn buttons. Use {0} to cycle through the options. \nUse:{1} and Left Click to spawn.,Активирует кнопки создания. Используйте {0} для переключения вариантов.\nДля создания используйте {1} и левую кнопку мыши.
+god_spawnmode_descriptiont,"Activate the spawn buttons. \nWith ""Shoot At"" and ""Place At"" use double tap. \nIf the menu overlaps with the virtual gamepad reduce interface scaling in options.","Активирует кнопки создания.\nДля «Выстрелить в» и «Разместить на» используйте двойное касание.\nЕсли меню перекрывает виртуальный геймпад, уменьшите масштаб интерфейса в настройках."
+god_darkmatter_description,Select to respawn as a dark matter asteroid and enter a dangerous new universe.,"Выберите, чтобы возродиться астероидом из тёмной материи и попасть в опасную новую Вселенную."
+god_actionmode_description,'Absorb' is normal action. \n'Shoot Outwards' shoots orbiting things when absorb pressed.,«Поглощение» — обычное действие.\n«Выстрелить наружу» выбрасывает объекты с орбиты при нажатии поглощения.
+god_defaultareyousure,Are you sure you want to reset all the values?,"Вы уверены, что хотите сбросить все значения?"
+god_darkmatterareyousure,Are you sure you want to spawn as a dark matter asteroid? \nYou will lose your current system.,"Вы уверены, что хотите возродиться астероидом из тёмной материи?\nВы потеряете текущую систему."
+god_clearbossareyousure,Are you sure you want to clear progress on the boss mission? \nGod mode will remain unlocked.,"Вы уверены, что хотите удалить прогресс миссии с боссом?\nБожественные настройки останутся открытыми."
+god_starcolor0,Normal,Обычный
+god_starcolor1,Cycling Slow,Медленное чередование
+god_starcolor2,Cycling Fast,Быстрое чередование
+god_starcolor3,On Speed,По скорости
+god_spawnmode0,Off,Выкл.
+god_spawnmode1,Nearby,Рядом
+god_spawnmode2,Shoot,Выстрелить
+god_spawnmode3,Place At,Разместить на
+god_spawnmode4,Shoot At,Выстрелить в
+god_spawntitle0,None,Нет
+god_spawntitle1,Asteroid,Астероид
+god_spawntitle2,Dark Matter,Тёмная материя
+god_spawntitle3,Planet,Планета
+god_spawntitle4,Star,Звезда
+god_spawntitle5,Black Hole,Чёрная дыра
+god_actionmode0,Absorb,Поглощение
+god_actionmode1,Shoot Outwards,Выстрелить наружу
+objectivesscreen_instructions,Achievements are passive and can be completed in your own time.,Достижения не нужно активировать. Их можно получить в любое время.
+objectivesscreen_instructionsx,Awards are passive and can be completed in your own time.,Награды можно получить в любое удобное время без активации.
+slots_title,Saved Systems:,Сохранённые системы:
+slots_description,You can save your current system and respawn later. \nYour current system is saved and loaded automatically when you quit and reload the game.,Можно сохранить текущую систему и возродиться в ней позже.\nПри выходе и повторном запуске игры текущая система автоматически сохраняется и загружается.
+slots_empty,Empty,Пусто
+slots_planet,Planet,Планета
+slots_planets,Planets,Планеты
+slots_stars,Stars,Звёзды
+slots_asteroid,Asteroid,Астероид
+slots_asteroids,Asteroids,Астероиды
+slots_savecurrent,Save Current System,Сохранить текущую систему
+slots_respawn,Respawn as this System,Возродиться в этой системе
+slots_nosystemtosave,You have no system to save!,Нет системы для сохранения!
+slots_override,Are you sure you want to override this slot? \nYou can't undo this change.,"Вы уверены, что хотите перезаписать этот слот?\nОтменить это изменение нельзя."
+slots_loadempty,You need to save a system into this slot first!,Сначала нужно сохранить систему в этот слот!
+slots_challenge,You cannot save a system during a challenge mission!,Нельзя сохранить систему во время испытания!
+missionscreen_title,Story Missions Progress:,Прогресс сюжетных миссий:
+missionscreen_description,Play missions by following mission arrows ingame (turn on the interface). \nSelect a completed mission here to replay it. \nComplete without God Options for green completion!,"Выполняйте миссии, следуя за стрелками в игре (включите интерфейс). \nВыберите здесь завершённую миссию, чтобы сыграть снова. \nПройдите без «Божественных настроек», чтобы отметка стала зелёной!"
+missionscreen_asteroid_title,Asteroid,Астероид
+missionscreen_planet_title,Planet,Планета
+missionscreen_star_title,Star,Звезда
+missionscreen_asteroidtree1,Assassin,Убийца
+missionscreen_asteroidtree2,Fun and Games,Игры и забавы
+missionscreen_asteroidtree3,Extinction,Вымирание
+missionscreen_asteroidtree4,Best Friend,Лучший друг
+missionscreen_planettree1,Nomad Love,Любовь кочевника
+missionscreen_planettree2,Experiment,Эксперимент
+missionscreen_planettree3,Fine Art,Изящное искусство
+missionscreen_planettree4,Concert,Концерт
+missionscreen_startree1,Duel,Дуэль
+missionscreen_startree2,Invaders,Захватчики
+missionscreen_startree3,Brethren,Братство
+missionscreen_startree4,Heist,Ограбление
+missionscreen_areyousure,Are you sure you want to clear progress for this mission?,"Вы уверены, что хотите сбросить прогресс этой миссии?"
+missionscreen_wrongbody1,You have to be playing as an asteroid first!,Сначала нужно сыграть за астероид!
+missionscreen_wrongbody2,You have to be playing as a planet first!,Сначала нужно сыграть за планету!
+missionscreen_wrongbody3,You have to be playing as a star first!,Сначала нужно сыграть за звезду!
+missionscreen_notcompleted,You have to find and beat the mission first before you can replay it! \nTurn on the interface and follow the arrows!,"Чтобы переиграть миссию, сначала найдите и пройдите её! \nВключите интерфейс и следуйте за стрелками!"
+missionscreen_challenge,Can't start a mission while a challenge mission is active.,"Нельзя начать миссию, пока идёт испытание."
+missionscreen_no,Can't start a mission right now.,Сейчас нельзя начать миссию.
+planet_small,Small Planet,Малая планета
+planet_life,Life Planet,Обитаемая планета
+star_small,Small Star,Малая звезда
+star_medium,Medium Star,Средняя звезда
+star_large,Large Star,Большая звезда
+star_neutron,Neutron Star,Нейтронная звезда
+asteroid,Asteroid,Астероид
+black_hole,Black Hole,Чёрная дыра
+interface_mass,Mass:,Масса:
+interface_progress,Progress:,Прогресс:
+interface_shield,Shield:,Щит:
+interface_evolution,Evolution:,Эволюция:
+interface_xp,Exp:,Опыт:
+interface_kills,Kills:,Уничтожено:
+interface_planets,Planets:,Планеты:
+interface_to,To,До
+interface_missionapi_presscontinue_pc,Press <ENTER> to continue,"Нажмите <ENTER>, чтобы продолжить"
+interface_missionapi_presscontinue_xbox,Press <X> to continue,"Нажмите <X>, чтобы продолжить"
+interface_missionapi_presscontinue_tablet,Tap text to continue,"Коснитесь текста, чтобы продолжить"
+interface_missionapi_yesorno_pc,<Y>: OK     <N>: Cancel,<Y>: ОК     <N>: Отмена
+interface_missionapi_yesorno_xbox,<X>: OK     <Y>: Cancel,<X>: ОК     <Y>: Отмена
+interface_menu,Menu,Меню
+interface_showinterface,Show Interface,Показать интерфейс
+interface_hideinterface,Hide Interface,Скрыть интерфейс
+interface_abort,Abort Mission,Прервать миссию
+mission_intro_message1,Welcome to the Universe.,Добро пожаловать во Вселенную.
+mission_intro_message2,"First things first, a tutorial. \nUse the <ARROW KEYS> or <WASD> to move.",Для начала пройдём обучение. \nДля движения используйте <ARROW KEYS> или <WASD>.
+mission_intro_message2x,"First things first, a tutorial. \nUse the {0} to move.",Для начала пройдём обучение. \nДля движения используйте {0}.
+mission_intro_message2t,"First things first, a tutorial. Touch the screen and hold to move. \nA virtual gamepad is also available in the Options menu.","Для начала пройдём обучение. Коснитесь экрана и удерживайте, чтобы двигаться. \nВиртуальный геймпад также доступен в настройках."
+mission_intro_message4,Press {0} to toggle the interface and monitor your progress. \nYou can also use <Middle Mouse Button>.,"Нажмите {0}, чтобы переключить интерфейс и следить за прогрессом. \nМожно также использовать <Middle Mouse Button>."
+mission_intro_message4x,Use {2} to toggle the interface on or off.\nOr press {0} or {1} to turn it on. \nPress both at the same time to turn it off.,"Используйте {2}, чтобы включать и выключать интерфейс.\nИли нажмите {0} либо {1}, чтобы включить его. \nЧтобы выключить, нажмите обе кнопки одновременно."
+mission_intro_message4t,Tap the 'Show/Hide Interface' button above to monitor your progress.,"Коснитесь кнопки «Показать/скрыть интерфейс» вверху, чтобы следить за прогрессом."
+mission_intro_message5,Press <ESC> to pause and bring up the menu. Some useful things there.,"Нажмите <ESC>, чтобы поставить игру на паузу и открыть меню. Там есть полезные функции."
+mission_intro_message5x,Press <START> to pause and bring up the menu. Some useful things there.,"Нажмите <START>, чтобы поставить игру на паузу и открыть меню. Там есть полезные функции."
+mission_intro_message5t,Tap the 'Menu' button above to pause the game and bring up the game menu. \nYou can respawn to a different object in the Basic Respawn menu.,"Коснитесь кнопки «Меню» вверху, чтобы поставить игру на паузу и открыть меню. \nВ меню «Базовое возрождение» можно возродиться в виде другого объекта."
+mission_intro_message3,"Want to grow? Try smashing hard into other asteroids. \nDo it now, I'll wait.","Хотите вырасти? Попробуйте с силой врезаться в другие астероиды. \nСделайте это сейчас, я подожду."
+mission_intro_message6,I have many missions for you to do for me. \nJust follow the arrows while the interface is visible.,"У меня для вас много заданий. \nПросто следуйте за стрелками, пока интерфейс включён."
+mission_intro_message7,You can abort a mission with {0}.,Прервать миссию можно с помощью {0}.
+mission_intro_message7x,You can abort a mission with {0}.,Прервать миссию можно с помощью {0}.
+mission_intro_message7t,"To abort a mission you are currently in, tap the 'Abort Mission' button above. \nYou can also abort tutorials, but I don't recommend it!","Чтобы прервать текущую миссию, коснитесь кнопки «Прервать миссию» вверху. \nОбучение тоже можно прервать, но я не советую!"
+mission_intro_message8,"That should be all the info you need for now! \nFeel free to explore, grow or do my missions. \nBeat all my missions and I'll have a reward for you.","Пока это всё, что вам нужно знать! \nМожете исследовать Вселенную, расти или выполнять мои задания. \nПройдите все мои миссии, и вас ждёт награда."
+mission_intro_demo1,If you were playing the full version I'd have missions for you. \nOh well... I'll just sit here twiddling my thumbs...,"Если бы вы играли в полную версию, у меня нашлись бы для вас задания. \nНу ладно... Посижу тут без дела..."
+mission_intro_demo2,twiddle twiddle \nFeel free to explore around and grow though.,"Сижу без дела, сижу без дела... \nА вы можете исследовать всё вокруг и расти."
+mission_trial_message1,"The demo version is okay.... if you like that sort of thing. \nI'm sure you don't though, you're too handsome for that.","Демо-версия вполне ничего... если вам такое нравится. \nНо вам-то, уверен, нет. Вы слишком красивы для такого."
+mission_trial_message2,New polls are in! Cool people have the full version. \nAre you cool? You could be.,Новые опросы готовы! Крутые люди играют в полную версию. \nВы крутой? Могли бы стать.
+mission_trial_message3,"Demo demo demo demo demo demo demo demo demo demo. \nStill doesn't feel right, no matter how much I say it.","Демо, демо, демо, демо, демо, демо, демо, демо, демо. \nСколько ни повторяй, всё равно звучит странно."
+mission_trial_message4,The full version has 150% more awesome. \nHow can you live knowing you aren't fully awesome?,"Полная версия на 150% круче. \nКак же вы живёте, зная, что не так круты на все сто?"
+mission_trial_message5,"Fine then, be that way. \nI'd love you forever if you got the full version, but no... \n... Meanie.","Ну и ладно, как хотите. \nЯ бы любил вас вечно, если бы вы взяли полную версию, но нет... \n...Злюка."
+mission_trial_message6,:(,:(
+mission_trial_triedlevelup,"Sorry, you can't grow above a blue star in the demo. \nI'd fix it for you, but I'm far too underpaid...","Простите, в демо нельзя вырасти больше голубой звезды. \nЯ бы это исправил, но мне слишком мало платят..."
+mission_introplanet_message1,Planets will lose mass if they collide with things. \nPlanets need to absorb orbiting asteroids to grow.,"При столкновении с объектами планеты теряют массу. \nЧтобы расти, планетам нужно поглощать астероиды на орбите."
+mission_introplanet_message2,Move alongside asteroids to bring them into orbit. \nPress {0} to absorb the smallest. \nPress {1} to absorb them all.,"Двигайтесь рядом с астероидами, чтобы притянуть их на орбиту. \nНажмите {0}, чтобы поглотить самый маленький. \nНажмите {1}, чтобы поглотить все."
+mission_introplanet_message2x,Move alongside asteroids to bring them into orbit. \nPress {0} to absorb the smallest. \nPress {1} to absorb them all.,"Двигайтесь рядом с астероидами, чтобы притянуть их на орбиту. \nНажмите {0}, чтобы поглотить самый маленький. \nНажмите {1}, чтобы поглотить все."
+mission_introplanet_message2t,Move alongside asteroids to bring them into orbit. \nTap the planet to absorb all asteroids into it.,"Двигайтесь рядом с астероидами, чтобы притянуть их на орбиту. \nКоснитесь планеты, чтобы поглотить все её астероиды."
+mission_introlife_message1,"Life grows on large enough planets. \nHowever you can't control it, it'll just do its own thing.","На достаточно крупных планетах зарождается жизнь. \nНо вы не можете ею управлять, она будет жить своей жизнью."
+mission_introlife_message2,Nuture it and grow it and you'll find it's a helpful ally. \nSome times though it'll just be a pest.,"Заботьтесь о ней, помогайте ей расти, и она станет полезным союзником. \nХотя иногда от неё одни неприятности."
+mission_introstar_message1,Move across a planet to pull it into orbit. Takes a bit of practice. \nPress {0} to absorb the smallest object in your system.,"Пройдите мимо планеты, чтобы притянуть её на орбиту. Нужна небольшая практика. \nНажмите {0}, чтобы поглотить самый маленький объект системы."
+mission_introstar_message1x,Move across a planet to pull it into orbit. Takes a bit of practice. \nPress {0} to absorb the smallest object in your system.,"Пройдите мимо планеты, чтобы притянуть её на орбиту. Нужна небольшая практика. \nНажмите {0}, чтобы поглотить самый маленький объект системы."
+mission_introstar_message1t,Move across a planet to pull it into orbit. Takes a bit of practice. \nYou can drag a planet into your star to absorb it. \nOr Double tap it!,"Пройдите мимо планеты, чтобы притянуть её на орбиту. Нужна небольшая практика. \nМожно перетащить планету в свою звезду, чтобы поглотить её. \nИли коснитесь дважды!"
+mission_introstar_message2,Press {0} to absorb all the asteroids in your system. \nThat way you won't accidentally absorb a planet.,"Нажмите {0}, чтобы поглотить все астероиды системы. \nТак вы случайно не поглотите планету."
+mission_introstar_message2x,Press {0} to absorb all the asteroids in your system. \nThat way you won't accidentally absorb a planet.,"Нажмите {0}, чтобы поглотить все астероиды системы. \nТак вы случайно не поглотите планету."
+mission_introstar_message2t,Tap your star to absorb all asteroids in your system. \nTap a planet to absorb all its asteroids.,"Коснитесь своей звезды, чтобы поглотить все астероиды системы. \nКоснитесь планеты, чтобы поглотить все её астероиды."
+mission_introstar_message3,Use {0} and {1} to cycle through your system. \nPress {2} to absorb the currently selected planet.,"Используйте {0} и {1}, чтобы переключаться между объектами системы. \nНажмите {2}, чтобы поглотить выбранную планету."
+mission_introstar_message3x,Use {0} and {1} to cycle through your system. \nPress {2} to absorb the currently selected planet.,"Используйте {0} и {1}, чтобы переключаться между объектами системы. \nНажмите {2}, чтобы поглотить выбранную планету."
+mission_introstar_message3t,Tap the interface in the top left to cycle through your system. \nOr just tap an object to select it.,"Коснитесь интерфейса вверху слева, чтобы переключаться между объектами системы. \nИли просто коснитесь объекта, чтобы выбрать его."
+mission_introstar_message4,You can also use <Left Mouse Click> to select an object. \n<Right Mouse Click> on an object to absorb all asteroids or a planet!,"Для выбора объекта можно также использовать <Left Mouse Click>. \nИспользуйте <Right Mouse Click> на объекте, чтобы поглотить все астероиды или планету!"
+mission_introrespawn_message1,If you are destroyed during a mission I'll respawn you to how you were \nwhen you started the mission. I'm nice like that.,"Если вас уничтожат во время миссии, я возрожу вас в том состоянии, \nв котором вы были в начале миссии. Вот какой я добрый."
+mission_introsaved_message1,That's a nice system you got there. \nBe a shame if anything were to happen to it...,"Хорошая у вас тут система. \nКак жаль было бы, если бы с ней что-нибудь случилось..."
+mission_introsaved_message2,"You should pause and go to ""Saved Systems"" in the menu. \nThere you can save and reload systems any time! Neat!",Поставьте игру на паузу и откройте «Сохранённые системы» в меню. \nТам можно в любой момент сохранять и загружать системы! Здорово!
+mission_introblackhole_message1,The only thing that can defeat a black hole is an even bigger black hole! \nBlack holes larger than you will be notified with red arrows.,Чёрную дыру может победить только ещё большая чёрная дыра! \nЧёрные дыры крупнее вас будут отмечены красными стрелками.
+mission_assassin1_message1,I need you to do a bit of dirty work for me. \nSome rogue ships need to be brought down. Here's the first one.,"Мне нужно, чтобы вы выполнили для меня грязную работу. \nНадо сбить несколько кораблей-отступников. Вот первый."
+mission_assassin1_success,"Good, good. I'll be in touch.","Хорошо, хорошо. Я с вами свяжусь."
+mission_assassin1_dead,"Don't worry, I won't punish you for that. \nJust get back in there and finish the job. \nYou may not be able to kill it directly.","Не волнуйтесь, я не стану вас за это наказывать. \nПросто вернитесь и закончите работу. \nВозможно, напрямую уничтожить его не получится."
+mission_assassin2_message1,You may need to get a bit more creative this time. \nDestroy this ship any way you can.,"На этот раз, возможно, придётся проявить больше изобретательности. \nУничтожьте этот корабль любым способом."
+mission_assassin2_success,Great work. I think you're ready for the big leagues.,"Отличная работа. Думаю, вы готовы к серьёзным испытаниям."
+mission_assassin2_dead,You may need to lure this ship into danger such as enemy ships. \nGet back in there!,"Возможно, придётся заманить этот корабль в опасное место, например к вражеским кораблям. \nВернитесь туда!"
+mission_assassin3_message1,This is the hard one. Use what you have learned. \nDestroy this miserable little ship.,"Вот это сложное задание. Используйте всё, чему научились. \nУничтожьте этот жалкий маленький корабль."
+mission_assassin3_success,"Excellent, you have done well. \nBut you have outlived your usefulness here.","Превосходно, вы хорошо справились. \nНо здесь вы больше не нужны."
+mission_assassin3_dead,Very unprofessional. But I am a patient individual. \nGet back in there and kill that ship.,Очень непрофессионально. Но я человек терпеливый. \nВернитесь и уничтожьте тот корабль.
+mission_missileavoider1_message1,"I've thought up a fun little game for you to play. \nIt's called ""don't die when I spawn missiles either side of you in a few seconds"".","Я придумал для вас занятную игру. \nОна называется «не умри, когда я через несколько секунд создам ракеты по обе стороны от тебя»."
+mission_missileavoider1_success,That was fun wasn't it!,"Было весело, правда?"
+mission_missileavoider1_fail,"No no no, that's not how you play!","Нет, нет, нет! Так не играют!"
+mission_missileavoider1_popup,Missiles Left:,Осталось ракет:
+mission_missileavoider2_message1,"So, that was fun with a few missiles to avoid. \nSo in theory, it'll be HEAPS more fun with HEAPS more missiles! \nLets try.","Ну что, от нескольких ракет было весело уворачиваться. \nЗначит, с кучей ракет будет НАМНОГО веселее! \nДавайте попробуем."
+mission_missileavoider2_success,Great! I'll think up how to make it even more fun.,"Отлично! Подумаю, как сделать это ещё веселее."
+mission_missileavoider2_fail,Well that was heaps more fun for me at least.,"Ну, по крайней мере мне было намного веселее."
+mission_stardodger_message1,"Bigger is better, we all know that. \nSo instead of throwing missiles at you, I'll throw stars at you! \nFlawless logic.","Чем больше, тем лучше, все это знают. \nПоэтому вместо ракет я буду бросать в вас звёзды! \nБезупречная логика."
+mission_stardodger_success,"Well, until I figure out how to throw universes at you, \nI think we're done here.","Ну, пока я не придумал, как бросать в вас вселенные, \nдумаю, на этом всё."
+mission_stardodger_fail,Most fun ever.,Никогда ещё так не веселился.
+mission_kamikaze1_msg1_1,"Oh god, the dinosaurs on that planet have discovered space travel. \nDinosaurs in space? Yeah, we're screwed.","Боже, динозавры на той планете освоили космические полёты. \nДинозавры в космосе? Да, мы влипли."
+mission_kamikaze1_msg1_2,"But wait, there is hope! Their shields are vulnerable to asteroids! \nCrash into that planet and save the universe! Timing is everything.","Но погодите, надежда есть! Их щиты уязвимы для астероидов! \nВрежьтесь в ту планету и спасите Вселенную! Главное — выбрать момент."
+mission_kamikaze1_msg2_1,"Heh, looks like they weren't so tough after all. \nBut oh no, another dinosaur planet! Quick, crash into it!","Ха, похоже, они не такие уж крепкие. \nНо нет, ещё одна планета динозавров! Скорее, врежьтесь в неё!"
+mission_kamikaze1_success,"The universe is safe once again. \nOn behalf of the 10 quadrillion life forms that live here, thank you.","Вселенная снова в безопасности. \nСпасибо от лица 10 квадриллионов форм жизни, обитающих здесь."
+mission_kamikaze1_dead,This mission is too important to punish you for death! \nNow get in there and crash into that planet! Timing is everything.,"Эта миссия слишком важна, чтобы наказывать вас за гибель! \nА теперь врежьтесь в ту планету! Важно выбрать момент."
+mission_kamikaze2_msg1_1,It turns out the dinosaur planet you destroyed before was just a scout. \nWe have now located the dinosaur home system.,"Оказалось, что уничтоженная вами планета динозавров была лишь разведчиком. \nТеперь мы нашли их родную систему."
+mission_kamikaze2_msg1_2,Head over to the forward command post. \nI'll have more instructions for you when you get there.,Отправляйтесь на передовой командный пункт. \nТам я дам дальнейшие указания.
+mission_kamikaze2_msg2_1,"I'll send in the troops to distract the enemy. \nUse our secret weapon, a dark matter asteroid, to destroy the system.","Я пошлю войска отвлечь врага. \nИспользуйте наше секретное оружие — астероид из тёмной материи, чтобы уничтожить систему."
+mission_kamikaze2_msg2_2,"Be careful, it will destroy anything near it when it is destroyed. \nDestroy the dinosaurs, then return to base.","Осторожно, когда его уничтожат, он уничтожит всё поблизости. \nУничтожьте динозавров, затем возвращайтесь на базу."
+mission_kamikaze2_msg3_1,"That's it! Now, back to the command post!",Вот и всё! Теперь обратно на командный пункт!
+mission_kamikaze2_success,"It's over, it's finally over. \nNever will the dinosaurs terrorize asteroid kind again.","Всё кончено, наконец-то кончено. \nДинозавры больше никогда не будут терроризировать астероидов."
+mission_kamikaze2_dead,This mission is too important to tolerate death. \nCome back when you are ready.,"Эта миссия слишком важна, чтобы допускать гибель. \nВозвращайтесь, когда будете готовы."
+mission_bestfriend_message1,Your bestest friend asteroid in the whole wide world is back in town! \nBut they need your help!,"Ваш лучший друг во всём мире, астероид, снова здесь! \nНо ему нужна ваша помощь!"
+mission_bestfriend_message2,Help your friend become a planet. \nIt's the least you can do after all they've done for you in the past.,"Помогите другу стать планетой. \nЭто самое малое, что вы можете сделать после всего, что он для вас сделал."
+mission_bestfriend_success,You are a true friend.,Вы настоящий друг.
+mission_bestfriend_dead,"You've let your bestest friend down. \nBut worse, you've let yourself down...",Вы подвели своего лучшего друга. \nА ещё хуже — подвели самого себя...
+mission_bestfriend_fail2,They trusted you and that is how you repay them... \nYou sir are a monster.,"Они вам доверяли, а вы вот как отплатили им... \nДа вы просто чудовище."
+mission_bestfriend_popup,Best Friend Mass:,Масса лучшего друга:
+mission_xenosplanet1_message1,Looks like a group of those pesky white nomads are after you. \nDefend yourself!,"Похоже, за вами гонится группа этих назойливых белых кочевников. \nЗащищайтесь!"
+mission_xenosplanet1_success,You have such sexy beaches. \nNo wonder they want to 'settle' on you...,"Какие у вас соблазнительные пляжи. \nНеудивительно, что им хочется на вас «поселиться»..."
+mission_xenosplanet1_fail,Looks like they're too rough for you!,"Похоже, они вам не по зубам!"
+mission_xenosplanet2_message1,Looks like those ships didn't get the message before. \nWatch out!,"Кажется, те корабли не поняли намёка в прошлый раз. \nОсторожно!"
+mission_xenosplanet2_success,"Look at you, flaunting your huge... mountains. \nThey can't help it!","Смотрите-ка, как вы красуетесь своими огромными... горами. \nОни ничего не могут с собой поделать!"
+mission_xenosplanet2_fail,More self-defense classes for you I think!,"Думаю, вам не помешают ещё уроки самообороны!"
+mission_xenosplanet3_message1,"Uh oh, those ships are making one last try! \nMake it known that you're already taken!","Ох, эти корабли делают последнюю попытку! \nДайте им знать, что вы уже заняты!"
+mission_xenosplanet3_success,You're a strong independent planet in a star's world! \nNo one's gonna get you down! Well done!,Вы сильная независимая планета в мире звёзд! \nНикто вас не сломит! Молодцы!
+mission_xenosplanet3_fail,"Annnnd... now you're pregnant. \n... Wait, what?","И-и-и... теперь вы беременны. \n...Погодите, что?"
+mission_duelplanet1_message1,Here is a planet full of skunks. \nI need you to exterminate it.,"Вот планета, полная скунсов. \nМне нужно, чтобы вы их истребили."
+mission_duelplanet1_success,"And they're dead. \nWhat if I told you that there were no skunks, just cute kitties? \nWould you have still killed them?","И вот они мертвы. \nА если я скажу, что там были не скунсы, а милые котята? \nВы всё равно убили бы их?"
+mission_duelplanet1_fail,"Oh boy, their stench really got to you.","Ох, их вонь вас здорово подкосила."
+mission_duelplanet1_run,"No need to run, they don't smell that bad.","Не надо бежать, пахнут они не так уж скверно."
+mission_duelplanet2_message1,"Here's a cute kitty star system. But are they really? \nYou have a choice, destroy the planets or run away.",Вот звёздная система с милыми котятами. Но так ли это? \nВыбирайте: уничтожить планеты или сбежать.
+mission_duelplanet2_msgdestroy,"Did you hear that? What was that? \nSounded like a foul, disgusting skunk dying.",Вы это слышали? Что это было? \nПохоже на предсмертный крик мерзкого вонючего скунса.
+mission_duelplanet2_success,"Can you see what the life actually is? I can't. \nIt's whatever you want it to be I guess, you can never find out at this scale. \nExperiment passed.","Видно, что это за существа на самом деле? Я не вижу. \nНаверное, они такие, какими вы их представляете. В таком масштабе не узнать. \nЭксперимент пройден."
+mission_duelplanet2_fail,Experimental Findings: Inconclusive.,Результаты эксперимента: неопределённые.
+mission_duelplanet2_save,"You have saved them! \nWell done, you passed the test.","Вы спасли их! \nОтлично, вы прошли проверку."
+mission_pruning1_message1,This solar system sculpture is over 150 trillion years old. \nIt is a divine example of neo-cosmological design.,Этой скульптуре Солнечной системы больше 150 триллионов лет. \nБожественный образец неокосмологического дизайна.
+mission_pruning1_message2,"Clear all the dirty asteroid moons from this piece. \nBut do not touch anything else, not even slightly.","Уберите с этой работы все грязные астероиды-луны. \nНо ничего больше не трогайте, даже слегка."
+mission_pruning1_success,"Ahh, a priceless piece restored to perfection. \nThe eyes of many will thank you.","Ах, бесценное произведение вновь совершенно. \nМногие зрители будут вам благодарны."
+mission_pruning1_fail,"Now is not the time for your ""suicide"" performance art!",Сейчас не время для вашего «суицидального» перформанса!
+mission_pruning1_fail_destroyed,How could you? Do you have any idea what the restoration bill will be?,"Как вы могли? Вы представляете, во сколько обойдётся реставрация?"
+mission_orbitfixer_message1,I accidentally set up this avant-garde piece wrong. \nAll the orbits need to be going anti-clockwise! Please fix it! \nNo punishment for destroying yourself.,Я по ошибке неверно расположил эту авангардную работу. \nВсе орбиты должны идти против часовой стрелки! Исправьте! \nЗа собственную гибель наказания не будет.
+mission_orbitfixer_success,Interactive art at its finest. \nThank you for participating.,Интерактивное искусство во всей красе. \nСпасибо за участие.
+mission_orbitfixer_fail,The world has lost its finest beauty at the hands of an oaf.,Мир лишился своей прекраснейшей красоты по вине неумёхи.
+mission_pruning2_message1,"Sigh, some philistine lifeforms are at it again. \nThey have taken residence in one of my finest sculptures.",Вздох... Некоторые безвкусные создания опять за своё. \nОни поселились в одной из моих лучших скульптур.
+mission_pruning2_message2,"Quickly, reduce the mass on those planets so no life can live there! \nBut don't destroy or lose anything! This art is irreplaceable!","Скорее уменьшите массу этих планет, чтобы на них не могла зародиться жизнь! \nНо ничего не уничтожьте и не потеряйте! Это искусство незаменимо!"
+mission_pruning2_success,"Ah, simply divine, the work of the gods!","Ах, просто божественно, работа богов!"
+mission_pruning2_fail,How droll.,Как смешно.
+mission_pruning2_fail2,You're one of them aren't you! Fiend! \nAway with you!,"Вы один из них, да?! Негодяй! \nПрочь отсюда!"
+mission_untouchableplanet_message1,"Good news dude, I've found an audition for you!","Хорошие новости, друг! Я нашёл вам прослушивание!"
+mission_untouchableplanet_message2,"But be careful, don't touch anything or your equipment will break! \nDon't worry about ships though, those scorch marks clean easy.","Но осторожно, ничего не трогайте, иначе оборудование сломается! \nА кораблей не бойтесь, следы ожогов легко отмываются."
+mission_untouchableplanet_success,"Alright! You got the gig! You're going to be.... the stage! \nYeah, I know, not the best job, but oh well, better than nothing.","Отлично! Вы получили роль! Вы будете... сценой! \nДа, знаю, работа не лучшая, но всё же лучше, чем ничего."
+mission_untouchableplanet_fail,"Come on, we can't present you like that!","Ну же, в таком виде вас нельзя показывать публике!"
+mission_planetdodger_message1,"Right! All is ready, finish reading this message and start the show! \nWatch out for crazy fans though, they might want to get on the stage!","Так! Всё готово, дочитайте сообщение и начинайте шоу! \nОстерегайтесь безумных поклонников, они могут захотеть залезть на сцену!"
+mission_planetdodger_success,"Man, that was so awesome. What a great show. \nNice work.","Дружище, это было потрясающе. Какое шоу! \nОтличная работа."
+mission_planetdodger_fail,"Oh come on, it was just getting good! It's ruined now...","Ну же, только стало интересно! Теперь всё испорчено..."
+mission_duelstar2_message1,"Okay kid, think you can be the champ? \nTake down this star system. Lets see what you can do.","Ладно, парень, думаешь, станешь чемпионом? \nРазбей эту звёздную систему. Посмотрим, на что ты способен."
+mission_duelstar2_success,"You have your first victory. But don't get cocky, long road ahead.","Первая победа у тебя в кармане. Но не зазнавайся, путь ещё долгий."
+mission_duelstar2_fail,That's what I thought.,Я так и думал.
+mission_duelstar2_run,You'll never become the champ by running kid.,"Убегая, чемпионом не станешь, парень."
+mission_duelstar3_message1,"Time to go pro, here's your first professional bout. \nMake me proud kid.","Пора в профессионалы, это твой первый профессиональный бой. \nЗаставь меня гордиться тобой, парень."
+mission_duelstar3_success,"Well, you've nearly topped the charts in your weight division. \nNearly...","Ну, ты почти возглавил свою весовую категорию. \nПочти..."
+mission_duelstar3_fail,"Eh, don't worry about it kid. \nNo one can see your failure in the black.","Эх, не переживай, парень. \nВ космической темноте никто не увидит твоего провала."
+mission_duelstar3_run,"Yeah, go on, keep running... coward.","Да, продолжай бежать... трус."
+mission_duelstar4_message1,"Well kid, this is it. Fighting the champion. \nYou think you got what it takes?","Ну, парень, вот и всё. Бой с чемпионом. \nДумаешь, тебе это по плечу?"
+mission_duelstar4_success,All hail the new champion!,Да здравствует новый чемпион!
+mission_duelstar4_fail,You were never gonna win kid. Glad I put money on the other guy.,"Ты всё равно не смог бы победить, парень. Хорошо, что я поставил на другого."
+mission_duelstar4_run,You are a disgrace to the sport. \nWinners don't run.,Ты позоришь этот спорт. \nПобедители не убегают.
+mission_xenosstar1_message1,"Watch out, ALIENS!!!!!!!","Осторожно, ЧУЖИЕ!!!!!!!"
+mission_xenosstar1_success,"Phew, that was close. Are they even aliens? I dunno.","Фух, пронесло. Они вообще инопланетяне? Не знаю."
+mission_xenosstar1_fail,They got you.,Они тебя схватили.
+mission_xenosstar2_message1,More aliens! They're probably after your resources!,"Ещё инопланетяне! Наверное, им нужны твои ресурсы!"
+mission_xenosstar2_success,Mission Accomplished.,Миссия выполнена.
+mission_xenosstar2_fail,Looks like those missiles got to you.,"Похоже, те ракеты тебя достали."
+mission_xenosstar3_message1,"Wait, the war isn't over! Here they come again!","Погоди, война ещё не окончена! Они снова идут!"
+mission_xenosstar3_success,"Well, all the aliens are dead. Is that what peace is? \nOh well, whatever works.","Ну, все инопланетяне мертвы. Это и есть мир? \nЛадно, главное, что сработало."
+mission_xenosstar3_fail,You give in far too easily.,Ты слишком легко сдаёшься.
+mission_lifeprotector1_msg1_1,You wish to join the Brethren of the Holy Hole? \nYour first task is that of the missionary.,Хочешь вступить в Братство Священной Дыры?\nТвоё первое задание — стать миссионером.
+mission_lifeprotector1_msg1_2,Convert this small planet by showing you can protect it. \nGo find it now.,"Обрати эту маленькую планету в свою веру, показав, что можешь её защитить.\nСтупай и найди её."
+mission_lifeprotector1_msg2_1,"Protect that planet, brother star! \nShow it why it should trust you!","Защити эту планету, брат-звезда!\nПокажи ей, почему тебе стоит доверять!"
+mission_lifeprotector1_success,You have shown why your way is the righteous way. \nMany a planet will flock to you!,"Ты показал, почему твой путь праведный.\nМногие планеты потянутся к тебе!"
+mission_lifeprotector1_fail,"That is not how you show strength, brother...","Не так показывают силу, брат..."
+mission_lifeprotector1_deadplanet,How can you be trusted with followers if you cannot protect just one?,"Как тебе доверить последователей, если ты не можешь защитить даже одного?"
+mission_untouchablestar_msg1_1,You will need to have at least 4 planet followers \nbefore you can start this mission. Collect them now or abort.,"Чтобы начать эту миссию, тебе нужны как минимум 4 планеты-последователя.\nСобери их сейчас или откажись от миссии."
+mission_untouchablestar_msg2_1,"Your next test brother star, is that of the pilgrimage. \nYou must travel to far off places and protect your followers.","Брат-звезда, твоё следующее испытание — паломничество.\nТебе предстоит отправиться в далёкие края и защитить своих последователей."
+mission_untouchablestar_msg2_2,"Don't let any asteroids, planets or stars collide with your system. \nIf you ever have less than 4 planet followers, you will fail.","Не дай астероидам, планетам или звёздам столкнуться с твоей системой.\nЕсли у тебя останется меньше 4 планет-последователей, ты проиграешь."
+mission_untouchablestar_success,You have protected your followers and made it to the destination. \nYou have done well brother.,"Ты защитил последователей и добрался до цели.\nМолодец, брат."
+mission_untouchablestar_success10,You managed to protect 10 followers! Remarkable! \nThe holy hole has rewarded you by blessing your followers.,"Ты сумел защитить 10 последователей! Поразительно!\nСвященная Дыра наградила тебя, благословив твоих последователей."
+mission_untouchablestar_fail,"You must protect your followers brother, do not let harm come to them!","Брат, ты должен защищать своих последователей! Не дай им пострадать!"
+mission_untouchablestar_failmany,Do not attempt to protect more followers than you are able! \nYou are not strong enough to protect so many!,"Не пытайся защитить больше последователей, чем тебе под силу!\nУ тебя не хватит сил защитить столько!"
+mission_untouchablestar_lostplanet,You need at least 4 followers to complete this mission!,Для завершения миссии нужны хотя бы 4 последователя!
+mission_stripperstar_message1,You have shown yourself to be worthy. You may now meet the holy hole. \nHonor it by feeding it 6 of your followers. \nYou may need to convert more.,"Ты доказал, что достоин. Теперь можешь встретиться со Священной Дырой.\nПочти её, скормив ей 6 своих последователей.\nВозможно, придётся обратить ещё кого-нибудь."
+mission_stripperstar_success,"Your sacrifices have been accepted. \nYou have passed all the tests, brother star. Welcome.","Твои жертвы приняты.\nТы прошёл все испытания, брат-звезда. Добро пожаловать."
+mission_stripperstar_fail,You dare fail in front of your god? \nFor shame...,Как ты смеешь терпеть неудачу перед лицом своего бога?\nКакой позор...
+mission_stripperstar_fail_hole,........................................................... \n............................................................ \n..............................................................,........................................................... \n............................................................ \n..............................................................
+mission_stripperstar_fail_suck,Do not get too close to our god! His power will consume you!,Не подходи слишком близко к нашему богу! Его сила поглотит тебя!
+mission_stripperstar_popup,Sacrifices:,Жертвоприношения:
+mission_planetstealer1_msg1_1,I'm planning a big heist and I need you to get something for me. \nA guard has a security swipe card planet that we need.,"Я планирую крупное ограбление, и мне нужно, чтобы ты кое-что достал.\nУ одного охранника есть планета — пропуск безопасности. Она нам нужна."
+mission_planetstealer1_msg1_2,You'll need to take the swipe card planet quickly. \nAs soon as you take it they'll send in backup.,"Тебе нужно быстро захватить планету-пропуск.\nКак только ты её возьмёшь, они пошлют подкрепление."
+mission_planetstealer1_msg2_1,Yes! Now quickly bring it to our scanning facility!,Да! А теперь скорее доставь её в наш сканирующий центр!
+mission_planetstealer1_msg3_1,"Well, you've destroyed all the security. \nNow hurry up!","Ну, всю охрану ты уничтожил.\nА теперь поторапливайся!"
+mission_planetstealer1_success,"Great work, we have what we needed. \nWe'll be in touch.","Отличная работа, у нас есть всё необходимое.\nМы свяжемся с тобой."
+mission_planetstealer1_fail_dead,"Oh well, at least replacing you will be easy.","Что ж, по крайней мере, тебя будет нетрудно заменить."
+mission_planetstealer1_fail_swipe,You see that thing that you did just there... \nDon't do it again...,"Видишь, что ты только что натворил...\nБольше так не делай..."
+mission_planetstealer1_fail_lost,Be careful with it! You must have it in orbit!,Осторожнее с ней! Она должна оставаться на твоей орбите!
+mission_planetstealer1_fail_lostcom,"Where is it? You don't have it.... \nLook, just get another swipe card later...","Где она? У тебя её нет...\nЛадно, достань другой пропуск позже..."
+mission_planetstealer2_msg1_1,That swipe card planet has given us access to the security center. \nWe will need those passwords and instructions to get any further.,"Эта планета-пропуск открыла нам доступ в центр безопасности.\nЧтобы продвинуться дальше, нужны те пароли и инструкции."
+mission_planetstealer2_msg1_2,Planets orbiting stars around here have some sort of security mainframe. \nGet any 3 stolen planets in orbit and we'll have all the data we need.,"У планет, вращающихся вокруг местных звёзд, есть что-то вроде центрального компьютера безопасности.\nВозьми на орбиту любые 3 украденные планеты, и у нас будут все нужные данные."
+mission_planetstealer2_success,"Excellent, that's what we needed. The team is all clear to go. \nWe'll need you again soon when we need to escape.","Отлично, это нам и было нужно. Команда готова действовать.\nСкоро ты снова понадобишься нам, когда придёт время бежать."
+mission_planetstealer2_fail_dead,You've let the team down.,Ты подвёл команду.
+mission_planetstealer2_popup,Stolen Planets:,Украденные планеты:
+mission_getaway_message1,"Target has been successfully secured, but this place is alarmed. \nThe police will get here fast, so you'll need to evade them. \nDon't get lost or destroyed!","Цель захвачена, но здесь сработала сигнализация.\nПолиция скоро прибудет, так что придётся от неё ускользнуть.\nНе заблудись и не дай себя уничтожить!"
+mission_getaway_success,That's it! We've escaped!! \nWE DID IT DUDE!!!! WE DID IT!!!!!!,"Всё! Мы сбежали!!\nМЫ СДЕЛАЛИ ЭТО, ДРУЖИЩЕ!!!! МЫ СДЕЛАЛИ ЭТО!!!!!!"
+mission_getaway_fail,Great.... we've been caught and arrested.... \nIn a few billion years when we've served our jail time we'll try again...,"Отлично.... нас поймали и арестовали....\nЧерез несколько миллиардов лет, когда отбудем срок, попробуем снова..."
+mission_getaway_offroad,"You've evaded them, I guess, but now we're totally lost. \n.........","Похоже, ты от них ускользнул, но теперь мы совсем заблудились.\n........."
+mission_finalbossmessage_message1,"Well bugger me, you've done all my tasks.","Ну надо же, ты выполнил все мои задания."
+mission_finalbossmessage_message2,As a reward I can give you special god powers!,В награду я могу дать тебе особые божественные силы!
+mission_finalbossmessage_message3,Just step on over to my office and I'll sort you out.,"Просто загляни в мой кабинет, а дальше я обо всём позабочусь."
+mission_finalbossmessage_message4,You'll need to be a star first though. \nOnly works for stars.,"Правда, сначала тебе нужно стать звездой.\nЭто работает только для звёзд."
+mission_finalboss_msg1_1,Yeah.... Turns out giving you special god powers is a lot of paperwork...... \nInstead I'll just destroy you. Easier for us both I'd say.,"Да.... Оказывается, чтобы дать тебе особые божественные силы, нужно столько бумаг заполнить......\nЛучше я просто уничтожу тебя. Так нам обоим будет проще."
+mission_finalboss_msg2_1,"Ha, you won't get anywhere doing that!","Ха, так ты ничего не добьёшься!"
+mission_finalboss_msg2_2,"Pfft, I didn't even need that star. It was holding me back.","Пф, мне эта звезда и не нужна была. Только мешала."
+mission_finalboss_msg2_3,sif,Как же.
+mission_finalboss_msg2_4,"Hey, look over there! Squirrel nuggets!","Эй, глянь туда! Наггетсы из белки!"
+mission_finalboss_msg2_5,Stop that!,Прекрати!
+mission_finalboss_msg2_6,Uh oh.,Ой-ой.
+mission_finalboss_fail,"Sorry, my office isn't open to the dead.","Извини, мой кабинет не для мёртвых."
+mission_finalboss_fail2,Running away scared are we? Ha ha ha ha.,Испугался и бежишь? Ха-ха-ха-ха.
+mission_finalboss_abort,Lame.,Слабо.
+mission_finalboss_cheat,No cheating!,Без читов!
+challenges_title,Challenge Missions:,Испытания:
+challenges_secondtitle,Previous Challenge:,Предыдущее испытание:
+challenges_asteroid,Asteroid Challenges,Испытания астероидов
+challenges_planet,Planet Challenges,Испытания планет
+challenges_star,Star Challenges,Испытания звёзд
+challenges_multistar,Multi-Star Challenges,Испытания нескольких звёзд
+challenges_blackhole,Black Hole Challenges,Испытания чёрных дыр
+challenges_god,God Challenges,Божественные испытания
+challenges_dark,???? Challenges,Испытания ????
+challenges_asteroid_lock,You need to have played as an asteroid first.,Сначала нужно поиграть за астероид.
+challenges_planet_lock,You need to have played as a planet first.,Сначала нужно поиграть за планету.
+challenges_star_lock,You need to have played as a star first.,Сначала нужно поиграть за звезду.
+challenges_multistar_lock,You need to have played as a multi-star first.,Сначала нужно поиграть за систему из нескольких звёзд.
+challenges_blackhole_lock,You need to have played as a black hole first.,Сначала нужно поиграть за чёрную дыру.
+challenges_god_lock,You need to unlock god options first.,Сначала нужно открыть божественные настройки.
+challenges_dark_lock,You need to beat the story missions without god options first.,Сначала нужно пройти сюжетные миссии без божественных настроек.
+challenges_asteroid_title,Asteroid Challenges:,Испытания астероидов:
+challenges_planet_title,Planet Challenges:,Испытания планет:
+challenges_star_title,Star Challenges:,Испытания звёзд:
+challenges_multistar_title,Multi-Star Challenges:,Испытания нескольких звёзд:
+challenges_blackhole_title,Black Hole Challenges:,Испытания чёрных дыр:
+challenges_god_title,God Challenges:,Божественные испытания:
+challenges_dark_title,Dark Matter Challenges:,Испытания тёмной материи:
+challenges_description,Challenges are special scenarios with custom starting systems. \nYou will respawn back as your original system when done. \nGod Options will be ignored.,Испытания — особые сценарии со своими начальными системами.\nПо окончании ты вернёшься в исходную систему.\nБожественные настройки не действуют.
+challenges_easy,Easy:,Легко:
+challenges_medium,Medium:,Средне:
+challenges_hard,Hard:,Сложно:
+challenges_best,Best:,Лучший результат:
+challenges_incomplete,Incomplete,Не завершено
+challenges_popup,\nAre you sure you want to start this challenge?,"\nТы уверен, что хочешь начать это испытание?"
+challenges_alreadyinmission,You are already playing a mission! \nFinish or abort it first! (See 'Controls').,Ты уже проходишь миссию!\nСначала заверши или отмени её! (См. «Управление».)
+challenges_denied,Cannot play challenge missions at this time.,Сейчас нельзя проходить испытания.
+challenges_triedtosetphysicspopup,Cannot adjust god options during a Challenge Mission.,Во время испытания нельзя менять божественные настройки.
+challenges_newhighscore,New High Score!,Новый рекорд!
+challenges_latestscore,Latest Score:,Последний результат:
+challenges_latestfail,Fail,Провал
+challenges_abort,Challenge mission aborted. \nRespawning to original player state.,Испытание отменено.\nВозврат к исходному состоянию игрока.
+challenges_respawn,Manual respawn activated. \nChallenge mission aborted.,Активировано ручное возрождение.\nИспытание отменено.
+challenges_destroyed,Player destroyed. Mission failed.,Игрок уничтожен. Миссия провалена.
+challenges_controlchange,No cheating! Stay as the object you started as.,"Без читов! Оставайся тем объектом, с которого начал."
+challenges_pass,Challenge mission passed!,Испытание пройдено!
+challenge_units_hits,Hits,Попадания
+challenge_units_stolen,Stolen,Украдено
+challenge_units_time,Time,Время
+challenge_units_timeleft,Time Left,Осталось времени
+challenge_units_kills,Kills,Уничтожения
+challenge_units_damage,Damage,Урон
+challenge_units_collisions,Collisions,Столкновения
+challenge_units_points,Points,Очки
+challenge_cantleavecircle,You can't leave the circle! Mission failed.,Нельзя выходить из круга! Миссия провалена.
+challenge_concertencore_name,Concert Encore,Бис на концерте
+challenge_concertencore_description,The fans demand an encore! Try and take as few hits as possible!,Поклонники требуют бис! Старайся получить как можно меньше попаданий!
+challenge_concertencore_unlock,Beat the story mission 'Concert' to unlock this challenge!,"Пройди сюжетную миссию «Концерт», чтобы открыть это испытание!"
+challenge_planetsurvival_name,Planet Survival,Выживание планеты
+challenge_planetsurvival_description,Get as many nomad kills as you can in 60 seconds!,Уничтожь как можно больше кочевников за 60 секунд!
+challenge_stayyoung_name,Stay Young,Оставайся молодым
+challenge_stayyoung_description,Don't grow into a planet for as long as possible! \nDon't leave the circle!,Как можно дольше не превращайся в планету!\nНе выходи из круга!
+challenge_planetstealer_name,Planet Stealer,Похититель планет
+challenge_planetstealer_description,"Explore and steal as many planets as you can from other stars. \nAs soon as you lose a stolen planet, challenge over. \nNo collision damage.","Исследуй пространство и укради у других звёзд как можно больше планет.\nКак только потеряешь украденную планету, испытание закончится.\nБез урона от столкновений."
+challenge_getawayagain_name,Getaway Again,Снова в бегах
+challenge_getawayagain_description,Getaway time again! Try to take as little damage as possible!,Снова пора удирать! Старайся получить как можно меньше урона!
+challenge_getawayagain_unlock,Beat the story mission 'Heist' to unlock this challenge!,"Пройди сюжетную миссию «Ограбление», чтобы открыть это испытание!"
+challenge_darkdodger_name,Dark Dodger,Уклонение от тьмы
+challenge_darkdodger_description,Avoid the dark matter asteroids for as long as possible. \nDon't leave the circle!,Как можно дольше избегай астероидов из тёмной материи.\nНе выходи из круга!
+challenge_atom_name,Atom,Атом
+challenge_atom_description,Knock the red planets out of the circle. \nKeep the blue planets in the circle. \nNo collision damage.,Вытолкни красные планеты за пределы круга.\nУдерживай синие планеты внутри круга.\nБез урона от столкновений.
+challenge_atom_fail,Don't let the blue planet out of the circle!,Не дай синей планете выйти из круга!
+challenge_slingshot_name,Slingshot,Рогатка
+challenge_slingshot_description,Travel outwards through a sea of black holes.,Двигайся наружу сквозь море чёрных дыр.
+challenge_starduel_name,Chaos Duel,Хаотичная дуэль
+challenge_starduel_description,A duel of epic proportions. \nDestroy the opposing system in the fastest possible time.,Дуэль эпического масштаба.\nУничтожь систему противника как можно быстрее.
+challenge_geometry_name,Zombie Geometry,Зомби-геометрия
+challenge_geometry_description,Survive as long as you can.,Продержись как можно дольше.
+challenge_snowfight_name,Snowball Fight,Снежная битва
+challenge_snowfight_description,Gain a point by hitting the enemy star with an ice planet. \nLose a point if you get hit by an ice planet! \nFinishes when either star loses all their planets.,"Получи очко, попав ледяной планетой в звезду врага.\nПотеряешь очко, если в тебя попадёт ледяная планета!\nИгра заканчивается, когда одна из звёзд теряет все свои планеты."
+challenge_snowfight_run,Don't run away!,Не убегай!
+challenge_snowfight_destroy,That's just not sporting now is it.,"Так нечестно играть, правда?"
+objective_supremacy_name,Supremacy,Превосходство
+objective_supremacy_description,As a star have an orbiting life planet with 100 kills.,"Будучи звездой, удерживай на орбите живую планету, которая уничтожила 100 объектов."
+objective_asteroidnursery_name,Asteroid Nursery,Астероидный питомник
+objective_asteroidnursery_description,Have 15 asteroid moons around your planet.,Пусть вокруг твоей планеты вращаются 15 астероидов-спутников.
+objective_bigcrunch_name,Big Crunch,Большое сжатие
+objective_bigcrunch_description,Grow so large you absorb the whole universe.,"Вырастай настолько, чтобы поглотить всю Вселенную."
+objective_betrayal_name,Betrayal,Предательство
+objective_betrayal_description,Grow to a black hole from a multi star system.,Преврати систему из нескольких звёзд в чёрную дыру.
+objective_entity_name,The Entity,Сущность
+objective_entity_description,What is the entity?,Что такое сущность?
+objective_superclock_name,Super Clock,Суперчасы
+objective_superclock_description,Get 10 planets in your system orbiting clockwise.,Пусть 10 планет в твоей системе вращаются по часовой стрелке.
+objective_overcrowding_name,Overcrowding,Перенаселение
+objective_overcrowding_description,Get the maximum possible life in your system.,Развей в своей системе максимально возможное количество жизни.
+objective_elite_name,Elite,Элита
+objective_elite_description,Make a 6 star system.,Создай систему из 6 звёзд.
+objective_speedcycle_name,Speed Cycle,Цикл скорости
+objective_speedcycle_description,Go from Big Bang to Big Crunch in under 20 minutes. No god options or respawning in a menu.,Пройди путь от Большого взрыва до Большого сжатия менее чем за 20 минут. Без божественных настроек и возрождения через меню.
+objective_flyingblind_name,Flying Blind,Полёт вслепую
+objective_flyingblind_description,Go from a brand new black hole to Big Crunch without dying or respawning. No god options.,Пройди путь от новой чёрной дыры до Большого сжатия без смерти и возрождения. Без божественных настроек.
+objective_gentle_name,Gentle But Firm,"Мягко, но твёрдо"
+objective_gentle_description,"Complete the 2nd part of the ""Fine Art"" mission without dying and without evolved life on your planet or god options.","Заверши 2-ю часть миссии «Изящное искусство» без смерти, развитой жизни на планете и божественных настроек."
+objective_ninja_name,Ninja,Ниндзя
+objective_ninja_description,"Complete each of the ""Assassin"" mission parts without dying and no god options.",Заверши каждую часть миссии «Убийца» без смерти и божественных настроек.
+objective_igotthis_name,I Got This,Я справлюсь
+objective_igotthis_description,"Kill all the attacking ships in the first part of the ""Heist"" mission before completing it. No god options.","Уничтожь все атакующие корабли в первой части миссии «Ограбление», прежде чем завершить её. Без божественных настроек."
+objective_hoboStar_name,Hobo Star,Звезда-бродяга
+objective_hoboStar_description,"Start the 3rd part of the ""Duel"" mission as a single star, no planets, no god options and beat it in under 3 minutes.","Начни 3-ю часть миссии «Дуэль» одной звездой, без планет и божественных настроек, и победи менее чем за 3 минуты."
+objective_imlate_name,I'm Late!,Я опоздал!
+objective_imlate_description,"Complete the first part of the ""Concert"" mission in under 1 minute and with no god options.",Заверши первую часть миссии «Концерт» менее чем за 1 минуту без божественных настроек.
+objective_phantom_name,Planetary Soloist,Планета-солист
+objective_phantom_description,"Complete the second part of the ""Concert"" mission with no evolved life on your planet and with no god options.",Заверши вторую часть миссии «Концерт» без развитой жизни на планете и божественных настроек.
+objective_kitties_name,Why did you kill me?,За что ты меня убил?
+objective_kitties_description,Why?,Почему?
+objective_lost_name,Get Lost,Проваливай
+objective_lost_description,Get Lost.,Проваливай.
+objective_grindstar_name,Grind Star,Звезда трудоголика
+objective_grindstar_description,Make a 40 star system.,Создай систему из 40 звёзд.
+objective_idontsuck_name,"Dude, I Don't Suck!","Да ладно, я не такой уж плохой!"
+objective_idontsuck_description,Beat all the missions without using God options.,Пройди все миссии без божественных настроек.
+objective_darkchampion_name,Dark Champion,Тёмный чемпион
+objective_darkchampion_description,Beat the final boss as a dark matter star. No god options.,"Победи финального босса, играя за звезду из тёмной материи. Без божественных настроек."
+objective_masterthief_name,Master Thief,Мастер-вор
+objective_masterthief_description,"Steal 10 planets on the ""Planet Stealer"" challenge mission.",Укради 10 планет в испытании «Похититель планет».
+objective_challengenovice_name,Challenge Novice,Новичок испытаний
+objective_challengenovice_description,Complete every challenge mission with any score.,Заверши все испытания с любым результатом.
+objective_challengepro_name,Challenge Pro,Профи испытаний
+objective_challengepro_description,Complete every challenge mission with a hard level score.,Заверши все испытания с результатом уровня «Сложно».
+objective_snowfight_name,Snowflake Star,Звезда-снежинка
+objective_snowfight_description,"Get 4 points in the star challenge mission ""Snowball Fight"".",Набери 4 очка в звёздном испытании «Снежная битва».
+stat_time_name,Play Time,Время игры
+stat_traveldistance_name,Distance Travelled,Пройденное расстояние
+stat_asteroidsdestroyed_name,Asteroids Destroyed,Уничтожено астероидов
+stat_planetsdestroyed_name,Planets Destroyed,Уничтожено планет
+stat_starsdestroyed_name,Stars Destroyed,Уничтожено звёзд
+stat_shipsdestroyedbyyourlife_name,Ships Destroyed by Your Life,"Корабли, уничтоженные твоими формами жизни"
+stat_mostasteroidsaroundplanet_name,Most Asteroids Around your Planet,Максимум астероидов вокруг твоей планеты
+stat_fastestspeedcycle_name,Fastest Speed Cycle Time,Лучшее время цикла скорости
+stat_largestMultiStarSystem_name,Largest Multi-Star System,Крупнейшая система из нескольких звёзд

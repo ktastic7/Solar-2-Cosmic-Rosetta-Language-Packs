@@ -1,0 +1,17 @@
+Solar 2 en español de México v002
+
+1. Cierra el juego. Estas instrucciones se aplican solo a la versión probada para Windows. Otras plataformas siguen sin verificarse. Localiza la carpeta de instalación que contiene Solar2.exe y guarda una copia de Documents\My Games\Solar2\config.txt. La carpeta Documentos puede estar redirigida, por ejemplo, a OneDrive. Si ya tienes una traducción que usa es, respalda Content\Languages\strung.es.txt antes de reemplazarlo.
+
+2. Extrae el paquete y combina la carpeta Content con la carpeta Content de la instalación, junto a Solar2.exe. El archivo traducido debe quedar en Content\Languages\strung.es.txt. Conserva el archivo original strung.en.txt. Las fuentes originales se mantienen sin cambios.
+
+3. Abre config.txt y agrega es a la entrada AvailableLanguages existente. Conserva en y los demás códigos que ya aparezcan. Por ejemplo, si la entrada era AvailableLanguages=en, puede quedar como AvailableLanguages=en,es. El juego solo muestra el código general es y no tiene un selector regional para México.
+
+4. Inicia el juego, selecciona español en las opciones de idioma y aplica el cambio. Si hace falta, cierra el juego y cambia la entrada Language existente a Language=es en config.txt. Guarda el archivo y reinicia el juego.
+
+5. Para volver al inglés, cierra el juego y cambia Language a Language=en. Para desinstalar la traducción, elimina Content\Languages\strung.es.txt o restaura la copia anterior si usabas otra traducción con es. Quita es de AvailableLanguages solo si ninguna traducción instalada lo necesita. También puedes restaurar la copia de config.txt. No hace falta restaurar las fuentes. Si restauras config.txt, comprueba que sigan presentes los códigos de los demás idiomas instalados.
+
+Las variantes de México y Puerto Rico usan el mismo código es y el mismo nombre de archivo. Instala solo una a la vez. Para cambiar de variante, cierra el juego y reemplaza strung.es.txt con el archivo de la variante elegida.
+
+Si español no aparece en las opciones, comprueba que editaste el config.txt de la carpeta Documentos que usa el juego y que solo hay una entrada AvailableLanguages. Si hay entradas duplicadas, reúne los códigos necesarios en una sola sin perder los demás idiomas. Si el texto sigue en inglés, revisa la ubicación de strung.es.txt y la entrada Language.
+
+El cargador de texto y la cobertura de las fuentes originales pasaron las comprobaciones de datos. No se ha realizado una revisión por hablantes nativos ni una verificación dentro del juego o en GPU. La presentación y la distribución de los textos durante el juego siguen pendientes de verificación.

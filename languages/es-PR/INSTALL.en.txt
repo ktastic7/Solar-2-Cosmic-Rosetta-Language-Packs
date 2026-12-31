@@ -1,0 +1,22 @@
+Solar 2: Cosmic Rosetta — Spanish (Puerto Rico) v002
+Installation instructions (English)
+
+This is a community language patch for an existing copy of Solar 2, not a standalone game. Prepared for the tested Windows build. Other game builds, Linux, macOS and Steam Deck have not been verified. The worker checked the managed text loader and font coverage; full in-game layout, GPU loading/rendering and native-speaker review are still pending.
+
+Install
+1. Close Solar 2 completely. Back up config.txt in Documents\My Games\Solar2. Your Documents folder may be redirected; locate the existing config.txt if the default path does not exist. Back up any existing Content/Languages/strung.es.txt file before replacing it. This patch does not replace the original game fonts.
+2. Extract this ZIP to a temporary folder. Merge its Content folder into the Solar 2 installation, beside Solar2.exe. Keep the original Content/Languages/strung.en.txt file.
+3. Open your existing config.txt. Add es to the existing AvailableLanguages entry, for example AvailableLanguages=en,es. Keep en and all other installed language codes; do not create a duplicate entry.
+4. Launch Solar 2, select the language in Settings, and apply. If needed, close the game, edit the existing Language entry to Language=es, save, and restart.
+5. Check menus, dialogue, mission text and HUD. Keep backups. Report any missing glyphs, clipping or mistranslations.
+
+Compatibility
+The game exposes es, not a separate Puerto Rico selector. Both Spanish regional packs write strung.es.txt. Install only one Spanish variant at a time.
+The package uses the original game fonts.
+
+Uninstall or switch
+Close Solar 2. Set the existing Language entry back to Language=en and remove es from AvailableLanguages only if you no longer use that code. Keep en and any other codes. Remove only the installed Content/Languages/strung.es.txt file, or restore the same-code file you backed up if switching variants. No font restoration is required for this text-only pack. Never delete the original English file. Restore the saved configuration if required, then restart.
+
+This revision changes installation documentation only; the game language file and any included font files are byte-for-byte unchanged from the previous package. The older release remains available. Use INSTALL.txt for the native-language instructions.
+
+Feedback: report the archive name and version, Solar 2 version, OS, screen or mission, steps to reproduce, and a screenshot if possible. Project: https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs

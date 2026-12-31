@@ -1,0 +1,87 @@
+{
+  "collection_version": "0.1.0",
+  "release_status": "preview",
+  "packages": [
+    {
+      "archive": "Solar2-Arabic-Latin-v002.zip",
+      "language": "Arabic (phonetic Latin)",
+      "game_code": "ar",
+      "sha256": "9d0d9d0b21a816036c5445c72c9052c21a8c87344fd097ad6b8af0324dc2ee7d",
+      "bytes": 17348,
+      "replaces_fonts": false,
+      "status": "preview"
+    },
+    {
+      "archive": "Solar2-Arabic-Script-v002.zip",
+      "language": "Arabic (Arabic script)",
+      "game_code": "ar",
+      "sha256": "1b40c3269c8d1528dca918fba34b5629b935c0627daa28adff963fb1d0e0533b",
+      "bytes": 377117,
+      "replaces_fonts": true,
+      "status": "experimental"
+    },
+    {
+      "archive": "Solar2-Bengali-Bangladesh-v001.zip",
+      "language": "Bengali (Bangladesh)",
+      "game_code": "bn",
+      "sha256": "9c6490f5f0a83e8d6a66c3703b758d6a340825348cc1c6ae4e787b939162811a",
+      "bytes": 1714447,
+      "replaces_fonts": true,
+      "status": "experimental"
+    },
+    {
+      "archive": "Solar2-Portuguese-Brazil-v001.zip",
+      "language": "Portuguese (Brazil)",
+      "game_code": "pt",
+      "sha256": "4bd906ed808efbbb7fb18de90bf9f47141fbfedac32f7e3e20af8ce0f091ea74",
+      "bytes": 16754,
+      "replaces_fonts": false,
+      "status": "preview"
+    },
+    {
+      "archive": "Solar2-Russian-v001.zip",
+      "language": "Russian",
+      "game_code": "ru",
+      "sha256": "dd6574d7f139a94edab145564d13cad1cceb9b2101c30c7cf26707f014c559eb",
+      "bytes": 19927,
+      "replaces_fonts": false,
+      "status": "preview"
+    },
+    {
+      "archive": "Solar2-Spanish-Mexico-v001.zip",
+      "language": "Spanish (Mexico)",
+      "game_code": "es",
+      "sha256": "8d6439372f35356b44c0028ac60879c449991f2996715c409fe44c220ddf1f1a",
+      "bytes": 17078,
+      "replaces_fonts": false,
+      "status": "preview"
+    },
+    {
+      "archive": "Solar2-Spanish-PuertoRico-v001.zip",
+      "language": "Spanish (Puerto Rico)",
+      "game_code": "es",
+      "sha256": "b924043d420be41140c4e2867f8e22f4c0f62057a31608f8e01915da0ad7e8d9",
+      "bytes": 17117,
+      "replaces_fonts": false,
+      "status": "preview"
+    },
+    {
+      "archive": "Solar2-Tagalog-v001.zip",
+      "language": "Tagalog",
+      "game_code": "tl",
+      "sha256": "c782f9a4e28f639502e44aebfe50f352f76eeb544c647daa6df3e9d24170fab0",
+      "bytes": 16561,
+      "replaces_fonts": false,
+      "status": "preview"
+    },
+    {
+      "archive": "Solar2-Simplified-Chinese-v002.zip",
+      "language": "Simplified Chinese",
+      "game_code": "zh",
+      "sha256": "0077742e413a8bb4ba43ae81c9c8e56e3936433f1f42de7fb6003b888e78539f",
+      "bytes": 992058,
+      "replaces_fonts": true,
+      "status": "experimental"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+# Solar 2 en español de Puerto Rico
+
+Descarga la traducción de Solar 2 al español de Puerto Rico para leer los diálogos y seguir las misiones en español. También encontrarás traducidos los menús y los textos de la interfaz que se usan para identificar las opciones del juego. Esta edición está pensada para quienes prefieren la variante puertorriqueña del español.
+
+Para instalarla en Windows, extrae el paquete y combina la carpeta Content con la de Solar 2. Luego añade el código es a la configuración y selecciona español en el juego. Guarda primero una copia de la configuración y de cualquier traducción que use es. La edición de México comparte ese código, por lo que solo puedes tener una variante activa a la vez.
+
+**Versión preliminar — Verificación en el juego pendiente · v002 · `es`**
+
+- [Descargar traducción](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/releases/download/v0.2.0/Solar2-Spanish-PuertoRico-v002.zip)
+- [Volver a las traducciones](../../README.md#language-es-pr)
+
+## Cómo instalar
+
+Solar 2 en español de Puerto Rico v002
+
+1. Cierra el juego. Estas instrucciones se aplican solo a la versión probada para Windows. Otras plataformas siguen sin verificarse. Busca la carpeta de instalación donde está Solar2.exe y guarda una copia de seguridad de Documents\My Games\Solar2\config.txt. Es posible que la carpeta Documentos esté redirigida a otra ubicación, como OneDrive. Si ya tienes una traducción que usa es, guarda una copia de Content\Languages\strung.es.txt antes de reemplazarlo.
+
+2. Extrae el paquete y combina la carpeta Content con la carpeta Content de la instalación, junto a Solar2.exe. El archivo traducido debe quedar en Content\Languages\strung.es.txt. Conserva el archivo original strung.en.txt. Las fuentes originales permanecen sin cambios.
+
+3. Abre config.txt y añade es a la entrada AvailableLanguages existente. Mantén en y cualquier otro código que ya esté allí. Por ejemplo, si la entrada era AvailableLanguages=en, puede quedar como AvailableLanguages=en,es. El juego usa el código general es y no ofrece una opción separada para Puerto Rico.
+
+4. Abre el juego, selecciona español en las opciones de idioma y aplica el cambio. Si hace falta, cierra el juego y cambia la entrada Language existente a Language=es en config.txt. Guarda el archivo y vuelve a iniciar el juego.
+
+5. Para regresar al inglés, cierra el juego y cambia Language a Language=en. Para desinstalar la traducción, elimina Content\Languages\strung.es.txt o restaura la copia anterior si usabas otra traducción con es. Quita es de AvailableLanguages solo si ninguna traducción instalada lo necesita. También puedes restaurar la copia de config.txt. No es necesario restaurar las fuentes. Si restauras config.txt, verifica que los códigos de los demás idiomas instalados sigan allí.
+
+Las variantes de Puerto Rico y México comparten el código es y el nombre del archivo. Instala una sola a la vez. Para cambiar de variante, cierra el juego y reemplaza strung.es.txt con el archivo de la variante que elegiste.
+
+Si no ves español entre las opciones, revisa que hayas editado el config.txt de la carpeta Documentos que usa el juego y que exista una sola entrada AvailableLanguages. Si hay entradas duplicadas, reúne los códigos necesarios en una sola sin perder los demás idiomas. Si el texto sigue en inglés, comprueba dónde quedó strung.es.txt y revisa la entrada Language.
+
+El cargador de texto y la cobertura de las fuentes originales pasaron las comprobaciones de datos. No se ha hecho una revisión por hablantes nativos ni una verificación dentro del juego o en GPU. La presentación y la distribución de los textos durante el juego siguen pendientes de verificación.
+
+## Cambios de esta versión
+
+Esta versión actualiza la documentación en inglés y español. Los archivos de traducción del juego siguen iguales y la versión anterior continúa disponible.
+
+## Informar de un problema
+
+Si notas un error de traducción o un texto que aparece cortado, indica la versión del paquete, la pantalla o misión, el texto que aparece y lo que esperabas ver. Si puedes, incluye una captura de pantalla y la resolución que usas.
+
+[GitHub Issues](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/issues)

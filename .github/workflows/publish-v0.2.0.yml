@@ -1,0 +1,31 @@
+name: Publish Cosmic Rosetta v0.2.0
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'releases/v0.2.0/manifest.json'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: cosmic-rosetta-v0.2.0
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify release archives
+        working-directory: releases/v0.2.0
+        run: sha256sum --check SHA256SUMS.txt
+      - name: Publish localized preview once
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if gh release view v0.2.0 >/dev/null 2>&1; then
+            echo 'Release already exists; nothing to publish.'
+            exit 0
+          fi
+          gh release create v0.2.0 releases/v0.2.0/*.zip releases/v0.2.0/SHA256SUMS.txt releases/v0.2.0/manifest.json \
+            --target "${GITHUB_SHA}" --title 'Cosmic Rosetta v0.2.0 — Multilingual installation guides' --prerelease \
+            --notes 'Nine language packs with native-language INSTALL.txt and English INSTALL.en.txt. Previous package revisions remain available. Game text and included fonts are unchanged. The main README and nine localized READMEs provide download and installation guidance. In-game rendering, GPU loading and native-speaker sign-off remain pending; read the font and shared-language-code warnings.'

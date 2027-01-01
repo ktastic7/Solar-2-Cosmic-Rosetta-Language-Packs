@@ -1,0 +1,570 @@
+key,english,translation
+menu_back,Back,Zpět
+menu_okay,OK,OK
+menu_confirm,Confirm,Potvrdit
+menu_cancel,Cancel,Zrušit
+menu_complete,Complete,Dokončeno
+menu_incomplete,Incomplete,Nedokončeno
+menu_continue,Continue,Pokračovat
+menu_exit,Exit,Ukončit
+menu_applyandexit,Apply Settings and Exit,Použít nastavení a ukončit
+menu_notdemo,Not available in demo.,V demu není k dispozici.
+menu_start,Start,Spustit
+message_select,<Enter> -,<Enter> -
+message_cancel,<Esc> -,<Esc> -
+message_selectx,<A> -,<A> -
+message_cancelx,<B> -,<B> -
+message_selectt,Tap -,Klepnutí -
+message_cancelt,Tap -,Klepnutí -
+message_demosave,Progress cannot be saved in the demo version.,V demoverzi nelze ukládat postup.
+missions_timeremaining,Time Remaining:,Zbývající čas:
+missions_distancetravelled,Distance Travelled:,Uražená vzdálenost:
+missions_timepopup_over,Mission Time:,Čas mise:
+missions_timepopup_under,{0} mins {1} secs,{0} min {1} s
+missions_speedcycle_over,Speed Cycle Time:,Čas rychlostního cyklu:
+missions_introcutscene,"If you wish to make an apple pie from scratch, \nyou must first invent the universe. \n                                                                   - Carl Sagan","Pokud chcete od základu upéct jablečný koláč, musíte nejprve vynalézt vesmír. \n \n- Carl Sagan"
+missions_godmodeunlocked_1_1,God Options are now fully unlocked.,Božské možnosti jsou nyní plně odemčené.
+missions_godmodeunlocked_1_2,God Options are now almost fully unlocked. \nTo unlock Dark Matter beat the game without god options!,"Božské možnosti jsou nyní téměř plně odemčené. \nTemnou hmotu odemknete, když dohrajete hru bez božských možností!"
+missions_godmodeunlocked_2,Need something to do? Try to get all the achievements. \nSee how large you can grow a multi-star system! \nPlenty of Challenge Missions to beat!,"Nevíš, co dělat? Zkus získat všechny úspěchy. \nPodívej se, jak velkou dokážeš vytvořit soustavu více hvězd! \nČeká na tebe spousta výzev!"
+missions_godmodeunlocked_2x,Need something to do? Try to get all the awards. Some are very tough. \nSee how large you can grow a multi-star system! \nPlenty of Challenge Missions to beat!,"Nevíš, co dělat? Zkus získat všechna ocenění. Některá jsou opravdu těžká. \nPodívej se, jak velkou dokážeš vytvořit soustavu více hvězd! \nČeká na tebe spousta výzev!"
+missions_godmodeunlocked_cheat,Try completing all the missions without god options! \nThen you'll unlock dark matter in the God Options menu.,Zkus dokončit všechny mise bez božských možností! \nPak v nabídce božských možností odemkneš temnou hmotu.
+missions_godmodeunlocked_cheatbeaten,Dark Matter now unlocked in God Options.,Temná hmota je nyní odemčená v božských možnostech.
+missions_bigcrunch,"You haven't finished you know, I still have tasks for you to do. \nDo you still want to be a god like me? Prove it. Beat my missions.","Ještě jsi neskončil, víš? Mám pro tebe další úkoly. \nPořád chceš být bohem jako já? Dokaž to. Dokonči mé mise."
+splash_pc,Press <ENTER> or <START>,Stiskněte <ENTER> nebo <START>
+splash_xbox,Press <START>,Stiskněte <START>
+splash_tablet,Tap to START,Klepnutím spustíte hru
+splash_tabletdemo,Tap to START Demo,Klepnutím spustíte demo
+safemode_message,"Safe Mode: \nIf the game crashed after the title screen, use safe mode. \nIt will reduce performance, but is otherwise is no different from normal mode.","Nouzový režim: \nPokud hra po úvodní obrazovce spadla, použij nouzový režim. \nSníží výkon, jinak se od běžného režimu neliší."
+safemode_activate,Activate Safe Mode,Zapnout nouzový režim
+safemode_deactivate,Deactivate Safe Mode,Vypnout nouzový režim
+safemode_on,Safe Mode: On,Nouzový režim: zapnutý
+safemode_off,Safe Mode: Off,Nouzový režim: vypnutý
+safemode_description,Game not working? Tap here,Hra nefunguje? Klepněte sem
+pause_return,Return To Game,Zpět do hry
+pause_missions,Missions - Story,Mise - příběh
+pause_challenge,Missions - Challenges,Mise - výzvy
+pause_savedsystems,Saved Systems,Uložené soustavy
+pause_basicrespawn,Basic Respawn,Základní znovuzrození
+pause_objectives,Achievements,Úspěchy
+pause_objectivesx,Awards,Ocenění
+pause_purchase,Get Full Version,Získat plnou verzi
+pause_controls,Controls,Ovládání
+pause_physics,God Options,Božské možnosti
+pause_options,Options,Možnosti
+pause_exit,Save and Exit,Uložit a skončit
+pause_save,Save Progress,Uložit postup
+pause_stats,Stats:,Statistiky:
+pause_statstime,{0} hours {1} mins,{0} h {1} min
+pause_godon,God Options are Active,Božské možnosti jsou aktivní
+pause_darkon,Dark Matter is Active,Temná hmota je aktivní
+pause_credits1,Created and Developed by:,Vytvořil a vyvinul:
+pause_credits2,Music and Sounds by:,Hudba a zvuky:
+pause_cannotrespawn,Cannot respawn at this time.,Nyní se nelze znovu zrodit.
+pause_areyousure,Are you sure you want to exit? \nYour current system will be saved.,Opravdu chcete skončit? \nVaše současná soustava bude uložena.
+pause_saveandexit,Save and Exit,Uložit a skončit
+pause_saveprogress,Progress has been saved. \nYou can now exit the game.,Postup byl uložen. \nNyní můžete hru ukončit.
+pause_areyouxboxnoprofile,You need to sign back into your account on this controller to save. \nYou can either exit without saving or sign in.,Pro uložení se musíte tímto ovladačem znovu přihlásit ke svému účtu. \nMůžete skončit bez uložení nebo se přihlásit.
+pause_exittrial,Progress is not saved during the demo version. \nAre you sure you want to exit?,V demoverzi se postup neukládá. \nOpravdu chcete skončit?
+pause_savetrial,Progress is not saved during the demo version.,V demoverzi se postup neukládá.
+pause_exitnosave,Exit without Saving,Skončit bez uložení
+pause_xboxtrialfail,You must be signed in to Xbox LIVE \nand be allowed to purchase games.,Musíte být přihlášeni ke službě Xbox LIVE \na mít povolený nákup her.
+pause_xboxsignin,Sign In,Přihlásit se
+basicrespawn_title,Select an Object to respawn as:,"Vyber objekt, za který se chceš znovu zrodit:"
+basicrespawn_needunlock,You must play as the object ingame to unlock it.,"Chceš-li objekt odemknout, musíš za něj ve hře hrát."
+controls_title,Controls:,Ovládání:
+controls_movement,Movement:,Pohyb:
+controls_absorb,Absorb Smallest Object:,Pohltit nejmenší objekt:
+controls_asteroid,Absorb All Asteroids:,Pohltit všechny asteroidy:
+controls_planet,Absorb Selected Planet:,Pohltit vybranou planetu:
+controls_toggleinterface,Toggle Interface:,Zobrazit či skrýt rozhraní:
+controls_interfaceup,Cycle Interface Up:,Listovat rozhraním nahoru:
+controls_interfacedown,Cycle Interface Down:,Listovat rozhraním dolů:
+controls_abort,Abort Mission:,Přerušit misi:
+options_title,Options:,Možnosti:
+options_fullscreen,Fullscreen,Celá obrazovka
+options_windowed,Windowed,V okně
+options_borderless,Borderless Windowed,Okno bez okrajů
+options_resolution,Resolution,Rozlišení
+options_displaymode,Display Mode,Režim zobrazení
+options_musicvolume,Music Volume,Hlasitost hudby
+options_soundvolume,Effects Volume,Hlasitost efektů
+options_rumble,Controller Rumble,Vibrace ovladače
+options_language,Language,Jazyk
+options_tutorials,Reset Tutorials,Resetovat výukové lekce
+options_clearall,Clear All Data,Vymazat všechna data
+options_clearmissions,Clear All Story Mission Progress,Vymazat postup ve všech příběhových misích
+options_god,Special Options,Zvláštní možnosti
+options_relative,Virtual Gamepad,Virtuální ovladač
+options_orientation,Orientation,Orientace
+options_scaling,Interface Scaling,Měřítko rozhraní
+options_rumble1,On,Zapnuto
+options_rumble2,Off,Vypnuto
+options_relative0,None,Žádné
+options_relative1,Left,Vlevo
+options_relative2,Right,Vpravo
+options_resolution_description,Automatic will set the resolution to your current monitor resolution. \nThis is the recommended setting unless you are having performance issues.,"Automaticky nastaví rozlišení podle aktuálního rozlišení monitoru. \nToto nastavení doporučujeme, pokud nemáte problémy s výkonem."
+options_displaymode_description,,
+options_musicvolume_description,,
+options_soundvolume_description,,
+options_rumble_description,,
+options_language_description,Choose from currently installed languages. \nYou may need to save and exit then restart the game.,"Vyberte z aktuálně nainstalovaných jazyků. \nMožná budete muset uložit hru, skončit a znovu ji spustit."
+options_tutorials_description,Select this option if you want to replay all of the ingame tutorials.,"Tuto možnost vyberte, pokud si chcete zopakovat všechny výukové lekce ve hře."
+options_clearall_description,Clear all of the saved game data and restarts the game.,Vymaže všechna uložená herní data a restartuje hru.
+options_clearmissions_description,Clears all progress on story missions. This does not clear things unlocked through missions.,Vymaže veškerý postup v příběhových misích. Obsah odemčený v misích zůstane zachován.
+options_god_description,,
+options_scaling_description,,
+options_relative_description,Use a virtual gamepad instead of touch anywhere. \nSee controls for more instructions.,Místo dotyku kdekoli na obrazovce používejte virtuální ovladač. \nDalší pokyny najdete v ovládání.
+options_clearareyousure,Are you sure you want to clear all game data? \nIt will be like you just started playing.,"Opravdu chcete vymazat všechna herní data? \nBude to, jako byste právě začali hrát."
+options_clearmissionsareyousure,Are you sure you want to clear all mission progress? \nThis will not clear anything unlocked through missions.,Opravdu chcete vymazat veškerý postup v misích? \nObsah odemčený v misích se nevymaže.
+options_cleartutorialsareyousure,Are you sure you want to reset the tutorials?,Opravdu chcete resetovat výukové lekce?
+options_orientation_description,Set the Landscape Orientation,Nastavit orientaci na šířku
+options_orientation0,Sensor,Senzor
+options_orientation1,Forced Left,Vynutit vlevo
+options_orientation2,Forced Right,Vynutit vpravo
+god_title,Special Options:,Zvláštní možnosti:
+god_physics,God Options:,Božské možnosti:
+god_gravfactor,Gravity Factor,Koeficient gravitace
+god_collisiondamage,Collision Damage Factor,Koeficient poškození při srážce
+god_playerspeed,Player Speed Factor,Koeficient rychlosti hráče
+god_lifebuild,Life Build Time Factor,Koeficient doby výstavby života
+god_lifeships,Life Extra Ships,Lodě navíc pro život
+god_lifeturrets,Life Extra Turrets,Věže navíc pro život
+god_shipspeed,Ships Speed Factor,Koeficient rychlosti lodí
+god_clearboss,Clear Boss Mission Progress,Vymazat postup v misi s bossem
+god_starcolor,Star Color Mode,Režim barev hvězd
+god_spawnmode,Instant Spawn Menu,Nabídka okamžitého vytváření
+god_actionmode,Action Mode,Režim akcí
+god_darkmatter,Dark Matter,Temná hmota
+god_default,Reset to Default,Obnovit výchozí hodnoty
+god_unlock,Unlocks when you first reach {0} % story mission completion.,Odemkne se po dosažení {0} % postupu v příběhových misích.
+god_unlock2,Unlocks when you complete all story missions.,Odemkne se po dokončení všech příběhových misí.
+god_unlock3,Unlocks when you complete all story missions with no cheating.,Odemkne se po dokončení všech příběhových misí bez podvádění.
+god_gravfactor_description,Gravity Multiplier Factor. \n1 is normal gravity. 2 is double strength gravity. Negative values will repel instead of attract.,"Násobitel gravitace. \n1 znamená běžnou gravitaci, 2 dvojnásobnou. Záporné hodnoty místo přitahování odpuzují."
+god_collisiondamage_description,Collision Damage Multiplier Factor. \n1 is normal damage. 2 is double damage in collisions. 0 is no damage during collisions.,"Násobitel poškození při srážce. \n1 znamená běžné poškození, 2 dvojnásobné. Při 0 srážky nezpůsobují poškození."
+god_playerspeed_description,Player Speed Multiplier Factor. \n1 is normal player speed. 2 is double player speed.,"Násobitel rychlosti hráče. \n1 znamená běžnou rychlost hráče, 2 dvojnásobnou."
+god_lifebuild_description,Life Build Time Multiplier Factor. \n1 is normal build time. 0 is no build times (instant).,"Násobitel doby výstavby života. \n1 znamená běžnou dobu výstavby, 0 okamžitou výstavbu."
+god_lifeships_description,Extra Ship Slots. \nAllows life to build extra ships.,Další pozice pro lodě. \nUmožní živým tvorům stavět další lodě.
+god_lifeturrets_description,Extra Turret Slots. \nAllows life to build extra turrets.,Další pozice pro věže. \nUmožní živým tvorům stavět další věže.
+god_shipspeed_description,Ship Speed Factor. \n1 is normal speed. 2 is double speed.,"Koeficient rychlosti lodí. \n1 znamená běžnou rychlost, 2 dvojnásobnou."
+god_clearboss_description,Clear progress on the boss mission so you can replay it.,"Vymaže postup v misi s bossem, abyste ji mohli hrát znovu."
+god_default_description,Resets all the variables to their default state.,Vrátí všechny proměnné na výchozí hodnoty.
+god_starcolor_description,Graphical options for stars.,Grafické možnosti hvězd.
+god_spawnmode_description,Activate the spawn buttons. Use {0} to cycle through the options. \nUse:{1} and Left Click to spawn.,Aktivuje tlačítka pro vytváření objektů. Mezi možnostmi přepínejte pomocí {0}. \nK vytváření použijte {1} a levé tlačítko myši.
+god_spawnmode_descriptiont,"Activate the spawn buttons. \nWith ""Shoot At"" and ""Place At"" use double tap. \nIf the menu overlaps with the virtual gamepad reduce interface scaling in options.","Aktivuje tlačítka pro vytváření objektů. \nU voleb ""Vystřelit na"" a ""Umístit na"" klepněte dvakrát. \nPokud se nabídka překrývá s virtuálním ovladačem, zmenšete v možnostech měřítko rozhraní."
+god_darkmatter_description,Select to respawn as a dark matter asteroid and enter a dangerous new universe.,"Vyber tuto možnost, pokud se chceš znovu zrodit jako asteroid z temné hmoty a vstoupit do nebezpečného nového vesmíru."
+god_actionmode_description,'Absorb' is normal action. \n'Shoot Outwards' shoots orbiting things when absorb pressed.,Normální akcí je 'Pohltit'. \n'Vystřelit ven' vystřelí objekty na oběžné dráze po stisknutí tlačítka pohlcení.
+god_defaultareyousure,Are you sure you want to reset all the values?,Opravdu chcete resetovat všechny hodnoty?
+god_darkmatterareyousure,Are you sure you want to spawn as a dark matter asteroid? \nYou will lose your current system.,Opravdu se chcete zrodit jako asteroid z temné hmoty? \nPřijdete o současnou soustavu.
+god_clearbossareyousure,Are you sure you want to clear progress on the boss mission? \nGod mode will remain unlocked.,Opravdu chcete vymazat postup v misi s bossem? \nBožský režim zůstane odemčený.
+god_starcolor0,Normal,Normální
+god_starcolor1,Cycling Slow,Pomalé střídání
+god_starcolor2,Cycling Fast,Rychlé střídání
+god_starcolor3,On Speed,Podle rychlosti
+god_spawnmode0,Off,Vypnuto
+god_spawnmode1,Nearby,V blízkosti
+god_spawnmode2,Shoot,Vystřelit
+god_spawnmode3,Place At,Umístit na
+god_spawnmode4,Shoot At,Vystřelit na
+god_spawntitle0,None,Žádné
+god_spawntitle1,Asteroid,Asteroid
+god_spawntitle2,Dark Matter,Temná hmota
+god_spawntitle3,Planet,Planeta
+god_spawntitle4,Star,Hvězda
+god_spawntitle5,Black Hole,Černá díra
+god_actionmode0,Absorb,Pohltit
+god_actionmode1,Shoot Outwards,Vystřelit ven
+objectivesscreen_instructions,Achievements are passive and can be completed in your own time.,Úspěchy se sledují automaticky a můžete je plnit vlastním tempem.
+objectivesscreen_instructionsx,Awards are passive and can be completed in your own time.,Ocenění se sledují automaticky a můžete je získávat vlastním tempem.
+slots_title,Saved Systems:,Uložené soustavy:
+slots_description,You can save your current system and respawn later. \nYour current system is saved and loaded automatically when you quit and reload the game.,Současnou soustavu můžete uložit a později se jako ona znovu zrodit. \nPři ukončení a opětovném načtení hry se současná soustava automaticky uloží a načte.
+slots_empty,Empty,Prázdné
+slots_planet,Planet,Planeta
+slots_planets,Planets,Planety
+slots_stars,Stars,Hvězdy
+slots_asteroid,Asteroid,Asteroid
+slots_asteroids,Asteroids,Asteroidy
+slots_savecurrent,Save Current System,Uložit současnou soustavu
+slots_respawn,Respawn as this System,Znovu se zrodit jako tato soustava
+slots_nosystemtosave,You have no system to save!,Nemáte žádnou soustavu k uložení!
+slots_override,Are you sure you want to override this slot? \nYou can't undo this change.,Opravdu chcete přepsat tuto pozici? \nTuto změnu nelze vrátit.
+slots_loadempty,You need to save a system into this slot first!,Nejprve musíte na tuto pozici uložit soustavu!
+slots_challenge,You cannot save a system during a challenge mission!,Během výzvy nelze soustavu uložit!
+missionscreen_title,Story Missions Progress:,Postup příběhových misí:
+missionscreen_description,Play missions by following mission arrows ingame (turn on the interface). \nSelect a completed mission here to replay it. \nComplete without God Options for green completion!,Mise plň podle šipek ve hře (zapni rozhraní). \nVyber zde dokončenou misi a zahraj si ji znovu. \nDokonči ji bez Božských možností a získáš zelené označení!
+missionscreen_asteroid_title,Asteroid,Asteroid
+missionscreen_planet_title,Planet,Planeta
+missionscreen_star_title,Star,Hvězda
+missionscreen_asteroidtree1,Assassin,Vrah
+missionscreen_asteroidtree2,Fun and Games,Zábava a hry
+missionscreen_asteroidtree3,Extinction,Vyhynutí
+missionscreen_asteroidtree4,Best Friend,Nejlepší přítel
+missionscreen_planettree1,Nomad Love,Láska nomádů
+missionscreen_planettree2,Experiment,Experiment
+missionscreen_planettree3,Fine Art,Krásné umění
+missionscreen_planettree4,Concert,Koncert
+missionscreen_startree1,Duel,Souboj
+missionscreen_startree2,Invaders,Nájezdníci
+missionscreen_startree3,Brethren,Bratrstvo
+missionscreen_startree4,Heist,Loupež
+missionscreen_areyousure,Are you sure you want to clear progress for this mission?,Opravdu chceš vymazat postup v této misi?
+missionscreen_wrongbody1,You have to be playing as an asteroid first!,Nejprve musíš hrát za asteroid!
+missionscreen_wrongbody2,You have to be playing as a planet first!,Nejprve musíš hrát za planetu!
+missionscreen_wrongbody3,You have to be playing as a star first!,Nejprve musíš hrát za hvězdu!
+missionscreen_notcompleted,You have to find and beat the mission first before you can replay it! \nTurn on the interface and follow the arrows!,"Než si misi zahraješ znovu, musíš ji najít a dokončit! \nZapni rozhraní a sleduj šipky!"
+missionscreen_challenge,Can't start a mission while a challenge mission is active.,Během aktivní výzvy nelze zahájit misi.
+missionscreen_no,Can't start a mission right now.,Právě teď nelze zahájit misi.
+planet_small,Small Planet,Malá planeta
+planet_life,Life Planet,Živá planeta
+star_small,Small Star,Malá hvězda
+star_medium,Medium Star,Střední hvězda
+star_large,Large Star,Velká hvězda
+star_neutron,Neutron Star,Neutronová hvězda
+asteroid,Asteroid,Asteroid
+black_hole,Black Hole,Černá díra
+interface_mass,Mass:,Hmotnost:
+interface_progress,Progress:,Postup:
+interface_shield,Shield:,Štít:
+interface_evolution,Evolution:,Evoluce:
+interface_xp,Exp:,Zkušenosti:
+interface_kills,Kills:,Zabití:
+interface_planets,Planets:,Planety:
+interface_to,To,K
+interface_missionapi_presscontinue_pc,Press <ENTER> to continue,Pokračuj stisknutím <ENTER>
+interface_missionapi_presscontinue_xbox,Press <X> to continue,Pokračuj stisknutím <X>
+interface_missionapi_presscontinue_tablet,Tap text to continue,Pokračuj klepnutím na text
+interface_missionapi_yesorno_pc,<Y>: OK     <N>: Cancel,<Y>: OK     <N>: Zrušit
+interface_missionapi_yesorno_xbox,<X>: OK     <Y>: Cancel,<X>: OK     <Y>: Zrušit
+interface_menu,Menu,Nabídka
+interface_showinterface,Show Interface,Zobrazit rozhraní
+interface_hideinterface,Hide Interface,Skrýt rozhraní
+interface_abort,Abort Mission,Ukončit misi
+mission_intro_message1,Welcome to the Universe.,Vítej ve vesmíru.
+mission_intro_message2,"First things first, a tutorial. \nUse the <ARROW KEYS> or <WASD> to move.",Nejprve malý tutoriál. \nPohybuj se pomocí <ARROW KEYS> nebo <WASD>.
+mission_intro_message2x,"First things first, a tutorial. \nUse the {0} to move.",Nejprve malý tutoriál. \nPohybuj se pomocí {0}.
+mission_intro_message2t,"First things first, a tutorial. Touch the screen and hold to move. \nA virtual gamepad is also available in the Options menu.",Nejprve malý tutoriál. Dotkni se obrazovky a podrž prst pro pohyb. \nV nabídce Možnosti je také virtuální ovladač.
+mission_intro_message4,Press {0} to toggle the interface and monitor your progress. \nYou can also use <Middle Mouse Button>.,Stisknutím {0} přepneš rozhraní a zkontroluješ svůj postup. \nMůžeš použít i <Middle Mouse Button>.
+mission_intro_message4x,Use {2} to toggle the interface on or off.\nOr press {0} or {1} to turn it on. \nPress both at the same time to turn it off.,Rozhraní zapneš či vypneš pomocí {2}.\nNebo ho zapni stisknutím {0} či {1}. \nVypneš ho současným stisknutím obou.
+mission_intro_message4t,Tap the 'Show/Hide Interface' button above to monitor your progress.,Klepnutím na tlačítko Zobrazit/Skrýt rozhraní nahoře zkontroluješ svůj postup.
+mission_intro_message5,Press <ESC> to pause and bring up the menu. Some useful things there.,Stiskni <ESC> pro pozastavení a otevření nabídky. Najdeš tam užitečné věci.
+mission_intro_message5x,Press <START> to pause and bring up the menu. Some useful things there.,Stiskni <START> pro pozastavení a otevření nabídky. Najdeš tam užitečné věci.
+mission_intro_message5t,Tap the 'Menu' button above to pause the game and bring up the game menu. \nYou can respawn to a different object in the Basic Respawn menu.,Klepnutím na tlačítko Nabídka nahoře pozastavíš hru a otevřeš nabídku. \nV nabídce Základní znovuzrození se můžeš zrodit jako jiný objekt.
+mission_intro_message3,"Want to grow? Try smashing hard into other asteroids. \nDo it now, I'll wait.","Chceš růst? Zkus pořádně narážet do jiných asteroidů. \nUdělej to teď, počkám."
+mission_intro_message6,I have many missions for you to do for me. \nJust follow the arrows while the interface is visible.,"Mám pro tebe spoustu misí. \nJen sleduj šipky, když je rozhraní zapnuté."
+mission_intro_message7,You can abort a mission with {0}.,Misi můžeš ukončit pomocí {0}.
+mission_intro_message7x,You can abort a mission with {0}.,Misi můžeš ukončit pomocí {0}.
+mission_intro_message7t,"To abort a mission you are currently in, tap the 'Abort Mission' button above. \nYou can also abort tutorials, but I don't recommend it!","Probíhající misi ukončíš klepnutím na tlačítko Ukončit misi nahoře. \nMůžeš ukončit i tutoriály, ale nedoporučuji to!"
+mission_intro_message8,"That should be all the info you need for now! \nFeel free to explore, grow or do my missions. \nBeat all my missions and I'll have a reward for you.","To by prozatím měly být všechny potřebné informace! \nKlidně prozkoumávej, rost nebo plň mé mise. \nSplň všechny mé mise a dostaneš ode mě odměnu."
+mission_intro_demo1,If you were playing the full version I'd have missions for you. \nOh well... I'll just sit here twiddling my thumbs...,"Kdybys hrál plnou verzi, měl bych pro tebe mise. \nNo co... budu tu jen tak sedět a točit palci..."
+mission_intro_demo2,twiddle twiddle \nFeel free to explore around and grow though.,Točím palci... \nKlidně ale prozkoumávej okolí a rost.
+mission_trial_message1,"The demo version is okay.... if you like that sort of thing. \nI'm sure you don't though, you're too handsome for that.","Demo je docela fajn... pokud máš takové věci rád. \nAle ty je určitě rád nemáš, jsi na to moc pohledný."
+mission_trial_message2,New polls are in! Cool people have the full version. \nAre you cool? You could be.,Nové ankety jsou tu! Ti správní frajeři mají plnou verzi. \nJsi frajer? Mohl bys být.
+mission_trial_message3,"Demo demo demo demo demo demo demo demo demo demo. \nStill doesn't feel right, no matter how much I say it.","Demo demo demo demo demo demo demo demo demo. \nPořád to nezní správně, ať to říkám jakkoli často."
+mission_trial_message4,The full version has 150% more awesome. \nHow can you live knowing you aren't fully awesome?,"Plná verze je o 150 % úžasnější. \nJak můžeš žít s vědomím, že nejsi úplně úžasný?"
+mission_trial_message5,"Fine then, be that way. \nI'd love you forever if you got the full version, but no... \n... Meanie.","Tak dobře, jak chceš. \nMiloval bych tě navždy, kdybys měl plnou verzi, ale ne... \n... Ty zloune."
+mission_trial_message6,:(,:(
+mission_trial_triedlevelup,"Sorry, you can't grow above a blue star in the demo. \nI'd fix it for you, but I'm far too underpaid...","Promiň, v demu nemůžeš vyrůst nad modrou hvězdu. \nNapravil bych to, ale platí mi za to žalostně málo..."
+mission_introplanet_message1,Planets will lose mass if they collide with things. \nPlanets need to absorb orbiting asteroids to grow.,"Planety při nárazech ztrácejí hmotnost. \nAby rostly, musí pohlcovat asteroidy na oběžné dráze."
+mission_introplanet_message2,Move alongside asteroids to bring them into orbit. \nPress {0} to absorb the smallest. \nPress {1} to absorb them all.,"Leť podél asteroidů, aby se dostaly na oběžnou dráhu. \nStiskni {0} pro pohlcení nejmenšího. \nStiskni {1} pro pohlcení všech."
+mission_introplanet_message2x,Move alongside asteroids to bring them into orbit. \nPress {0} to absorb the smallest. \nPress {1} to absorb them all.,"Leť podél asteroidů, aby se dostaly na oběžnou dráhu. \nStiskni {0} pro pohlcení nejmenšího. \nStiskni {1} pro pohlcení všech."
+mission_introplanet_message2t,Move alongside asteroids to bring them into orbit. \nTap the planet to absorb all asteroids into it.,"Leť podél asteroidů, aby se dostaly na oběžnou dráhu. \nKlepnutím na planetu do ní pohltíš všechny asteroidy."
+mission_introlife_message1,"Life grows on large enough planets. \nHowever you can't control it, it'll just do its own thing.","Na dostatečně velkých planetách se vyvine život. \nNemůžeš ho ale ovládat, bude si dělat, co chce."
+mission_introlife_message2,Nuture it and grow it and you'll find it's a helpful ally. \nSome times though it'll just be a pest.,"Pečuj o něj a nech ho růst, může ti být užitečným spojencem. \nNěkdy ale bude jen na obtíž."
+mission_introstar_message1,Move across a planet to pull it into orbit. Takes a bit of practice. \nPress {0} to absorb the smallest object in your system.,Přejeď přes planetu a přitáhni ji na oběžnou dráhu. Chce to trochu cviku. \nStiskni {0} pro pohlcení nejmenšího objektu v systému.
+mission_introstar_message1x,Move across a planet to pull it into orbit. Takes a bit of practice. \nPress {0} to absorb the smallest object in your system.,Přejeď přes planetu a přitáhni ji na oběžnou dráhu. Chce to trochu cviku. \nStiskni {0} pro pohlcení nejmenšího objektu v systému.
+mission_introstar_message1t,Move across a planet to pull it into orbit. Takes a bit of practice. \nYou can drag a planet into your star to absorb it. \nOr Double tap it!,Přejeď přes planetu a přitáhni ji na oběžnou dráhu. Chce to trochu cviku. \nPro pohlcení můžeš planetu přetáhnout do hvězdy. \nNebo na ni dvakrát klepni!
+mission_introstar_message2,Press {0} to absorb all the asteroids in your system. \nThat way you won't accidentally absorb a planet.,Stiskni {0} pro pohlcení všech asteroidů v systému. \nTak omylem nepohltíš planetu.
+mission_introstar_message2x,Press {0} to absorb all the asteroids in your system. \nThat way you won't accidentally absorb a planet.,Stiskni {0} pro pohlcení všech asteroidů v systému. \nTak omylem nepohltíš planetu.
+mission_introstar_message2t,Tap your star to absorb all asteroids in your system. \nTap a planet to absorb all its asteroids.,Klepnutím na hvězdu pohltíš všechny asteroidy v systému. \nKlepnutím na planetu pohltíš všechny její asteroidy.
+mission_introstar_message3,Use {0} and {1} to cycle through your system. \nPress {2} to absorb the currently selected planet.,Pomocí {0} a {1} procházej objekty v systému. \nStisknutím {2} pohltíš právě vybranou planetu.
+mission_introstar_message3x,Use {0} and {1} to cycle through your system. \nPress {2} to absorb the currently selected planet.,Pomocí {0} a {1} procházej objekty v systému. \nStisknutím {2} pohltíš právě vybranou planetu.
+mission_introstar_message3t,Tap the interface in the top left to cycle through your system. \nOr just tap an object to select it.,Klepáním na rozhraní vlevo nahoře procházíš objekty v systému. \nNebo na objekt jednoduše klepni a vyber ho.
+mission_introstar_message4,You can also use <Left Mouse Click> to select an object. \n<Right Mouse Click> on an object to absorb all asteroids or a planet!,Objekt můžeš vybrat i pomocí <Left Mouse Click>. \nPomocí <Right Mouse Click> na objekt pohltíš všechny asteroidy nebo planetu!
+mission_introrespawn_message1,If you are destroyed during a mission I'll respawn you to how you were \nwhen you started the mission. I'm nice like that.,"Pokud tě během mise zničí, zrodíš se ve stavu, v jakém jsi byl při jejím zahájení. \nJsem tak hodný."
+mission_introsaved_message1,That's a nice system you got there. \nBe a shame if anything were to happen to it...,"To je ale pěkný systém, co tam máš. \nByla by škoda, kdyby se mu něco stalo..."
+mission_introsaved_message2,"You should pause and go to ""Saved Systems"" in the menu. \nThere you can save and reload systems any time! Neat!",Pozastav hru a v nabídce vyber „Uložené soustavy“. \nTam můžeš soustavy kdykoli uložit a znovu načíst! Paráda!
+mission_introblackhole_message1,The only thing that can defeat a black hole is an even bigger black hole! \nBlack holes larger than you will be notified with red arrows.,Černou díru může porazit jen ještě větší černá díra! \nČerné díry větší než ty budou označené červenými šipkami.
+mission_assassin1_message1,I need you to do a bit of dirty work for me. \nSome rogue ships need to be brought down. Here's the first one.,"Potřebuji, abys pro mě udělal trochu špinavé práce. \nJe třeba sestřelit několik vzbouřených lodí. Tady je první."
+mission_assassin1_success,"Good, good. I'll be in touch.","Dobře, dobře. Ozvu se ti."
+mission_assassin1_dead,"Don't worry, I won't punish you for that. \nJust get back in there and finish the job. \nYou may not be able to kill it directly.","Neboj, za to tě nepotrestám. \nVrať se tam a dokonči práci. \nMožná ji nedokážeš zničit přímo."
+mission_assassin2_message1,You may need to get a bit more creative this time. \nDestroy this ship any way you can.,Tentokrát budeš možná muset zapojit fantazii. \nZnič tu loď jakkoli.
+mission_assassin2_success,Great work. I think you're ready for the big leagues.,"Skvělá práce. Myslím, že jsi připraven na vyšší ligu."
+mission_assassin2_dead,You may need to lure this ship into danger such as enemy ships. \nGet back in there!,"Možná budeš muset loď vlákat do nebezpečí, třeba mezi nepřátelské lodě. \nVrať se tam!"
+mission_assassin3_message1,This is the hard one. Use what you have learned. \nDestroy this miserable little ship.,"Tohle je těžké. Využij, co ses naučil. \nZnič tu mizernou malou loď."
+mission_assassin3_success,"Excellent, you have done well. \nBut you have outlived your usefulness here.","Výborně, vedl sis dobře. \nTady už jsi ale dosloužil."
+mission_assassin3_dead,Very unprofessional. But I am a patient individual. \nGet back in there and kill that ship.,Velmi neprofesionální. Ale jsem trpělivý. \nVrať se tam a znič tu loď.
+mission_missileavoider1_message1,"I've thought up a fun little game for you to play. \nIt's called ""don't die when I spawn missiles either side of you in a few seconds"".","Vymyslel jsem pro tebe zábavnou hříčku. \nJmenuje se „nezemři, až za pár sekund vytvořím po obou tvých stranách rakety“."
+mission_missileavoider1_success,That was fun wasn't it!,"To byla zábava, viď!"
+mission_missileavoider1_fail,"No no no, that's not how you play!","Ne, ne, ne, takhle se to nehraje!"
+mission_missileavoider1_popup,Missiles Left:,Zbývající rakety:
+mission_missileavoider2_message1,"So, that was fun with a few missiles to avoid. \nSo in theory, it'll be HEAPS more fun with HEAPS more missiles! \nLets try.","Tak, s několika raketami k uhýbání to byla zábava. \nTeoreticky bude s MNOHEM více raketami MNOHEM větší zábava! \nZkusme to."
+mission_missileavoider2_success,Great! I'll think up how to make it even more fun.,"Skvělé! Vymyslím, jak to udělat ještě zábavnější."
+mission_missileavoider2_fail,Well that was heaps more fun for me at least.,"No, pro mě to byla rozhodně mnohem větší zábava."
+mission_stardodger_message1,"Bigger is better, we all know that. \nSo instead of throwing missiles at you, I'll throw stars at you! \nFlawless logic.","Všichni víme, že větší je lepší. \nTakže místo raket po tobě budu házet hvězdy! \nDokonalá logika."
+mission_stardodger_success,"Well, until I figure out how to throw universes at you, \nI think we're done here.","No, než přijdu na to, jak po tobě házet vesmíry, \njsme tu asi hotovi."
+mission_stardodger_fail,Most fun ever.,Největší zábava vůbec.
+mission_kamikaze1_msg1_1,"Oh god, the dinosaurs on that planet have discovered space travel. \nDinosaurs in space? Yeah, we're screwed.","Panebože, dinosauři na té planetě objevili cestování vesmírem. \nDinosauři ve vesmíru? Jo, jsme v háji."
+mission_kamikaze1_msg1_2,"But wait, there is hope! Their shields are vulnerable to asteroids! \nCrash into that planet and save the universe! Timing is everything.","Ale počkej, je tu naděje! Jejich štíty jsou zranitelné vůči asteroidům! \nNaraz do té planety a zachraň vesmír! Na načasování záleží."
+mission_kamikaze1_msg2_1,"Heh, looks like they weren't so tough after all. \nBut oh no, another dinosaur planet! Quick, crash into it!","Heh, nakonec nebyli tak tvrdí. \nAle ne, další dinosauří planeta! Rychle, naraz do ní!"
+mission_kamikaze1_success,"The universe is safe once again. \nOn behalf of the 10 quadrillion life forms that live here, thank you.","Vesmír je zase v bezpečí. \nJménem 10 biliard forem života, které tu žijí, ti děkuji."
+mission_kamikaze1_dead,This mission is too important to punish you for death! \nNow get in there and crash into that planet! Timing is everything.,"Tahle mise je příliš důležitá, abych tě trestal za smrt! \nTak tam vlet a naraz do té planety! Na načasování záleží."
+mission_kamikaze2_msg1_1,It turns out the dinosaur planet you destroyed before was just a scout. \nWe have now located the dinosaur home system.,"Ukázalo se, že dinosauří planeta, kterou jsi předtím zničil, byla jen průzkumná. \nTeď jsme našli jejich domovskou soustavu."
+mission_kamikaze2_msg1_2,Head over to the forward command post. \nI'll have more instructions for you when you get there.,"Vydej se na předsunuté velitelství. \nAž tam dorazíš, dostaneš další pokyny."
+mission_kamikaze2_msg2_1,"I'll send in the troops to distract the enemy. \nUse our secret weapon, a dark matter asteroid, to destroy the system.","Pošlu vojáky, aby nepřítele rozptýlili. \nZnič systém naší tajnou zbraní, asteroidem z temné hmoty."
+mission_kamikaze2_msg2_2,"Be careful, it will destroy anything near it when it is destroyed. \nDestroy the dinosaurs, then return to base.","Opatrně, až bude zničen, zničí vše ve svém okolí. \nZnič dinosaury a vrať se na základnu."
+mission_kamikaze2_msg3_1,"That's it! Now, back to the command post!",To je ono! Teď zpátky na velitelství!
+mission_kamikaze2_success,"It's over, it's finally over. \nNever will the dinosaurs terrorize asteroid kind again.","Je po všem, konečně je po všem. \nDinosauři už nikdy nebudou terorizovat asteroidy."
+mission_kamikaze2_dead,This mission is too important to tolerate death. \nCome back when you are ready.,"Tahle mise je příliš důležitá, abys při ní zemřel. \nVrať se, až budeš připraven."
+mission_bestfriend_message1,Your bestest friend asteroid in the whole wide world is back in town! \nBut they need your help!,Tvůj úplně nejlepší kamarád asteroid se vrátil do města! \nPotřebuje ale tvou pomoc!
+mission_bestfriend_message2,Help your friend become a planet. \nIt's the least you can do after all they've done for you in the past.,"Pomoz příteli stát se planetou. \nPo tom všem, co pro tebe udělal, je to to nejmenší."
+mission_bestfriend_success,You are a true friend.,Jsi opravdový přítel.
+mission_bestfriend_dead,"You've let your bestest friend down. \nBut worse, you've let yourself down...","Zklamal jsi svého nejlepšího přítele. \nA co hůř, zklamal jsi sám sebe..."
+mission_bestfriend_fail2,They trusted you and that is how you repay them... \nYou sir are a monster.,Důvěřil ti a takhle se mu odvděčíš... \nJsi zkrátka monstrum.
+mission_bestfriend_popup,Best Friend Mass:,Hmotnost nejlepšího přítele:
+mission_xenosplanet1_message1,Looks like a group of those pesky white nomads are after you. \nDefend yourself!,"Zdá se, že po tobě jde skupina těch otravných bílých nomádů. \nBraň se!"
+mission_xenosplanet1_success,You have such sexy beaches. \nNo wonder they want to 'settle' on you...,"Máš tak sexy pláže. \nNení divu, že se na tobě chtějí „usadit“..."
+mission_xenosplanet1_fail,Looks like they're too rough for you!,"Vypadá to, že jsou na tebe moc divocí!"
+mission_xenosplanet2_message1,Looks like those ships didn't get the message before. \nWatch out!,"Zdá se, že ty lodě předtím nepochopily náznak. \nPozor!"
+mission_xenosplanet2_success,"Look at you, flaunting your huge... mountains. \nThey can't help it!","Jen se podívej, jak se chlubíš svými obrovskými... horami. \nNemohou si pomoct!"
+mission_xenosplanet2_fail,More self-defense classes for you I think!,Asi potřebuješ další lekce sebeobrany!
+mission_xenosplanet3_message1,"Uh oh, those ships are making one last try! \nMake it known that you're already taken!","Ech, ty lodě to zkoušejí naposled! \nDej jim najevo, že už někoho máš!"
+mission_xenosplanet3_success,You're a strong independent planet in a star's world! \nNo one's gonna get you down! Well done!,Jsi silná nezávislá planeta ve světě hvězd! \nNikdo tě nesrazí na kolena! Výborně!
+mission_xenosplanet3_fail,"Annnnd... now you're pregnant. \n... Wait, what?","Aaa... teď jsi těhotná. \n... Počkat, cože?"
+mission_duelplanet1_message1,Here is a planet full of skunks. \nI need you to exterminate it.,"Tady je planeta plná skunků. \nPotřebuji, abys ji vyhubil."
+mission_duelplanet1_success,"And they're dead. \nWhat if I told you that there were no skunks, just cute kitties? \nWould you have still killed them?","A jsou mrtví. \nCo kdybych ti řekl, že to nebyli skunci, ale roztomilá koťata? \nZabil bys je i tak?"
+mission_duelplanet1_fail,"Oh boy, their stench really got to you.","Páni, ten jejich smrad tě vážně dostal."
+mission_duelplanet1_run,"No need to run, they don't smell that bad.","Není třeba utíkat, zase tak moc nesmrdí."
+mission_duelplanet2_message1,"Here's a cute kitty star system. But are they really? \nYou have a choice, destroy the planets or run away.","Tady je roztomilá hvězdná soustava koťátek. Ale jsou to opravdu koťátka? \nMůžeš zničit planety, nebo utéct."
+mission_duelplanet2_msgdestroy,"Did you hear that? What was that? \nSounded like a foul, disgusting skunk dying.","Slyšel jsi to? Co to bylo? \nZnělo to jako umírající odporný, smradlavý skunk."
+mission_duelplanet2_success,"Can you see what the life actually is? I can't. \nIt's whatever you want it to be I guess, you can never find out at this scale. \nExperiment passed.","Vidíš, co je to vlastně za život? Já ne. \nAsi je to, co si přeješ, nikdy to v tomhle měřítku nezjistíš. \nExperiment splněn."
+mission_duelplanet2_fail,Experimental Findings: Inconclusive.,Výsledky experimentu: Neprůkazné.
+mission_duelplanet2_save,"You have saved them! \nWell done, you passed the test.","Zachránil jsi je! \nVýborně, prošel jsi testem."
+mission_pruning1_message1,This solar system sculpture is over 150 trillion years old. \nIt is a divine example of neo-cosmological design.,Této soše sluneční soustavy je přes 150 bilionů let. \nJe to božský příklad neokosmologického designu.
+mission_pruning1_message2,"Clear all the dirty asteroid moons from this piece. \nBut do not touch anything else, not even slightly.","Odstraň z tohoto díla všechny špinavé asteroidové měsíce. \nNedotýkej se ale ničeho jiného, ani trochu."
+mission_pruning1_success,"Ahh, a priceless piece restored to perfection. \nThe eyes of many will thank you.","Ach, nedocenitelné dílo dokonale zrestaurované. \nMnoho očí ti poděkuje."
+mission_pruning1_fail,"Now is not the time for your ""suicide"" performance art!",Teď není čas na tvé „sebevražedné“ performativní umění!
+mission_pruning1_fail_destroyed,How could you? Do you have any idea what the restoration bill will be?,"Jak jsi mohl? Máš vůbec představu, kolik bude stát restaurování?"
+mission_orbitfixer_message1,I accidentally set up this avant-garde piece wrong. \nAll the orbits need to be going anti-clockwise! Please fix it! \nNo punishment for destroying yourself.,Omylem jsem toto avantgardní dílo sestavil špatně. \nVšechny oběžné dráhy musí vést proti směru hodinových ručiček! Oprav to prosím! \nZa vlastní zničení nebude trest.
+mission_orbitfixer_success,Interactive art at its finest. \nThank you for participating.,Interaktivní umění v plné kráse. \nDěkuji za účast.
+mission_orbitfixer_fail,The world has lost its finest beauty at the hands of an oaf.,Nešika připravil svět o jeho nejkrásnější dílo.
+mission_pruning2_message1,"Sigh, some philistine lifeforms are at it again. \nThey have taken residence in one of my finest sculptures.","Ach jo, nějací tvorové bez špetky vkusu zase řádí. \nUsadili se v jedné z mých nejlepších soch."
+mission_pruning2_message2,"Quickly, reduce the mass on those planets so no life can live there! \nBut don't destroy or lose anything! This art is irreplaceable!","Rychle sniž hmotnost těch planet, aby na nich nemohl žít žádný život! \nNic ale neznič ani neztrať! Toto umění je nenahraditelné!"
+mission_pruning2_success,"Ah, simply divine, the work of the gods!","Ach, prostě božské, dílo bohů!"
+mission_pruning2_fail,How droll.,To je vtipné.
+mission_pruning2_fail2,You're one of them aren't you! Fiend! \nAway with you!,"Ty jsi jeden z nich, že? Zlosyne! \nPryč odsud!"
+mission_untouchableplanet_message1,"Good news dude, I've found an audition for you!","Dobrá zpráva, kamaráde, našel jsem ti konkurz!"
+mission_untouchableplanet_message2,"But be careful, don't touch anything or your equipment will break! \nDon't worry about ships though, those scorch marks clean easy.","Ale opatrně, ničeho se nedotýkej, nebo se ti rozbije vybavení! \nS loděmi si ale nedělej starosti, ty spálené skvrny se snadno čistí."
+mission_untouchableplanet_success,"Alright! You got the gig! You're going to be.... the stage! \nYeah, I know, not the best job, but oh well, better than nothing.","Tak jo! Dostal jsi roli! Budeš... pódium! \nJo, já vím, není to nejlepší práce, ale pořád lepší než nic."
+mission_untouchableplanet_fail,"Come on, we can't present you like that!","Ale no tak, takhle tě nemůžeme představit!"
+mission_planetdodger_message1,"Right! All is ready, finish reading this message and start the show! \nWatch out for crazy fans though, they might want to get on the stage!","Tak! Všechno je připraveno, dočti zprávu a začni představení! \nPozor ale na šílené fanoušky, možná budou chtít na pódium!"
+mission_planetdodger_success,"Man, that was so awesome. What a great show. \nNice work.","Člověče, to bylo úžasné. Jaké skvělé představení. \nDobrá práce."
+mission_planetdodger_fail,"Oh come on, it was just getting good! It's ruined now...","Ale no tak, už to začínalo být dobré! Teď je to zkažené..."
+mission_duelstar2_message1,"Okay kid, think you can be the champ? \nTake down this star system. Lets see what you can do.","Tak jo, mladíku, myslíš, že můžeš být šampion? \nPoraz tuhle hvězdnou soustavu. Ukaž, co umíš."
+mission_duelstar2_success,"You have your first victory. But don't get cocky, long road ahead.","Máš první vítězství. Ale nezpychni, čeká tě dlouhá cesta."
+mission_duelstar2_fail,That's what I thought.,To jsem si myslel.
+mission_duelstar2_run,You'll never become the champ by running kid.,"Utíkáním se šampionem nikdy nestaneš, mladíku."
+mission_duelstar3_message1,"Time to go pro, here's your first professional bout. \nMake me proud kid.","Čas jít mezi profesionály, tady je tvůj první profesionální zápas. \nAť jsem na tebe pyšný, mladíku."
+mission_duelstar3_success,"Well, you've nearly topped the charts in your weight division. \nNearly...","No, skoro jsi ovládl svou váhovou kategorii. \nSkoro..."
+mission_duelstar3_fail,"Eh, don't worry about it kid. \nNo one can see your failure in the black.","Ech, nedělej si starosti, mladíku. \nV té temnotě tvůj neúspěch nikdo neuvidí."
+mission_duelstar3_run,"Yeah, go on, keep running... coward.","Jo, jen běž, utíkej dál... zbabělče."
+mission_duelstar4_message1,"Well kid, this is it. Fighting the champion. \nYou think you got what it takes?","Tak, mladíku, je to tady. Boj se šampionem. \nMyslíš, že na to máš?"
+mission_duelstar4_success,All hail the new champion!,Sláva novému šampionovi!
+mission_duelstar4_fail,You were never gonna win kid. Glad I put money on the other guy.,"Stejně jsi neměl šanci, mladíku. Ještě že jsem vsadil na toho druhého."
+mission_duelstar4_run,You are a disgrace to the sport. \nWinners don't run.,Jsi ostudou tohoto sportu. \nVítězové neutíkají.
+mission_xenosstar1_message1,"Watch out, ALIENS!!!!!!!","Pozor, MIMOZEMŠŤANI!!!!!!!"
+mission_xenosstar1_success,"Phew, that was close. Are they even aliens? I dunno.","Uf, to bylo o chlup. Jsou to vůbec mimozemšťani? Nevím."
+mission_xenosstar1_fail,They got you.,Dostali tě.
+mission_xenosstar2_message1,More aliens! They're probably after your resources!,Další mimozemšťani! Nejspíš jim jde o tvé zdroje!
+mission_xenosstar2_success,Mission Accomplished.,Mise splněna.
+mission_xenosstar2_fail,Looks like those missiles got to you.,"Vypadá to, že tě ty rakety dostaly."
+mission_xenosstar3_message1,"Wait, the war isn't over! Here they come again!","Počkej, válka ještě neskončila! Už zase přicházejí!"
+mission_xenosstar3_success,"Well, all the aliens are dead. Is that what peace is? \nOh well, whatever works.","Tak, všichni mimozemšťani jsou mrtví. Tohle je mír? \nNo co, hlavně že to funguje."
+mission_xenosstar3_fail,You give in far too easily.,Vzdáváš se až příliš snadno.
+mission_lifeprotector1_msg1_1,You wish to join the Brethren of the Holy Hole? \nYour first task is that of the missionary.,Chceš se přidat k Bratrstvu Svaté díry? \nTvým prvním úkolem je misionářská práce.
+mission_lifeprotector1_msg1_2,Convert this small planet by showing you can protect it. \nGo find it now.,"Získej tuto malou planetu na svou stranu tím, že jí ukážeš, že ji dokážeš ochránit. \nHned ji běž najít."
+mission_lifeprotector1_msg2_1,"Protect that planet, brother star! \nShow it why it should trust you!","Chraň tu planetu, bratře hvězdo! \nUkaž jí, proč ti má důvěřovat!"
+mission_lifeprotector1_success,You have shown why your way is the righteous way. \nMany a planet will flock to you!,"Ukázal jsi, že tvá cesta je správná. \nMnohé planety se k tobě přidají!"
+mission_lifeprotector1_fail,"That is not how you show strength, brother...","Takhle se síla neukazuje, bratře..."
+mission_lifeprotector1_deadplanet,How can you be trusted with followers if you cannot protect just one?,"Jak ti můžeme svěřit následovníky, když nedokážeš ochránit ani jednoho?"
+mission_untouchablestar_msg1_1,You will need to have at least 4 planet followers \nbefore you can start this mission. Collect them now or abort.,"Než začneš tuto misi, musíš mít alespoň 4 planety následovníky. \nTeď je shromáždi, nebo misi vzdej."
+mission_untouchablestar_msg2_1,"Your next test brother star, is that of the pilgrimage. \nYou must travel to far off places and protect your followers.","Tvou další zkouškou, bratře hvězdo, je pouť. \nMusíš cestovat do dalekých končin a chránit své následovníky."
+mission_untouchablestar_msg2_2,"Don't let any asteroids, planets or stars collide with your system. \nIf you ever have less than 4 planet followers, you will fail.","Nedovol, aby se s tvou soustavou srazily asteroidy, planety nebo hvězdy. \nPokud počet planet následovníků kdykoli klesne pod 4, neuspěješ."
+mission_untouchablestar_success,You have protected your followers and made it to the destination. \nYou have done well brother.,"Chránil jsi své následovníky a dorazil do cíle. \nVedl sis dobře, bratře."
+mission_untouchablestar_success10,You managed to protect 10 followers! Remarkable! \nThe holy hole has rewarded you by blessing your followers.,"Dokázal jsi ochránit 10 následovníků! Pozoruhodné! \nSvatá díra tě odměnila tím, že tvým následovníkům požehnala."
+mission_untouchablestar_fail,"You must protect your followers brother, do not let harm come to them!","Musíš chránit své následovníky, bratře, nedovol, aby se jim něco stalo!"
+mission_untouchablestar_failmany,Do not attempt to protect more followers than you are able! \nYou are not strong enough to protect so many!,"Nepokoušej se chránit víc následovníků, než zvládneš! \nNejsi dost silný na to, abys jich tolik ochránil!"
+mission_untouchablestar_lostplanet,You need at least 4 followers to complete this mission!,K dokončení této mise potřebuješ alespoň 4 následovníky!
+mission_stripperstar_message1,You have shown yourself to be worthy. You may now meet the holy hole. \nHonor it by feeding it 6 of your followers. \nYou may need to convert more.,"Prokázal jsi svou způsobilost. Nyní se můžeš setkat se Svatou dírou. \nUcti ji tím, že jí dáš pohltit 6 svých následovníků. \nMožná budeš muset získat další."
+mission_stripperstar_success,"Your sacrifices have been accepted. \nYou have passed all the tests, brother star. Welcome.","Tvé oběti byly přijaty. \nProšel jsi všemi zkouškami, bratře hvězdo. Vítej."
+mission_stripperstar_fail,You dare fail in front of your god? \nFor shame...,Jak se opovažuješ selhat před svým bohem? \nStyď se...
+mission_stripperstar_fail_hole,........................................................... \n............................................................ \n..............................................................,........................................................... \n............................................................ \n..............................................................
+mission_stripperstar_fail_suck,Do not get too close to our god! His power will consume you!,Nechoď příliš blízko k našemu bohu! Jeho moc tě pohltí!
+mission_stripperstar_popup,Sacrifices:,Oběti:
+mission_planetstealer1_msg1_1,I'm planning a big heist and I need you to get something for me. \nA guard has a security swipe card planet that we need.,"Plánuji velkou loupež a potřebuji, abys mi něco sehnal. \nStrážce má planetu, která slouží jako bezpečnostní přístupová karta a kterou potřebujeme."
+mission_planetstealer1_msg1_2,You'll need to take the swipe card planet quickly. \nAs soon as you take it they'll send in backup.,"Planetu sloužící jako karta musíš rychle získat. \nJakmile ji vezmeš, pošlou posily."
+mission_planetstealer1_msg2_1,Yes! Now quickly bring it to our scanning facility!,Ano! Teď ji rychle přivez do našeho skenovacího zařízení!
+mission_planetstealer1_msg3_1,"Well, you've destroyed all the security. \nNow hurry up!","Tak, zničil jsi všechny stráže. \nTeď si pospěš!"
+mission_planetstealer1_success,"Great work, we have what we needed. \nWe'll be in touch.","Skvělá práce, máme, co jsme potřebovali. \nOzveme se."
+mission_planetstealer1_fail_dead,"Oh well, at least replacing you will be easy.","No co, alespoň tě snadno nahradíme."
+mission_planetstealer1_fail_swipe,You see that thing that you did just there... \nDon't do it again...,"Vidíš, co jsi právě udělal... \nUž to nedělej..."
+mission_planetstealer1_fail_lost,Be careful with it! You must have it in orbit!,Opatrně s ní! Musíš ji mít na oběžné dráze!
+mission_planetstealer1_fail_lostcom,"Where is it? You don't have it.... \nLook, just get another swipe card later...",Kde je? Nemáš ji.... \nTak si později sežeň jinou přístupovou kartu...
+mission_planetstealer2_msg1_1,That swipe card planet has given us access to the security center. \nWe will need those passwords and instructions to get any further.,Ta planeta sloužící jako přístupová karta nám umožnila přístup do bezpečnostního centra. \nK dalšímu postupu budeme potřebovat hesla a pokyny.
+mission_planetstealer2_msg1_2,Planets orbiting stars around here have some sort of security mainframe. \nGet any 3 stolen planets in orbit and we'll have all the data we need.,Planety obíhající zdejší hvězdy mají jakýsi hlavní bezpečnostní počítač. \nDostaň na oběžnou dráhu libovolné 3 ukradené planety a budeme mít všechna potřebná data.
+mission_planetstealer2_success,"Excellent, that's what we needed. The team is all clear to go. \nWe'll need you again soon when we need to escape.","Výborně, přesně to jsme potřebovali. Tým může vyrazit. \nAž budeme potřebovat uniknout, zase tě budeme potřebovat."
+mission_planetstealer2_fail_dead,You've let the team down.,Zklamal jsi tým.
+mission_planetstealer2_popup,Stolen Planets:,Ukradené planety:
+mission_getaway_message1,"Target has been successfully secured, but this place is alarmed. \nThe police will get here fast, so you'll need to evade them. \nDon't get lost or destroyed!","Cíl jsme úspěšně zajistili, ale je tu poplach. \nPolicie tu bude rychle, musíš jí uniknout. \nNeztrať se ani se nenech zničit!"
+mission_getaway_success,That's it! We've escaped!! \nWE DID IT DUDE!!!! WE DID IT!!!!!!,"To je ono! Utekli jsme!! \nDOKÁZALI JSME TO, KÁMO!!!! DOKÁZALI JSME TO!!!!!!"
+mission_getaway_fail,Great.... we've been caught and arrested.... \nIn a few billion years when we've served our jail time we'll try again...,"Skvělé.... chytili nás a zatkli.... \nZa pár miliard let, až si odsedíme trest, to zkusíme znovu..."
+mission_getaway_offroad,"You've evaded them, I guess, but now we're totally lost. \n.........","Asi jsi jim unikl, ale teď jsme úplně ztraceni. \n........."
+mission_finalbossmessage_message1,"Well bugger me, you've done all my tasks.","No to mě podrž, splnil jsi všechny mé úkoly."
+mission_finalbossmessage_message2,As a reward I can give you special god powers!,Za odměnu ti mohu dát zvláštní božské schopnosti!
+mission_finalbossmessage_message3,Just step on over to my office and I'll sort you out.,Jen zajdi do mé kanceláře a já to zařídím.
+mission_finalbossmessage_message4,You'll need to be a star first though. \nOnly works for stars.,Nejdřív se ale musíš stát hvězdou. \nFunguje to jen pro hvězdy.
+mission_finalboss_msg1_1,Yeah.... Turns out giving you special god powers is a lot of paperwork...... \nInstead I'll just destroy you. Easier for us both I'd say.,"Jo.... Ukázalo se, že dát ti zvláštní božské schopnosti znamená spoustu papírování...... \nTak tě raději prostě zničím. Pro oba to bude snazší."
+mission_finalboss_msg2_1,"Ha, you won't get anywhere doing that!","Ha, tímhle se nikam nedostaneš!"
+mission_finalboss_msg2_2,"Pfft, I didn't even need that star. It was holding me back.","Pche, tu hvězdu jsem ani nepotřeboval. Jen mě brzdila."
+mission_finalboss_msg2_3,sif,To určitě.
+mission_finalboss_msg2_4,"Hey, look over there! Squirrel nuggets!","Hej, podívej tamhle! Veverčí nugetky!"
+mission_finalboss_msg2_5,Stop that!,Přestaň s tím!
+mission_finalboss_msg2_6,Uh oh.,Jéje.
+mission_finalboss_fail,"Sorry, my office isn't open to the dead.","Promiň, má kancelář je mrtvým uzavřena."
+mission_finalboss_fail2,Running away scared are we? Ha ha ha ha.,"Utíkáš ze strachu, co? Ha ha ha ha."
+mission_finalboss_abort,Lame.,Ubohé.
+mission_finalboss_cheat,No cheating!,Bez podvádění!
+challenges_title,Challenge Missions:,Výzvy:
+challenges_secondtitle,Previous Challenge:,Předchozí výzva:
+challenges_asteroid,Asteroid Challenges,Asteroidové výzvy
+challenges_planet,Planet Challenges,Planetární výzvy
+challenges_star,Star Challenges,Hvězdné výzvy
+challenges_multistar,Multi-Star Challenges,Výzvy více hvězd
+challenges_blackhole,Black Hole Challenges,Výzvy černé díry
+challenges_god,God Challenges,Božské výzvy
+challenges_dark,???? Challenges,???? výzvy
+challenges_asteroid_lock,You need to have played as an asteroid first.,Nejprve musíš hrát jako asteroid.
+challenges_planet_lock,You need to have played as a planet first.,Nejprve musíš hrát jako planeta.
+challenges_star_lock,You need to have played as a star first.,Nejprve musíš hrát jako hvězda.
+challenges_multistar_lock,You need to have played as a multi-star first.,Nejprve musíš hrát jako vícehvězdná soustava.
+challenges_blackhole_lock,You need to have played as a black hole first.,Nejprve musíš hrát jako černá díra.
+challenges_god_lock,You need to unlock god options first.,Nejprve musíš odemknout božské možnosti.
+challenges_dark_lock,You need to beat the story missions without god options first.,Nejprve musíš dokončit příběhové mise bez božských možností.
+challenges_asteroid_title,Asteroid Challenges:,Asteroidové výzvy:
+challenges_planet_title,Planet Challenges:,Planetární výzvy:
+challenges_star_title,Star Challenges:,Hvězdné výzvy:
+challenges_multistar_title,Multi-Star Challenges:,Výzvy vícehvězdných soustav:
+challenges_blackhole_title,Black Hole Challenges:,Výzvy černých děr:
+challenges_god_title,God Challenges:,Božské výzvy:
+challenges_dark_title,Dark Matter Challenges:,Výzvy temné hmoty:
+challenges_description,Challenges are special scenarios with custom starting systems. \nYou will respawn back as your original system when done. \nGod Options will be ignored.,Výzvy jsou zvláštní scénáře s vlastními výchozími soustavami. \nPo dokončení se znovu zrodíš jako původní soustava. \nBožské možnosti se ignorují.
+challenges_easy,Easy:,Lehká:
+challenges_medium,Medium:,Střední:
+challenges_hard,Hard:,Těžká:
+challenges_best,Best:,Nejlepší:
+challenges_incomplete,Incomplete,Nedokončeno
+challenges_popup,\nAre you sure you want to start this challenge?,\nOpravdu chceš spustit tuto výzvu?
+challenges_alreadyinmission,You are already playing a mission! \nFinish or abort it first! (See 'Controls').,Už hraješ misi! \nNejprve ji dokonči nebo vzdej! (Viz „Ovládání“.)
+challenges_denied,Cannot play challenge missions at this time.,Teď nelze hrát výzvy.
+challenges_triedtosetphysicspopup,Cannot adjust god options during a Challenge Mission.,Během výzvy nelze měnit božské možnosti.
+challenges_newhighscore,New High Score!,Nový rekord!
+challenges_latestscore,Latest Score:,Poslední skóre:
+challenges_latestfail,Fail,Neúspěch
+challenges_abort,Challenge mission aborted. \nRespawning to original player state.,Výzva byla vzdána. \nObnovuje se původní stav hráče.
+challenges_respawn,Manual respawn activated. \nChallenge mission aborted.,Ruční obnovení hráče aktivováno. \nVýzva byla vzdána.
+challenges_destroyed,Player destroyed. Mission failed.,Hráč byl zničen. Mise selhala.
+challenges_controlchange,No cheating! Stay as the object you started as.,"Bez podvádění! Zůstaň typem objektu, za který jsi začal."
+challenges_pass,Challenge mission passed!,Výzva splněna!
+challenge_units_hits,Hits,Zásahy
+challenge_units_stolen,Stolen,Ukradené
+challenge_units_time,Time,Čas
+challenge_units_timeleft,Time Left,Zbývající čas
+challenge_units_kills,Kills,Zabití
+challenge_units_damage,Damage,Poškození
+challenge_units_collisions,Collisions,Srážky
+challenge_units_points,Points,Body
+challenge_cantleavecircle,You can't leave the circle! Mission failed.,Nesmíš opustit kruh! Mise selhala.
+challenge_concertencore_name,Concert Encore,Přídavek na koncertě
+challenge_concertencore_description,The fans demand an encore! Try and take as few hits as possible!,Fanoušci chtějí přídavek! Zkus utržit co nejméně zásahů!
+challenge_concertencore_unlock,Beat the story mission 'Concert' to unlock this challenge!,Dokonči příběhovou misi „Koncert“ a odemkni tuto výzvu!
+challenge_planetsurvival_name,Planet Survival,Přežití planety
+challenge_planetsurvival_description,Get as many nomad kills as you can in 60 seconds!,Za 60 sekund zabij co nejvíc nomádů!
+challenge_stayyoung_name,Stay Young,Zůstaň mladý
+challenge_stayyoung_description,Don't grow into a planet for as long as possible! \nDon't leave the circle!,Zůstaň co nejdéle bez proměny v planetu! \nNeopouštěj kruh!
+challenge_planetstealer_name,Planet Stealer,Zloděj planet
+challenge_planetstealer_description,"Explore and steal as many planets as you can from other stars. \nAs soon as you lose a stolen planet, challenge over. \nNo collision damage.","Prozkoumávej okolí a ukradni jiným hvězdám co nejvíc planet. \nJakmile ztratíš ukradenou planetu, výzva končí. \nSrážky nezpůsobují poškození."
+challenge_getawayagain_name,Getaway Again,Znovu na útěku
+challenge_getawayagain_description,Getaway time again! Try to take as little damage as possible!,Zase je čas utéct! Zkus utržit co nejméně poškození!
+challenge_getawayagain_unlock,Beat the story mission 'Heist' to unlock this challenge!,Dokonči příběhovou misi „Loupež“ a odemkni tuto výzvu!
+challenge_darkdodger_name,Dark Dodger,Únik před temnou hmotou
+challenge_darkdodger_description,Avoid the dark matter asteroids for as long as possible. \nDon't leave the circle!,Vyhýbej se asteroidům z temné hmoty co nejdéle. \nNeopouštěj kruh!
+challenge_atom_name,Atom,Atom
+challenge_atom_description,Knock the red planets out of the circle. \nKeep the blue planets in the circle. \nNo collision damage.,Vyraž červené planety z kruhu. \nUdrž modré planety v kruhu. \nSrážky nezpůsobují poškození.
+challenge_atom_fail,Don't let the blue planet out of the circle!,Nenech modrou planetu vyletět z kruhu!
+challenge_slingshot_name,Slingshot,Prak
+challenge_slingshot_description,Travel outwards through a sea of black holes.,Leť směrem ven mořem černých děr.
+challenge_starduel_name,Chaos Duel,Duel chaosu
+challenge_starduel_description,A duel of epic proportions. \nDestroy the opposing system in the fastest possible time.,Duel epických rozměrů. \nZnič soupeřovu soustavu v co nejkratším čase.
+challenge_geometry_name,Zombie Geometry,Geometrie zombíků
+challenge_geometry_description,Survive as long as you can.,Přežij co nejdéle.
+challenge_snowfight_name,Snowball Fight,Koulovačka
+challenge_snowfight_description,Gain a point by hitting the enemy star with an ice planet. \nLose a point if you get hit by an ice planet! \nFinishes when either star loses all their planets.,"Získej bod zásahem nepřátelské hvězdy ledovou planetou. \nKdyž tě zasáhne ledová planeta, bod ztratíš! \nKončí, když jedna z hvězd přijde o všechny planety."
+challenge_snowfight_run,Don't run away!,Neutíkej!
+challenge_snowfight_destroy,That's just not sporting now is it.,"To není zrovna sportovní, že?"
+objective_supremacy_name,Supremacy,Nadvláda
+objective_supremacy_description,As a star have an orbiting life planet with 100 kills.,"Jako hvězda měj na oběžné dráze živou planetu, která zničila 100 objektů."
+objective_asteroidnursery_name,Asteroid Nursery,Školka asteroidů
+objective_asteroidnursery_description,Have 15 asteroid moons around your planet.,Měj kolem své planety 15 asteroidových měsíců.
+objective_bigcrunch_name,Big Crunch,Velký krach
+objective_bigcrunch_description,Grow so large you absorb the whole universe.,"Zvětši se natolik, abys pohltil celý vesmír."
+objective_betrayal_name,Betrayal,Zrada
+objective_betrayal_description,Grow to a black hole from a multi star system.,Proměň se z vícehvězdné soustavy v černou díru.
+objective_entity_name,The Entity,Entita
+objective_entity_description,What is the entity?,Co je entita?
+objective_superclock_name,Super Clock,Superhodiny
+objective_superclock_description,Get 10 planets in your system orbiting clockwise.,Měj v soustavě 10 planet obíhajících po směru hodinových ručiček.
+objective_overcrowding_name,Overcrowding,Přelidnění
+objective_overcrowding_description,Get the maximum possible life in your system.,Měj v soustavě co nejvíce života.
+objective_elite_name,Elite,Elita
+objective_elite_description,Make a 6 star system.,Vytvoř soustavu se 6 hvězdami.
+objective_speedcycle_name,Speed Cycle,Rychlostní cyklus
+objective_speedcycle_description,Go from Big Bang to Big Crunch in under 20 minutes. No god options or respawning in a menu.,Dostaň se od Velkého třesku k Velkému krachu za méně než 20 minut. Bez božských možností a znovuobjevení v nabídce.
+objective_flyingblind_name,Flying Blind,Let naslepo
+objective_flyingblind_description,Go from a brand new black hole to Big Crunch without dying or respawning. No god options.,Dostaň se od nově vzniklé černé díry k Velkému krachu bez smrti či znovuobjevení. Bez božských možností.
+objective_gentle_name,Gentle But Firm,"Jemně, ale pevně"
+objective_gentle_description,"Complete the 2nd part of the ""Fine Art"" mission without dying and without evolved life on your planet or god options.","Dokonči 2. část mise „Krásné umění“ bez smrti, bez vyvinutého života na planetě a bez božských možností."
+objective_ninja_name,Ninja,Ninja
+objective_ninja_description,"Complete each of the ""Assassin"" mission parts without dying and no god options.",Dokonči všechny části mise „Vrah“ bez smrti a bez božských možností.
+objective_igotthis_name,I Got This,To zvládnu
+objective_igotthis_description,"Kill all the attacking ships in the first part of the ""Heist"" mission before completing it. No god options.","V první části mise „Loupež“ znič všechny útočící lodě, než ji dokončíš. Bez božských možností."
+objective_hoboStar_name,Hobo Star,Tulácká hvězda
+objective_hoboStar_description,"Start the 3rd part of the ""Duel"" mission as a single star, no planets, no god options and beat it in under 3 minutes.",Začni 3. část mise „Souboj“ jako jediná hvězda bez planet a bez božských možností a dokonči ji za méně než 3 minuty.
+objective_imlate_name,I'm Late!,Jdu pozdě!
+objective_imlate_description,"Complete the first part of the ""Concert"" mission in under 1 minute and with no god options.",Dokonči první část mise „Koncert“ za méně než 1 minutu bez božských možností.
+objective_phantom_name,Planetary Soloist,Planetární sólista
+objective_phantom_description,"Complete the second part of the ""Concert"" mission with no evolved life on your planet and with no god options.",Dokonči druhou část mise „Koncert“ bez vyvinutého života na planetě a bez božských možností.
+objective_kitties_name,Why did you kill me?,Proč jsi mě zabil?
+objective_kitties_description,Why?,Proč?
+objective_lost_name,Get Lost,Ztrať se
+objective_lost_description,Get Lost.,Ztrať se.
+objective_grindstar_name,Grind Star,Brousící hvězda
+objective_grindstar_description,Make a 40 star system.,Vytvoř soustavu se 40 hvězdami.
+objective_idontsuck_name,"Dude, I Don't Suck!","Kámo, nejsem břídil!"
+objective_idontsuck_description,Beat all the missions without using God options.,Dokonči všechny mise bez božských možností.
+objective_darkchampion_name,Dark Champion,Temný šampion
+objective_darkchampion_description,Beat the final boss as a dark matter star. No god options.,Poraz závěrečného bosse jako hvězda z temné hmoty. Bez božských možností.
+objective_masterthief_name,Master Thief,Mistr zloděj
+objective_masterthief_description,"Steal 10 planets on the ""Planet Stealer"" challenge mission.",Ukradni 10 planet ve výzvě „Zloděj planet“.
+objective_challengenovice_name,Challenge Novice,Začátečník ve výzvách
+objective_challengenovice_description,Complete every challenge mission with any score.,Dokonči každou výzvu s libovolným skóre.
+objective_challengepro_name,Challenge Pro,Profík ve výzvách
+objective_challengepro_description,Complete every challenge mission with a hard level score.,Dokonči každou výzvu se skóre na těžké úrovni.
+objective_snowfight_name,Snowflake Star,Hvězda sněhové vločky
+objective_snowfight_description,"Get 4 points in the star challenge mission ""Snowball Fight"".",Získej 4 body ve hvězdné výzvě „Koulovačka“.
+stat_time_name,Play Time,Doba hraní
+stat_traveldistance_name,Distance Travelled,Uražená vzdálenost
+stat_asteroidsdestroyed_name,Asteroids Destroyed,Zničené asteroidy
+stat_planetsdestroyed_name,Planets Destroyed,Zničené planety
+stat_starsdestroyed_name,Stars Destroyed,Zničené hvězdy
+stat_shipsdestroyedbyyourlife_name,Ships Destroyed by Your Life,Lodě zničené tvými organismy
+stat_mostasteroidsaroundplanet_name,Most Asteroids Around your Planet,Nejvíce asteroidů kolem tvé planety
+stat_fastestspeedcycle_name,Fastest Speed Cycle Time,Nejkratší čas rychlostního cyklu
+stat_largestMultiStarSystem_name,Largest Multi-Star System,Největší vícehvězdná soustava

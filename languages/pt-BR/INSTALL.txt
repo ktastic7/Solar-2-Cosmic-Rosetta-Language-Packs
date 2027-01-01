@@ -13,3 +13,5 @@ Solar 2 em português do Brasil v002
 Se português não aparecer nas opções, confira se config.txt está na pasta Documentos usada pelo jogo e se há apenas uma entrada AvailableLanguages. Se houver entradas duplicadas, reúna os códigos necessários em uma só, sem perder os outros idiomas. Se o texto continuar em inglês, confira o nome e o local de strung.pt.txt e a entrada Language.
 
 O carregador de textos e a cobertura das fontes originais passaram pelas verificações de dados. Não houve revisão por falantes nativos nem verificação dentro do jogo ou em GPU. A disposição e a renderização dos textos durante o jogo ainda precisam ser verificadas.
+
+Para instalar vários idiomas compatíveis, acrescente seus códigos à entrada AvailableLanguages existente, separados por vírgulas (por exemplo, AvailableLanguages=en, fr, de, pt). Preserve en e todos os demais códigos que ainda utiliza; não crie uma segunda entrada. Variantes que usam o mesmo código substituem o mesmo arquivo de tradução, portanto não podem ser instaladas simultaneamente. Não combine pacotes que substituem as mesmas fontes Venus.

@@ -1,0 +1,570 @@
+key,english,translation
+menu_back,Back,પાછા
+menu_okay,OK,બરાબર
+menu_confirm,Confirm,ખાતરી કરો
+menu_cancel,Cancel,રદ કરો
+menu_complete,Complete,પૂર્ણ
+menu_incomplete,Incomplete,અપૂર્ણ
+menu_continue,Continue,ચાલુ રાખો
+menu_exit,Exit,બહાર નીકળો
+menu_applyandexit,Apply Settings and Exit,સેટિંગ્સ લાગુ કરો અને બહાર નીકળો
+menu_notdemo,Not available in demo.,ડેમોમાં ઉપલબ્ધ નથી.
+menu_start,Start,શરૂ કરો
+message_select,<Enter> -,<Enter> -
+message_cancel,<Esc> -,<Esc> -
+message_selectx,<A> -,<A> -
+message_cancelx,<B> -,<B> -
+message_selectt,Tap -,ટૅપ કરો -
+message_cancelt,Tap -,ટૅપ કરો -
+message_demosave,Progress cannot be saved in the demo version.,ડેમો સંસ્કરણમાં પ્રગતિ સાચવી શકાતી નથી.
+missions_timeremaining,Time Remaining:,બાકી સમય:
+missions_distancetravelled,Distance Travelled:,કાપેલું અંતર:
+missions_timepopup_over,Mission Time:,મિશનનો સમય:
+missions_timepopup_under,{0} mins {1} secs,{0} મિનિટ {1} સેકન્ડ
+missions_speedcycle_over,Speed Cycle Time:,ઝડપ ચક્રનો સમય:
+missions_introcutscene,"If you wish to make an apple pie from scratch, \nyou must first invent the universe. \n                                                                   - Carl Sagan","જો તમારે શરૂઆતથી સફરજનની પાઈ બનાવવી હોય, તો \nપહેલાં સમગ્ર બ્રહ્માંડની શોધ કરવી પડે. \n                                                                   - કાર્લ સેગન"
+missions_godmodeunlocked_1_1,God Options are now fully unlocked.,દૈવી વિકલ્પો હવે સંપૂર્ણપણે અનલૉક થઈ ગયા છે.
+missions_godmodeunlocked_1_2,God Options are now almost fully unlocked. \nTo unlock Dark Matter beat the game without god options!,દૈવી વિકલ્પો હવે લગભગ સંપૂર્ણપણે અનલૉક થઈ ગયા છે. \nડાર્ક મેટર અનલૉક કરવા દૈવી વિકલ્પો વિના રમત પૂરી કરો!
+missions_godmodeunlocked_2,Need something to do? Try to get all the achievements. \nSee how large you can grow a multi-star system! \nPlenty of Challenge Missions to beat!,કંઈ કરવાનું જોઈએ છે? બધી સિદ્ધિઓ મેળવવાનો પ્રયાસ કરો. \nઅનેક તારાઓની પ્રણાલીને કેટલી મોટી બનાવી શકો છો તે જુઓ! \nપૂરા કરવા માટે ઘણાં પડકાર મિશન છે!
+missions_godmodeunlocked_2x,Need something to do? Try to get all the awards. Some are very tough. \nSee how large you can grow a multi-star system! \nPlenty of Challenge Missions to beat!,કંઈ કરવાનું જોઈએ છે? બધા પુરસ્કારો મેળવવાનો પ્રયાસ કરો. કેટલાક ખૂબ મુશ્કેલ છે. \nઅનેક તારાઓની પ્રણાલીને કેટલી મોટી બનાવી શકો છો તે જુઓ! \nપૂરા કરવા માટે ઘણાં પડકાર મિશન છે!
+missions_godmodeunlocked_cheat,Try completing all the missions without god options! \nThen you'll unlock dark matter in the God Options menu.,દૈવી વિકલ્પો વિના બધાં મિશન પૂરાં કરવાનો પ્રયાસ કરો! \nપછી દૈવી વિકલ્પોના મેનુમાં ડાર્ક મેટર અનલૉક થશે.
+missions_godmodeunlocked_cheatbeaten,Dark Matter now unlocked in God Options.,ડાર્ક મેટર હવે દૈવી વિકલ્પોમાં અનલૉક થયું છે.
+missions_bigcrunch,"You haven't finished you know, I still have tasks for you to do. \nDo you still want to be a god like me? Prove it. Beat my missions.","તારી વાત જાણું છું, પણ હજી તારું કામ પૂરું થયું નથી. મારે તને આપવાનાં કામ બાકી છે. \nશું તું હજી મારી જેમ દેવ બનવા માગે છે? સાબિત કર. મારાં મિશન પૂરાં કર."
+splash_pc,Press <ENTER> or <START>,<ENTER> અથવા <START> દબાવો
+splash_xbox,Press <START>,<START> દબાવો
+splash_tablet,Tap to START,શરૂ કરવા ટૅપ કરો
+splash_tabletdemo,Tap to START Demo,ડેમો શરૂ કરવા ટૅપ કરો
+safemode_message,"Safe Mode: \nIf the game crashed after the title screen, use safe mode. \nIt will reduce performance, but is otherwise is no different from normal mode.","સેફ મોડ: \nટાઇટલ સ્ક્રીન પછી રમત ક્રેશ થાય તો સેફ મોડ વાપરો. \nતે કાર્યક્ષમતા ઘટાડશે, પણ બાકી રીતે સામાન્ય મોડ જેવો જ છે."
+safemode_activate,Activate Safe Mode,સેફ મોડ ચાલુ કરો
+safemode_deactivate,Deactivate Safe Mode,સેફ મોડ બંધ કરો
+safemode_on,Safe Mode: On,સેફ મોડ: ચાલુ
+safemode_off,Safe Mode: Off,સેફ મોડ: બંધ
+safemode_description,Game not working? Tap here,રમત ચાલતી નથી? અહીં ટૅપ કરો
+pause_return,Return To Game,રમતમાં પાછા જાઓ
+pause_missions,Missions - Story,મિશન - વાર્તા
+pause_challenge,Missions - Challenges,મિશન - પડકારો
+pause_savedsystems,Saved Systems,સાચવેલી પ્રણાલીઓ
+pause_basicrespawn,Basic Respawn,મૂળ સ્વરૂપે પુનઃપ્રગટ થાઓ
+pause_objectives,Achievements,સિદ્ધિઓ
+pause_objectivesx,Awards,પુરસ્કારો
+pause_purchase,Get Full Version,સંપૂર્ણ સંસ્કરણ મેળવો
+pause_controls,Controls,નિયંત્રણો
+pause_physics,God Options,દૈવી વિકલ્પો
+pause_options,Options,વિકલ્પો
+pause_exit,Save and Exit,સાચવો અને બહાર નીકળો
+pause_save,Save Progress,પ્રગતિ સાચવો
+pause_stats,Stats:,આંકડા:
+pause_statstime,{0} hours {1} mins,{0} કલાક {1} મિનિટ
+pause_godon,God Options are Active,દૈવી વિકલ્પો સક્રિય છે
+pause_darkon,Dark Matter is Active,ડાર્ક મેટર સક્રિય છે
+pause_credits1,Created and Developed by:,સર્જન અને વિકાસ
+pause_credits2,Music and Sounds by:,સંગીત અને અવાજો
+pause_cannotrespawn,Cannot respawn at this time.,અત્યારે પુનઃપ્રગટ થઈ શકાતું નથી.
+pause_areyousure,Are you sure you want to exit? \nYour current system will be saved.,શું તમે ખરેખર બહાર નીકળવા માગો છો? \nતમારી હાલની પ્રણાલી સાચવવામાં આવશે.
+pause_saveandexit,Save and Exit,સાચવો અને બહાર નીકળો
+pause_saveprogress,Progress has been saved. \nYou can now exit the game.,પ્રગતિ સાચવાઈ ગઈ છે. \nહવે તમે રમતમાંથી બહાર નીકળી શકો છો.
+pause_areyouxboxnoprofile,You need to sign back into your account on this controller to save. \nYou can either exit without saving or sign in.,સાચવવા માટે આ કન્ટ્રોલર પર તમારા ખાતામાં ફરી સાઇન ઇન કરવું પડશે. \nતમે સાચવ્યા વિના બહાર નીકળી શકો છો અથવા સાઇન ઇન કરી શકો છો.
+pause_exittrial,Progress is not saved during the demo version. \nAre you sure you want to exit?,ડેમો સંસ્કરણમાં પ્રગતિ સાચવાતી નથી. \nશું તમે ખરેખર બહાર નીકળવા માગો છો?
+pause_savetrial,Progress is not saved during the demo version.,ડેમો સંસ્કરણમાં પ્રગતિ સાચવાતી નથી.
+pause_exitnosave,Exit without Saving,સાચવ્યા વિના બહાર નીકળો
+pause_xboxtrialfail,You must be signed in to Xbox LIVE \nand be allowed to purchase games.,તમારે Xbox LIVE માં સાઇન ઇન કરેલું હોવું જોઈએ \nઅને રમતો ખરીદવાની પરવાનગી હોવી જોઈએ.
+pause_xboxsignin,Sign In,સાઇન ઇન કરો
+basicrespawn_title,Select an Object to respawn as:,જે સ્વરૂપે ફરી પ્રગટ થવું હોય તે પસંદ કરો:
+basicrespawn_needunlock,You must play as the object ingame to unlock it.,તે અનલૉક કરવા માટે રમતમાં એ સ્વરૂપે રમવું પડશે.
+controls_title,Controls:,નિયંત્રણો:
+controls_movement,Movement:,હલનચલન:
+controls_absorb,Absorb Smallest Object:,સૌથી નાની વસ્તુને શોષો:
+controls_asteroid,Absorb All Asteroids:,બધા લઘુગ્રહોને શોષો:
+controls_planet,Absorb Selected Planet:,પસંદ કરેલા ગ્રહને શોષો:
+controls_toggleinterface,Toggle Interface:,ઇન્ટરફેસ બતાવો કે છુપાવો:
+controls_interfaceup,Cycle Interface Up:,ઇન્ટરફેસમાં ઉપરનો વિકલ્પ પસંદ કરો:
+controls_interfacedown,Cycle Interface Down:,ઇન્ટરફેસમાં નીચેનો વિકલ્પ પસંદ કરો:
+controls_abort,Abort Mission:,મિશન છોડો:
+options_title,Options:,વિકલ્પો:
+options_fullscreen,Fullscreen,પૂર્ણ સ્ક્રીન
+options_windowed,Windowed,વિન્ડોમાં
+options_borderless,Borderless Windowed,બોર્ડર વિનાની વિન્ડો
+options_resolution,Resolution,રિઝોલ્યુશન
+options_displaymode,Display Mode,ડિસ્પ્લે મોડ
+options_musicvolume,Music Volume,સંગીતનો અવાજ
+options_soundvolume,Effects Volume,અસરોનો અવાજ
+options_rumble,Controller Rumble,કન્ટ્રોલરનું કંપન
+options_language,Language,ભાષા
+options_tutorials,Reset Tutorials,માર્ગદર્શિકાઓ ફરી શરૂ કરો
+options_clearall,Clear All Data,બધો ડેટા સાફ કરો
+options_clearmissions,Clear All Story Mission Progress,વાર્તા મિશનની બધી પ્રગતિ સાફ કરો
+options_god,Special Options,ખાસ વિકલ્પો
+options_relative,Virtual Gamepad,વર્ચ્યુઅલ ગેમપૅડ
+options_orientation,Orientation,દિશા
+options_scaling,Interface Scaling,ઇન્ટરફેસનું માપ
+options_rumble1,On,ચાલુ
+options_rumble2,Off,બંધ
+options_relative0,None,કંઈ નહીં
+options_relative1,Left,ડાબે
+options_relative2,Right,જમણે
+options_resolution_description,Automatic will set the resolution to your current monitor resolution. \nThis is the recommended setting unless you are having performance issues.,સ્વચાલિત વિકલ્પ તમારા મોનિટરનું હાલનું રિઝોલ્યુશન પસંદ કરશે. \nકાર્યક્ષમતાની સમસ્યા ન હોય તો આ સેટિંગની ભલામણ કરવામાં આવે છે.
+options_displaymode_description,,
+options_musicvolume_description,,
+options_soundvolume_description,,
+options_rumble_description,,
+options_language_description,Choose from currently installed languages. \nYou may need to save and exit then restart the game.,હાલમાં ઇન્સ્ટોલ કરેલી ભાષાઓમાંથી પસંદ કરો. \nકદાચ સાચવીને બહાર નીકળ્યા પછી રમત ફરી શરૂ કરવી પડે.
+options_tutorials_description,Select this option if you want to replay all of the ingame tutorials.,રમતની બધી માર્ગદર્શિકાઓ ફરી જોવા આ વિકલ્પ પસંદ કરો.
+options_clearall_description,Clear all of the saved game data and restarts the game.,સાચવેલો રમતનો બધો ડેટા સાફ કરે છે અને રમત ફરી શરૂ કરે છે.
+options_clearmissions_description,Clears all progress on story missions. This does not clear things unlocked through missions.,વાર્તા મિશનની બધી પ્રગતિ સાફ કરે છે. મિશન દ્વારા અનલૉક થયેલી વસ્તુઓ સાફ થતી નથી.
+options_god_description,,
+options_scaling_description,,
+options_relative_description,Use a virtual gamepad instead of touch anywhere. \nSee controls for more instructions.,કોઈપણ જગ્યાએ સ્પર્શ કરવાને બદલે વર્ચ્યુઅલ ગેમપૅડ વાપરો. \nવધુ સૂચનાઓ માટે નિયંત્રણો જુઓ.
+options_clearareyousure,Are you sure you want to clear all game data? \nIt will be like you just started playing.,શું તમે ખરેખર રમતનો બધો ડેટા સાફ કરવા માગો છો? \nજાણે તમે હમણાં જ રમવાનું શરૂ કર્યું હોય એવું થશે.
+options_clearmissionsareyousure,Are you sure you want to clear all mission progress? \nThis will not clear anything unlocked through missions.,શું તમે ખરેખર મિશનની બધી પ્રગતિ સાફ કરવા માગો છો? \nમિશન દ્વારા અનલૉક થયેલી કોઈ વસ્તુ સાફ થશે નહીં.
+options_cleartutorialsareyousure,Are you sure you want to reset the tutorials?,શું તમે ખરેખર માર્ગદર્શિકાઓ ફરી શરૂ કરવા માગો છો?
+options_orientation_description,Set the Landscape Orientation,લેન્ડસ્કેપ દિશા સેટ કરો
+options_orientation0,Sensor,સેન્સર
+options_orientation1,Forced Left,ડાબી બાજુ નિશ્ચિત
+options_orientation2,Forced Right,જમણી બાજુ નિશ્ચિત
+god_title,Special Options:,ખાસ વિકલ્પો:
+god_physics,God Options:,દૈવી વિકલ્પો:
+god_gravfactor,Gravity Factor,ગુરુત્વાકર્ષણ ગુણાંક
+god_collisiondamage,Collision Damage Factor,અથડામણથી નુકસાનનો ગુણાંક
+god_playerspeed,Player Speed Factor,ખેલાડીની ઝડપનો ગુણાંક
+god_lifebuild,Life Build Time Factor,જીવસૃષ્ટિના નિર્માણ સમયનો ગુણક
+god_lifeships,Life Extra Ships,જીવસૃષ્ટિનાં વધારાનાં જહાજો
+god_lifeturrets,Life Extra Turrets,જીવસૃષ્ટિના વધારાના બુરજ
+god_shipspeed,Ships Speed Factor,જહાજોની ઝડપનો ગુણાંક
+god_clearboss,Clear Boss Mission Progress,બોસ મિશનની પ્રગતિ સાફ કરો
+god_starcolor,Star Color Mode,તારાના રંગનો મોડ
+god_spawnmode,Instant Spawn Menu,તાત્કાલિક સર્જન મેનુ
+god_actionmode,Action Mode,ક્રિયા મોડ
+god_darkmatter,Dark Matter,ડાર્ક મેટર
+god_default,Reset to Default,મૂળ સેટિંગ્સ પર પાછા જાઓ
+god_unlock,Unlocks when you first reach {0} % story mission completion.,વાર્તા મિશનની પૂર્ણતા પહેલી વાર {0} % સુધી પહોંચે ત્યારે અનલૉક થાય છે.
+god_unlock2,Unlocks when you complete all story missions.,બધાં વાર્તા મિશન પૂરાં કરો ત્યારે અનલૉક થાય છે.
+god_unlock3,Unlocks when you complete all story missions with no cheating.,કોઈ છેતરપિંડી વિના બધાં વાર્તા મિશન પૂરાં કરો ત્યારે અનલૉક થાય છે.
+god_gravfactor_description,Gravity Multiplier Factor. \n1 is normal gravity. 2 is double strength gravity. Negative values will repel instead of attract.,ગુરુત્વાકર્ષણનો ગુણક. \n1 સામાન્ય ગુરુત્વાકર્ષણ છે. 2 બમણું બળ છે. ઋણ મૂલ્યો આકર્ષવાને બદલે દૂર ધકેલશે.
+god_collisiondamage_description,Collision Damage Multiplier Factor. \n1 is normal damage. 2 is double damage in collisions. 0 is no damage during collisions.,અથડામણથી નુકસાનનો ગુણક. \n1 સામાન્ય નુકસાન છે. 2 બમણું નુકસાન છે. 0 એટલે અથડામણ વખતે કોઈ નુકસાન નહીં.
+god_playerspeed_description,Player Speed Multiplier Factor. \n1 is normal player speed. 2 is double player speed.,ખેલાડીની ઝડપનો ગુણક. \n1 સામાન્ય ઝડપ છે. 2 બમણી ઝડપ છે.
+god_lifebuild_description,Life Build Time Multiplier Factor. \n1 is normal build time. 0 is no build times (instant).,જીવસૃષ્ટિના નિર્માણ સમયનો ગુણક. \n1 સામાન્ય સમય છે. 0 એટલે નિર્માણ તાત્કાલિક થાય છે.
+god_lifeships_description,Extra Ship Slots. \nAllows life to build extra ships.,વધારાની જહાજ જગ્યા. \nજીવનને વધારાનાં જહાજો બનાવવા દે છે.
+god_lifeturrets_description,Extra Turret Slots. \nAllows life to build extra turrets.,વધારાની બુરજ જગ્યા. \nજીવનને વધારાના બુરજ બનાવવા દે છે.
+god_shipspeed_description,Ship Speed Factor. \n1 is normal speed. 2 is double speed.,જહાજની ઝડપનો ગુણાંક. \n1 સામાન્ય ઝડપ છે. 2 બમણી ઝડપ છે.
+god_clearboss_description,Clear progress on the boss mission so you can replay it.,બોસ મિશનની પ્રગતિ સાફ કરો જેથી ફરી રમી શકો.
+god_default_description,Resets all the variables to their default state.,બધાં ચલને તેમના મૂળ મૂલ્યો પર પાછાં મૂકે છે.
+god_starcolor_description,Graphical options for stars.,તારાઓ માટેના ગ્રાફિક્સ વિકલ્પો.
+god_spawnmode_description,Activate the spawn buttons. Use {0} to cycle through the options. \nUse:{1} and Left Click to spawn.,સર્જન બટનો ચાલુ કરો. વિકલ્પો ફેરવવા {0} વાપરો. \nસર્જન કરવા {1} અને ડાબું ક્લિક વાપરો.
+god_spawnmode_descriptiont,"Activate the spawn buttons. \nWith ""Shoot At"" and ""Place At"" use double tap. \nIf the menu overlaps with the virtual gamepad reduce interface scaling in options.","સર્જન બટનો ચાલુ કરો. \n""Shoot At"" અને ""Place At"" માટે બે વાર ટૅપ કરો. \nમેનુ વર્ચ્યુઅલ ગેમપૅડ પર આવે તો વિકલ્પોમાં ઇન્ટરફેસનું માપ ઘટાડો."
+god_darkmatter_description,Select to respawn as a dark matter asteroid and enter a dangerous new universe.,ડાર્ક મેટર લઘુગ્રહ તરીકે ફરી પ્રગટ થવા અને જોખમી નવા બ્રહ્માંડમાં પ્રવેશવા પસંદ કરો.
+god_actionmode_description,'Absorb' is normal action. \n'Shoot Outwards' shoots orbiting things when absorb pressed.,'શોષો' સામાન્ય ક્રિયા છે. \n'બહાર ફેંકો'માં શોષવાનું દબાવતાં કક્ષામાં રહેલી વસ્તુઓ બહાર ફેંકાય છે.
+god_defaultareyousure,Are you sure you want to reset all the values?,શું તમે ખરેખર બધાં મૂલ્યો ફરી મૂળ સ્થિતિમાં મૂકવા માગો છો?
+god_darkmatterareyousure,Are you sure you want to spawn as a dark matter asteroid? \nYou will lose your current system.,શું તમે ખરેખર ડાર્ક મેટર લઘુગ્રહ તરીકે પ્રગટ થવા માગો છો? \nતમારી હાલની પ્રણાલી ગુમાવશો.
+god_clearbossareyousure,Are you sure you want to clear progress on the boss mission? \nGod mode will remain unlocked.,શું તમે ખરેખર બોસ મિશનની પ્રગતિ સાફ કરવા માગો છો? \nદૈવી મોડ અનલૉક જ રહેશે.
+god_starcolor0,Normal,સામાન્ય
+god_starcolor1,Cycling Slow,ધીમું ચક્રણ
+god_starcolor2,Cycling Fast,ઝડપી ચક્રણ
+god_starcolor3,On Speed,ઝડપ મુજબ
+god_spawnmode0,Off,બંધ
+god_spawnmode1,Nearby,નજીક
+god_spawnmode2,Shoot,ફેંકો
+god_spawnmode3,Place At,અહીં મૂકો
+god_spawnmode4,Shoot At,અહીં ફેંકો
+god_spawntitle0,None,કંઈ નહીં
+god_spawntitle1,Asteroid,લઘુગ્રહ
+god_spawntitle2,Dark Matter,ડાર્ક મેટર
+god_spawntitle3,Planet,ગ્રહ
+god_spawntitle4,Star,તારો
+god_spawntitle5,Black Hole,બ્લેક હોલ
+god_actionmode0,Absorb,શોષો
+god_actionmode1,Shoot Outwards,બહાર ફેંકો
+objectivesscreen_instructions,Achievements are passive and can be completed in your own time.,સિદ્ધિઓની આપમેળે નોંધ લેવાય છે અને તમે અનુકૂળ સમયે તેમને પૂરી કરી શકો છો.
+objectivesscreen_instructionsx,Awards are passive and can be completed in your own time.,પુરસ્કારોની આપમેળે નોંધ લેવાય છે અને તમે અનુકૂળ સમયે તેમને મેળવી શકો છો.
+slots_title,Saved Systems:,સાચવેલી પ્રણાલીઓ:
+slots_description,You can save your current system and respawn later. \nYour current system is saved and loaded automatically when you quit and reload the game.,હાલની પ્રણાલી સાચવીને પછી ફરી પ્રગટ થઈ શકો છો. \nરમત છોડીને ફરી શરૂ કરો ત્યારે હાલની પ્રણાલી આપમેળે સાચવાય અને લોડ થાય છે.
+slots_empty,Empty,ખાલી
+slots_planet,Planet,ગ્રહ
+slots_planets,Planets,ગ્રહો
+slots_stars,Stars,તારાઓ
+slots_asteroid,Asteroid,લઘુગ્રહ
+slots_asteroids,Asteroids,લઘુગ્રહો
+slots_savecurrent,Save Current System,હાલની પ્રણાલી સાચવો
+slots_respawn,Respawn as this System,આ પ્રણાલીના સ્વરૂપે ફરી પ્રગટ થાઓ
+slots_nosystemtosave,You have no system to save!,સાચવવા માટે તમારી પાસે કોઈ પ્રણાલી નથી!
+slots_override,Are you sure you want to override this slot? \nYou can't undo this change.,શું તમે ખરેખર આ જગ્યા ઉપર લખવા માગો છો? \nઆ ફેરફાર પાછો લઈ શકાશે નહીં.
+slots_loadempty,You need to save a system into this slot first!,પહેલાં આ જગ્યામાં પ્રણાલી સાચવવી પડશે!
+slots_challenge,You cannot save a system during a challenge mission!,પડકાર મિશન દરમિયાન પ્રણાલી સાચવી શકાતી નથી!
+missionscreen_title,Story Missions Progress:,કથાના મિશનમાં પ્રગતિ:
+missionscreen_description,Play missions by following mission arrows ingame (turn on the interface). \nSelect a completed mission here to replay it. \nComplete without God Options for green completion!,રમતમાં મિશનના તીરોને અનુસરો (ઇન્ટરફેસ ચાલુ કરો). \nફરી રમવા માટે અહીં પૂર્ણ કરેલું મિશન પસંદ કરો. \nદૈવી વિકલ્પો વિના પૂર્ણ કરશો તો લીલું ચિહ્ન મળશે!
+missionscreen_asteroid_title,Asteroid,લઘુગ્રહ
+missionscreen_planet_title,Planet,ગ્રહ
+missionscreen_star_title,Star,તારો
+missionscreen_asteroidtree1,Assassin,ભાડૂતી હત્યારો
+missionscreen_asteroidtree2,Fun and Games,મોજ અને રમતો
+missionscreen_asteroidtree3,Extinction,લુપ્તતા
+missionscreen_asteroidtree4,Best Friend,શ્રેષ્ઠ મિત્ર
+missionscreen_planettree1,Nomad Love,રખડુનો પ્રેમ
+missionscreen_planettree2,Experiment,પ્રયોગ
+missionscreen_planettree3,Fine Art,સુંદર કલા
+missionscreen_planettree4,Concert,સંગીત સમારોહ
+missionscreen_startree1,Duel,દ્વંદ્વયુદ્ધ
+missionscreen_startree2,Invaders,આક્રમણકારો
+missionscreen_startree3,Brethren,ભાઈચારો
+missionscreen_startree4,Heist,લૂંટ
+missionscreen_areyousure,Are you sure you want to clear progress for this mission?,શું તમે ખરેખર આ મિશનની પ્રગતિ ભૂંસવા માંગો છો?
+missionscreen_wrongbody1,You have to be playing as an asteroid first!,પહેલા તમારે લઘુગ્રહ તરીકે રમવું પડશે!
+missionscreen_wrongbody2,You have to be playing as a planet first!,પહેલા તમારે ગ્રહ તરીકે રમવું પડશે!
+missionscreen_wrongbody3,You have to be playing as a star first!,પહેલા તમારે તારા તરીકે રમવું પડશે!
+missionscreen_notcompleted,You have to find and beat the mission first before you can replay it! \nTurn on the interface and follow the arrows!,ફરી રમતાં પહેલાં મિશન શોધીને પૂર્ણ કરવું પડશે! \nઇન્ટરફેસ ચાલુ કરો અને તીરોને અનુસરો!
+missionscreen_challenge,Can't start a mission while a challenge mission is active.,ચેલેન્જ ચાલુ હોય ત્યારે મિશન શરૂ કરી શકાતું નથી.
+missionscreen_no,Can't start a mission right now.,હમણાં મિશન શરૂ કરી શકાતું નથી.
+planet_small,Small Planet,નાનો ગ્રહ
+planet_life,Life Planet,જીવસૃષ્ટિ ધરાવતો ગ્રહ
+star_small,Small Star,નાનો તારો
+star_medium,Medium Star,મધ્યમ તારો
+star_large,Large Star,મોટો તારો
+star_neutron,Neutron Star,ન્યુટ્રોન તારો
+asteroid,Asteroid,લઘુગ્રહ
+black_hole,Black Hole,બ્લેક હોલ
+interface_mass,Mass:,દળ:
+interface_progress,Progress:,પ્રગતિ:
+interface_shield,Shield:,કવચ:
+interface_evolution,Evolution:,ઉત્ક્રાંતિ:
+interface_xp,Exp:,અનુભવ:
+interface_kills,Kills:,હત્યા:
+interface_planets,Planets:,ગ્રહો:
+interface_to,To,સુધી
+interface_missionapi_presscontinue_pc,Press <ENTER> to continue,ચાલુ રાખવા <ENTER> દબાવો
+interface_missionapi_presscontinue_xbox,Press <X> to continue,ચાલુ રાખવા <X> દબાવો
+interface_missionapi_presscontinue_tablet,Tap text to continue,ચાલુ રાખવા લખાણ પર ટેપ કરો
+interface_missionapi_yesorno_pc,<Y>: OK     <N>: Cancel,<Y>: ઠીક છે     <N>: રદ કરો
+interface_missionapi_yesorno_xbox,<X>: OK     <Y>: Cancel,<X>: ઠીક છે     <Y>: રદ કરો
+interface_menu,Menu,મેનુ
+interface_showinterface,Show Interface,ઇન્ટરફેસ બતાવો
+interface_hideinterface,Hide Interface,ઇન્ટરફેસ છુપાવો
+interface_abort,Abort Mission,મિશન છોડો
+mission_intro_message1,Welcome to the Universe.,બ્રહ્માંડમાં સ્વાગત છે.
+mission_intro_message2,"First things first, a tutorial. \nUse the <ARROW KEYS> or <WASD> to move.",સૌપ્રથમ થોડું માર્ગદર્શન. \nખસવા માટે <ARROW KEYS> અથવા <WASD> વાપરો.
+mission_intro_message2x,"First things first, a tutorial. \nUse the {0} to move.",સૌપ્રથમ થોડું માર્ગદર્શન. \nખસવા માટે {0} વાપરો.
+mission_intro_message2t,"First things first, a tutorial. Touch the screen and hold to move. \nA virtual gamepad is also available in the Options menu.",સૌપ્રથમ થોડું માર્ગદર્શન. ખસવા માટે સ્ક્રીનને સ્પર્શ કરીને દબાવી રાખો. \nવિકલ્પોના મેનુમાં વર્ચ્યુઅલ ગેમપેડ પણ ઉપલબ્ધ છે.
+mission_intro_message4,Press {0} to toggle the interface and monitor your progress. \nYou can also use <Middle Mouse Button>.,ઇન્ટરફેસ બદલવા અને પ્રગતિ જોવા {0} દબાવો. \nતમે <Middle Mouse Button> પણ વાપરી શકો છો.
+mission_intro_message4x,Use {2} to toggle the interface on or off.\nOr press {0} or {1} to turn it on. \nPress both at the same time to turn it off.,ઇન્ટરફેસ ચાલુ કે બંધ કરવા {2} વાપરો.\nઅથવા તેને ચાલુ કરવા {0} કે {1} દબાવો. \nબંધ કરવા બંને એકસાથે દબાવો.
+mission_intro_message4t,Tap the 'Show/Hide Interface' button above to monitor your progress.,પ્રગતિ જોવા ઉપરના ઇન્ટરફેસ બતાવો/છુપાવો બટન પર ટેપ કરો.
+mission_intro_message5,Press <ESC> to pause and bring up the menu. Some useful things there.,રમત રોકવા અને મેનુ ખોલવા <ESC> દબાવો. ત્યાં કેટલીક ઉપયોગી વસ્તુઓ છે.
+mission_intro_message5x,Press <START> to pause and bring up the menu. Some useful things there.,રમત રોકવા અને મેનુ ખોલવા <START> દબાવો. ત્યાં કેટલીક ઉપયોગી વસ્તુઓ છે.
+mission_intro_message5t,Tap the 'Menu' button above to pause the game and bring up the game menu. \nYou can respawn to a different object in the Basic Respawn menu.,રમત રોકવા અને મેનુ ખોલવા ઉપરના મેનુ બટન પર ટેપ કરો. \nમૂળભૂત પુનઃપ્રગટ થવાના મેનુમાં તમે બીજા પદાર્થ તરીકે ફરી પ્રગટ થઈ શકો છો.
+mission_intro_message3,"Want to grow? Try smashing hard into other asteroids. \nDo it now, I'll wait.","વધવા માંગો છો? બીજા લઘુગ્રહો સાથે જોરથી અથડાઈ જુઓ. \nહમણાં જ કરો, હું રાહ જોઈશ."
+mission_intro_message6,I have many missions for you to do for me. \nJust follow the arrows while the interface is visible.,મારી પાસે તમારા માટે ઘણાં મિશન છે. \nઇન્ટરફેસ દેખાતું હોય ત્યારે ફક્ત તીરોને અનુસરો.
+mission_intro_message7,You can abort a mission with {0}.,તમે {0} વડે મિશન છોડી શકો છો.
+mission_intro_message7x,You can abort a mission with {0}.,તમે {0} વડે મિશન છોડી શકો છો.
+mission_intro_message7t,"To abort a mission you are currently in, tap the 'Abort Mission' button above. \nYou can also abort tutorials, but I don't recommend it!","ચાલુ મિશન છોડવા ઉપરના મિશન છોડો બટન પર ટેપ કરો. \nતમે માર્ગદર્શન પણ છોડી શકો છો, પણ હું એવી સલાહ આપતો નથી!"
+mission_intro_message8,"That should be all the info you need for now! \nFeel free to explore, grow or do my missions. \nBeat all my missions and I'll have a reward for you.","હાલ માટે આટલી માહિતી પૂરતી હોવી જોઈએ! \nતમે શોધખોળ કરી શકો છો, વધી શકો છો અથવા મારાં મિશન કરી શકો છો. \nમારાં બધાં મિશન પૂર્ણ કરો તો તમને ઇનામ મળશે."
+mission_intro_demo1,If you were playing the full version I'd have missions for you. \nOh well... I'll just sit here twiddling my thumbs...,તમે પૂર્ણ સંસ્કરણ રમતા હોત તો તમારી માટે મિશન હોત. \nસારું... હું અહીં બેસીને અંગૂઠા ફેરવતો રહીશ...
+mission_intro_demo2,twiddle twiddle \nFeel free to explore around and grow though.,અંગૂઠા ફેરવું છું... \nપણ તમે આસપાસ શોધખોળ કરીને વધી શકો છો.
+mission_trial_message1,"The demo version is okay.... if you like that sort of thing. \nI'm sure you don't though, you're too handsome for that.","ડેમો સંસ્કરણ ઠીક છે... જો તમને એવી વસ્તુઓ ગમતી હોય. \nપણ મને ખાતરી છે કે તમને નહીં ગમે, તમે એના માટે બહુ દેખાવડા છો."
+mission_trial_message2,New polls are in! Cool people have the full version. \nAre you cool? You could be.,નવા મત આવી ગયા! મજાના લોકો પાસે પૂર્ણ સંસ્કરણ છે. \nતમે મજાના છો? બની શકો છો.
+mission_trial_message3,"Demo demo demo demo demo demo demo demo demo demo. \nStill doesn't feel right, no matter how much I say it.","ડેમો ડેમો ડેમો ડેમો ડેમો ડેમો ડેમો ડેમો ડેમો. \nકેટલીય વાર કહું, હજુય બરાબર લાગતું નથી."
+mission_trial_message4,The full version has 150% more awesome. \nHow can you live knowing you aren't fully awesome?,પૂર્ણ સંસ્કરણ 150% વધુ અદ્ભુત છે. \nતમે સંપૂર્ણ અદ્ભુત નથી એ જાણીને કેવી રીતે જીવી શકો છો?
+mission_trial_message5,"Fine then, be that way. \nI'd love you forever if you got the full version, but no... \n... Meanie.","સારું ત્યારે, તમારી મરજી. \nપૂર્ણ સંસ્કરણ લીધું હોત તો હું તમને હંમેશાં પ્રેમ કરત, પણ ના... \n... કેટલા નિષ્ઠુર છો."
+mission_trial_message6,:(,:(
+mission_trial_triedlevelup,"Sorry, you can't grow above a blue star in the demo. \nI'd fix it for you, but I'm far too underpaid...","માફ કરશો, ડેમોમાં તમે વાદળી તારાથી આગળ વધી શકતા નથી. \nતમારા માટે એ ઠીક કરત, પણ મને બહુ ઓછો પગાર મળે છે..."
+mission_introplanet_message1,Planets will lose mass if they collide with things. \nPlanets need to absorb orbiting asteroids to grow.,ગ્રહો વસ્તુઓ સાથે અથડાય ત્યારે દળ ગુમાવે છે. \nવધવા માટે ગ્રહોએ પોતાની આસપાસ ફરતા લઘુગ્રહોને શોષવા પડે છે.
+mission_introplanet_message2,Move alongside asteroids to bring them into orbit. \nPress {0} to absorb the smallest. \nPress {1} to absorb them all.,લઘુગ્રહોની બાજુમાં ખસો જેથી તેઓ તમારી કક્ષામાં આવે. \nસૌથી નાનાને શોષવા {0} દબાવો. \nબધાને શોષવા {1} દબાવો.
+mission_introplanet_message2x,Move alongside asteroids to bring them into orbit. \nPress {0} to absorb the smallest. \nPress {1} to absorb them all.,લઘુગ્રહોની બાજુમાં ખસો જેથી તેઓ તમારી કક્ષામાં આવે. \nસૌથી નાનાને શોષવા {0} દબાવો. \nબધાને શોષવા {1} દબાવો.
+mission_introplanet_message2t,Move alongside asteroids to bring them into orbit. \nTap the planet to absorb all asteroids into it.,લઘુગ્રહોની બાજુમાં ખસો જેથી તેઓ તમારી કક્ષામાં આવે. \nબધા લઘુગ્રહોને શોષવા ગ્રહ પર ટેપ કરો.
+mission_introlife_message1,"Life grows on large enough planets. \nHowever you can't control it, it'll just do its own thing.","પૂરતા મોટા ગ્રહો પર જીવસૃષ્ટિ વિકસે છે. \nપણ તમે તેને નિયંત્રિત કરી શકતા નથી, તે પોતાનું કામ જાતે કરશે."
+mission_introlife_message2,Nuture it and grow it and you'll find it's a helpful ally. \nSome times though it'll just be a pest.,તેની સંભાળ રાખો અને તેને વધવા દો તો તે મદદગાર સાથી બનશે. \nજોકે ક્યારેક તે ફક્ત તકલીફ આપશે.
+mission_introstar_message1,Move across a planet to pull it into orbit. Takes a bit of practice. \nPress {0} to absorb the smallest object in your system.,ગ્રહને તમારી કક્ષામાં ખેંચવા તેની પાસેથી પસાર થાઓ. થોડી પ્રેક્ટિસ જોઈએ. \nતમારી વ્યવસ્થાના સૌથી નાના પદાર્થને શોષવા {0} દબાવો.
+mission_introstar_message1x,Move across a planet to pull it into orbit. Takes a bit of practice. \nPress {0} to absorb the smallest object in your system.,ગ્રહને તમારી કક્ષામાં ખેંચવા તેની પાસેથી પસાર થાઓ. થોડી પ્રેક્ટિસ જોઈએ. \nતમારી વ્યવસ્થાના સૌથી નાના પદાર્થને શોષવા {0} દબાવો.
+mission_introstar_message1t,Move across a planet to pull it into orbit. Takes a bit of practice. \nYou can drag a planet into your star to absorb it. \nOr Double tap it!,ગ્રહને તમારી કક્ષામાં ખેંચવા તેની પાસેથી પસાર થાઓ. થોડી પ્રેક્ટિસ જોઈએ. \nગ્રહને શોષવા તેને તમારા તારામાં ખેંચી શકો છો. \nઅથવા તેના પર બે વાર ટેપ કરો!
+mission_introstar_message2,Press {0} to absorb all the asteroids in your system. \nThat way you won't accidentally absorb a planet.,તમારી વ્યવસ્થાના બધા લઘુગ્રહોને શોષવા {0} દબાવો. \nએ રીતે ભૂલથી કોઈ ગ્રહ શોષાશે નહીં.
+mission_introstar_message2x,Press {0} to absorb all the asteroids in your system. \nThat way you won't accidentally absorb a planet.,તમારી વ્યવસ્થાના બધા લઘુગ્રહોને શોષવા {0} દબાવો. \nએ રીતે ભૂલથી કોઈ ગ્રહ શોષાશે નહીં.
+mission_introstar_message2t,Tap your star to absorb all asteroids in your system. \nTap a planet to absorb all its asteroids.,તમારી વ્યવસ્થાના બધા લઘુગ્રહોને શોષવા તમારા તારા પર ટેપ કરો. \nગ્રહના બધા લઘુગ્રહોને શોષવા તેના પર ટેપ કરો.
+mission_introstar_message3,Use {0} and {1} to cycle through your system. \nPress {2} to absorb the currently selected planet.,તમારી વ્યવસ્થાના પદાર્થો વચ્ચે ફરવા {0} અને {1} વાપરો. \nહાલ પસંદ કરેલો ગ્રહ શોષવા {2} દબાવો.
+mission_introstar_message3x,Use {0} and {1} to cycle through your system. \nPress {2} to absorb the currently selected planet.,તમારી વ્યવસ્થાના પદાર્થો વચ્ચે ફરવા {0} અને {1} વાપરો. \nહાલ પસંદ કરેલો ગ્રહ શોષવા {2} દબાવો.
+mission_introstar_message3t,Tap the interface in the top left to cycle through your system. \nOr just tap an object to select it.,વ્યવસ્થાના પદાર્થો વચ્ચે ફરવા ઉપર ડાબી બાજુના ઇન્ટરફેસ પર ટેપ કરો. \nઅથવા કોઈ પદાર્થ પસંદ કરવા સીધો તેના પર ટેપ કરો.
+mission_introstar_message4,You can also use <Left Mouse Click> to select an object. \n<Right Mouse Click> on an object to absorb all asteroids or a planet!,પદાર્થ પસંદ કરવા <Left Mouse Click> પણ વાપરી શકો છો. \nપદાર્થ પર <Right Mouse Click> કરીને બધા લઘુગ્રહો અથવા એક ગ્રહ શોષી શકો છો!
+mission_introrespawn_message1,If you are destroyed during a mission I'll respawn you to how you were \nwhen you started the mission. I'm nice like that.,મિશન દરમિયાન તમે નાશ પામશો તો મિશન શરૂ કર્યું ત્યારે જે સ્થિતિ હતી તેમાં તમને ફરી જન્મ આપીશ. \nહું એટલો દયાળુ છું.
+mission_introsaved_message1,That's a nice system you got there. \nBe a shame if anything were to happen to it...,તમારી પાસે સરસ વ્યવસ્થા છે. \nતેને કંઈ થઈ જાય તો બહુ દુઃખની વાત કહેવાય...
+mission_introsaved_message2,"You should pause and go to ""Saved Systems"" in the menu. \nThere you can save and reload systems any time! Neat!","રમત રોકીને મેનુમાં ""સાચવેલી પ્રણાલીઓ"" પર જાઓ. \nત્યાં ગમે ત્યારે પ્રણાલીઓ સાચવી અને ફરી લોડ કરી શકો છો! સરસ!"
+mission_introblackhole_message1,The only thing that can defeat a black hole is an even bigger black hole! \nBlack holes larger than you will be notified with red arrows.,બ્લેક હોલને ફક્ત તેનાથી મોટો બ્લેક હોલ જ હરાવી શકે! \nતમારાથી મોટા બ્લેક હોલ લાલ તીરોથી દર્શાવાશે.
+mission_assassin1_message1,I need you to do a bit of dirty work for me. \nSome rogue ships need to be brought down. Here's the first one.,મારે તમારી પાસે થોડું ગંદું કામ કરાવવું છે. \nથોડાં બળવાખોર જહાજોને તોડી પાડવાનાં છે. આ રહ્યું પહેલું.
+mission_assassin1_success,"Good, good. I'll be in touch.","સારું, બહુ સારું. હું સંપર્ક કરીશ."
+mission_assassin1_dead,"Don't worry, I won't punish you for that. \nJust get back in there and finish the job. \nYou may not be able to kill it directly.","ચિંતા ન કરો, એ માટે સજા નહીં કરું. \nફક્ત પાછા જઈને કામ પૂરું કરો. \nકદાચ તમે તેને સીધું નષ્ટ ન કરી શકો."
+mission_assassin2_message1,You may need to get a bit more creative this time. \nDestroy this ship any way you can.,આ વખતે કદાચ થોડી વધુ યુક્તિ કરવી પડશે. \nગમે તે રીતે આ જહાજને નષ્ટ કરો.
+mission_assassin2_success,Great work. I think you're ready for the big leagues.,સરસ કામ. મને લાગે છે કે હવે તમે મોટી સ્પર્ધા માટે તૈયાર છો.
+mission_assassin2_dead,You may need to lure this ship into danger such as enemy ships. \nGet back in there!,"કદાચ આ જહાજને જોખમમાં, જેમ કે દુશ્મનનાં જહાજો વચ્ચે, ખેંચવું પડશે. \nપાછા જાઓ!"
+mission_assassin3_message1,This is the hard one. Use what you have learned. \nDestroy this miserable little ship.,આ અઘરું છે. જે શીખ્યા છો તેનો ઉપયોગ કરો. \nઆ નાનકડા કંગાળ જહાજને નષ્ટ કરો.
+mission_assassin3_success,"Excellent, you have done well. \nBut you have outlived your usefulness here.","ઉત્તમ, તમે સારું કર્યું. \nપણ હવે અહીં તમારી જરૂર રહી નથી."
+mission_assassin3_dead,Very unprofessional. But I am a patient individual. \nGet back in there and kill that ship.,આ બહુ અવ્યાવસાયિક વર્તન છે. પણ હું ધીરજવાળો છું. \nપાછા જઈને એ જહાજને નષ્ટ કરો.
+mission_missileavoider1_message1,"I've thought up a fun little game for you to play. \nIt's called ""don't die when I spawn missiles either side of you in a few seconds"".","તમારા માટે એક મજાની નાનકડી રમત વિચારી છે. \nતેનું નામ છે ""થોડી સેકન્ડમાં હું તમારી બંને બાજુ મિસાઇલો બનાવીશ ત્યારે મરશો નહીં""."
+mission_missileavoider1_success,That was fun wasn't it!,મજા આવી ને!
+mission_missileavoider1_fail,"No no no, that's not how you play!","ના ના ના, આમ રમવાનું નથી!"
+mission_missileavoider1_popup,Missiles Left:,બાકી મિસાઇલો:
+mission_missileavoider2_message1,"So, that was fun with a few missiles to avoid. \nSo in theory, it'll be HEAPS more fun with HEAPS more missiles! \nLets try.",થોડી મિસાઇલોથી બચવામાં મજા આવી. \nતો સિદ્ધાંત પ્રમાણે ઘણી વધુ મિસાઇલોથી ઘણી વધુ મજા આવશે! \nચાલો અજમાવીએ.
+mission_missileavoider2_success,Great! I'll think up how to make it even more fun.,સરસ! એને વધુ મજેદાર બનાવવાનો વિચાર કરીશ.
+mission_missileavoider2_fail,Well that was heaps more fun for me at least.,મને તો એમાં ઘણી વધુ મજા આવી.
+mission_stardodger_message1,"Bigger is better, we all know that. \nSo instead of throwing missiles at you, I'll throw stars at you! \nFlawless logic.","મોટું હોય તે સારું, એ તો આપણે સૌ જાણીએ છીએ. \nએટલે મિસાઇલોને બદલે હવે તમારા પર તારા ફેંકીશ! \nઅચૂક તર્ક."
+mission_stardodger_success,"Well, until I figure out how to throw universes at you, \nI think we're done here.","સારું, તમારા પર બ્રહ્માંડો કેવી રીતે ફેંકવા એ શોધું ત્યાં સુધી, \nમને લાગે છે કે અહીં આપણું કામ પૂરું થયું."
+mission_stardodger_fail,Most fun ever.,અત્યાર સુધીની સૌથી મજેદાર વાત.
+mission_kamikaze1_msg1_1,"Oh god, the dinosaurs on that planet have discovered space travel. \nDinosaurs in space? Yeah, we're screwed.","અરે ભગવાન, એ ગ્રહના ડાયનોસોરોએ અવકાશયાત્રા શોધી કાઢી છે. \nઅવકાશમાં ડાયનોસોર? હવે તો ગયા સમજો."
+mission_kamikaze1_msg1_2,"But wait, there is hope! Their shields are vulnerable to asteroids! \nCrash into that planet and save the universe! Timing is everything.","પણ થોભો, આશા છે! લઘુગ્રહો તેમના કવચને તોડી શકે છે! \nએ ગ્રહ સાથે અથડાઓ અને બ્રહ્માંડ બચાવો! યોગ્ય સમય સૌથી મહત્ત્વનો છે."
+mission_kamikaze1_msg2_1,"Heh, looks like they weren't so tough after all. \nBut oh no, another dinosaur planet! Quick, crash into it!","હે, લાગે છે કે તેઓ એટલા મજબૂત નહોતા. \nપણ અરે, બીજો ડાયનોસોર ગ્રહ! જલદી, તેની સાથે અથડાઓ!"
+mission_kamikaze1_success,"The universe is safe once again. \nOn behalf of the 10 quadrillion life forms that live here, thank you.","બ્રહ્માંડ ફરી સુરક્ષિત છે. \nઅહીં રહેતાં 10,000 ટ્રિલિયન જીવો વતી આભાર."
+mission_kamikaze1_dead,This mission is too important to punish you for death! \nNow get in there and crash into that planet! Timing is everything.,આ મિશન એટલું મહત્ત્વનું છે કે મરવા બદલ સજા નહીં કરું! \nહવે જઈને એ ગ્રહ સાથે અથડાઓ! સમય સાચવવો જરૂરી છે.
+mission_kamikaze2_msg1_1,It turns out the dinosaur planet you destroyed before was just a scout. \nWe have now located the dinosaur home system.,ખબર પડી કે પહેલાં નષ્ટ કરેલો ડાયનોસોર ગ્રહ માત્ર જાસૂસ હતો. \nહવે અમને ડાયનોસોરોની મૂળ તારાપ્રણાલી મળી છે.
+mission_kamikaze2_msg1_2,Head over to the forward command post. \nI'll have more instructions for you when you get there.,આગળની કમાન્ડ પોસ્ટ પર જાઓ. \nત્યાં પહોંચશો ત્યારે વધુ સૂચનાઓ આપીશ.
+mission_kamikaze2_msg2_1,"I'll send in the troops to distract the enemy. \nUse our secret weapon, a dark matter asteroid, to destroy the system.","દુશ્મનનું ધ્યાન ભટકાવવા સૈનિકોને મોકલીશ. \nપ્રણાલી નષ્ટ કરવા આપણું ગુપ્ત શસ્ત્ર, ડાર્ક મેટરનો લઘુગ્રહ, વાપરો."
+mission_kamikaze2_msg2_2,"Be careful, it will destroy anything near it when it is destroyed. \nDestroy the dinosaurs, then return to base.","સાવધ રહો, તે નષ્ટ થશે ત્યારે નજીકની બધી વસ્તુઓ નષ્ટ કરશે. \nડાયનોસોરોને નષ્ટ કરીને મથક પર પાછા ફરો."
+mission_kamikaze2_msg3_1,"That's it! Now, back to the command post!",બસ આ જ! હવે કમાન્ડ પોસ્ટ પર પાછા જાઓ!
+mission_kamikaze2_success,"It's over, it's finally over. \nNever will the dinosaurs terrorize asteroid kind again.","પૂરું થયું, આખરે પૂરું થયું. \nડાયનોસોરો હવે ક્યારેય લઘુગ્રહોની જાતને ત્રાસ નહીં આપે."
+mission_kamikaze2_dead,This mission is too important to tolerate death. \nCome back when you are ready.,આ મિશન એટલું મહત્ત્વનું છે કે તેમાં મરવું ન જોઈએ. \nતૈયાર થાઓ ત્યારે પાછા આવો.
+mission_bestfriend_message1,Your bestest friend asteroid in the whole wide world is back in town! \nBut they need your help!,તમારો દુનિયાભરમાં સૌથી પ્રિય લઘુગ્રહ મિત્ર પાછો આવ્યો છે! \nપણ તેને તમારી મદદ જોઈએ છે!
+mission_bestfriend_message2,Help your friend become a planet. \nIt's the least you can do after all they've done for you in the past.,તમારા મિત્રને ગ્રહ બનવામાં મદદ કરો. \nતેણે પહેલાં તમારા માટે જે કર્યું છે તે પછી આ તો ઓછામાં ઓછું કરી શકો.
+mission_bestfriend_success,You are a true friend.,તમે સાચા મિત્ર છો.
+mission_bestfriend_dead,"You've let your bestest friend down. \nBut worse, you've let yourself down...",તમે તમારા શ્રેષ્ઠ મિત્રને નિરાશ કર્યો. \nવધુ ખરાબ તો એ કે તમે તમારી જાતને પણ નિરાશ કરી...
+mission_bestfriend_fail2,They trusted you and that is how you repay them... \nYou sir are a monster.,તેણે તમારા પર ભરોસો કર્યો અને તમે આવું વળતર આપ્યું... \nતમે તો રાક્ષસ છો.
+mission_bestfriend_popup,Best Friend Mass:,શ્રેષ્ઠ મિત્રનું દળ:
+mission_xenosplanet1_message1,Looks like a group of those pesky white nomads are after you. \nDefend yourself!,લાગે છે કે એ ત્રાસદાયક સફેદ ભટકનારાઓનું જૂથ તમારી પાછળ છે. \nપોતાનું રક્ષણ કરો!
+mission_xenosplanet1_success,You have such sexy beaches. \nNo wonder they want to 'settle' on you...,"તમારા કિનારા કેટલા આકર્ષક છે. \nએટલે જ તેઓ તમારા પર ""વસવા"" માંગે છે..."
+mission_xenosplanet1_fail,Looks like they're too rough for you!,લાગે છે તેઓ તમારા માટે બહુ જોરાવર છે!
+mission_xenosplanet2_message1,Looks like those ships didn't get the message before. \nWatch out!,લાગે છે એ જહાજોને પહેલાંનો સંદેશ સમજાયો નહીં. \nસાવધ રહો!
+mission_xenosplanet2_success,"Look at you, flaunting your huge... mountains. \nThey can't help it!","જુઓ તો ખરા, તમે તમારા વિશાળ... પર્વતોનો કેવો દેખાડો કરો છો. \nતેઓ પોતાને રોકી શકતા નથી!"
+mission_xenosplanet2_fail,More self-defense classes for you I think!,મને લાગે છે તમને સ્વરક્ષણના વધુ પાઠ જોઈએ!
+mission_xenosplanet3_message1,"Uh oh, those ships are making one last try! \nMake it known that you're already taken!","અરે, એ જહાજો છેલ્લો પ્રયાસ કરે છે! \nતેમને જણાવો કે તમે પહેલેથી જ કોઈની સાથે છો!"
+mission_xenosplanet3_success,You're a strong independent planet in a star's world! \nNo one's gonna get you down! Well done!,તમે તારાઓની દુનિયામાં મજબૂત અને સ્વતંત્ર ગ્રહ છો! \nકોઈ તમને હરાવી નહીં શકે! સરસ કામ!
+mission_xenosplanet3_fail,"Annnnd... now you're pregnant. \n... Wait, what?","અને... હવે તમે ગર્ભવતી છો. \n... થોભો, શું?"
+mission_duelplanet1_message1,Here is a planet full of skunks. \nI need you to exterminate it.,આ ગ્રહ સ્કંકથી ભરેલો છે. \nતમારે તેમનો નાશ કરવો છે.
+mission_duelplanet1_success,"And they're dead. \nWhat if I told you that there were no skunks, just cute kitties? \nWould you have still killed them?","અને તેઓ મરી ગયા. \nજો કહું કે ત્યાં સ્કંક નહીં, ફક્ત વહાલાં બિલાડીના બચ્ચાં હતાં તો? \nતોય તમે તેમને મારી નાખ્યાં હોત?"
+mission_duelplanet1_fail,"Oh boy, their stench really got to you.","અરે, તેમની દુર્ગંધે તમને ખરેખર અસર કરી."
+mission_duelplanet1_run,"No need to run, they don't smell that bad.","ભાગવાની જરૂર નથી, તેઓ એટલા પણ ગંધાતા નથી."
+mission_duelplanet2_message1,"Here's a cute kitty star system. But are they really? \nYou have a choice, destroy the planets or run away.",આ રહી વહાલી બિલાડીઓની તારાવ્યવસ્થા. પણ શું ખરેખર એ જ છે? \nગ્રહોનો નાશ કરવો કે ભાગી જવું એ તમે પસંદ કરી શકો છો.
+mission_duelplanet2_msgdestroy,"Did you hear that? What was that? \nSounded like a foul, disgusting skunk dying.","સાંભળ્યું? એ શું હતું? \nકોઈ ગંદા, ઘૃણાસ્પદ સ્કંકના મરવા જેવો અવાજ હતો."
+mission_duelplanet2_success,"Can you see what the life actually is? I can't. \nIt's whatever you want it to be I guess, you can never find out at this scale. \nExperiment passed.","તમે જોઈ શકો છો કે આ જીવસૃષ્ટિ ખરેખર શું છે? હું તો નથી જોઈ શકતો. \nતમે જે ઇચ્છો તે જ હશે, આટલા નાના માપે ક્યારેય જાણી શકશો નહીં. \nપ્રયોગ સફળ થયો."
+mission_duelplanet2_fail,Experimental Findings: Inconclusive.,પ્રયોગનું પરિણામ: અનિર્ણાયક.
+mission_duelplanet2_save,"You have saved them! \nWell done, you passed the test.","તમે તેમને બચાવી લીધા! \nસરસ, તમે પરીક્ષા પાસ કરી."
+mission_pruning1_message1,This solar system sculpture is over 150 trillion years old. \nIt is a divine example of neo-cosmological design.,આ સૂર્યમંડળની મૂર્તિ 150 ટ્રિલિયન વર્ષથી પણ જૂની છે. \nતે નવી બ્રહ્માંડશાસ્ત્રીય રચનાનું દૈવી ઉદાહરણ છે.
+mission_pruning1_message2,"Clear all the dirty asteroid moons from this piece. \nBut do not touch anything else, not even slightly.",આ કૃતિમાંથી બધા ગંદા લઘુગ્રહ ઉપગ્રહો દૂર કરો. \nપણ બીજી કોઈ વસ્તુને જરાય અડશો નહીં.
+mission_pruning1_success,"Ahh, a priceless piece restored to perfection. \nThe eyes of many will thank you.","આહ, અમૂલ્ય કૃતિ સંપૂર્ણ રીતે પુનઃસ્થાપિત થઈ. \nઘણી આંખો તમારો આભાર માનશે."
+mission_pruning1_fail,"Now is not the time for your ""suicide"" performance art!","હમણાં તમારી ""આત્મહત્યા"" જેવી પ્રદર્શનકલાનો સમય નથી!"
+mission_pruning1_fail_destroyed,How could you? Do you have any idea what the restoration bill will be?,તમે આવું કેવી રીતે કર્યું? પુનઃસ્થાપનનો ખર્ચ કેટલો થશે તેનો અંદાજ છે?
+mission_orbitfixer_message1,I accidentally set up this avant-garde piece wrong. \nAll the orbits need to be going anti-clockwise! Please fix it! \nNo punishment for destroying yourself.,આ અવાંગાર્દ કૃતિ મેં ભૂલથી ખોટી ગોઠવી. \nબધી કક્ષાઓમાં પદાર્થો ઘડિયાળના કાંટાની વિરુદ્ધ દિશામાં ફરવા જોઈએ! કૃપા કરીને સુધારો! \nજાતનો નાશ કરવા બદલ સજા નહીં.
+mission_orbitfixer_success,Interactive art at its finest. \nThank you for participating.,પરસ્પરક્રિયાત્મક કલાનું શ્રેષ્ઠ સ્વરૂપ. \nભાગ લેવા બદલ આભાર.
+mission_orbitfixer_fail,The world has lost its finest beauty at the hands of an oaf.,એક અણઘડ માણસના હાથે દુનિયાએ તેની સૌથી સુંદર કૃતિ ગુમાવી.
+mission_pruning2_message1,"Sigh, some philistine lifeforms are at it again. \nThey have taken residence in one of my finest sculptures.","અરેરે, કેટલાક કલારસ વિનાના જીવો ફરી સક્રિય થયા છે. \nતેઓ મારી શ્રેષ્ઠ મૂર્તિઓમાંની એકમાં વસ્યા છે."
+mission_pruning2_message2,"Quickly, reduce the mass on those planets so no life can live there! \nBut don't destroy or lose anything! This art is irreplaceable!",જલદી એ ગ્રહોનું દળ ઘટાડો જેથી ત્યાં કોઈ જીવસૃષ્ટિ રહી ન શકે! \nપણ કંઈ નષ્ટ કરશો નહીં કે ગુમાવશો નહીં! આ કલાની જગ્યા બીજી કોઈ લઈ શકે નહીં!
+mission_pruning2_success,"Ah, simply divine, the work of the gods!","આહ, સાવ દૈવી, દેવતાઓનું સર્જન!"
+mission_pruning2_fail,How droll.,કેવું રમૂજી.
+mission_pruning2_fail2,You're one of them aren't you! Fiend! \nAway with you!,તમે પણ એમનામાંના જ એક છો ને! દુષ્ટ! \nચાલ્યા જાઓ!
+mission_untouchableplanet_message1,"Good news dude, I've found an audition for you!","સારા સમાચાર મિત્ર, તમારા માટે એક ઓડિશન શોધ્યું છે!"
+mission_untouchableplanet_message2,"But be careful, don't touch anything or your equipment will break! \nDon't worry about ships though, those scorch marks clean easy.","પણ સાવધ રહો, કંઈ અડશો નહીં નહીં તો તમારાં સાધનો તૂટી જશે! \nજહાજોની ચિંતા ન કરો, તેમના બળવાના ડાઘ સહેલાઈથી સાફ થાય છે."
+mission_untouchableplanet_success,"Alright! You got the gig! You're going to be.... the stage! \nYeah, I know, not the best job, but oh well, better than nothing.","સારું! તમને ભૂમિકા મળી! તમે બનશો... મંચ! \nહા, જાણું છું, શ્રેષ્ઠ કામ નથી, પણ કંઈ નહીં કરતાં સારું છે."
+mission_untouchableplanet_fail,"Come on, we can't present you like that!","અરે, અમે તમને આમ રજૂ ન કરી શકીએ!"
+mission_planetdodger_message1,"Right! All is ready, finish reading this message and start the show! \nWatch out for crazy fans though, they might want to get on the stage!","સારું! બધું તૈયાર છે, સંદેશ વાંચીને કાર્યક્રમ શરૂ કરો! \nપણ પાગલ ચાહકોથી સાવધ રહેજો, કદાચ તેઓ મંચ પર આવવા માગે!"
+mission_planetdodger_success,"Man, that was so awesome. What a great show. \nNice work.","વાહ, કેટલી અદ્ભુત વાત હતી. કેવો સરસ કાર્યક્રમ. \nસરસ કામ."
+mission_planetdodger_fail,"Oh come on, it was just getting good! It's ruined now...","અરે, હમણાં જ તો મજા આવવા લાગી હતી! હવે બધું બગડ્યું..."
+mission_duelstar2_message1,"Okay kid, think you can be the champ? \nTake down this star system. Lets see what you can do.","સારું યુવાન, તમને લાગે છે કે ચેમ્પિયન બની શકશો? \nઆ તારાવ્યવસ્થાને હરાવો. જોઈએ તમે શું કરી શકો છો."
+mission_duelstar2_success,"You have your first victory. But don't get cocky, long road ahead.","તમારી પહેલી જીત મળી. પણ ઘમંડ ન કરશો, હજી લાંબી મજલ છે."
+mission_duelstar2_fail,That's what I thought.,મને એવું જ લાગ્યું હતું.
+mission_duelstar2_run,You'll never become the champ by running kid.,"ભાગીને ક્યારેય ચેમ્પિયન નહીં બનો, યુવાન."
+mission_duelstar3_message1,"Time to go pro, here's your first professional bout. \nMake me proud kid.","વ્યાવસાયિક બનવાનો સમય છે, આ તમારી પહેલી વ્યાવસાયિક મેચ છે. \nમને ગર્વ થાય એવું કરો, યુવાન."
+mission_duelstar3_success,"Well, you've nearly topped the charts in your weight division. \nNearly...","સારું, તમે તમારા વજનવર્ગમાં લગભગ ટોચે પહોંચ્યા. \nલગભગ..."
+mission_duelstar3_fail,"Eh, don't worry about it kid. \nNo one can see your failure in the black.","અરે, ચિંતા ન કરો યુવાન. \nઆ અંધારામાં તમારી નિષ્ફળતા કોઈ જોઈ શકતું નથી."
+mission_duelstar3_run,"Yeah, go on, keep running... coward.","હા, જાઓ, ભાગતા રહો... ડરપોક."
+mission_duelstar4_message1,"Well kid, this is it. Fighting the champion. \nYou think you got what it takes?","સારું યુવાન, હવે સમય આવ્યો છે. ચેમ્પિયન સામે લડવાનું છે. \nશું તમે એ કરી શકશો?"
+mission_duelstar4_success,All hail the new champion!,નવા ચેમ્પિયનનો જય હો!
+mission_duelstar4_fail,You were never gonna win kid. Glad I put money on the other guy.,"તમારી જીતવાની કોઈ શક્યતા જ નહોતી, યુવાન. સારું થયું મેં બીજા પર દાવ લગાવ્યો."
+mission_duelstar4_run,You are a disgrace to the sport. \nWinners don't run.,તમે આ રમત માટે શરમજનક છો. \nજીતનારા ભાગતા નથી.
+mission_xenosstar1_message1,"Watch out, ALIENS!!!!!!!","સાવધ રહો, એલિયન્સ!!!!!!!"
+mission_xenosstar1_success,"Phew, that was close. Are they even aliens? I dunno.","હાશ, માંડ બચ્યા. શું તેઓ ખરેખર એલિયન્સ છે? ખબર નથી."
+mission_xenosstar1_fail,They got you.,તેમણે તમને પકડી લીધા.
+mission_xenosstar2_message1,More aliens! They're probably after your resources!,વધુ એલિયન્સ! કદાચ તેમને તમારા સંસાધનો જોઈએ છે!
+mission_xenosstar2_success,Mission Accomplished.,મિશન પૂર્ણ.
+mission_xenosstar2_fail,Looks like those missiles got to you.,લાગે છે એ મિસાઇલોએ તમને પકડી લીધા.
+mission_xenosstar3_message1,"Wait, the war isn't over! Here they come again!","થોભો, યુદ્ધ હજી પૂરું નથી થયું! તેઓ ફરી આવે છે!"
+mission_xenosstar3_success,"Well, all the aliens are dead. Is that what peace is? \nOh well, whatever works.","સારું, બધા એલિયન્સ મરી ગયા. શું આને શાંતિ કહેવાય? \nખેર, જે કામ આવે તે."
+mission_xenosstar3_fail,You give in far too easily.,તમે બહુ સહેલાઈથી હાર માનો છો.
+mission_lifeprotector1_msg1_1,You wish to join the Brethren of the Holy Hole? \nYour first task is that of the missionary.,શું તમે પવિત્ર બ્લેક હોલના ભ્રાતૃસંઘમાં જોડાવા માંગો છો? \nતમારું પહેલું કાર્ય ધર્મપ્રચારકનું છે.
+mission_lifeprotector1_msg1_2,Convert this small planet by showing you can protect it. \nGo find it now.,આ નાના ગ્રહને બતાવો કે તમે તેની રક્ષા કરી શકો છો અને આમ તેને તમારા અનુયાયી બનાવો. \nહમણાં જ તેને શોધવા જાઓ.
+mission_lifeprotector1_msg2_1,"Protect that planet, brother star! \nShow it why it should trust you!","તે ગ્રહની રક્ષા કરો, ભાઈ તારક! \nતેને બતાવો કે તેણે તમારા પર શા માટે વિશ્વાસ કરવો જોઈએ!"
+mission_lifeprotector1_success,You have shown why your way is the righteous way. \nMany a planet will flock to you!,તમે બતાવ્યું કે તમારો માર્ગ જ સાચો છે. \nઘણા ગ્રહો તમારી સાથે જોડાશે!
+mission_lifeprotector1_fail,"That is not how you show strength, brother...","તાકાત આમ નથી બતાવાતી, ભાઈ..."
+mission_lifeprotector1_deadplanet,How can you be trusted with followers if you cannot protect just one?,જો તમે એક અનુયાયીની પણ રક્ષા ન કરી શકો તો તમને અનુયાયીઓ કેવી રીતે સોંપી શકાય?
+mission_untouchablestar_msg1_1,You will need to have at least 4 planet followers \nbefore you can start this mission. Collect them now or abort.,આ મિશન શરૂ કરતાં પહેલાં તમારી સાથે ઓછામાં ઓછા 4 અનુયાયી ગ્રહો હોવા જોઈએ. \nતેમને હમણાં ભેગા કરો અથવા મિશન છોડો.
+mission_untouchablestar_msg2_1,"Your next test brother star, is that of the pilgrimage. \nYou must travel to far off places and protect your followers.","તમારી આગલી કસોટી, ભાઈ તારા, યાત્રાની છે. \nતમારે દૂરનાં સ્થળોએ જવું પડશે અને તમારા અનુયાયીઓની રક્ષા કરવી પડશે."
+mission_untouchablestar_msg2_2,"Don't let any asteroids, planets or stars collide with your system. \nIf you ever have less than 4 planet followers, you will fail.","કોઈ લઘુગ્રહ, ગ્રહ કે તારો તમારી પ્રણાલી સાથે અથડાય નહીં તેનું ધ્યાન રાખો. \nજો કોઈ પણ સમયે અનુયાયી ગ્રહોની સંખ્યા 4 કરતાં ઓછી થઈ તો તમે નિષ્ફળ જશો."
+mission_untouchablestar_success,You have protected your followers and made it to the destination. \nYou have done well brother.,"તમે તમારા અનુયાયીઓની રક્ષા કરીને ગંતવ્ય સુધી પહોંચ્યા છો. \nતમે સારું કામ કર્યું, ભાઈ."
+mission_untouchablestar_success10,You managed to protect 10 followers! Remarkable! \nThe holy hole has rewarded you by blessing your followers.,તમે 10 અનુયાયીઓની રક્ષા કરી શક્યા! અદ્ભુત! \nપવિત્ર બ્લેક હોલે તમારા અનુયાયીઓને આશીર્વાદ આપીને તમને પુરસ્કાર આપ્યો છે.
+mission_untouchablestar_fail,"You must protect your followers brother, do not let harm come to them!","તમારે તમારા અનુયાયીઓની રક્ષા કરવી જ જોઈએ, ભાઈ, તેમને નુકસાન ન થવા દો!"
+mission_untouchablestar_failmany,Do not attempt to protect more followers than you are able! \nYou are not strong enough to protect so many!,તમારી શક્તિ કરતાં વધારે અનુયાયીઓની રક્ષા કરવાનો પ્રયત્ન ન કરો! \nએટલાની રક્ષા કરવા તમે પૂરતા શક્તિશાળી નથી!
+mission_untouchablestar_lostplanet,You need at least 4 followers to complete this mission!,આ મિશન પૂરું કરવા તમારે ઓછામાં ઓછા 4 અનુયાયીઓ જોઈએ!
+mission_stripperstar_message1,You have shown yourself to be worthy. You may now meet the holy hole. \nHonor it by feeding it 6 of your followers. \nYou may need to convert more.,તમે તમારી યોગ્યતા સાબિત કરી છે. હવે તમે પવિત્ર બ્લેક હોલને મળી શકો છો. \nતમારા 6 અનુયાયીઓને ખવડાવીને તેને માન આપો. \nકદાચ તમારે વધુ અનુયાયીઓને આકર્ષવા પડશે.
+mission_stripperstar_success,"Your sacrifices have been accepted. \nYou have passed all the tests, brother star. Welcome.","તમારા બલિદાન સ્વીકારવામાં આવ્યા છે. \nતમે બધી કસોટીઓ પાર કરી છે, ભાઈ તારા. સ્વાગત છે."
+mission_stripperstar_fail,You dare fail in front of your god? \nFor shame...,તમારા દેવ સામે નિષ્ફળ જવાની હિંમત કરો છો? \nશરમ આવવી જોઈએ...
+mission_stripperstar_fail_hole,........................................................... \n............................................................ \n..............................................................,........................................................... \n............................................................ \n..............................................................
+mission_stripperstar_fail_suck,Do not get too close to our god! His power will consume you!,અમારા દેવની બહુ નજીક ન જશો! તેની શક્તિ તમને ગળી જશે!
+mission_stripperstar_popup,Sacrifices:,બલિદાન:
+mission_planetstealer1_msg1_1,I'm planning a big heist and I need you to get something for me. \nA guard has a security swipe card planet that we need.,"હું એક મોટી ચોરીનું આયોજન કરું છું અને મારે તમારી પાસે એક વસ્તુ મંગાવવી છે. \nએક રક્ષક પાસે સુરક્ષા પ્રવેશકાર્ડ તરીકે કામ કરતો ગ્રહ છે, જે આપણને જોઈએ છે."
+mission_planetstealer1_msg1_2,You'll need to take the swipe card planet quickly. \nAs soon as you take it they'll send in backup.,તમારે કાર્ડ તરીકે કામ કરતો ગ્રહ ઝડપથી મેળવવો પડશે. \nતમે તેને લેતાં જ તેઓ વધારાના રક્ષકો મોકલશે.
+mission_planetstealer1_msg2_1,Yes! Now quickly bring it to our scanning facility!,હા! હવે તેને ઝડપથી અમારા સ્કેનિંગ કેન્દ્રમાં લાવો!
+mission_planetstealer1_msg3_1,"Well, you've destroyed all the security. \nNow hurry up!","સારું, તમે બધા સુરક્ષા રક્ષકોને નષ્ટ કર્યા છે. \nહવે જલદી કરો!"
+mission_planetstealer1_success,"Great work, we have what we needed. \nWe'll be in touch.","ખૂબ સરસ, આપણને જે જોઈતું હતું તે મળી ગયું. \nઅમે સંપર્કમાં રહીશું."
+mission_planetstealer1_fail_dead,"Oh well, at least replacing you will be easy.","સારું, ઓછામાં ઓછું તમારી જગ્યા બીજા કોઈને મૂકવાનું સહેલું રહેશે."
+mission_planetstealer1_fail_swipe,You see that thing that you did just there... \nDon't do it again...,હમણાં તમે જે કર્યું તે જોયું ને... \nફરી એવું ન કરતા...
+mission_planetstealer1_fail_lost,Be careful with it! You must have it in orbit!,તેની કાળજી રાખો! તે તમારી ભ્રમણકક્ષામાં હોવો જોઈએ!
+mission_planetstealer1_fail_lostcom,"Where is it? You don't have it.... \nLook, just get another swipe card later...","તે ક્યાં છે? તમારી પાસે તે નથી.... \nસારું, પછી બીજું પ્રવેશકાર્ડ મેળવી લેજો..."
+mission_planetstealer2_msg1_1,That swipe card planet has given us access to the security center. \nWe will need those passwords and instructions to get any further.,પ્રવેશકાર્ડ તરીકે કામ કરનારા એ ગ્રહે આપણને સુરક્ષા કેન્દ્રમાં પ્રવેશ અપાવ્યો છે. \nઆગળ વધવા માટે આપણને તે પાસવર્ડ અને સૂચનાઓની જરૂર પડશે.
+mission_planetstealer2_msg1_2,Planets orbiting stars around here have some sort of security mainframe. \nGet any 3 stolen planets in orbit and we'll have all the data we need.,અહીં તારાઓની આસપાસ ફરતા ગ્રહો પાસે કોઈક મુખ્ય સુરક્ષા કમ્પ્યુટર છે. \nચોરેલા કોઈ પણ 3 ગ્રહોને તમારી ભ્રમણકક્ષામાં લાવો અને આપણને બધી જરૂરી માહિતી મળશે.
+mission_planetstealer2_success,"Excellent, that's what we needed. The team is all clear to go. \nWe'll need you again soon when we need to escape.","ઉત્તમ, આપણને આ જ જોઈતું હતું. ટીમ હવે રવાના થવા તૈયાર છે. \nનાસી છૂટવાનો સમય આવશે ત્યારે ફરી તમારી જરૂર પડશે."
+mission_planetstealer2_fail_dead,You've let the team down.,તમે ટીમને નિરાશ કરી છે.
+mission_planetstealer2_popup,Stolen Planets:,ચોરાયેલા ગ્રહો:
+mission_getaway_message1,"Target has been successfully secured, but this place is alarmed. \nThe police will get here fast, so you'll need to evade them. \nDon't get lost or destroyed!","આપણે લક્ષ્ય મેળવી લીધું છે, પણ અહીં એલાર્મ છે. \nપોલીસ ઝડપથી આવશે, એટલે તમારે તેમનાથી બચવું પડશે. \nરસ્તો ન ભૂલતા કે નષ્ટ ન થતા!"
+mission_getaway_success,That's it! We've escaped!! \nWE DID IT DUDE!!!! WE DID IT!!!!!!,બસ થઈ ગયું! આપણે નાસી છૂટ્યા!! \nઆપણે કરી બતાવ્યું દોસ્ત!!!! કરી બતાવ્યું!!!!!!
+mission_getaway_fail,Great.... we've been caught and arrested.... \nIn a few billion years when we've served our jail time we'll try again...,વાહ.... આપણે પકડાઈ ગયા અને ધરપકડ થઈ.... \nથોડા અબજ વર્ષ પછી જેલની સજા પૂરી થશે ત્યારે ફરી પ્રયત્ન કરીશું...
+mission_getaway_offroad,"You've evaded them, I guess, but now we're totally lost. \n.........","લાગે છે તમે તેમનાથી બચી ગયા, પણ હવે આપણે સાવ રસ્તો ભૂલી ગયા છીએ. \n........."
+mission_finalbossmessage_message1,"Well bugger me, you've done all my tasks.","અરે વાહ, તમે મારાં બધાં કામ પૂરાં કર્યાં."
+mission_finalbossmessage_message2,As a reward I can give you special god powers!,ઇનામ તરીકે હું તમને ખાસ દૈવી શક્તિઓ આપી શકું છું!
+mission_finalbossmessage_message3,Just step on over to my office and I'll sort you out.,"મારી ઓફિસમાં આવો, હું બધું ગોઠવી દઈશ."
+mission_finalbossmessage_message4,You'll need to be a star first though. \nOnly works for stars.,જોકે પહેલાં તમારે તારો બનવું પડશે. \nઆ ફક્ત તારાઓ માટે જ કામ કરે છે.
+mission_finalboss_msg1_1,Yeah.... Turns out giving you special god powers is a lot of paperwork...... \nInstead I'll just destroy you. Easier for us both I'd say.,હા.... ખબર પડી કે તમને ખાસ દૈવી શક્તિઓ આપવા માટે ઘણી કાગળની કાર્યવાહી કરવી પડે છે...... \nએના બદલે હું તમને નષ્ટ જ કરી દઉં. આપણા બંને માટે સહેલું રહેશે.
+mission_finalboss_msg2_1,"Ha, you won't get anywhere doing that!","હા, આમ કરવાથી તમે ક્યાંય પહોંચવાના નથી!"
+mission_finalboss_msg2_2,"Pfft, I didn't even need that star. It was holding me back.","હં, મને તે તારાની જરૂર પણ નહોતી. તે તો મને પાછળ ખેંચતો હતો."
+mission_finalboss_msg2_3,sif,એમ જ જાણે.
+mission_finalboss_msg2_4,"Hey, look over there! Squirrel nuggets!","અરે, ત્યાં જુઓ! ખિસકોલીના નાના ટુકડા!"
+mission_finalboss_msg2_5,Stop that!,એ બંધ કરો!
+mission_finalboss_msg2_6,Uh oh.,ઓહ.
+mission_finalboss_fail,"Sorry, my office isn't open to the dead.","માફ કરશો, મારી ઓફિસ મૃતકો માટે ખુલ્લી નથી."
+mission_finalboss_fail2,Running away scared are we? Ha ha ha ha.,"ડરીને ભાગો છો, એમ? હા હા હા હા."
+mission_finalboss_abort,Lame.,નબળું છે.
+mission_finalboss_cheat,No cheating!,છેતરપિંડી નહીં!
+challenges_title,Challenge Missions:,પડકાર મિશન:
+challenges_secondtitle,Previous Challenge:,પાછલો પડકાર:
+challenges_asteroid,Asteroid Challenges,લઘુગ્રહના પડકારો
+challenges_planet,Planet Challenges,ગ્રહના પડકારો
+challenges_star,Star Challenges,તારાના પડકારો
+challenges_multistar,Multi-Star Challenges,અનેક તારાના પડકારો
+challenges_blackhole,Black Hole Challenges,બ્લેક હોલના પડકારો
+challenges_god,God Challenges,દૈવી પડકારો
+challenges_dark,???? Challenges,???? પડકારો
+challenges_asteroid_lock,You need to have played as an asteroid first.,પહેલાં તમારે લઘુગ્રહ તરીકે રમવું પડશે.
+challenges_planet_lock,You need to have played as a planet first.,પહેલાં તમારે ગ્રહ તરીકે રમવું પડશે.
+challenges_star_lock,You need to have played as a star first.,પહેલાં તમારે તારા તરીકે રમવું પડશે.
+challenges_multistar_lock,You need to have played as a multi-star first.,પહેલાં તમારે અનેક તારાની પ્રણાલી તરીકે રમવું પડશે.
+challenges_blackhole_lock,You need to have played as a black hole first.,પહેલાં તમારે બ્લેક હોલ તરીકે રમવું પડશે.
+challenges_god_lock,You need to unlock god options first.,પહેલાં તમારે દૈવી વિકલ્પો અનલોક કરવા પડશે.
+challenges_dark_lock,You need to beat the story missions without god options first.,પહેલાં તમારે દૈવી વિકલ્પો વિના વાર્તાનાં મિશન પૂરાં કરવાં પડશે.
+challenges_asteroid_title,Asteroid Challenges:,લઘુગ્રહના પડકારો:
+challenges_planet_title,Planet Challenges:,ગ્રહના પડકારો:
+challenges_star_title,Star Challenges:,તારાના પડકારો:
+challenges_multistar_title,Multi-Star Challenges:,અનેક તારાના પડકારો:
+challenges_blackhole_title,Black Hole Challenges:,બ્લેક હોલના પડકારો:
+challenges_god_title,God Challenges:,દૈવી પડકારો:
+challenges_dark_title,Dark Matter Challenges:,ડાર્ક મેટરના પડકારો:
+challenges_description,Challenges are special scenarios with custom starting systems. \nYou will respawn back as your original system when done. \nGod Options will be ignored.,પડકારો ખાસ દૃશ્યો છે જેમાં શરૂઆતની પ્રણાલીઓ અલગથી ગોઠવેલી હોય છે. \nપૂરું થયા પછી તમે તમારી મૂળ પ્રણાલી સાથે ફરી દેખાશો. \nદૈવી વિકલ્પો અવગણવામાં આવશે.
+challenges_easy,Easy:,સરળ:
+challenges_medium,Medium:,મધ્યમ:
+challenges_hard,Hard:,મુશ્કેલ:
+challenges_best,Best:,શ્રેષ્ઠ:
+challenges_incomplete,Incomplete,અપૂર્ણ
+challenges_popup,\nAre you sure you want to start this challenge?,\nશું તમે ખરેખર આ પડકાર શરૂ કરવા માંગો છો?
+challenges_alreadyinmission,You are already playing a mission! \nFinish or abort it first! (See 'Controls').,તમે પહેલેથી એક મિશન રમી રહ્યા છો! \nપહેલાં તે પૂરું કરો અથવા છોડો! ('નિયંત્રણો' જુઓ.)
+challenges_denied,Cannot play challenge missions at this time.,હમણાં પડકાર મિશન રમી શકાતું નથી.
+challenges_triedtosetphysicspopup,Cannot adjust god options during a Challenge Mission.,પડકાર મિશન દરમિયાન દૈવી વિકલ્પો બદલી શકાતા નથી.
+challenges_newhighscore,New High Score!,નવો શ્રેષ્ઠ સ્કોર!
+challenges_latestscore,Latest Score:,તાજેતરનો સ્કોર:
+challenges_latestfail,Fail,નિષ્ફળ
+challenges_abort,Challenge mission aborted. \nRespawning to original player state.,પડકાર મિશન છોડવામાં આવ્યું. \nખેલાડીની મૂળ સ્થિતિ પાછી લાવવામાં આવી રહી છે.
+challenges_respawn,Manual respawn activated. \nChallenge mission aborted.,મેન્યુઅલ પુનઃપ્રગટ થવાનું સક્રિય થયું. \nપડકાર મિશન છોડવામાં આવ્યું.
+challenges_destroyed,Player destroyed. Mission failed.,ખેલાડી નષ્ટ થયો. મિશન નિષ્ફળ ગયું.
+challenges_controlchange,No cheating! Stay as the object you started as.,છેતરપિંડી નહીં! જે વસ્તુ તરીકે શરૂઆત કરી હતી તે જ રહો.
+challenges_pass,Challenge mission passed!,પડકાર મિશન સફળ થયું!
+challenge_units_hits,Hits,પ્રહારો
+challenge_units_stolen,Stolen,ચોરાયેલાં
+challenge_units_time,Time,સમય
+challenge_units_timeleft,Time Left,બાકી સમય
+challenge_units_kills,Kills,હત્યા
+challenge_units_damage,Damage,નુકસાન
+challenge_units_collisions,Collisions,અથડામણો
+challenge_units_points,Points,ગુણ
+challenge_cantleavecircle,You can't leave the circle! Mission failed.,તમે વર્તુળની બહાર જઈ શકતા નથી! મિશન નિષ્ફળ ગયું.
+challenge_concertencore_name,Concert Encore,સંગીતનો વધારાનો કાર્યક્રમ
+challenge_concertencore_description,The fans demand an encore! Try and take as few hits as possible!,ચાહકો ફરી રજૂઆત માંગે છે! શક્ય તેટલા ઓછા પ્રહાર સહન કરવાનો પ્રયત્ન કરો!
+challenge_concertencore_unlock,Beat the story mission 'Concert' to unlock this challenge!,આ પડકાર ખોલવા વાર્તાનું 'સંગીત સમારોહ' મિશન પૂરું કરો!
+challenge_planetsurvival_name,Planet Survival,ગ્રહની ટકી રહેવાની લડત
+challenge_planetsurvival_description,Get as many nomad kills as you can in 60 seconds!,60 સેકન્ડમાં શક્ય તેટલા વધુ રખડતા શત્રુઓને મારી નાખો!
+challenge_stayyoung_name,Stay Young,યુવાન રહો
+challenge_stayyoung_description,Don't grow into a planet for as long as possible! \nDon't leave the circle!,શક્ય તેટલા લાંબા સમય સુધી ગ્રહ ન બનો! \nવર્તુળની બહાર ન જશો!
+challenge_planetstealer_name,Planet Stealer,ગ્રહચોર
+challenge_planetstealer_description,"Explore and steal as many planets as you can from other stars. \nAs soon as you lose a stolen planet, challenge over. \nNo collision damage.",બીજા તારાઓ પાસેથી શક્ય તેટલા ગ્રહો શોધીને ચોરી લો. \nચોરેલો ગ્રહ ગુમાવતાં જ પડકાર પૂરો થશે. \nઅથડામણથી નુકસાન નહીં થાય.
+challenge_getawayagain_name,Getaway Again,ફરી નાસો
+challenge_getawayagain_description,Getaway time again! Try to take as little damage as possible!,ફરી નાસવાનો સમય! શક્ય તેટલું ઓછું નુકસાન સહન કરવાનો પ્રયત્ન કરો!
+challenge_getawayagain_unlock,Beat the story mission 'Heist' to unlock this challenge!,આ પડકાર ખોલવા વાર્તાનું 'લૂંટ' મિશન પૂરું કરો!
+challenge_darkdodger_name,Dark Dodger,અંધારાથી બચો
+challenge_darkdodger_description,Avoid the dark matter asteroids for as long as possible. \nDon't leave the circle!,શક્ય તેટલા લાંબા સમય સુધી ડાર્ક મેટરના લઘુગ્રહોથી બચો. \nવર્તુળની બહાર ન જશો!
+challenge_atom_name,Atom,પરમાણુ
+challenge_atom_description,Knock the red planets out of the circle. \nKeep the blue planets in the circle. \nNo collision damage.,લાલ ગ્રહોને વર્તુળની બહાર ધકેલો. \nવાદળી ગ્રહોને વર્તુળમાં રાખો. \nઅથડામણથી નુકસાન નહીં થાય.
+challenge_atom_fail,Don't let the blue planet out of the circle!,વાદળી ગ્રહને વર્તુળની બહાર ન જવા દો!
+challenge_slingshot_name,Slingshot,ગોફણ
+challenge_slingshot_description,Travel outwards through a sea of black holes.,બ્લેક હોલના સમુદ્રમાંથી બહારની તરફ મુસાફરી કરો.
+challenge_starduel_name,Chaos Duel,અરાજકતાનો દ્વંદ્વ
+challenge_starduel_description,A duel of epic proportions. \nDestroy the opposing system in the fastest possible time.,મહાકાય દ્વંદ્વ. \nહરીફની પ્રણાલીને શક્ય તેટલા ઓછા સમયમાં નષ્ટ કરો.
+challenge_geometry_name,Zombie Geometry,ઝોમ્બી ભૂમિતિ
+challenge_geometry_description,Survive as long as you can.,શક્ય તેટલા લાંબા સમય સુધી જીવી રહો.
+challenge_snowfight_name,Snowball Fight,બરફના ગોળાની લડાઈ
+challenge_snowfight_description,Gain a point by hitting the enemy star with an ice planet. \nLose a point if you get hit by an ice planet! \nFinishes when either star loses all their planets.,બરફના ગ્રહથી શત્રુ તારાને અથડાવી એક ગુણ મેળવો. \nબરફનો ગ્રહ તમને અથડાય તો એક ગુણ ગુમાવશો! \nકોઈ એક તારો તેના બધા ગ્રહો ગુમાવે ત્યારે રમત પૂરી થાય છે.
+challenge_snowfight_run,Don't run away!,ભાગશો નહીં!
+challenge_snowfight_destroy,That's just not sporting now is it.,"આ તો ખેલદિલી નથી, ખરું ને?"
+objective_supremacy_name,Supremacy,સર્વોપરિતા
+objective_supremacy_description,As a star have an orbiting life planet with 100 kills.,તારા તરીકે તમારી ભ્રમણકક્ષામાં 100 શિકાર કરનારો જીવંત ગ્રહ રાખો.
+objective_asteroidnursery_name,Asteroid Nursery,લઘુગ્રહોની નર્સરી
+objective_asteroidnursery_description,Have 15 asteroid moons around your planet.,તમારા ગ્રહની આસપાસ 15 લઘુગ્રહોને ઉપગ્રહ તરીકે રાખો.
+objective_bigcrunch_name,Big Crunch,મહાસંકોચન
+objective_bigcrunch_description,Grow so large you absorb the whole universe.,એટલા મોટા બનો કે આખું બ્રહ્માંડ ગળી જાઓ.
+objective_betrayal_name,Betrayal,દ્રોહ
+objective_betrayal_description,Grow to a black hole from a multi star system.,અનેક તારાની પ્રણાલીમાંથી વધીને બ્લેક હોલ બનો.
+objective_entity_name,The Entity,એ સત્તા
+objective_entity_description,What is the entity?,એ સત્તા શું છે?
+objective_superclock_name,Super Clock,સુપર ઘડિયાળ
+objective_superclock_description,Get 10 planets in your system orbiting clockwise.,તમારી પ્રણાલીમાં ઘડિયાળની દિશામાં ફરતા 10 ગ્રહો રાખો.
+objective_overcrowding_name,Overcrowding,અતિભીડ
+objective_overcrowding_description,Get the maximum possible life in your system.,તમારી પ્રણાલીમાં શક્ય તેટલું વધુ જીવન લાવો.
+objective_elite_name,Elite,શ્રેષ્ઠ વર્ગ
+objective_elite_description,Make a 6 star system.,6 તારાની પ્રણાલી બનાવો.
+objective_speedcycle_name,Speed Cycle,ઝડપી ચક્ર
+objective_speedcycle_description,Go from Big Bang to Big Crunch in under 20 minutes. No god options or respawning in a menu.,મહાવિસ્ફોટથી મહાસંકોચન સુધી 20 મિનિટથી ઓછા સમયમાં પહોંચો. દૈવી વિકલ્પો વાપરશો નહીં કે મેનુથી ફરી દેખાશો નહીં.
+objective_flyingblind_name,Flying Blind,આંધળી ઉડાન
+objective_flyingblind_description,Go from a brand new black hole to Big Crunch without dying or respawning. No god options.,નવા બનેલા બ્લેક હોલથી મહાસંકોચન સુધી મર્યા કે ફરી દેખાયા વિના પહોંચો. દૈવી વિકલ્પો નહીં.
+objective_gentle_name,Gentle But Firm,નમ્ર પણ દૃઢ
+objective_gentle_description,"Complete the 2nd part of the ""Fine Art"" mission without dying and without evolved life on your planet or god options.","'સુંદર કલા' મિશનનો બીજો ભાગ મર્યા વિના, તમારા ગ્રહ પર વિકસિત જીવન વિના અને દૈવી વિકલ્પો વિના પૂરો કરો."
+objective_ninja_name,Ninja,નિન્જા
+objective_ninja_description,"Complete each of the ""Assassin"" mission parts without dying and no god options.",'ખૂની' મિશનના દરેક ભાગને મર્યા વિના અને દૈવી વિકલ્પો વિના પૂરો કરો.
+objective_igotthis_name,I Got This,હું કરી લઈશ
+objective_igotthis_description,"Kill all the attacking ships in the first part of the ""Heist"" mission before completing it. No god options.",'લૂંટ' મિશનના પહેલા ભાગમાં તે પૂરો કરતાં પહેલાં બધા હુમલાખોર જહાજોને નષ્ટ કરો. દૈવી વિકલ્પો નહીં.
+objective_hoboStar_name,Hobo Star,રખડુ તારો
+objective_hoboStar_description,"Start the 3rd part of the ""Duel"" mission as a single star, no planets, no god options and beat it in under 3 minutes.","'દ્વંદ્વયુદ્ધ' મિશનનો ત્રીજો ભાગ એકલા તારા તરીકે, ગ્રહો કે દૈવી વિકલ્પો વિના શરૂ કરો અને 3 મિનિટથી ઓછા સમયમાં પૂરો કરો."
+objective_imlate_name,I'm Late!,મને મોડું થયું!
+objective_imlate_description,"Complete the first part of the ""Concert"" mission in under 1 minute and with no god options.",'સંગીત સમારોહ' મિશનનો પહેલો ભાગ 1 મિનિટથી ઓછા સમયમાં અને દૈવી વિકલ્પો વિના પૂરો કરો.
+objective_phantom_name,Planetary Soloist,ગ્રહનો એકલવાદક
+objective_phantom_description,"Complete the second part of the ""Concert"" mission with no evolved life on your planet and with no god options.",'સંગીત સમારોહ' મિશનનો બીજો ભાગ તમારા ગ્રહ પર વિકસિત જીવન વિના અને દૈવી વિકલ્પો વિના પૂરો કરો.
+objective_kitties_name,Why did you kill me?,તમે મને શા માટે માર્યો?
+objective_kitties_description,Why?,શા માટે?
+objective_lost_name,Get Lost,ચાલ્યા જાઓ
+objective_lost_description,Get Lost.,ચાલ્યા જાઓ.
+objective_grindstar_name,Grind Star,ઘસારો કરતો તારો
+objective_grindstar_description,Make a 40 star system.,40 તારાની પ્રણાલી બનાવો.
+objective_idontsuck_name,"Dude, I Don't Suck!","દોસ્ત, હું નબળો નથી!"
+objective_idontsuck_description,Beat all the missions without using God options.,દૈવી વિકલ્પો વાપર્યા વિના બધા મિશન પૂરા કરો.
+objective_darkchampion_name,Dark Champion,અંધારાનો વિજેતા
+objective_darkchampion_description,Beat the final boss as a dark matter star. No god options.,ડાર્ક મેટરના તારા તરીકે અંતિમ મહાશત્રુને હરાવો. દૈવી વિકલ્પો નહીં.
+objective_masterthief_name,Master Thief,માહિર ચોર
+objective_masterthief_description,"Steal 10 planets on the ""Planet Stealer"" challenge mission.",'ગ્રહચોર' પડકાર મિશનમાં 10 ગ્રહો ચોરો.
+objective_challengenovice_name,Challenge Novice,પડકારમાં નવશીખિયો
+objective_challengenovice_description,Complete every challenge mission with any score.,દરેક પડકાર મિશન કોઈ પણ સ્કોર સાથે પૂરું કરો.
+objective_challengepro_name,Challenge Pro,પડકારમાં નિષ્ણાત
+objective_challengepro_description,Complete every challenge mission with a hard level score.,દરેક પડકાર મિશન મુશ્કેલ સ્તરના સ્કોર સાથે પૂરું કરો.
+objective_snowfight_name,Snowflake Star,હિમકણ તારો
+objective_snowfight_description,"Get 4 points in the star challenge mission ""Snowball Fight"".",તારાના પડકાર મિશન 'બરફના ગોળાની લડાઈ'માં 4 ગુણ મેળવો.
+stat_time_name,Play Time,રમવાનો સમય
+stat_traveldistance_name,Distance Travelled,કાપેલું અંતર
+stat_asteroidsdestroyed_name,Asteroids Destroyed,નષ્ટ કરેલા લઘુગ્રહો
+stat_planetsdestroyed_name,Planets Destroyed,નષ્ટ કરેલા ગ્રહો
+stat_starsdestroyed_name,Stars Destroyed,નષ્ટ કરેલા તારાઓ
+stat_shipsdestroyedbyyourlife_name,Ships Destroyed by Your Life,તમારી જીવસૃષ્ટિએ નષ્ટ કરેલાં જહાજો
+stat_mostasteroidsaroundplanet_name,Most Asteroids Around your Planet,તમારા ગ્રહની આસપાસ સૌથી વધુ લઘુગ્રહો
+stat_fastestspeedcycle_name,Fastest Speed Cycle Time,સૌથી ઝડપી ચક્રનો સમય
+stat_largestMultiStarSystem_name,Largest Multi-Star System,સૌથી મોટી અનેક તારાની પ્રણાલી

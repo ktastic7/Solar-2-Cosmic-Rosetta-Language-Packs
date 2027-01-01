@@ -21,7 +21,7 @@ import zipfile
 
 REFERENCE_COUNT = 569
 REFERENCE_DIGEST = "205badad9ae8a1954f1eb2cc33fdf61bbb16c88d0a42277a8781042a7431ccc3"
-MODES = {"direct", "arabic-visual", "bengali-word-atlas", "chinese-font"}
+MODES = {"direct", "arabic-visual", "bengali-word-atlas", "chinese-font", "indic-word-atlas", "glyph-font"}
 TOKEN = re.compile(r"\{[^{}]+\}|<[^<>]+>")
 KEY = re.compile(r"[A-Za-z0-9_]+")
 LOCALE = re.compile(r"[A-Za-z]{2,8}(?:-[A-Za-z0-9]{1,8})*")
@@ -325,7 +325,7 @@ def prepared_assets(prepared: Path, entry: Locale, reference: dict[str, str], va
     code = entry.game_code
     rel = f"Content/Languages/strung.{code}.txt"
     text = regular_file(prepared, rel)
-    actual = read_game_text(text, reference, allow_pua=entry.build_mode == "bengali-word-atlas")
+    actual = read_game_text(text, reference, allow_pua=entry.build_mode in {"bengali-word-atlas", "indic-word-atlas"})
     evidence: dict[str, str] = {}
     if entry.build_mode == "arabic-visual":
         visual = prepared / "Visual-Source"
@@ -337,39 +337,42 @@ def prepared_assets(prepared: Path, entry: Locale, reference: dict[str, str], va
         if all(values[k] == actual[k] for k in values):
             fail("Arabic native script: unchanged logical text is not a shaped visual payload")
         evidence.update({f"Visual-Source/part-{i}.txt": sha256(regular_file(visual, f"part-{i}.txt")) for i in range(3)})
-    elif entry.build_mode == "bengali-word-atlas":
+    elif entry.build_mode in {"bengali-word-atlas", "indic-word-atlas"}:
+        script_class = {"bn-BD": r"\u0980-\u09FF", "hi": r"\u0900-\u097F", "gu": r"\u0A80-\u0AFF"}.get(entry.locale)
+        if not script_class:
+            fail("Unsupported word-atlas script")
         map_path = regular_file(prepared, "word-map.json")
         raw = read_json(map_path)
         if not isinstance(raw, dict) or not raw:
-            fail("Invalid or empty Bengali word map")
+            fail("Invalid or empty Word atlas map")
         decode = {}
         seen = set()
         for cp, word in raw.items():
             if not re.fullmatch(r"[EeFf][0-9A-Fa-f]{3}", cp) or not isinstance(word, str):
-                fail("Invalid codepoint or value in Bengali word map")
+                fail("Invalid codepoint or value in Word atlas map")
             n = int(cp, 16)
             if not 0xE000 <= n <= 0xF8FF or not word or word in seen or chr(n) in decode:
-                fail("Invalid/duplicate Bengali word map entry")
-            if not re.fullmatch(r"[\u0964\u0965\u0980-\u09FF\u200C\u200D]+", word):
-                fail("Bengali word map contains an unexpected word")
+                fail("Invalid/duplicate Word atlas map entry")
+            if not re.fullmatch(rf"[\u0964\u0965{script_class}\u200C\u200D]+", word):
+                fail("Word atlas map contains an unexpected word")
             decode[chr(n)] = word
             seen.add(word)
         used = set()
         for key, value in actual.items():
-            if re.search(r"[\u0980-\u09FF]", value):
-                fail(f"{key}: Bengali game output contains unshaped Bengali text")
+            if re.search(rf"[{script_class}]", value):
+                fail(f"{key}: word-atlas game output contains unshaped script text")
             for c in value:
                 if 0xE000 <= ord(c) <= 0xF8FF:
                     if c not in decode:
-                        fail(f"{key}: unmapped Bengali private-use glyph")
+                        fail(f"{key}: unmapped word-atlas private-use glyph")
                     used.add(c)
             if "".join(decode.get(c, c) for c in value) != values[key]:
-                fail(f"{key}: Bengali word-map decode differs from current logical translation")
+                fail(f"{key}: Word-map decode differs from current logical translation")
         if not used or used != decode.keys():
-            fail("Bengali word map contains no required glyphs or unused entries")
+            fail("Word atlas map contains no required glyphs or unused entries")
         evidence["word-map.json"] = sha256(map_path)
     elif actual != values:
-        fail("Chinese generated strings differ from current logical translation")
+        fail("Font-extended generated strings differ from current logical translation")
     files = {rel: text}
     for size in (10, 12, 14, 30):
         rel = f"Content/Fonts/Venus_{size}.xnb"

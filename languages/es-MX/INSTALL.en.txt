@@ -20,3 +20,5 @@ Close Solar 2. Set the existing Language entry back to Language=en and remove es
 This revision changes installation documentation only; the game language file and any included font files are byte-for-byte unchanged from the previous package. The older release remains available. Use INSTALL.txt for the native-language instructions.
 
 Feedback: report the archive name and version, Solar 2 version, OS, screen or mission, steps to reproduce, and a screenshot if possible. Project: https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs
+
+Multiple installed compatible languages: use commas, e.g. AvailableLanguages=en, fr, de. Retain your other installed codes. Only one pack per game code; do not stack custom font packs. Both Chinese variants share zh, Arabic variants share ar, and Spanish variants share es.

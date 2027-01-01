@@ -1,0 +1,570 @@
+key,english,translation
+menu_back,Back,Baya
+menu_okay,OK,To
+menu_confirm,Confirm,Tabbatar
+menu_cancel,Cancel,Soke
+menu_complete,Complete,An kammala
+menu_incomplete,Incomplete,Ba a kammala ba
+menu_continue,Continue,Ci gaba
+menu_exit,Exit,Fita
+menu_applyandexit,Apply Settings and Exit,Aiwatar da saituna ka fita
+menu_notdemo,Not available in demo.,Ba ya samuwa a sigar gwaji.
+menu_start,Start,Fara
+message_select,<Enter> -,<Enter> -
+message_cancel,<Esc> -,<Esc> -
+message_selectx,<A> -,<A> -
+message_cancelx,<B> -,<B> -
+message_selectt,Tap -,Taɓa -
+message_cancelt,Tap -,Taɓa -
+message_demosave,Progress cannot be saved in the demo version.,Ba za a iya adana ci gaba a sigar gwaji ba.
+missions_timeremaining,Time Remaining:,Lokacin da ya rage:
+missions_distancetravelled,Distance Travelled:,Nisan da aka yi tafiya:
+missions_timepopup_over,Mission Time:,Lokacin aiki:
+missions_timepopup_under,{0} mins {1} secs,minti {0} da daƙiƙa {1}
+missions_speedcycle_over,Speed Cycle Time:,Lokacin zagayen sauri:
+missions_introcutscene,"If you wish to make an apple pie from scratch, \nyou must first invent the universe. \n                                                                   - Carl Sagan","Idan kana son yin kek ɗin tuffa tun daga farko, sai ka fara ƙirƙirar sararin samaniya. \n \n                                                                   - Carl Sagan"
+missions_godmodeunlocked_1_1,God Options are now fully unlocked.,Zaɓuɓɓukan Allahntaka sun buɗe gaba ɗaya yanzu.
+missions_godmodeunlocked_1_2,God Options are now almost fully unlocked. \nTo unlock Dark Matter beat the game without god options!,"Zaɓuɓɓukan Allahntaka sun kusa buɗewa gaba ɗaya. \nDon buɗe Abu Mai Duhu, kammala wasan ba tare da Zaɓuɓɓukan Allahntaka ba!"
+missions_godmodeunlocked_2,Need something to do? Try to get all the achievements. \nSee how large you can grow a multi-star system! \nPlenty of Challenge Missions to beat!,Ba ka da abin yi? Ka yi ƙoƙarin samun duk nasarorin. \nDuba girman da za ka iya sa tsarin taurari da yawa ya kai! \nAkwai ayyukan ƙalubale da yawa da za ka kammala!
+missions_godmodeunlocked_2x,Need something to do? Try to get all the awards. Some are very tough. \nSee how large you can grow a multi-star system! \nPlenty of Challenge Missions to beat!,Ba ka da abin yi? Ka yi ƙoƙarin samun duk kyaututtukan. Wasu suna da matuƙar wahala. \nDuba girman da za ka iya sa tsarin taurari da yawa ya kai! \nAkwai ayyukan ƙalubale da yawa da za ka kammala!
+missions_godmodeunlocked_cheat,Try completing all the missions without god options! \nThen you'll unlock dark matter in the God Options menu.,Ka yi ƙoƙarin kammala duk ayyukan ba tare da Zaɓuɓɓukan Allahntaka ba! \nSai ka buɗe abu mai duhu a jerin Zaɓuɓɓukan Allahntaka.
+missions_godmodeunlocked_cheatbeaten,Dark Matter now unlocked in God Options.,An buɗe Abu Mai Duhu a Zaɓuɓɓukan Allahntaka yanzu.
+missions_bigcrunch,"You haven't finished you know, I still have tasks for you to do. \nDo you still want to be a god like me? Prove it. Beat my missions.","Har yanzu ba ka gama ba, ka sani. Ina da wasu ayyuka gare ka. \nHar yanzu kana son zama allah kamar ni? Tabbatar da haka. Kammala ayyukana."
+splash_pc,Press <ENTER> or <START>,Danna <ENTER> ko <START>
+splash_xbox,Press <START>,Danna <START>
+splash_tablet,Tap to START,Taɓa don farawa
+splash_tabletdemo,Tap to START Demo,Taɓa don fara sigar gwaji
+safemode_message,"Safe Mode: \nIf the game crashed after the title screen, use safe mode. \nIt will reduce performance, but is otherwise is no different from normal mode.","Yanayin kariya: \nIdan wasan ya lalace bayan allon take, yi amfani da yanayin kariya. \nZai rage saurin aikin wasan, amma in ba haka ba ya yi daidai da yanayin yau da kullum."
+safemode_activate,Activate Safe Mode,Kunna yanayin kariya
+safemode_deactivate,Deactivate Safe Mode,Kashe yanayin kariya
+safemode_on,Safe Mode: On,Yanayin kariya: a kunne
+safemode_off,Safe Mode: Off,Yanayin kariya: a kashe
+safemode_description,Game not working? Tap here,Wasan ba ya aiki? Taɓa nan
+pause_return,Return To Game,Koma wasan
+pause_missions,Missions - Story,Ayyuka - Labari
+pause_challenge,Missions - Challenges,Ayyuka - Ƙalubale
+pause_savedsystems,Saved Systems,Tsare-tsaren da aka adana
+pause_basicrespawn,Basic Respawn,Sake bayyana na asali
+pause_objectives,Achievements,Nasarori
+pause_objectivesx,Awards,Kyaututtuka
+pause_purchase,Get Full Version,Samu cikakkiyar siga
+pause_controls,Controls,Sarrafa wasa
+pause_physics,God Options,Zaɓuɓɓukan Allahntaka
+pause_options,Options,Zaɓuɓɓuka
+pause_exit,Save and Exit,Adana ka fita
+pause_save,Save Progress,Adana ci gaba
+pause_stats,Stats:,Ƙididdiga:
+pause_statstime,{0} hours {1} mins,awa {0} da minti {1}
+pause_godon,God Options are Active,Zaɓuɓɓukan Allahntaka suna aiki
+pause_darkon,Dark Matter is Active,Abu Mai Duhu yana aiki
+pause_credits1,Created and Developed by:,Wanda ya ƙirƙira kuma ya bunƙasa:
+pause_credits2,Music and Sounds by:,Waƙoƙi da sautuka daga:
+pause_cannotrespawn,Cannot respawn at this time.,Ba za ka iya sake bayyana yanzu ba.
+pause_areyousure,Are you sure you want to exit? \nYour current system will be saved.,Ka tabbata kana son fita? \nZa a adana tsarinka na yanzu.
+pause_saveandexit,Save and Exit,Adana ka fita
+pause_saveprogress,Progress has been saved. \nYou can now exit the game.,An adana ci gaba. \nYanzu za ka iya fita daga wasan.
+pause_areyouxboxnoprofile,You need to sign back into your account on this controller to save. \nYou can either exit without saving or sign in.,"Don adanawa, sai ka sake shiga asusunka da wannan na'urar sarrafawa. \nZa ka iya fita ba tare da adanawa ba ko ka shiga asusunka."
+pause_exittrial,Progress is not saved during the demo version. \nAre you sure you want to exit?,Ba a adana ci gaba a sigar gwaji. \nKa tabbata kana son fita?
+pause_savetrial,Progress is not saved during the demo version.,Ba a adana ci gaba a sigar gwaji.
+pause_exitnosave,Exit without Saving,Fita ba tare da adanawa ba
+pause_xboxtrialfail,You must be signed in to Xbox LIVE \nand be allowed to purchase games.,Dole ne ka shiga Xbox LIVE \nkuma ka samu izinin sayen wasanni.
+pause_xboxsignin,Sign In,Shiga
+basicrespawn_title,Select an Object to respawn as:,Zaɓi abu da za ka sake bayyana a matsayin sa:
+basicrespawn_needunlock,You must play as the object ingame to unlock it.,Dole ne ka yi wasa a matsayin wannan abu a cikin wasan don buɗe shi.
+controls_title,Controls:,Sarrafa wasa:
+controls_movement,Movement:,Motsi:
+controls_absorb,Absorb Smallest Object:,Haɗiye abu mafi ƙanƙanta:
+controls_asteroid,Absorb All Asteroids:,Haɗiye duk ƙananan duwatsu na sararin samaniya:
+controls_planet,Absorb Selected Planet:,Haɗiye duniyar da aka zaɓa:
+controls_toggleinterface,Toggle Interface:,Nuna ko ɓoye mahadar mu'amala:
+controls_interfaceup,Cycle Interface Up:,Zaɓi na gaba a mahadar mu'amala:
+controls_interfacedown,Cycle Interface Down:,Zaɓi na baya a mahadar mu'amala:
+controls_abort,Abort Mission:,Dakatar da aiki:
+options_title,Options:,Zaɓuɓɓuka:
+options_fullscreen,Fullscreen,Cikakken allo
+options_windowed,Windowed,A taga
+options_borderless,Borderless Windowed,Taga ba tare da iyaka ba
+options_resolution,Resolution,Ƙudurin allo
+options_displaymode,Display Mode,Yanayin nuni
+options_musicvolume,Music Volume,Ƙarar waƙa
+options_soundvolume,Effects Volume,Ƙarar sautukan tasiri
+options_rumble,Controller Rumble,Girgizar na'urar sarrafawa
+options_language,Language,Harshe
+options_tutorials,Reset Tutorials,Sake saita koyarwa
+options_clearall,Clear All Data,Goge duk bayanai
+options_clearmissions,Clear All Story Mission Progress,Goge ci gaban duk ayyukan labari
+options_god,Special Options,Zaɓuɓɓuka na musamman
+options_relative,Virtual Gamepad,Na'urar sarrafa wasa ta kama-da-wane
+options_orientation,Orientation,Hanyar juyawa
+options_scaling,Interface Scaling,Girman fuskar sarrafawa
+options_rumble1,On,A kunne
+options_rumble2,Off,A kashe
+options_relative0,None,Babu
+options_relative1,Left,Hagu
+options_relative2,Right,Dama
+options_resolution_description,Automatic will set the resolution to your current monitor resolution. \nThis is the recommended setting unless you are having performance issues.,Yanayin atomatik zai saita ƙudurin allo zuwa ƙudurin na'urarka na yanzu. \nAna ba da shawarar wannan saitin sai idan kana da matsalar aiki.
+options_displaymode_description,,
+options_musicvolume_description,,
+options_soundvolume_description,,
+options_rumble_description,,
+options_language_description,Choose from currently installed languages. \nYou may need to save and exit then restart the game.,"Zaɓi daga harsunan da aka girka yanzu. \nWataƙila sai ka adana, ka fita, sannan ka sake kunna wasan."
+options_tutorials_description,Select this option if you want to replay all of the ingame tutorials.,Zaɓi wannan idan kana son sake yin duk koyarwar cikin wasan.
+options_clearall_description,Clear all of the saved game data and restarts the game.,Yana goge duk bayanan wasan da aka adana ya sake kunna wasan.
+options_clearmissions_description,Clears all progress on story missions. This does not clear things unlocked through missions.,Yana goge duk ci gaban ayyukan labari. Ba ya goge abubuwan da aka buɗe ta ayyuka.
+options_god_description,,
+options_scaling_description,,
+options_relative_description,Use a virtual gamepad instead of touch anywhere. \nSee controls for more instructions.,Yi amfani da na'urar sarrafa wasa ta kama-da-wane maimakon taɓa ko'ina a allon. \nDuba sarrafa wasa don ƙarin bayani.
+options_clearareyousure,Are you sure you want to clear all game data? \nIt will be like you just started playing.,Ka tabbata kana son goge duk bayanan wasan? \nZai zama kamar yanzu ka fara wasa.
+options_clearmissionsareyousure,Are you sure you want to clear all mission progress? \nThis will not clear anything unlocked through missions.,Ka tabbata kana son goge duk ci gaban ayyuka? \nWannan ba zai goge abubuwan da aka buɗe ta ayyuka ba.
+options_cleartutorialsareyousure,Are you sure you want to reset the tutorials?,Ka tabbata kana son sake saita koyarwar?
+options_orientation_description,Set the Landscape Orientation,Saita juyawar allo a kwance
+options_orientation0,Sensor,Na'urar ji
+options_orientation1,Forced Left,Kulle a hagu
+options_orientation2,Forced Right,Kulle a dama
+god_title,Special Options:,Zaɓuɓɓuka na musamman:
+god_physics,God Options:,Zaɓuɓɓukan Allahntaka:
+god_gravfactor,Gravity Factor,Ma'aunin jan nauyi
+god_collisiondamage,Collision Damage Factor,Ma'aunin lalacewar karo
+god_playerspeed,Player Speed Factor,Ma'aunin saurin ɗan wasa
+god_lifebuild,Life Build Time Factor,Ma'aunin lokacin da halittu ke gina abu
+god_lifeships,Life Extra Ships,Ƙarin jiragen halittu
+god_lifeturrets,Life Extra Turrets,Ƙarin hasumiyoyin harbin halittu
+god_shipspeed,Ships Speed Factor,Ma'aunin saurin jirage
+god_clearboss,Clear Boss Mission Progress,Goge ci gaban aikin babban abokin gaba
+god_starcolor,Star Color Mode,Yanayin launin taurari
+god_spawnmode,Instant Spawn Menu,Jerin ƙirƙira nan take
+god_actionmode,Action Mode,Yanayin aiki
+god_darkmatter,Dark Matter,Abu Mai Duhu
+god_default,Reset to Default,Mayar da saitunan asali
+god_unlock,Unlocks when you first reach {0} % story mission completion.,Yana buɗewa idan ka fara kaiwa {0} % na kammala ayyukan labari.
+god_unlock2,Unlocks when you complete all story missions.,Yana buɗewa idan ka kammala duk ayyukan labari.
+god_unlock3,Unlocks when you complete all story missions with no cheating.,Yana buɗewa idan ka kammala duk ayyukan labari ba tare da yaudara ba.
+god_gravfactor_description,Gravity Multiplier Factor. \n1 is normal gravity. 2 is double strength gravity. Negative values will repel instead of attract.,"Ma'aunin jan nauyi. \n1 shi ne jan nauyi na al'ada, 2 kuma sau biyu. Ƙimomin ƙasa da sifili suna tunkuɗewa maimakon janyewa."
+god_collisiondamage_description,Collision Damage Multiplier Factor. \n1 is normal damage. 2 is double damage in collisions. 0 is no damage during collisions.,"Ma'aunin lalacewar karo. \n1 ita ce lalacewar al'ada, 2 kuma ninki biyu a karo. A 0 babu lalacewa daga karo."
+god_playerspeed_description,Player Speed Multiplier Factor. \n1 is normal player speed. 2 is double player speed.,"Ma'aunin saurin ɗan wasa. \n1 shi ne saurin al'ada, 2 kuma ninki biyu."
+god_lifebuild_description,Life Build Time Multiplier Factor. \n1 is normal build time. 0 is no build times (instant).,"Ma'aunin lokacin gina abubuwa na halittu. \n1 shi ne lokacin al'ada, 0 kuma gini nan take."
+god_lifeships_description,Extra Ship Slots. \nAllows life to build extra ships.,Ƙarin guraben jirage. \nYana ba halittu damar gina ƙarin jirage.
+god_lifeturrets_description,Extra Turret Slots. \nAllows life to build extra turrets.,Ƙarin guraben hasumiyoyin harbi. \nYana ba halittu damar gina ƙarin hasumiyoyin harbi.
+god_shipspeed_description,Ship Speed Factor. \n1 is normal speed. 2 is double speed.,"Ma'aunin saurin jirage. \n1 shi ne saurin al'ada, 2 kuma ninki biyu."
+god_clearboss_description,Clear progress on the boss mission so you can replay it.,Goge ci gaban aikin babban abokin gaba don ka sake yin sa.
+god_default_description,Resets all the variables to their default state.,Yana mayar da duk masu canzawa zuwa ƙimomin asali.
+god_starcolor_description,Graphical options for stars.,Zaɓuɓɓukan zane na taurari.
+god_spawnmode_description,Activate the spawn buttons. Use {0} to cycle through the options. \nUse:{1} and Left Click to spawn.,Kunna maɓallan ƙirƙira. Yi amfani da {0} don zagaya zaɓuɓɓukan. \nYi amfani da {1} da danna hagu na linzamin kwamfuta don ƙirƙira.
+god_spawnmode_descriptiont,"Activate the spawn buttons. \nWith ""Shoot At"" and ""Place At"" use double tap. \nIf the menu overlaps with the virtual gamepad reduce interface scaling in options.","Kunna maɓallan ƙirƙira. \nGa ""Harba zuwa"" da ""Sanya a"", taɓa sau biyu. \nIdan jerin ya rufe na'urar sarrafa wasa ta kama-da-wane, rage girman fuskar sarrafawa a saituna."
+god_darkmatter_description,Select to respawn as a dark matter asteroid and enter a dangerous new universe.,Zaɓi wannan don sake bayyana a matsayin ƙaramin dutse na abu mai duhu ka shiga sabon sararin samaniya mai haɗari.
+god_actionmode_description,'Absorb' is normal action. \n'Shoot Outwards' shoots orbiting things when absorb pressed.,"""Haɗiye"" shi ne aikin al'ada. \n""Harba waje"" yana jefa abubuwan da ke kewayawa waje idan ka danna maɓallin haɗiye."
+god_defaultareyousure,Are you sure you want to reset all the values?,Ka tabbata kana son sake saita duk ƙimomi?
+god_darkmatterareyousure,Are you sure you want to spawn as a dark matter asteroid? \nYou will lose your current system.,Ka tabbata kana son bayyana a matsayin ƙaramin dutse na abu mai duhu? \nZa ka rasa tsarinka na yanzu.
+god_clearbossareyousure,Are you sure you want to clear progress on the boss mission? \nGod mode will remain unlocked.,Ka tabbata kana son goge ci gaban aikin babban abokin gaba? \nYanayin Allah zai ci gaba da kasancewa a buɗe.
+god_starcolor0,Normal,Na al'ada
+god_starcolor1,Cycling Slow,Sauyawa a hankali
+god_starcolor2,Cycling Fast,Sauyawa da sauri
+god_starcolor3,On Speed,Bisa sauri
+god_spawnmode0,Off,A kashe
+god_spawnmode1,Nearby,Kusa
+god_spawnmode2,Shoot,Harba
+god_spawnmode3,Place At,Sanya a
+god_spawnmode4,Shoot At,Harba zuwa
+god_spawntitle0,None,Babu
+god_spawntitle1,Asteroid,Ƙaramin dutse na sararin samaniya
+god_spawntitle2,Dark Matter,Abu Mai Duhu
+god_spawntitle3,Planet,Duniya
+god_spawntitle4,Star,Tauraro
+god_spawntitle5,Black Hole,Baƙin Rami
+god_actionmode0,Absorb,Haɗiye
+god_actionmode1,Shoot Outwards,Harba waje
+objectivesscreen_instructions,Achievements are passive and can be completed in your own time.,"Ana bin nasarori kai tsaye, kuma za ka iya kammala su a lokacinka."
+objectivesscreen_instructionsx,Awards are passive and can be completed in your own time.,"Ana bin kyaututtuka kai tsaye, kuma za ka iya samun su a lokacinka."
+slots_title,Saved Systems:,Tsare-tsaren da aka adana:
+slots_description,You can save your current system and respawn later. \nYour current system is saved and loaded automatically when you quit and reload the game.,"Za ka iya adana tsarinka na yanzu ka sake bayyana a matsayin sa daga baya. \nAna adana tsarinka kai tsaye idan ka fita daga wasan, ana kuma loda shi idan ka sake kunna wasan."
+slots_empty,Empty,Babu komai
+slots_planet,Planet,Duniya
+slots_planets,Planets,Duniyoyi
+slots_stars,Stars,Taurari
+slots_asteroid,Asteroid,Ƙaramin dutse na sararin samaniya
+slots_asteroids,Asteroids,Ƙananan duwatsu na sararin samaniya
+slots_savecurrent,Save Current System,Adana tsari na yanzu
+slots_respawn,Respawn as this System,Sake bayyana a matsayin wannan tsari
+slots_nosystemtosave,You have no system to save!,Ba ka da tsari da za ka adana!
+slots_override,Are you sure you want to override this slot? \nYou can't undo this change.,Ka tabbata kana son maye gurbin wannan gurbi? \nBa za ka iya janye wannan canjin ba.
+slots_loadempty,You need to save a system into this slot first!,Sai ka fara adana tsari a wannan gurbin!
+slots_challenge,You cannot save a system during a challenge mission!,Ba za ka iya adana tsari yayin aikin ƙalubale ba!
+missionscreen_title,Story Missions Progress:,Ci gaban ayyukan labari:
+missionscreen_description,Play missions by following mission arrows ingame (turn on the interface). \nSelect a completed mission here to replay it. \nComplete without God Options for green completion!,Kammala ayyuka ta bin kibiyoyi a cikin wasa (kunna mahadar mu'amala). \nZaɓi aikin da ka kammala a nan don sake buga shi. \nKammala shi ba tare da Zaɓuɓɓukan Allahntaka ba don samun alamar kore!
+missionscreen_asteroid_title,Asteroid,Dutsen Sararin Samaniya
+missionscreen_planet_title,Planet,Duniya
+missionscreen_star_title,Star,Tauraro
+missionscreen_asteroidtree1,Assassin,Mai kisan gilla
+missionscreen_asteroidtree2,Fun and Games,Nishaɗi da Wasanni
+missionscreen_asteroidtree3,Extinction,Ƙarewar Dangi
+missionscreen_asteroidtree4,Best Friend,Aboki Mafi So
+missionscreen_planettree1,Nomad Love,Soyayyar Masu Yawo
+missionscreen_planettree2,Experiment,Gwaji
+missionscreen_planettree3,Fine Art,Kyakkyawar Fasaha
+missionscreen_planettree4,Concert,Bikin Waƙa
+missionscreen_startree1,Duel,Gumurzun Biyu
+missionscreen_startree2,Invaders,Mahara
+missionscreen_startree3,Brethren,'Yan'uwantaka
+missionscreen_startree4,Heist,Fashi
+missionscreen_areyousure,Are you sure you want to clear progress for this mission?,Ka tabbata kana son goge ci gaban wannan aikin?
+missionscreen_wrongbody1,You have to be playing as an asteroid first!,Sai ka fara wasa a matsayin dutsen sararin samaniya!
+missionscreen_wrongbody2,You have to be playing as a planet first!,Sai ka fara wasa a matsayin duniya!
+missionscreen_wrongbody3,You have to be playing as a star first!,Sai ka fara wasa a matsayin tauraro!
+missionscreen_notcompleted,You have to find and beat the mission first before you can replay it! \nTurn on the interface and follow the arrows!,Sai ka fara nemo aikin ka kammala shi kafin ka sake buga shi! \nKunna mahadar mu'amala ka bi kibiyoyi!
+missionscreen_challenge,Can't start a mission while a challenge mission is active.,Ba za a iya fara aiki yayin da ƙalubale ke gudana ba.
+missionscreen_no,Can't start a mission right now.,Ba za a iya fara aiki yanzu ba.
+planet_small,Small Planet,Ƙaramar Duniya
+planet_life,Life Planet,Duniya Mai Rai
+star_small,Small Star,Ƙaramin Tauraro
+star_medium,Medium Star,Tauraro Matsakaici
+star_large,Large Star,Babban Tauraro
+star_neutron,Neutron Star,Tauraron Neutron
+asteroid,Asteroid,Dutsen Sararin Samaniya
+black_hole,Black Hole,Baƙin Rami
+interface_mass,Mass:,Nauyi:
+interface_progress,Progress:,Ci gaba:
+interface_shield,Shield:,Garkuwa:
+interface_evolution,Evolution:,Juyin halitta:
+interface_xp,Exp:,Ƙwarewa:
+interface_kills,Kills:,Kisan da aka yi:
+interface_planets,Planets:,Duniyoyi:
+interface_to,To,Zuwa
+interface_missionapi_presscontinue_pc,Press <ENTER> to continue,Danna <ENTER> don ci gaba
+interface_missionapi_presscontinue_xbox,Press <X> to continue,Danna <X> don ci gaba
+interface_missionapi_presscontinue_tablet,Tap text to continue,Taɓa rubutun don ci gaba
+interface_missionapi_yesorno_pc,<Y>: OK     <N>: Cancel,<Y>: OK     <N>: Soke
+interface_missionapi_yesorno_xbox,<X>: OK     <Y>: Cancel,<X>: OK     <Y>: Soke
+interface_menu,Menu,Jerin zaɓi
+interface_showinterface,Show Interface,Nuna Mahadar Mu'amala
+interface_hideinterface,Hide Interface,Ɓoye Mahadar Mu'amala
+interface_abort,Abort Mission,Dakatar da Aiki
+mission_intro_message1,Welcome to the Universe.,Barka da zuwa Duniyar Halitta.
+mission_intro_message2,"First things first, a tutorial. \nUse the <ARROW KEYS> or <WASD> to move.","Da farko, ɗan darasin koyarwa. \nYi amfani da <ARROW KEYS> ko <WASD> don motsi."
+mission_intro_message2x,"First things first, a tutorial. \nUse the {0} to move.","Da farko, ɗan darasin koyarwa. \nYi amfani da {0} don motsi."
+mission_intro_message2t,"First things first, a tutorial. Touch the screen and hold to move. \nA virtual gamepad is also available in the Options menu.","Da farko, ɗan darasin koyarwa. Taɓa allo ka riƙe don motsi. \nAkwai kuma na'urar sarrafa wasa ta kama-da-wane a jerin Saituna."
+mission_intro_message4,Press {0} to toggle the interface and monitor your progress. \nYou can also use <Middle Mouse Button>.,Danna {0} don kunna ko kashe mahadar mu'amala da bibiyar ci gabanka. \nHaka kuma za ka iya amfani da <Middle Mouse Button>.
+mission_intro_message4x,Use {2} to toggle the interface on or off.\nOr press {0} or {1} to turn it on. \nPress both at the same time to turn it off.,Yi amfani da {2} don kunna ko kashe mahadar mu'amala.\nKo ka danna {0} ko {1} don kunna ta. \nDanna su biyun lokaci ɗaya don kashe ta.
+mission_intro_message4t,Tap the 'Show/Hide Interface' button above to monitor your progress.,Taɓa maɓallin Nuna/Ɓoye Mahadar Mu'amala da ke sama don bibiyar ci gabanka.
+mission_intro_message5,Press <ESC> to pause and bring up the menu. Some useful things there.,Danna <ESC> don dakatar da wasan da buɗe jerin zaɓi. Akwai abubuwa masu amfani a ciki.
+mission_intro_message5x,Press <START> to pause and bring up the menu. Some useful things there.,Danna <START> don dakatar da wasan da buɗe jerin zaɓi. Akwai abubuwa masu amfani a ciki.
+mission_intro_message5t,Tap the 'Menu' button above to pause the game and bring up the game menu. \nYou can respawn to a different object in the Basic Respawn menu.,Taɓa maɓallin Jerin Zaɓi da ke sama don dakatar da wasan da buɗe jerin. \nA jerin Sake Bayyana na Asali za ka iya sake bayyana a matsayin wani abu.
+mission_intro_message3,"Want to grow? Try smashing hard into other asteroids. \nDo it now, I'll wait.","Kana son girma? Gwada yin karo da sauran duwatsun sararin samaniya da ƙarfi. \nYi yanzu, zan jira."
+mission_intro_message6,I have many missions for you to do for me. \nJust follow the arrows while the interface is visible.,Ina da ayyuka da yawa gare ka. \nKawai ka bi kibiyoyin yayin da mahadar mu'amala take a kunne.
+mission_intro_message7,You can abort a mission with {0}.,Za ka iya dakatar da aiki da {0}.
+mission_intro_message7x,You can abort a mission with {0}.,Za ka iya dakatar da aiki da {0}.
+mission_intro_message7t,"To abort a mission you are currently in, tap the 'Abort Mission' button above. \nYou can also abort tutorials, but I don't recommend it!","Don dakatar da aikin da kake yi yanzu, taɓa maɓallin Dakatar da Aiki da ke sama. \nZa ka iya dakatar da darussan koyarwa ma, amma ban ba da shawarar hakan ba!"
+mission_intro_message8,"That should be all the info you need for now! \nFeel free to explore, grow or do my missions. \nBeat all my missions and I'll have a reward for you.","Wannan ya kamata ya zama duk bayanin da kake buƙata yanzu! \nKa ji daɗin bincike, girma ko yin ayyukana. \nKammala duk ayyukana, zan ba ka lada."
+mission_intro_demo1,If you were playing the full version I'd have missions for you. \nOh well... I'll just sit here twiddling my thumbs...,"Da kana wasa da cikakken nau'in wasan, da ina da ayyuka gare ka. \nTo shikenan... zan zauna a nan ina kaɗa yatsu..."
+mission_intro_demo2,twiddle twiddle \nFeel free to explore around and grow though.,Ina kaɗa yatsu... \nAmma ka ji daɗin bincike da girma.
+mission_trial_message1,"The demo version is okay.... if you like that sort of thing. \nI'm sure you don't though, you're too handsome for that.","Nau'in gwaji ba laifi... idan kana son irin wannan abu. \nAmma na tabbata ba ka so, ka yi kyau fiye da hakan."
+mission_trial_message2,New polls are in! Cool people have the full version. \nAre you cool? You could be.,Sabbin ƙuri'u sun fito! Mutanen kirki masu burgewa suna da cikakken nau'in wasa. \nKai mai burgewa ne? Za ka iya zama haka.
+mission_trial_message3,"Demo demo demo demo demo demo demo demo demo demo. \nStill doesn't feel right, no matter how much I say it.","Gwaji gwaji gwaji gwaji gwaji gwaji gwaji gwaji gwaji. \nHar yanzu bai yi daidai ba, ko sau nawa na faɗa."
+mission_trial_message4,The full version has 150% more awesome. \nHow can you live knowing you aren't fully awesome?,Cikakken nau'in ya fi ban sha'awa da 150%. \nYaya za ka rayu da sanin cewa ba ka kai cikakken burgewa ba?
+mission_trial_message5,"Fine then, be that way. \nI'd love you forever if you got the full version, but no... \n... Meanie.","To shikenan, yadda ka so. \nDa ka samu cikakken nau'in, da zan so ka har abada, amma a'a... \n... Mai rashin kirki."
+mission_trial_message6,:(,:(
+mission_trial_triedlevelup,"Sorry, you can't grow above a blue star in the demo. \nI'd fix it for you, but I'm far too underpaid...","Yi haƙuri, a nau'in gwaji ba za ka iya girma fiye da tauraro shuɗi ba. \nDa na gyara maka, amma albashina ya yi kaɗan ƙwarai..."
+mission_introplanet_message1,Planets will lose mass if they collide with things. \nPlanets need to absorb orbiting asteroids to grow.,Duniyoyi suna rasa nauyi idan sun yi karo da abubuwa. \nDole su haɗiye duwatsun sararin samaniya da ke zagayensu don su girma.
+mission_introplanet_message2,Move alongside asteroids to bring them into orbit. \nPress {0} to absorb the smallest. \nPress {1} to absorb them all.,Motsa kusa da taurarin dutse don su shiga kewayenka. \nDanna {0} don haɗiye mafi ƙanƙanta. \nDanna {1} don haɗiye su duka.
+mission_introplanet_message2x,Move alongside asteroids to bring them into orbit. \nPress {0} to absorb the smallest. \nPress {1} to absorb them all.,Motsa kusa da taurarin dutse don su shiga kewayenka. \nDanna {0} don haɗiye mafi ƙanƙanta. \nDanna {1} don haɗiye su duka.
+mission_introplanet_message2t,Move alongside asteroids to bring them into orbit. \nTap the planet to absorb all asteroids into it.,Motsa kusa da taurarin dutse don su shiga kewayenka. \nTaɓa duniya don ta haɗiye duk taurarin dutse.
+mission_introlife_message1,"Life grows on large enough planets. \nHowever you can't control it, it'll just do its own thing.","Rayuwa tana bunƙasa a duniyoyin da suka isa girma. \nAmma ba za ka iya sarrafa ta ba, za ta yi yadda take so."
+mission_introlife_message2,Nuture it and grow it and you'll find it's a helpful ally. \nSome times though it'll just be a pest.,"Ka kula da ita ka bar ta ta bunƙasa, za ta zama abokiyar taimako. \nAmma wani lokaci za ta zama abin damuwa kawai."
+mission_introstar_message1,Move across a planet to pull it into orbit. Takes a bit of practice. \nPress {0} to absorb the smallest object in your system.,Motsa kusa da duniya don jawo ta kewaye ka. Yana buƙatar ɗan atisaye. \nDanna {0} don haɗiye mafi ƙanƙantar abu a tsarinka.
+mission_introstar_message1x,Move across a planet to pull it into orbit. Takes a bit of practice. \nPress {0} to absorb the smallest object in your system.,Motsa kusa da duniya don jawo ta kewaye ka. Yana buƙatar ɗan atisaye. \nDanna {0} don haɗiye mafi ƙanƙantar abu a tsarinka.
+mission_introstar_message1t,Move across a planet to pull it into orbit. Takes a bit of practice. \nYou can drag a planet into your star to absorb it. \nOr Double tap it!,Motsa kusa da duniya don jawo ta kewaye ka. Yana buƙatar ɗan atisaye. \nZa ka iya jan duniya cikin tauraroka don haɗiye ta. \nKo ka taɓa ta sau biyu!
+mission_introstar_message2,Press {0} to absorb all the asteroids in your system. \nThat way you won't accidentally absorb a planet.,Danna {0} don haɗiye duk taurarin dutse a tsarinka. \nTa haka ba za ka haɗiye duniya bisa kuskure ba.
+mission_introstar_message2x,Press {0} to absorb all the asteroids in your system. \nThat way you won't accidentally absorb a planet.,Danna {0} don haɗiye duk taurarin dutse a tsarinka. \nTa haka ba za ka haɗiye duniya bisa kuskure ba.
+mission_introstar_message2t,Tap your star to absorb all asteroids in your system. \nTap a planet to absorb all its asteroids.,Taɓa tauraroka don haɗiye duk duwatsun sararin samaniya a tsarinka. \nTaɓa duniya don haɗiye duk duwatsun sararin samaniyarta.
+mission_introstar_message3,Use {0} and {1} to cycle through your system. \nPress {2} to absorb the currently selected planet.,Yi amfani da {0} da {1} don zagayawa tsakanin abubuwan tsarinka. \nDanna {2} don haɗiye duniyar da aka zaɓa.
+mission_introstar_message3x,Use {0} and {1} to cycle through your system. \nPress {2} to absorb the currently selected planet.,Yi amfani da {0} da {1} don zagayawa tsakanin abubuwan tsarinka. \nDanna {2} don haɗiye duniyar da aka zaɓa.
+mission_introstar_message3t,Tap the interface in the top left to cycle through your system. \nOr just tap an object to select it.,Taɓa mahadar mu'amala a sama hagu don zagayawa tsakanin abubuwan tsarinka. \nKo kawai ka taɓa abu don zaɓar shi.
+mission_introstar_message4,You can also use <Left Mouse Click> to select an object. \n<Right Mouse Click> on an object to absorb all asteroids or a planet!,Za ka iya amfani da <Left Mouse Click> don zaɓar abu. \nYi <Right Mouse Click> a kan abu don haɗiye duk taurarin dutse ko duniya!
+mission_introrespawn_message1,If you are destroyed during a mission I'll respawn you to how you were \nwhen you started the mission. I'm nice like that.,"Idan aka lalata ka yayin aiki, zan sake dawo da kai yadda kake lokacin da ka fara aikin. \nNi mai kirki ne haka."
+mission_introsaved_message1,That's a nice system you got there. \nBe a shame if anything were to happen to it...,Kana da tsari mai kyau a nan. \nDa abin tausayi ne idan wani abu ya same shi...
+mission_introsaved_message2,"You should pause and go to ""Saved Systems"" in the menu. \nThere you can save and reload systems any time! Neat!","Dakatar da wasan ka je ""Tsare-tsaren da aka Adana"" a jerin zaɓi. \nA can za ka iya adana da sake loda tsare-tsare kowane lokaci! Madalla!"
+mission_introblackhole_message1,The only thing that can defeat a black hole is an even bigger black hole! \nBlack holes larger than you will be notified with red arrows.,Abin da kaɗai zai iya kayar da baƙin rami shi ne baƙin rami mafi girma! \nKibiyoyi ja za su nuna baƙaƙen ramukan da suka fi ka girma.
+mission_assassin1_message1,I need you to do a bit of dirty work for me. \nSome rogue ships need to be brought down. Here's the first one.,Ina buƙatar ka yi mini ɗan aikin ƙazanta. \nAkwai wasu jiragen da suka yi tawaye da ake buƙatar kakkabo su. Ga na farko.
+mission_assassin1_success,"Good, good. I'll be in touch.","Madalla, madalla. Zan sake tuntuɓarka."
+mission_assassin1_dead,"Don't worry, I won't punish you for that. \nJust get back in there and finish the job. \nYou may not be able to kill it directly.","Kada ka damu, ba zan hukunta ka a kan haka ba. \nKawai ka koma ka kammala aikin. \nWataƙila ba za ka iya lalata shi kai tsaye ba."
+mission_assassin2_message1,You may need to get a bit more creative this time. \nDestroy this ship any way you can.,Wataƙila sai ka fi amfani da basira a wannan karon. \nLalata wannan jirgi ta kowace hanya da za ka iya.
+mission_assassin2_success,Great work. I think you're ready for the big leagues.,Aiki mai kyau. Ina ganin ka shirya wa manyan ƙalubale.
+mission_assassin2_dead,You may need to lure this ship into danger such as enemy ships. \nGet back in there!,"Wataƙila sai ka jawo wannan jirgi cikin haɗari, kamar tsakanin jiragen maƙiya. \nKa koma can!"
+mission_assassin3_message1,This is the hard one. Use what you have learned. \nDestroy this miserable little ship.,Wannan shi ne mai wuya. Yi amfani da abin da ka koya. \nLalata wannan ɗan jirgin marar amfani.
+mission_assassin3_success,"Excellent, you have done well. \nBut you have outlived your usefulness here.","Madalla, ka yi ƙoƙari. \nAmma amfaninka a nan ya ƙare."
+mission_assassin3_dead,Very unprofessional. But I am a patient individual. \nGet back in there and kill that ship.,Halin nan bai dace da ƙwararre ba. Amma ina da haƙuri. \nKa koma ka lalata jirgin nan.
+mission_missileavoider1_message1,"I've thought up a fun little game for you to play. \nIt's called ""don't die when I spawn missiles either side of you in a few seconds"".","Na ƙirƙiro maka ɗan wasa mai daɗi. \nSunansa ""kada ka mutu idan na samar da makamai masu linzami a ɓangarorinka biyu nan da 'yan daƙiƙu""."
+mission_missileavoider1_success,That was fun wasn't it!,An ji daɗi ko!
+mission_missileavoider1_fail,"No no no, that's not how you play!","A'a a'a a'a, ba haka ake wasan ba!"
+mission_missileavoider1_popup,Missiles Left:,Makamai Masu Linzami da Suka Rage:
+mission_missileavoider2_message1,"So, that was fun with a few missiles to avoid. \nSo in theory, it'll be HEAPS more fun with HEAPS more missiles! \nLets try.","To, guje wa 'yan makamai masu linzami ya yi daɗi. \nSaboda haka a ka'ida, da makamai MASU YAWA zai fi daɗi SOSAI! \nMu gwada."
+mission_missileavoider2_success,Great! I'll think up how to make it even more fun.,Madalla! Zan yi tunanin yadda zan sa ya fi daɗi.
+mission_missileavoider2_fail,Well that was heaps more fun for me at least.,"To, aƙalla ni na fi jin daɗinsa sosai."
+mission_stardodger_message1,"Bigger is better, we all know that. \nSo instead of throwing missiles at you, I'll throw stars at you! \nFlawless logic.","Dukanmu mun san cewa babba ya fi. \nDon haka maimakon jefa maka makamai masu linzami, zan jefa maka taurari! \nHujja marar aibi."
+mission_stardodger_success,"Well, until I figure out how to throw universes at you, \nI think we're done here.","To, har sai na gano yadda zan jefa maka duniyoyin halitta, \nina ganin mun gama a nan."
+mission_stardodger_fail,Most fun ever.,Wannan ya fi kowane daɗi.
+mission_kamikaze1_msg1_1,"Oh god, the dinosaurs on that planet have discovered space travel. \nDinosaurs in space? Yeah, we're screwed.","Ya Allah, dodannin da ke wannan duniya sun gano tafiya sararin samaniya. \nDodanni a sararin samaniya? To, mun shiga uku."
+mission_kamikaze1_msg1_2,"But wait, there is hope! Their shields are vulnerable to asteroids! \nCrash into that planet and save the universe! Timing is everything.","Amma jira, akwai bege! Garkuwoyinsu ba sa iya jure taurarin dutse! \nYi karo da duniyar nan ka ceci halitta! Lokacin yin hakan shi ne komai."
+mission_kamikaze1_msg2_1,"Heh, looks like they weren't so tough after all. \nBut oh no, another dinosaur planet! Quick, crash into it!","Heh, ashe ba su da ƙarfi haka ba. \nAmma wayyo, wata duniyar dodanni kuma! Maza, ka yi karo da ita!"
+mission_kamikaze1_success,"The universe is safe once again. \nOn behalf of the 10 quadrillion life forms that live here, thank you.","Duniyar halitta ta sake tsira. \nA madadin halittu masu rai tiriliyan 10,000 da ke nan, na gode."
+mission_kamikaze1_dead,This mission is too important to punish you for death! \nNow get in there and crash into that planet! Timing is everything.,"Wannan aiki ya yi muhimmanci sosai, don haka ba zan hukunta ka don mutuwa ba! \nYanzu ka shiga ka yi karo da duniyar nan! Lokaci shi ne komai."
+mission_kamikaze2_msg1_1,It turns out the dinosaur planet you destroyed before was just a scout. \nWe have now located the dinosaur home system.,Ashe duniyar dodannin da ka lalata a baya mai leƙen asiri ce kawai. \nYanzu mun gano tsarin da dodannin suka fito.
+mission_kamikaze2_msg1_2,Head over to the forward command post. \nI'll have more instructions for you when you get there.,Je zuwa cibiyar umarni ta gaba. \nIdan ka isa zan ba ka ƙarin umarni.
+mission_kamikaze2_msg2_1,"I'll send in the troops to distract the enemy. \nUse our secret weapon, a dark matter asteroid, to destroy the system.","Zan tura sojoji su ɗauke hankalin maƙiyi. \nYi amfani da makaminmu na sirri, dutsen sararin samaniya na abu mai duhu, don lalata tsarin."
+mission_kamikaze2_msg2_2,"Be careful, it will destroy anything near it when it is destroyed. \nDestroy the dinosaurs, then return to base.","Yi hankali, idan aka lalata shi zai lalata duk abin da ke kusa da shi. \nLalata dodannin, sannan ka koma sansani."
+mission_kamikaze2_msg3_1,"That's it! Now, back to the command post!",Haka ne! Yanzu koma cibiyar umarni!
+mission_kamikaze2_success,"It's over, it's finally over. \nNever will the dinosaurs terrorize asteroid kind again.","An gama, ƙarshe an gama. \nDodanni ba za su sake razana dangin taurarin dutse ba."
+mission_kamikaze2_dead,This mission is too important to tolerate death. \nCome back when you are ready.,Wannan aiki ya yi muhimmanci sosai da ba za a yarda ka mutu ba. \nKa dawo idan ka shirya.
+mission_bestfriend_message1,Your bestest friend asteroid in the whole wide world is back in town! \nBut they need your help!,"Abokinka mafi so, dutsen sararin samaniya, ya dawo! \nAmma yana buƙatar taimakonka!"
+mission_bestfriend_message2,Help your friend become a planet. \nIt's the least you can do after all they've done for you in the past.,Taimaka wa abokinka ya zama duniya. \nWannan shi ne mafi ƙarancin abin da za ka yi bayan duk abin da ya yi maka a baya.
+mission_bestfriend_success,You are a true friend.,Kai aboki ne na gaskiya.
+mission_bestfriend_dead,"You've let your bestest friend down. \nBut worse, you've let yourself down...","Ka kunyata babban abokinka. \nAbin da ya fi muni, ka kunyata kanka..."
+mission_bestfriend_fail2,They trusted you and that is how you repay them... \nYou sir are a monster.,"Ya amince da kai, ga yadda ka saka masa... \nKai dai abin tsoro ne."
+mission_bestfriend_popup,Best Friend Mass:,Nauyin Babban Aboki:
+mission_xenosplanet1_message1,Looks like a group of those pesky white nomads are after you. \nDefend yourself!,Da alama wasu fararen makiyaya masu damuwa suna farautarka. \nKare kanka!
+mission_xenosplanet1_success,You have such sexy beaches. \nNo wonder they want to 'settle' on you...,"Kana da rairayin bakin teku masu jan hankali sosai. \nBa mamaki suna son ""zama"" a kanka..."
+mission_xenosplanet1_fail,Looks like they're too rough for you!,Da alama sun fi ƙarfinka!
+mission_xenosplanet2_message1,Looks like those ships didn't get the message before. \nWatch out!,Da alama jiragen nan ba su fahimci saƙon da ba. \nYi hankali!
+mission_xenosplanet2_success,"Look at you, flaunting your huge... mountains. \nThey can't help it!",Dubi yadda kake nuna manyan... duwatsunka. \nBa za su iya daurewa ba!
+mission_xenosplanet2_fail,More self-defense classes for you I think!,Ina ganin kana buƙatar ƙarin darussan kare kai!
+mission_xenosplanet3_message1,"Uh oh, those ships are making one last try! \nMake it known that you're already taken!","Wayyo, jiragen nan suna ƙoƙari na ƙarshe! \nKa sanar da su cewa kana da abokin zama!"
+mission_xenosplanet3_success,You're a strong independent planet in a star's world! \nNo one's gonna get you down! Well done!,Kai duniya ce mai ƙarfi kuma mai cin gashin kanta a duniyar taurari! \nBabu wanda zai karya ka! Ka yi kyau!
+mission_xenosplanet3_fail,"Annnnd... now you're pregnant. \n... Wait, what?","Kuma... yanzu kana da ciki. \n... Jira, me?"
+mission_duelplanet1_message1,Here is a planet full of skunks. \nI need you to exterminate it.,Ga duniya cike da dabbobin skunk. \nIna son ka kawar da su.
+mission_duelplanet1_success,"And they're dead. \nWhat if I told you that there were no skunks, just cute kitties? \nWould you have still killed them?","Yanzu sun mutu. \nIdan na gaya maka cewa babu skunk, 'yan kyanwa masu kyau ne kawai? \nDa har yanzu za ka kashe su?"
+mission_duelplanet1_fail,"Oh boy, their stench really got to you.","Kai, warinsu ya dame ka sosai."
+mission_duelplanet1_run,"No need to run, they don't smell that bad.","Babu buƙatar gudu, ba su da wari haka."
+mission_duelplanet2_message1,"Here's a cute kitty star system. But are they really? \nYou have a choice, destroy the planets or run away.",Ga tsarin taurari mai 'yan kyanwa masu kyau. Amma haka suke kuwa? \nZa ka iya zaɓar lalata duniyoyin ko ka gudu.
+mission_duelplanet2_msgdestroy,"Did you hear that? What was that? \nSounded like a foul, disgusting skunk dying.",Ka ji haka? Mene ne wancan? \nYa yi kamar dabbar skunk mai wari da banƙyama tana mutuwa.
+mission_duelplanet2_success,"Can you see what the life actually is? I can't. \nIt's whatever you want it to be I guess, you can never find out at this scale. \nExperiment passed.","Kana ganin ainihin irin rayuwar nan? Ni ban gani ba. \nIna tsammani duk abin da kake so ne, ba za ka taɓa sani a wannan ma'auni ba. \nAn wuce gwajin."
+mission_duelplanet2_fail,Experimental Findings: Inconclusive.,Sakamakon Gwaji: Ba a tabbatar ba.
+mission_duelplanet2_save,"You have saved them! \nWell done, you passed the test.","Ka cece su! \nMadalla, ka ci jarabawar."
+mission_pruning1_message1,This solar system sculpture is over 150 trillion years old. \nIt is a divine example of neo-cosmological design.,Wannan sassaken tsarin rana yana da shekaru fiye da tiriliyan 150. \nMisali ne na allahntaka na sabon tsarin ƙirar sararin samaniya.
+mission_pruning1_message2,"Clear all the dirty asteroid moons from this piece. \nBut do not touch anything else, not even slightly.",Cire duk ƙazaman watannin taurarin dutse daga wannan aiki. \nAmma kada ka taɓa wani abu dabam ko kaɗan.
+mission_pruning1_success,"Ahh, a priceless piece restored to perfection. \nThe eyes of many will thank you.","Ah, an gyara wannan aiki mai ƙima marar misaltuwa zuwa kamala. \nIdanu da yawa za su gode maka."
+mission_pruning1_fail,"Now is not the time for your ""suicide"" performance art!","Yanzu ba lokacin fasahar wasan kwaikwayon ""kashe kai"" ba ne!"
+mission_pruning1_fail_destroyed,How could you? Do you have any idea what the restoration bill will be?,Yaya ka yi haka? Ka san kuɗin gyaran da zai ci kuwa?
+mission_orbitfixer_message1,I accidentally set up this avant-garde piece wrong. \nAll the orbits need to be going anti-clockwise! Please fix it! \nNo punishment for destroying yourself.,Na yi kuskuren tsara wannan aikin fasaha na zamani. \nDuk abubuwan da ke kewayawa dole su juya akasin alkiblar agogo! Don Allah ka gyara! \nBabu hukunci idan ka lalata kanka.
+mission_orbitfixer_success,Interactive art at its finest. \nThank you for participating.,Fasahar hulɗa a kololuwarta. \nNa gode da shiga.
+mission_orbitfixer_fail,The world has lost its finest beauty at the hands of an oaf.,Duniya ta rasa kyawunta mafi daraja a hannun sakarai.
+mission_pruning2_message1,"Sigh, some philistine lifeforms are at it again. \nThey have taken residence in one of my finest sculptures.","Kai, wasu halittu marasa son fasaha sun sake farawa. \nSun zauna a ɗaya daga cikin sassakena mafi kyau."
+mission_pruning2_message2,"Quickly, reduce the mass on those planets so no life can live there! \nBut don't destroy or lose anything! This art is irreplaceable!","Maza, rage nauyin waɗannan duniyoyi don kada wata halitta ta iya zama a can! \nAmma kada ka lalata ko ka rasa komai! Ba a iya maye gurbin wannan fasahar!"
+mission_pruning2_success,"Ah, simply divine, the work of the gods!","Ah, abin allahntaka, aikin alloli!"
+mission_pruning2_fail,How droll.,Abin dariya ne.
+mission_pruning2_fail2,You're one of them aren't you! Fiend! \nAway with you!,Kai ma ɗaya daga cikinsu ne ko! Mugun! \nKa tafi daga nan!
+mission_untouchableplanet_message1,"Good news dude, I've found an audition for you!","Labari mai daɗi aboki, na samo maka wurin gwajin ɗaukar 'yan wasa!"
+mission_untouchableplanet_message2,"But be careful, don't touch anything or your equipment will break! \nDon't worry about ships though, those scorch marks clean easy.","Amma yi hankali, kada ka taɓa komai ko kayan aikinka za su karye! \nKada ka damu da jiragen, alamun ƙonarsu suna gogewa da sauƙi."
+mission_untouchableplanet_success,"Alright! You got the gig! You're going to be.... the stage! \nYeah, I know, not the best job, but oh well, better than nothing.","To! Ka samu aikin! Za ka zama... dandali! \nNa sani, ba aiki mafi kyau ba ne, amma ya fi rashin komai."
+mission_untouchableplanet_fail,"Come on, we can't present you like that!","Kai, ba za mu iya gabatar da kai haka ba!"
+mission_planetdodger_message1,"Right! All is ready, finish reading this message and start the show! \nWatch out for crazy fans though, they might want to get on the stage!","To! Komai ya shirya, ka gama karanta saƙon ka fara wasan kwaikwayo! \nAmma ka kula da mahaukatan masoya, wataƙila su so hawa dandali!"
+mission_planetdodger_success,"Man, that was so awesome. What a great show. \nNice work.","Kai, wannan ya yi daɗi ƙwarai. Wasa mai kyau. \nMadalla."
+mission_planetdodger_fail,"Oh come on, it was just getting good! It's ruined now...","Kai mana, yanzu ne ya fara yin daɗi! Yanzu an ɓata shi..."
+mission_duelstar2_message1,"Okay kid, think you can be the champ? \nTake down this star system. Lets see what you can do.","To saurayi, kana ganin za ka iya zama zakara? \nKa kayar da wannan tsarin taurari. Mu ga abin da ka iya."
+mission_duelstar2_success,"You have your first victory. But don't get cocky, long road ahead.","Ka samu nasararka ta farko. Amma kada ka yi girman kai, akwai doguwar hanya a gaba."
+mission_duelstar2_fail,That's what I thought.,Na san haka.
+mission_duelstar2_run,You'll never become the champ by running kid.,"Ba za ka taɓa zama zakara ta hanyar gudu ba, saurayi."
+mission_duelstar3_message1,"Time to go pro, here's your first professional bout. \nMake me proud kid.","Lokaci ya yi ka zama ƙwararre, ga fafatawarka ta farko ta ƙwararru. \nKa sa in yi alfahari, saurayi."
+mission_duelstar3_success,"Well, you've nearly topped the charts in your weight division. \nNearly...","To, kusan ka hau saman jerin masu nauyinka. \nKusan..."
+mission_duelstar3_fail,"Eh, don't worry about it kid. \nNo one can see your failure in the black.","Eh, kada ka damu saurayi. \nBabu wanda zai ga gazawarka a cikin duhu."
+mission_duelstar3_run,"Yeah, go on, keep running... coward.","Eh, ka ci gaba da gudu... matsoraci."
+mission_duelstar4_message1,"Well kid, this is it. Fighting the champion. \nYou think you got what it takes?","To saurayi, ga shi nan. Za ka yi faɗa da zakara. \nKana ganin kana da abin da ake buƙata?"
+mission_duelstar4_success,All hail the new champion!,A girmama sabon zakara!
+mission_duelstar4_fail,You were never gonna win kid. Glad I put money on the other guy.,Ba ka da damar yin nasara tun farko saurayi. Na ji daɗin na yi fare da ɗayan.
+mission_duelstar4_run,You are a disgrace to the sport. \nWinners don't run.,Kai abin kunya ne ga wannan wasa. \nMasu nasara ba sa gudu.
+mission_xenosstar1_message1,"Watch out, ALIENS!!!!!!!","Yi hankali, HALITTUN SARARIN SAMANIYA!!!!!!!"
+mission_xenosstar1_success,"Phew, that was close. Are they even aliens? I dunno.","Kai, da ƙyar. Shin ma halittun sararin samaniya ne? Ban sani ba."
+mission_xenosstar1_fail,They got you.,Sun kama ka.
+mission_xenosstar2_message1,More aliens! They're probably after your resources!,Ƙarin halittun sararin samaniya! Wataƙila suna neman albarkatunka!
+mission_xenosstar2_success,Mission Accomplished.,An Kammala Aiki.
+mission_xenosstar2_fail,Looks like those missiles got to you.,Da alama makaman nan masu linzami sun same ka.
+mission_xenosstar3_message1,"Wait, the war isn't over! Here they come again!","Dakata, yaƙin bai ƙare ba! Ga su suna zuwa kuma!"
+mission_xenosstar3_success,"Well, all the aliens are dead. Is that what peace is? \nOh well, whatever works.","To, duk halittun sararin samaniya sun mutu. Shin haka ake cewa zaman lafiya? \nTo shikenan, duk abin da ya yi aiki."
+mission_xenosstar3_fail,You give in far too easily.,Kana haƙura da wuri fiye da kima.
+mission_lifeprotector1_msg1_1,You wish to join the Brethren of the Holy Hole? \nYour first task is that of the missionary.,Kana son shiga cikin ’Yan’uwan Baƙin Rami Mai Tsarki? \nAikinka na farko shi ne wa’azi.
+mission_lifeprotector1_msg1_2,Convert this small planet by showing you can protect it. \nGo find it now.,Ka jawo wannan ƙaramar duniya zuwa gare ka ta hanyar nuna cewa za ka iya kare ta. \nJe ka neme ta yanzu.
+mission_lifeprotector1_msg2_1,"Protect that planet, brother star! \nShow it why it should trust you!","Ka kare wannan duniya, ɗan’uwa tauraro! \nKa nuna mata dalilin da ya sa ta amince da kai!"
+mission_lifeprotector1_success,You have shown why your way is the righteous way. \nMany a planet will flock to you!,Ka nuna dalilin da ya sa hanyarka ita ce hanyar da ta dace. \nDuniyoyi da yawa za su biyo ka!
+mission_lifeprotector1_fail,"That is not how you show strength, brother...","Ba haka ake nuna ƙarfi ba, ɗan’uwana..."
+mission_lifeprotector1_deadplanet,How can you be trusted with followers if you cannot protect just one?,Ta yaya za a ba ka mabiya idan ba za ka iya kare ko ɗaya ba?
+mission_untouchablestar_msg1_1,You will need to have at least 4 planet followers \nbefore you can start this mission. Collect them now or abort.,Dole ne ka kasance da aƙalla duniyoyi 4 masu bin ka \nkafin ka fara wannan aiki. Ka tattara su yanzu ko ka janye.
+mission_untouchablestar_msg2_1,"Your next test brother star, is that of the pilgrimage. \nYou must travel to far off places and protect your followers.","Jarabawarka ta gaba, ɗan’uwa tauraro, ita ce aikin hajji. \nDole ne ka yi tafiya zuwa wurare masu nisa ka kuma kare mabiyanka."
+mission_untouchablestar_msg2_2,"Don't let any asteroids, planets or stars collide with your system. \nIf you ever have less than 4 planet followers, you will fail.","Kada ka bari duwatsun sararin samaniya, duniyoyi ko taurari su yi karo da tsarinka. \nIdan duniyoyin da ke bin ka suka gaza kaiwa 4 a kowane lokaci, za ka gaza."
+mission_untouchablestar_success,You have protected your followers and made it to the destination. \nYou have done well brother.,"Ka kare mabiyanka kuma ka isa inda za ka. \nKa yi ƙoƙari, ɗan’uwana."
+mission_untouchablestar_success10,You managed to protect 10 followers! Remarkable! \nThe holy hole has rewarded you by blessing your followers.,Ka iya kare mabiya 10! Abin mamaki! \nBaƙin rami mai tsarki ya saka maka da yi wa mabiyanka albarka.
+mission_untouchablestar_fail,"You must protect your followers brother, do not let harm come to them!","Dole ne ka kare mabiyanka, ɗan’uwana, kada ka bari wani abu ya same su!"
+mission_untouchablestar_failmany,Do not attempt to protect more followers than you are able! \nYou are not strong enough to protect so many!,Kada ka yi ƙoƙarin kare mabiya fiye da ƙarfinka! \nBa ka da ƙarfin kare su da yawa haka!
+mission_untouchablestar_lostplanet,You need at least 4 followers to complete this mission!,Kana buƙatar aƙalla mabiya 4 don kammala wannan aiki!
+mission_stripperstar_message1,You have shown yourself to be worthy. You may now meet the holy hole. \nHonor it by feeding it 6 of your followers. \nYou may need to convert more.,Ka nuna cewa ka cancanta. Yanzu za ka iya haɗuwa da baƙin rami mai tsarki. \nKa girmama shi ta hanyar ciyar da shi da mabiya 6 naka. \nWataƙila sai ka jawo ƙarin mabiya.
+mission_stripperstar_success,"Your sacrifices have been accepted. \nYou have passed all the tests, brother star. Welcome.","An karɓi hadayunka. \nKa tsallake dukkan jarabawa, ɗan’uwa tauraro. Barka da zuwa."
+mission_stripperstar_fail,You dare fail in front of your god? \nFor shame...,Kana da ƙarfin halin faɗuwa a gaban allahnka? \nA kunyarka...
+mission_stripperstar_fail_hole,........................................................... \n............................................................ \n..............................................................,........................................................... \n............................................................ \n..............................................................
+mission_stripperstar_fail_suck,Do not get too close to our god! His power will consume you!,Kada ka kusanci allahnmu sosai! Ƙarfinsa zai haɗiye ka!
+mission_stripperstar_popup,Sacrifices:,Hadayu:
+mission_planetstealer1_msg1_1,I'm planning a big heist and I need you to get something for me. \nA guard has a security swipe card planet that we need.,Ina shirin babbar sata kuma ina buƙatar ka samo min wani abu. \nWani mai gadi yana da duniya mai matsayin katin shiga na tsaro da muke buƙata.
+mission_planetstealer1_msg1_2,You'll need to take the swipe card planet quickly. \nAs soon as you take it they'll send in backup.,Dole ne ka ɗauki duniyar katin shiga da sauri. \nDa zarar ka ɗauke ta za su turo ƙarin jami’an tsaro.
+mission_planetstealer1_msg2_1,Yes! Now quickly bring it to our scanning facility!,Haka ne! Yanzu ka kawo ta cibiyar bincikenmu da sauri!
+mission_planetstealer1_msg3_1,"Well, you've destroyed all the security. \nNow hurry up!","To, ka lalata duk masu tsaron. \nYanzu ka yi sauri!"
+mission_planetstealer1_success,"Great work, we have what we needed. \nWe'll be in touch.","Aiki mai kyau, mun sami abin da muke buƙata. \nZa mu sake tuntuɓarka."
+mission_planetstealer1_fail_dead,"Oh well, at least replacing you will be easy.","To, aƙalla zai yi sauƙi a sami wanda zai maye gurbinka."
+mission_planetstealer1_fail_swipe,You see that thing that you did just there... \nDon't do it again...,Ka ga abin da ka yi yanzu... \nKada ka sake yi...
+mission_planetstealer1_fail_lost,Be careful with it! You must have it in orbit!,Ka kula da ita! Dole ne ka riƙe ta a kewayenka!
+mission_planetstealer1_fail_lostcom,"Where is it? You don't have it.... \nLook, just get another swipe card later...","Ina take? Ba ta hannunka.... \nTo, sai ka samo wani katin shiga daga baya..."
+mission_planetstealer2_msg1_1,That swipe card planet has given us access to the security center. \nWe will need those passwords and instructions to get any further.,Waccan duniya mai matsayin katin shiga ta ba mu damar shiga cibiyar tsaro. \nMuna buƙatar waɗancan kalmomin sirri da umarni don ci gaba.
+mission_planetstealer2_msg1_2,Planets orbiting stars around here have some sort of security mainframe. \nGet any 3 stolen planets in orbit and we'll have all the data we need.,"Duniyoyin da ke kewaye da taurari a nan suna da wata babbar kwamfutar tsaro. \nKa sa kowace duniyoyi 3 da aka sata su shiga kewayenka, za mu sami duk bayanan da muke buƙata."
+mission_planetstealer2_success,"Excellent, that's what we needed. The team is all clear to go. \nWe'll need you again soon when we need to escape.","Madalla, wannan ne muke buƙata. Tawagar ta shirya tafiya. \nBa da daɗewa ba za mu sake buƙatarka idan lokacin tserewa ya yi."
+mission_planetstealer2_fail_dead,You've let the team down.,Ka kunyata tawagar.
+mission_planetstealer2_popup,Stolen Planets:,Duniyoyin da Aka Sata:
+mission_getaway_message1,"Target has been successfully secured, but this place is alarmed. \nThe police will get here fast, so you'll need to evade them. \nDon't get lost or destroyed!","Mun sami abin da muke nema, amma akwai ƙararrawar tsaro a nan. \n’Yan sanda za su iso da sauri, don haka dole ka guje musu. \nKada ka ɓace ko a lalata ka!"
+mission_getaway_success,That's it! We've escaped!! \nWE DID IT DUDE!!!! WE DID IT!!!!!!,Shi ke nan! Mun tsere!! \nMUN YI NASARA ABOKI!!!! MUN YI NASARA!!!!!!
+mission_getaway_fail,Great.... we've been caught and arrested.... \nIn a few billion years when we've served our jail time we'll try again...,Madalla.... an kama mu an tsare mu.... \nBayan shekaru biliyan kaɗan idan mun gama zaman kurkuku za mu sake gwadawa...
+mission_getaway_offroad,"You've evaded them, I guess, but now we're totally lost. \n.........","Ina ganin ka tsere musu, amma yanzu mun ɓace gaba ɗaya. \n........."
+mission_finalbossmessage_message1,"Well bugger me, you've done all my tasks.","Kai, ka gama duk ayyukana."
+mission_finalbossmessage_message2,As a reward I can give you special god powers!,A matsayin lada zan iya ba ka iko na musamman na allah!
+mission_finalbossmessage_message3,Just step on over to my office and I'll sort you out.,"Ka zo ofishina kawai, zan shirya maka komai."
+mission_finalbossmessage_message4,You'll need to be a star first though. \nOnly works for stars.,Amma sai ka fara zama tauraro. \nYana aiki ne ga taurari kawai.
+mission_finalboss_msg1_1,Yeah.... Turns out giving you special god powers is a lot of paperwork...... \nInstead I'll just destroy you. Easier for us both I'd say.,E.... Ashe ba ka iko na musamman na allah yana buƙatar takardu da yawa...... \nGwamma kawai in lalata ka. Hakan ya fi sauƙi gare mu duka.
+mission_finalboss_msg2_1,"Ha, you won't get anywhere doing that!","Ha, yin haka ba zai kai ka ko’ina ba!"
+mission_finalboss_msg2_2,"Pfft, I didn't even need that star. It was holding me back.","Tofa, ban ma buƙatar wancan tauraron ba. Hana ni ci gaba kawai yake yi."
+mission_finalboss_msg2_3,sif,Ko kaɗan.
+mission_finalboss_msg2_4,"Hey, look over there! Squirrel nuggets!","Kai, duba can! Ƙananan gutsattsarin kurege!"
+mission_finalboss_msg2_5,Stop that!,Ka daina haka!
+mission_finalboss_msg2_6,Uh oh.,Kai!
+mission_finalboss_fail,"Sorry, my office isn't open to the dead.","Yi haƙuri, ofishina ba ya buɗe ga matattu."
+mission_finalboss_fail2,Running away scared are we? Ha ha ha ha.,Kana gudu don tsoro ko? Ha ha ha ha.
+mission_finalboss_abort,Lame.,Banza.
+mission_finalboss_cheat,No cheating!,Kada a yi yaudara!
+challenges_title,Challenge Missions:,Ayyukan Ƙalubale:
+challenges_secondtitle,Previous Challenge:,Ƙalubalen Baya:
+challenges_asteroid,Asteroid Challenges,Ƙalubalen Dutsen Sararin Samaniya
+challenges_planet,Planet Challenges,Ƙalubalen Duniyoyi
+challenges_star,Star Challenges,Ƙalubalen Taurari
+challenges_multistar,Multi-Star Challenges,Ƙalubalen Taurari da Yawa
+challenges_blackhole,Black Hole Challenges,Ƙalubalen Baƙin Rami
+challenges_god,God Challenges,Ƙalubalen Allah
+challenges_dark,???? Challenges,Ƙalubalen ????
+challenges_asteroid_lock,You need to have played as an asteroid first.,Sai ka fara wasa a matsayin dutsen sararin samaniya.
+challenges_planet_lock,You need to have played as a planet first.,Sai ka fara wasa a matsayin duniya.
+challenges_star_lock,You need to have played as a star first.,Sai ka fara wasa a matsayin tauraro.
+challenges_multistar_lock,You need to have played as a multi-star first.,Sai ka fara wasa a matsayin tsarin taurari da yawa.
+challenges_blackhole_lock,You need to have played as a black hole first.,Sai ka fara wasa a matsayin baƙin rami.
+challenges_god_lock,You need to unlock god options first.,Sai ka fara buɗe Zaɓuɓɓukan Allahntaka.
+challenges_dark_lock,You need to beat the story missions without god options first.,Sai ka fara kammala ayyukan labari ba tare da Zaɓuɓɓukan Allahntaka ba.
+challenges_asteroid_title,Asteroid Challenges:,Ƙalubalen Dutsen Sararin Samaniya:
+challenges_planet_title,Planet Challenges:,Ƙalubalen Duniyoyi:
+challenges_star_title,Star Challenges:,Ƙalubalen Taurari:
+challenges_multistar_title,Multi-Star Challenges:,Ƙalubalen Taurari da Yawa:
+challenges_blackhole_title,Black Hole Challenges:,Ƙalubalen Baƙin Rami:
+challenges_god_title,God Challenges:,Ƙalubalen Allah:
+challenges_dark_title,Dark Matter Challenges:,Ƙalubalen Abu Mai Duhu:
+challenges_description,Challenges are special scenarios with custom starting systems. \nYou will respawn back as your original system when done. \nGod Options will be ignored.,Ƙalubale yanayi ne na musamman da tsarin farawa na kansu. \nIdan ka gama za ka dawo a matsayin tsarinka na asali. \nZa a yi watsi da Zaɓuɓɓukan Allahntaka.
+challenges_easy,Easy:,Mai Sauƙi:
+challenges_medium,Medium:,Matsakaici:
+challenges_hard,Hard:,Mai Wuya:
+challenges_best,Best:,Mafi Kyau:
+challenges_incomplete,Incomplete,Bai Kammala Ba
+challenges_popup,\nAre you sure you want to start this challenge?,\nKa tabbata kana son fara wannan ƙalubalen?
+challenges_alreadyinmission,You are already playing a mission! \nFinish or abort it first! (See 'Controls').,Kana cikin wani aiki tuni! \nKa gama shi ko ka janye tukuna! (Duba 'Sarrafa').
+challenges_denied,Cannot play challenge missions at this time.,Ba za a iya yin ayyukan ƙalubale a yanzu ba.
+challenges_triedtosetphysicspopup,Cannot adjust god options during a Challenge Mission.,Ba za ka iya canja Zaɓuɓɓukan Allahntaka yayin aikin ƙalubale ba.
+challenges_newhighscore,New High Score!,Sabon Mafi Girman Maki!
+challenges_latestscore,Latest Score:,Makin Baya-bayan Nan:
+challenges_latestfail,Fail,An Gaza
+challenges_abort,Challenge mission aborted. \nRespawning to original player state.,An janye aikin ƙalubale. \nAna mayar da kai yanayinka na asali.
+challenges_respawn,Manual respawn activated. \nChallenge mission aborted.,An kunna dawowa da hannu. \nAn janye aikin ƙalubale.
+challenges_destroyed,Player destroyed. Mission failed.,An lalata ɗan wasa. An kasa aikin.
+challenges_controlchange,No cheating! Stay as the object you started as.,Babu yaudara! Ka ci gaba da kasancewa irin abin da ka fara da shi.
+challenges_pass,Challenge mission passed!,An kammala aikin ƙalubale!
+challenge_units_hits,Hits,Bugu
+challenge_units_stolen,Stolen,Waɗanda Aka Sata
+challenge_units_time,Time,Lokaci
+challenge_units_timeleft,Time Left,Lokacin da Ya Rage
+challenge_units_kills,Kills,Waɗanda Aka Kashe
+challenge_units_damage,Damage,Lalacewa
+challenge_units_collisions,Collisions,Karo
+challenge_units_points,Points,Maki
+challenge_cantleavecircle,You can't leave the circle! Mission failed.,Ba za ka iya fita daga da’irar ba! An kasa aikin.
+challenge_concertencore_name,Concert Encore,Ƙarin Waƙar Kide-kide
+challenge_concertencore_description,The fans demand an encore! Try and take as few hits as possible!,Masoya suna son ƙarin waƙa! Ka yi ƙoƙarin guje wa bugun da zai same ka gwargwadon iyawa!
+challenge_concertencore_unlock,Beat the story mission 'Concert' to unlock this challenge!,Ka kammala aikin labari 'Bikin Waƙa' don buɗe wannan ƙalubalen!
+challenge_planetsurvival_name,Planet Survival,Tsirar Duniya
+challenge_planetsurvival_description,Get as many nomad kills as you can in 60 seconds!,Ka kashe yawo-da-gari da yawa gwargwadon iyawarka cikin daƙiƙa 60!
+challenge_stayyoung_name,Stay Young,Ka Kasance Matashi
+challenge_stayyoung_description,Don't grow into a planet for as long as possible! \nDon't leave the circle!,Kada ka girma ka zama duniya na tsawon lokacin da za ka iya! \nKada ka fita daga da’irar!
+challenge_planetstealer_name,Planet Stealer,Ɓarawon Duniyoyi
+challenge_planetstealer_description,"Explore and steal as many planets as you can from other stars. \nAs soon as you lose a stolen planet, challenge over. \nNo collision damage.","Ka yi bincike ka saci duniyoyi da yawa gwargwadon iyawarka daga wasu taurari. \nDa zarar ka rasa duniyar da ka sata, ƙalubalen ya ƙare. \nBabu lalacewa daga karo."
+challenge_getawayagain_name,Getaway Again,Sake Tserewa
+challenge_getawayagain_description,Getaway time again! Try to take as little damage as possible!,Lokacin tserewa ya yi kuma! Ka yi ƙoƙarin rage lalacewa gwargwadon iyawa!
+challenge_getawayagain_unlock,Beat the story mission 'Heist' to unlock this challenge!,Ka kammala aikin labari 'Fashi' don buɗe wannan ƙalubalen!
+challenge_darkdodger_name,Dark Dodger,Guje wa Duhu
+challenge_darkdodger_description,Avoid the dark matter asteroids for as long as possible. \nDon't leave the circle!,Ka guji duwatsun abu mai duhu na tsawon lokacin da za ka iya. \nKada ka fita daga da’irar!
+challenge_atom_name,Atom,Atom
+challenge_atom_description,Knock the red planets out of the circle. \nKeep the blue planets in the circle. \nNo collision damage.,Ka ture jajayen duniyoyi daga da’irar. \nKa riƙe shuɗayen duniyoyi a cikin da’irar. \nBabu lalacewa daga karo.
+challenge_atom_fail,Don't let the blue planet out of the circle!,Kada ka bari shuɗiyar duniya ta fita daga da’irar!
+challenge_slingshot_name,Slingshot,Majajjawa
+challenge_slingshot_description,Travel outwards through a sea of black holes.,Yi tafiya zuwa waje ta cikin tekun baƙaƙen ramuka.
+challenge_starduel_name,Chaos Duel,Karawar Hargitsi
+challenge_starduel_description,A duel of epic proportions. \nDestroy the opposing system in the fastest possible time.,Wata karawa mai girma. \nKa lalata tsarin abokin karawa da sauri gwargwadon iko.
+challenge_geometry_name,Zombie Geometry,Lissafin Siffofin Matattu
+challenge_geometry_description,Survive as long as you can.,Ka tsira na tsawon lokacin da za ka iya.
+challenge_snowfight_name,Snowball Fight,Yaƙin Ƙwallon Ƙanƙara
+challenge_snowfight_description,Gain a point by hitting the enemy star with an ice planet. \nLose a point if you get hit by an ice planet! \nFinishes when either star loses all their planets.,Samun maki ɗaya ta hanyar bugun tauraron abokan gaba da duniyar ƙanƙara. \nZa ka rasa maki ɗaya idan duniyar ƙanƙara ta buge ka! \nYa ƙare idan ɗaya daga cikin taurarin ya rasa duk duniyoyinsa.
+challenge_snowfight_run,Don't run away!,Kada ka gudu!
+challenge_snowfight_destroy,That's just not sporting now is it.,Wannan ba wasan adalci ba ne ko?
+objective_supremacy_name,Supremacy,Fin Ƙarfi
+objective_supremacy_description,As a star have an orbiting life planet with 100 kills.,"A matsayin tauraro, ka kasance da duniya mai rai a kewaye da kai wadda ta kashe 100."
+objective_asteroidnursery_name,Asteroid Nursery,Rainon Ƙananan Duwatsu
+objective_asteroidnursery_description,Have 15 asteroid moons around your planet.,Ka kasance da ƙananan duwatsu 15 a matsayin watanni kewaye da duniyarka.
+objective_bigcrunch_name,Big Crunch,Babban Rushewa
+objective_bigcrunch_description,Grow so large you absorb the whole universe.,Ka girma har ka haɗiye dukkan sararin samaniya.
+objective_betrayal_name,Betrayal,Cin Amana
+objective_betrayal_description,Grow to a black hole from a multi star system.,Daga tsarin taurari da yawa ka girma ka zama baƙin rami.
+objective_entity_name,The Entity,Wannan Halitta
+objective_entity_description,What is the entity?,Mene ne wannan halitta?
+objective_superclock_name,Super Clock,Babban Agogo
+objective_superclock_description,Get 10 planets in your system orbiting clockwise.,Ka sa duniyoyi 10 a tsarinka su kewaya kamar tafiyar hannun agogo.
+objective_overcrowding_name,Overcrowding,Cunkoso
+objective_overcrowding_description,Get the maximum possible life in your system.,Ka tara rai gwargwadon iyawa a tsarinka.
+objective_elite_name,Elite,Zababbu
+objective_elite_description,Make a 6 star system.,Ka gina tsarin taurari 6.
+objective_speedcycle_name,Speed Cycle,Zagayen Sauri
+objective_speedcycle_description,Go from Big Bang to Big Crunch in under 20 minutes. No god options or respawning in a menu.,Daga Babban Fashewa zuwa Babban Rushewa cikin ƙasa da minti 20. Kada ka yi amfani da Zaɓuɓɓukan Allahntaka ko ka sake bayyana daga menu.
+objective_flyingblind_name,Flying Blind,Jirgin Makaho
+objective_flyingblind_description,Go from a brand new black hole to Big Crunch without dying or respawning. No god options.,Daga sabon baƙin rami zuwa Babban Rushewa ba tare da mutuwa ko sake bayyana ba. Kada ka yi amfani da Zaɓuɓɓukan Allahntaka.
+objective_gentle_name,Gentle But Firm,Mai Laushi Amma Ƙarfi
+objective_gentle_description,"Complete the 2nd part of the ""Fine Art"" mission without dying and without evolved life on your planet or god options.","Ka kammala sashe na 2 na aikin 'Kyakkyawar Fasaha' ba tare da mutuwa, rai mai ci gaba a duniyarka ko Zaɓuɓɓukan Allahntaka ba."
+objective_ninja_name,Ninja,Ninja
+objective_ninja_description,"Complete each of the ""Assassin"" mission parts without dying and no god options.",Ka kammala kowane sashe na aikin 'Mai Kisan Gilla' ba tare da mutuwa ko amfani da Zaɓuɓɓukan Allahntaka ba.
+objective_igotthis_name,I Got This,Zan Iya
+objective_igotthis_description,"Kill all the attacking ships in the first part of the ""Heist"" mission before completing it. No god options.",Ka lalata duk jiragen da ke kai hari a sashe na farko na aikin 'Fashi' kafin ka kammala shi. Kada ka yi amfani da Zaɓuɓɓukan Allahntaka.
+objective_hoboStar_name,Hobo Star,Tauraron Ɗan Yawo
+objective_hoboStar_description,"Start the 3rd part of the ""Duel"" mission as a single star, no planets, no god options and beat it in under 3 minutes.","Ka fara sashe na 3 na aikin 'Gumurzun Biyu' a matsayin tauraro ɗaya, babu duniyoyi ko Zaɓuɓɓukan Allahntaka, ka kuma gama cikin ƙasa da minti 3."
+objective_imlate_name,I'm Late!,Na Makara!
+objective_imlate_description,"Complete the first part of the ""Concert"" mission in under 1 minute and with no god options.",Ka kammala sashe na farko na aikin 'Bikin Waƙa' cikin ƙasa da minti 1 ba tare da Zaɓuɓɓukan Allahntaka ba.
+objective_phantom_name,Planetary Soloist,Mawaƙin Duniya Shi Kaɗai
+objective_phantom_description,"Complete the second part of the ""Concert"" mission with no evolved life on your planet and with no god options.",Ka kammala sashe na biyu na aikin 'Bikin Waƙa' ba tare da rai mai ci gaba a duniyarka ko Zaɓuɓɓukan Allahntaka ba.
+objective_kitties_name,Why did you kill me?,Me Ya Sa Ka Kashe Ni?
+objective_kitties_description,Why?,Me Ya Sa?
+objective_lost_name,Get Lost,Ɓace
+objective_lost_description,Get Lost.,Ɓace.
+objective_grindstar_name,Grind Star,Tauraron Niƙa
+objective_grindstar_description,Make a 40 star system.,Ka gina tsarin taurari 40.
+objective_idontsuck_name,"Dude, I Don't Suck!","Aboki, Ni Ba Marar Ƙarfi Ba Ne!"
+objective_idontsuck_description,Beat all the missions without using God options.,Ka kammala duk ayyuka ba tare da amfani da Zaɓuɓɓukan Allahntaka ba.
+objective_darkchampion_name,Dark Champion,Jarumin Duhu
+objective_darkchampion_description,Beat the final boss as a dark matter star. No god options.,Ka kayar da babban abokin gaba na ƙarshe a matsayin tauraron abu mai duhu. Kada ka yi amfani da Zaɓuɓɓukan Allahntaka.
+objective_masterthief_name,Master Thief,Gogaggen Ɓarawo
+objective_masterthief_description,"Steal 10 planets on the ""Planet Stealer"" challenge mission.",Ka saci duniyoyi 10 a aikin ƙalubale 'Ɓarawon Duniyoyi'.
+objective_challengenovice_name,Challenge Novice,Sabon Ɗan Ƙalubale
+objective_challengenovice_description,Complete every challenge mission with any score.,Ka kammala kowane aikin ƙalubale da kowane irin maki.
+objective_challengepro_name,Challenge Pro,Gogaggen Ɗan Ƙalubale
+objective_challengepro_description,Complete every challenge mission with a hard level score.,Ka kammala kowane aikin ƙalubale da maki na matakin mai wuya.
+objective_snowfight_name,Snowflake Star,Tauraron Ƙwayar Ƙanƙara
+objective_snowfight_description,"Get 4 points in the star challenge mission ""Snowball Fight"".",Ka samu maki 4 a aikin ƙalubalen tauraro 'Yaƙin Ƙwallon Ƙanƙara'.
+stat_time_name,Play Time,Lokacin Wasa
+stat_traveldistance_name,Distance Travelled,Nisan da Aka Yi
+stat_asteroidsdestroyed_name,Asteroids Destroyed,Dutsen Sararin Samaniya da Aka Lalata
+stat_planetsdestroyed_name,Planets Destroyed,Duniyoyin da Aka Lalata
+stat_starsdestroyed_name,Stars Destroyed,Taurarin da Aka Lalata
+stat_shipsdestroyedbyyourlife_name,Ships Destroyed by Your Life,Jiragen da Halittunka Masu Rai Suka Lalata
+stat_mostasteroidsaroundplanet_name,Most Asteroids Around your Planet,Mafi Yawan Ƙananan Duwatsu Kewaye da Duniyarka
+stat_fastestspeedcycle_name,Fastest Speed Cycle Time,Mafi Saurin Lokacin Kammala Zagaye
+stat_largestMultiStarSystem_name,Largest Multi-Star System,Tsarin Taurari da Yawa Mafi Girma

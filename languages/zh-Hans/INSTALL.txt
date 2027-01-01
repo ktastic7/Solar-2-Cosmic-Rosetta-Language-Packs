@@ -12,3 +12,5 @@ Solar 2 — Rosetta 简体中文补丁 v003
 8. 卸载时先退出游戏。恢复备份的四个字体文件，并恢复原有的 strung.zh.txt；若安装前没有该文件，则删除补丁中的 strung.zh.txt。选择英语或将现有的 Language 项改为 Language=en。仅在不再需要中文时从 AvailableLanguages 删除 zh，保留其他代码。也可从备份恢复 config.txt 以找回之前的设置。
 
 本补丁基于用户提供的社区中文译稿。
+
+如果安装了多个语言包，请在现有的 AvailableLanguages 设置行中用英文逗号分隔语言代码，例如 AvailableLanguages=en, fr, de, zh（前提是法语、德语也已安装）。保留 en 和其他已安装的语言代码。简体中文与繁体中文（台湾）共用 zh 及 strung.zh.txt，因此一次只能安装一种中文版本。不同的自定义字体包会覆盖相同的四个 Venus 字体文件；请勿混用未经兼容性验证的字体包，切换前先恢复原始字体。

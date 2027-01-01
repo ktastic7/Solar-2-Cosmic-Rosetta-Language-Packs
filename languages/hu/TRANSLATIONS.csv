@@ -1,0 +1,570 @@
+key,english,translation
+menu_back,Back,Vissza
+menu_okay,OK,Rendben
+menu_confirm,Confirm,Megerősítés
+menu_cancel,Cancel,Mégse
+menu_complete,Complete,Teljesítve
+menu_incomplete,Incomplete,Nincs teljesítve
+menu_continue,Continue,Folytatás
+menu_exit,Exit,Kilépés
+menu_applyandexit,Apply Settings and Exit,Beállítások alkalmazása és kilépés
+menu_notdemo,Not available in demo.,A demóban nem érhető el.
+menu_start,Start,Indítás
+message_select,<Enter> -,<Enter> -
+message_cancel,<Esc> -,<Esc> -
+message_selectx,<A> -,<A> -
+message_cancelx,<B> -,<B> -
+message_selectt,Tap -,Érintés -
+message_cancelt,Tap -,Érintés -
+message_demosave,Progress cannot be saved in the demo version.,A demóverzióban nem menthető a haladás.
+missions_timeremaining,Time Remaining:,Hátralévő idő:
+missions_distancetravelled,Distance Travelled:,Megtett távolság:
+missions_timepopup_over,Mission Time:,Küldetés ideje:
+missions_timepopup_under,{0} mins {1} secs,{0} perc {1} mp
+missions_speedcycle_over,Speed Cycle Time:,Gyorsasági ciklus ideje:
+missions_introcutscene,"If you wish to make an apple pie from scratch, \nyou must first invent the universe. \n                                                                   - Carl Sagan","Ha teljesen az alapoktól akarsz almás pitét készíteni, \nelőbb fel kell találnod a világegyetemet. \n                                                                   - Carl Sagan"
+missions_godmodeunlocked_1_1,God Options are now fully unlocked.,Az isteni beállítások most már teljesen feloldódtak.
+missions_godmodeunlocked_1_2,God Options are now almost fully unlocked. \nTo unlock Dark Matter beat the game without god options!,Az isteni beállítások már majdnem teljesen feloldódtak. \nA sötét anyag feloldásához játszd végig a játékot az isteni beállítások nélkül!
+missions_godmodeunlocked_2,Need something to do? Try to get all the achievements. \nSee how large you can grow a multi-star system! \nPlenty of Challenge Missions to beat!,"Nincs mit tenned? Próbáld megszerezni az összes teljesítményt. \nNézd meg, mekkorára növelhetsz egy többcsillagos rendszert! \nRengeteg kihívásküldetést is teljesíthetsz!"
+missions_godmodeunlocked_2x,Need something to do? Try to get all the awards. Some are very tough. \nSee how large you can grow a multi-star system! \nPlenty of Challenge Missions to beat!,"Nincs mit tenned? Próbáld megszerezni az összes díjat. Némelyik igazán nehéz. \nNézd meg, mekkorára növelhetsz egy többcsillagos rendszert! \nRengeteg kihívásküldetést is teljesíthetsz!"
+missions_godmodeunlocked_cheat,Try completing all the missions without god options! \nThen you'll unlock dark matter in the God Options menu.,Próbáld az összes küldetést az isteni beállítások nélkül teljesíteni! \nEzzel feloldod a sötét anyagot az Isteni beállítások menüben.
+missions_godmodeunlocked_cheatbeaten,Dark Matter now unlocked in God Options.,A sötét anyag most már elérhető az isteni beállítások között.
+missions_bigcrunch,"You haven't finished you know, I still have tasks for you to do. \nDo you still want to be a god like me? Prove it. Beat my missions.","Tudod, még nem végeztél. Vannak még feladataim számodra. \nMég mindig olyan isten akarsz lenni, mint én? Bizonyítsd be. Teljesítsd a küldetéseimet."
+splash_pc,Press <ENTER> or <START>,Nyomd meg a <ENTER> vagy a <START> gombot
+splash_xbox,Press <START>,Nyomd meg a <START> gombot
+splash_tablet,Tap to START,Érintsd meg az indításhoz
+splash_tabletdemo,Tap to START Demo,Érintsd meg a demó indításához
+safemode_message,"Safe Mode: \nIf the game crashed after the title screen, use safe mode. \nIt will reduce performance, but is otherwise is no different from normal mode.","Biztonságos mód: \nHa a játék a címlap után összeomlott, használd a biztonságos módot. \nCsökkenti a teljesítményt, de egyébként megegyezik a normál móddal."
+safemode_activate,Activate Safe Mode,Biztonságos mód bekapcsolása
+safemode_deactivate,Deactivate Safe Mode,Biztonságos mód kikapcsolása
+safemode_on,Safe Mode: On,Biztonságos mód: be
+safemode_off,Safe Mode: Off,Biztonságos mód: ki
+safemode_description,Game not working? Tap here,Nem működik a játék? Érintsd meg itt
+pause_return,Return To Game,Vissza a játékba
+pause_missions,Missions - Story,Küldetések - történet
+pause_challenge,Missions - Challenges,Küldetések - kihívások
+pause_savedsystems,Saved Systems,Mentett rendszerek
+pause_basicrespawn,Basic Respawn,Alap újraéledés
+pause_objectives,Achievements,Teljesítmények
+pause_objectivesx,Awards,Díjak
+pause_purchase,Get Full Version,Teljes verzió beszerzése
+pause_controls,Controls,Irányítás
+pause_physics,God Options,Isteni beállítások
+pause_options,Options,Beállítások
+pause_exit,Save and Exit,Mentés és kilépés
+pause_save,Save Progress,Haladás mentése
+pause_stats,Stats:,Statisztikák:
+pause_statstime,{0} hours {1} mins,{0} óra {1} perc
+pause_godon,God Options are Active,Az isteni beállítások aktívak
+pause_darkon,Dark Matter is Active,A sötét anyag aktív
+pause_credits1,Created and Developed by:,Készítette és fejlesztette:
+pause_credits2,Music and Sounds by:,Zene és hangok:
+pause_cannotrespawn,Cannot respawn at this time.,Most nem lehet újraéledni.
+pause_areyousure,Are you sure you want to exit? \nYour current system will be saved.,Biztosan ki akarsz lépni? \nA jelenlegi rendszered mentésre kerül.
+pause_saveandexit,Save and Exit,Mentés és kilépés
+pause_saveprogress,Progress has been saved. \nYou can now exit the game.,A haladás mentve. \nMost kiléphetsz a játékból.
+pause_areyouxboxnoprofile,You need to sign back into your account on this controller to save. \nYou can either exit without saving or sign in.,"A mentéshez újra be kell jelentkezned a fiókodba ezzel a kontrollerrel. \nKiléphetsz mentés nélkül, vagy bejelentkezhetsz."
+pause_exittrial,Progress is not saved during the demo version. \nAre you sure you want to exit?,A demóverzióban a haladás nem kerül mentésre. \nBiztosan ki akarsz lépni?
+pause_savetrial,Progress is not saved during the demo version.,A demóverzióban a haladás nem kerül mentésre.
+pause_exitnosave,Exit without Saving,Kilépés mentés nélkül
+pause_xboxtrialfail,You must be signed in to Xbox LIVE \nand be allowed to purchase games.,"Be kell jelentkezned az Xbox LIVE szolgáltatásba, \nés jogosultnak kell lenned játékok vásárlására."
+pause_xboxsignin,Sign In,Bejelentkezés
+basicrespawn_title,Select an Object to respawn as:,"Válaszd ki, milyen objektumként szeretnél újraéledni:"
+basicrespawn_needunlock,You must play as the object ingame to unlock it.,Az objektum feloldásához játszanod kell vele a játékban.
+controls_title,Controls:,Irányítás:
+controls_movement,Movement:,Mozgás:
+controls_absorb,Absorb Smallest Object:,Legkisebb objektum elnyelése:
+controls_asteroid,Absorb All Asteroids:,Minden aszteroida elnyelése:
+controls_planet,Absorb Selected Planet:,Kiválasztott bolygó elnyelése:
+controls_toggleinterface,Toggle Interface:,Felület ki- és bekapcsolása:
+controls_interfaceup,Cycle Interface Up:,Léptetés felfelé a felületen:
+controls_interfacedown,Cycle Interface Down:,Léptetés lefelé a felületen:
+controls_abort,Abort Mission:,Küldetés megszakítása:
+options_title,Options:,Beállítások:
+options_fullscreen,Fullscreen,Teljes képernyő
+options_windowed,Windowed,Ablakos
+options_borderless,Borderless Windowed,Szegély nélküli ablak
+options_resolution,Resolution,Felbontás
+options_displaymode,Display Mode,Megjelenítési mód
+options_musicvolume,Music Volume,Zene hangereje
+options_soundvolume,Effects Volume,Effektek hangereje
+options_rumble,Controller Rumble,Kontroller rezgése
+options_language,Language,Nyelv
+options_tutorials,Reset Tutorials,Oktatóanyagok alaphelyzetbe állítása
+options_clearall,Clear All Data,Minden adat törlése
+options_clearmissions,Clear All Story Mission Progress,Minden történetküldetés haladásának törlése
+options_god,Special Options,Speciális beállítások
+options_relative,Virtual Gamepad,Virtuális játékvezérlő
+options_orientation,Orientation,Tájolás
+options_scaling,Interface Scaling,Felület méretezése
+options_rumble1,On,Be
+options_rumble2,Off,Ki
+options_relative0,None,Nincs
+options_relative1,Left,Bal
+options_relative2,Right,Jobb
+options_resolution_description,Automatic will set the resolution to your current monitor resolution. \nThis is the recommended setting unless you are having performance issues.,"Az automatikus beállítás a monitor jelenlegi felbontását használja. \nEz ajánlott, hacsak nincsenek teljesítményproblémáid."
+options_displaymode_description,,
+options_musicvolume_description,,
+options_soundvolume_description,,
+options_rumble_description,,
+options_language_description,Choose from currently installed languages. \nYou may need to save and exit then restart the game.,"Válassz a jelenleg telepített nyelvek közül. \nLehet, hogy mentened kell, majd ki kell lépned és újra kell indítanod a játékot."
+options_tutorials_description,Select this option if you want to replay all of the ingame tutorials.,"Ezt válaszd, ha újra végig szeretnéd játszani az összes játékon belüli oktatóanyagot."
+options_clearall_description,Clear all of the saved game data and restarts the game.,"Törli az összes mentett játékadatot, és újraindítja a játékot."
+options_clearmissions_description,Clears all progress on story missions. This does not clear things unlocked through missions.,Törli a történetküldetésekben elért haladást. A küldetésekkel feloldott tartalmakat nem törli.
+options_god_description,,
+options_scaling_description,,
+options_relative_description,Use a virtual gamepad instead of touch anywhere. \nSee controls for more instructions.,A képernyő tetszőleges pontjának érintése helyett használd a virtuális játékvezérlőt. \nTovábbi útmutatásért nézd meg az irányítást.
+options_clearareyousure,Are you sure you want to clear all game data? \nIt will be like you just started playing.,"Biztosan törölni akarod az összes játékadatot? \nOlyan lesz, mintha most kezdenél játszani."
+options_clearmissionsareyousure,Are you sure you want to clear all mission progress? \nThis will not clear anything unlocked through missions.,Biztosan törölni akarod a küldetésekben elért összes haladást? \nA küldetésekkel feloldott tartalmak nem törlődnek.
+options_cleartutorialsareyousure,Are you sure you want to reset the tutorials?,Biztosan alaphelyzetbe akarod állítani az oktatóanyagokat?
+options_orientation_description,Set the Landscape Orientation,Fekvő tájolás beállítása
+options_orientation0,Sensor,Érzékelő
+options_orientation1,Forced Left,Balra rögzítve
+options_orientation2,Forced Right,Jobbra rögzítve
+god_title,Special Options:,Speciális beállítások:
+god_physics,God Options:,Isteni beállítások:
+god_gravfactor,Gravity Factor,Gravitáció szorzója
+god_collisiondamage,Collision Damage Factor,Ütközési sebzés szorzója
+god_playerspeed,Player Speed Factor,Játékos sebességének szorzója
+god_lifebuild,Life Build Time Factor,Az élet építési idejének szorzója
+god_lifeships,Life Extra Ships,Életformák további hajói
+god_lifeturrets,Life Extra Turrets,Életformák további lövegtornyai
+god_shipspeed,Ships Speed Factor,Hajók sebességének szorzója
+god_clearboss,Clear Boss Mission Progress,A főellenfél-küldetés haladásának törlése
+god_starcolor,Star Color Mode,Csillagok színmódja
+god_spawnmode,Instant Spawn Menu,Azonnali létrehozás menüje
+god_actionmode,Action Mode,Akciómód
+god_darkmatter,Dark Matter,Sötét anyag
+god_default,Reset to Default,Alapértékek visszaállítása
+god_unlock,Unlocks when you first reach {0} % story mission completion.,"Akkor oldódik fel, amikor először eléred a történetküldetések {0} %-os teljesítését."
+god_unlock2,Unlocks when you complete all story missions.,Az összes történetküldetés teljesítésekor oldódik fel.
+god_unlock3,Unlocks when you complete all story missions with no cheating.,Az összes történetküldetés csalás nélküli teljesítésekor oldódik fel.
+god_gravfactor_description,Gravity Multiplier Factor. \n1 is normal gravity. 2 is double strength gravity. Negative values will repel instead of attract.,"Gravitációs szorzó. \nAz 1 normál gravitációt, a 2 kétszeres erősséget jelent. A negatív értékek vonzás helyett taszítanak."
+god_collisiondamage_description,Collision Damage Multiplier Factor. \n1 is normal damage. 2 is double damage in collisions. 0 is no damage during collisions.,"Ütközési sebzés szorzója. \nAz 1 normál sebzést, a 2 kétszeres ütközési sebzést jelent. A 0 esetén az ütközések nem okoznak sebzést."
+god_playerspeed_description,Player Speed Multiplier Factor. \n1 is normal player speed. 2 is double player speed.,"A játékos sebességének szorzója. \nAz 1 normál, a 2 kétszeres játékossebességet jelent."
+god_lifebuild_description,Life Build Time Multiplier Factor. \n1 is normal build time. 0 is no build times (instant).,"Az élet építési idejének szorzója. \nAz 1 normál építési időt, a 0 azonnali építést jelent."
+god_lifeships_description,Extra Ship Slots. \nAllows life to build extra ships.,"További hajóhelyek. \nLehetővé teszi, hogy az élőlények további hajókat építsenek."
+god_lifeturrets_description,Extra Turret Slots. \nAllows life to build extra turrets.,"További toronyhelyek. \nLehetővé teszi, hogy az élőlények további lövegtornyokat építsenek."
+god_shipspeed_description,Ship Speed Factor. \n1 is normal speed. 2 is double speed.,"Hajósebesség-szorzó. \nAz 1 normál, a 2 kétszeres sebességet jelent."
+god_clearboss_description,Clear progress on the boss mission so you can replay it.,"Törli a főellenfél-küldetés haladását, hogy újrajátszhassad."
+god_default_description,Resets all the variables to their default state.,Minden változót visszaállít az alapértékére.
+god_starcolor_description,Graphical options for stars.,A csillagok grafikai beállításai.
+god_spawnmode_description,Activate the spawn buttons. Use {0} to cycle through the options. \nUse:{1} and Left Click to spawn.,"Bekapcsolja a létrehozás gombjait. A {0} használatával lépkedhetsz a lehetőségek között. \nA létrehozáshoz használd ezt: {1}, valamint a bal egérgombot."
+god_spawnmode_descriptiont,"Activate the spawn buttons. \nWith ""Shoot At"" and ""Place At"" use double tap. \nIf the menu overlaps with the virtual gamepad reduce interface scaling in options.","Bekapcsolja a létrehozás gombjait. \nA „Lövés ide” és az „Elhelyezés itt” használatához koppints kétszer. \nHa a menü átfedi a virtuális játékvezérlőt, csökkentsd a felület méretezését a beállításokban."
+god_darkmatter_description,Select to respawn as a dark matter asteroid and enter a dangerous new universe.,Ezt választva sötétanyag-aszteroidaként éledhetsz újra egy veszélyes új világegyetemben.
+god_actionmode_description,'Absorb' is normal action. \n'Shoot Outwards' shoots orbiting things when absorb pressed.,Az „Elnyelés” a normál művelet. \nA „Kilövés kifelé” az elnyelés gombjának megnyomásakor kilövi a keringő objektumokat.
+god_defaultareyousure,Are you sure you want to reset all the values?,Biztosan vissza akarod állítani az összes értéket?
+god_darkmatterareyousure,Are you sure you want to spawn as a dark matter asteroid? \nYou will lose your current system.,Biztosan sötétanyag-aszteroidaként akarsz újraéledni? \nElveszíted a jelenlegi rendszeredet.
+god_clearbossareyousure,Are you sure you want to clear progress on the boss mission? \nGod mode will remain unlocked.,Biztosan törölni akarod a főellenfél-küldetés haladását? \nAz isteni mód feloldva marad.
+god_starcolor0,Normal,Normál
+god_starcolor1,Cycling Slow,Lassú váltakozás
+god_starcolor2,Cycling Fast,Gyors váltakozás
+god_starcolor3,On Speed,Sebesség szerint
+god_spawnmode0,Off,Ki
+god_spawnmode1,Nearby,Közelben
+god_spawnmode2,Shoot,Lövés
+god_spawnmode3,Place At,Elhelyezés itt
+god_spawnmode4,Shoot At,Lövés ide
+god_spawntitle0,None,Nincs
+god_spawntitle1,Asteroid,Aszteroida
+god_spawntitle2,Dark Matter,Sötét anyag
+god_spawntitle3,Planet,Bolygó
+god_spawntitle4,Star,Csillag
+god_spawntitle5,Black Hole,Fekete lyuk
+god_actionmode0,Absorb,Elnyelés
+god_actionmode1,Shoot Outwards,Kilövés kifelé
+objectivesscreen_instructions,Achievements are passive and can be completed in your own time.,"A teljesítményeket saját ütemedben, külön aktiválás nélkül szerezheted meg."
+objectivesscreen_instructionsx,Awards are passive and can be completed in your own time.,"A díjakat saját ütemedben, külön aktiválás nélkül szerezheted meg."
+slots_title,Saved Systems:,Mentett rendszerek:
+slots_description,You can save your current system and respawn later. \nYour current system is saved and loaded automatically when you quit and reload the game.,"Elmentheted a jelenlegi rendszeredet, és később újraéledhetsz benne. \nA játék kilépéskor automatikusan menti, újratöltéskor pedig betölti a jelenlegi rendszeredet."
+slots_empty,Empty,Üres
+slots_planet,Planet,Bolygó
+slots_planets,Planets,Bolygók
+slots_stars,Stars,Csillagok
+slots_asteroid,Asteroid,Aszteroida
+slots_asteroids,Asteroids,Aszteroidák
+slots_savecurrent,Save Current System,Jelenlegi rendszer mentése
+slots_respawn,Respawn as this System,Újraéledés ezzel a rendszerrel
+slots_nosystemtosave,You have no system to save!,Nincs menthető rendszered!
+slots_override,Are you sure you want to override this slot? \nYou can't undo this change.,Biztosan felül akarod írni ezt a mentési helyet? \nEzt a változtatást nem vonhatod vissza.
+slots_loadempty,You need to save a system into this slot first!,Előbb ments egy rendszert erre a helyre!
+slots_challenge,You cannot save a system during a challenge mission!,Kihívásküldetés közben nem menthetsz rendszert!
+missionscreen_title,Story Missions Progress:,Történetküldetések haladása:
+missionscreen_description,Play missions by following mission arrows ingame (turn on the interface). \nSelect a completed mission here to replay it. \nComplete without God Options for green completion!,A játékban a nyilakat követve teljesítheted a küldetéseket (kapcsold be a felületet). \nItt kiválaszthatsz egy már teljesített küldetést az újrajátszáshoz. \nAz Isteni beállítások használata nélkül teljesítve zöld jelölést kapsz!
+missionscreen_asteroid_title,Asteroid,Aszteroida
+missionscreen_planet_title,Planet,Bolygó
+missionscreen_star_title,Star,Csillag
+missionscreen_asteroidtree1,Assassin,Bérgyilkos
+missionscreen_asteroidtree2,Fun and Games,Mókák és játékok
+missionscreen_asteroidtree3,Extinction,Kihalás
+missionscreen_asteroidtree4,Best Friend,Legjobb barát
+missionscreen_planettree1,Nomad Love,Nomádszerelem
+missionscreen_planettree2,Experiment,Kísérlet
+missionscreen_planettree3,Fine Art,Szépművészet
+missionscreen_planettree4,Concert,Koncert
+missionscreen_startree1,Duel,Párbaj
+missionscreen_startree2,Invaders,Támadók
+missionscreen_startree3,Brethren,Testvériség
+missionscreen_startree4,Heist,Rablás
+missionscreen_areyousure,Are you sure you want to clear progress for this mission?,Biztosan törölni szeretnéd e küldetés előrehaladását?
+missionscreen_wrongbody1,You have to be playing as an asteroid first!,Előbb aszteroidaként kell játszanod!
+missionscreen_wrongbody2,You have to be playing as a planet first!,Előbb bolygóként kell játszanod!
+missionscreen_wrongbody3,You have to be playing as a star first!,Előbb csillagként kell játszanod!
+missionscreen_notcompleted,You have to find and beat the mission first before you can replay it! \nTurn on the interface and follow the arrows!,"Az újrajátszáshoz előbb meg kell találnod és teljesítened a küldetést! \nKapcsold be a felületet, és kövesd a nyilakat!"
+missionscreen_challenge,Can't start a mission while a challenge mission is active.,Aktív kihívás közben nem indíthatsz küldetést.
+missionscreen_no,Can't start a mission right now.,Most nem indítható küldetés.
+planet_small,Small Planet,Kis bolygó
+planet_life,Life Planet,Életbolygó
+star_small,Small Star,Kis csillag
+star_medium,Medium Star,Közepes csillag
+star_large,Large Star,Nagy csillag
+star_neutron,Neutron Star,Neutroncsillag
+asteroid,Asteroid,Aszteroida
+black_hole,Black Hole,Fekete lyuk
+interface_mass,Mass:,Tömeg:
+interface_progress,Progress:,Haladás:
+interface_shield,Shield:,Pajzs:
+interface_evolution,Evolution:,Evolúció:
+interface_xp,Exp:,Tapasztalat:
+interface_kills,Kills:,Ölések:
+interface_planets,Planets:,Bolygók:
+interface_to,To,Következő
+interface_missionapi_presscontinue_pc,Press <ENTER> to continue,A folytatáshoz nyomd meg: <ENTER>
+interface_missionapi_presscontinue_xbox,Press <X> to continue,A folytatáshoz nyomd meg: <X>
+interface_missionapi_presscontinue_tablet,Tap text to continue,A folytatáshoz koppints a szövegre
+interface_missionapi_yesorno_pc,<Y>: OK     <N>: Cancel,<Y>: OK     <N>: Mégse
+interface_missionapi_yesorno_xbox,<X>: OK     <Y>: Cancel,<X>: OK     <Y>: Mégse
+interface_menu,Menu,Menü
+interface_showinterface,Show Interface,Felület megjelenítése
+interface_hideinterface,Hide Interface,Felület elrejtése
+interface_abort,Abort Mission,Küldetés megszakítása
+mission_intro_message1,Welcome to the Universe.,Üdvözöllek az univerzumban.
+mission_intro_message2,"First things first, a tutorial. \nUse the <ARROW KEYS> or <WASD> to move.",Kezdjük egy kis oktatással. \nA mozgáshoz használd a <ARROW KEYS> vagy <WASD> billentyűket.
+mission_intro_message2x,"First things first, a tutorial. \nUse the {0} to move.",Kezdjük egy kis oktatással. \nA mozgáshoz használd ezt: {0}.
+mission_intro_message2t,"First things first, a tutorial. Touch the screen and hold to move. \nA virtual gamepad is also available in the Options menu.",Kezdjük egy kis oktatással. A mozgáshoz érintsd meg és tartsd lenyomva a képernyőt. \nA Beállítások menüben virtuális játékvezérlőt is találsz.
+mission_intro_message4,Press {0} to toggle the interface and monitor your progress. \nYou can also use <Middle Mouse Button>.,A felület váltásához és a haladás követéséhez nyomd meg ezt: {0}. \nA <Middle Mouse Button> gombot is használhatod.
+mission_intro_message4x,Use {2} to toggle the interface on or off.\nOr press {0} or {1} to turn it on. \nPress both at the same time to turn it off.,A felületet ezzel kapcsolhatod be vagy ki: {2}.\nVagy nyomd meg a {0} vagy {1} gombot a bekapcsolásához. \nA kikapcsoláshoz nyomd meg egyszerre mindkettőt.
+mission_intro_message4t,Tap the 'Show/Hide Interface' button above to monitor your progress.,A haladás követéséhez koppints a fenti Felület megjelenítése/elrejtése gombra.
+mission_intro_message5,Press <ESC> to pause and bring up the menu. Some useful things there.,A szüneteltetéshez és a menü megnyitásához nyomd meg az <ESC> gombot. Ott találsz néhány hasznos dolgot.
+mission_intro_message5x,Press <START> to pause and bring up the menu. Some useful things there.,A szüneteltetéshez és a menü megnyitásához nyomd meg a <START> gombot. Ott találsz néhány hasznos dolgot.
+mission_intro_message5t,Tap the 'Menu' button above to pause the game and bring up the game menu. \nYou can respawn to a different object in the Basic Respawn menu.,A játék szüneteltetéséhez és a menü megnyitásához koppints a fenti Menü gombra. \nAz Alap újraéledés menüben másik objektumként éledhetsz újra.
+mission_intro_message3,"Want to grow? Try smashing hard into other asteroids. \nDo it now, I'll wait.","Növekedni szeretnél? Próbálj nagy erővel más aszteroidáknak ütközni. \nTedd meg most, megvárom."
+mission_intro_message6,I have many missions for you to do for me. \nJust follow the arrows while the interface is visible.,"Sok küldetésem van számodra. \nCsak kövesd a nyilakat, amíg a felület látható."
+mission_intro_message7,You can abort a mission with {0}.,A küldetést ezzel szakíthatod meg: {0}.
+mission_intro_message7x,You can abort a mission with {0}.,A küldetést ezzel szakíthatod meg: {0}.
+mission_intro_message7t,"To abort a mission you are currently in, tap the 'Abort Mission' button above. \nYou can also abort tutorials, but I don't recommend it!","Az aktuális küldetés megszakításához koppints a fenti Küldetés megszakítása gombra. \nAz oktatást is megszakíthatod, de nem ajánlom!"
+mission_intro_message8,"That should be all the info you need for now! \nFeel free to explore, grow or do my missions. \nBeat all my missions and I'll have a reward for you.","Egyelőre ennyi információra lesz szükséged! \nNyugodtan kutass, növekedj vagy teljesítsd a küldetéseimet. \nTeljesítsd az összes küldetésemet, és jutalmat kapsz."
+mission_intro_demo1,If you were playing the full version I'd have missions for you. \nOh well... I'll just sit here twiddling my thumbs...,"Ha a teljes verzióval játszanál, lennének számodra küldetéseim. \nHát jó... csak üldögélek itt, és malmozom..."
+mission_intro_demo2,twiddle twiddle \nFeel free to explore around and grow though.,"Malmozom, malmozom... \nAzért nyugodtan kutass és növekedj."
+mission_trial_message1,"The demo version is okay.... if you like that sort of thing. \nI'm sure you don't though, you're too handsome for that.","A demó egész jó... ha szereted az ilyesmit. \nDe biztos nem szereted, ahhoz túl jóképű vagy."
+mission_trial_message2,New polls are in! Cool people have the full version. \nAre you cool? You could be.,Megvannak az új szavazások! A menő embereknek megvan a teljes verzió. \nMenő vagy? Még lehetsz.
+mission_trial_message3,"Demo demo demo demo demo demo demo demo demo demo. \nStill doesn't feel right, no matter how much I say it.","Demó demó demó demó demó demó demó demó demó. \nAkárhányszor mondom, még mindig furcsán hangzik."
+mission_trial_message4,The full version has 150% more awesome. \nHow can you live knowing you aren't fully awesome?,"A teljes verzió 150%-kal fantasztikusabb. \nHogy tudsz így élni, hogy tudod, nem vagy teljesen fantasztikus?"
+mission_trial_message5,"Fine then, be that way. \nI'd love you forever if you got the full version, but no... \n... Meanie.","Hát jó, legyen úgy. \nÖrökké szeretnélek, ha meglenne a teljes verzió, de nem... \n... Csúnya dolog tőled."
+mission_trial_message6,:(,:(
+mission_trial_triedlevelup,"Sorry, you can't grow above a blue star in the demo. \nI'd fix it for you, but I'm far too underpaid...","Sajnálom, a demóban nem nőhetsz kék csillagnál nagyobbra. \nMegoldanám neked, de ehhez túl keveset fizetnek..."
+mission_introplanet_message1,Planets will lose mass if they collide with things. \nPlanets need to absorb orbiting asteroids to grow.,A bolygók ütközéskor tömeget veszítenek. \nA növekedéshez el kell nyelniük a körülöttük keringő aszteroidákat.
+mission_introplanet_message2,Move alongside asteroids to bring them into orbit. \nPress {0} to absorb the smallest. \nPress {1} to absorb them all.,"Haladj az aszteroidák mellett, hogy pályára álljanak körülötted. \nA legkisebb elnyeléséhez nyomd meg ezt: {0}. \nMindegyik elnyeléséhez nyomd meg ezt: {1}."
+mission_introplanet_message2x,Move alongside asteroids to bring them into orbit. \nPress {0} to absorb the smallest. \nPress {1} to absorb them all.,"Haladj az aszteroidák mellett, hogy pályára álljanak körülötted. \nA legkisebb elnyeléséhez nyomd meg ezt: {0}. \nMindegyik elnyeléséhez nyomd meg ezt: {1}."
+mission_introplanet_message2t,Move alongside asteroids to bring them into orbit. \nTap the planet to absorb all asteroids into it.,"Haladj az aszteroidák mellett, hogy pályára álljanak körülötted. \nKoppints a bolygóra, hogy elnyeld az összes aszteroidát."
+mission_introlife_message1,"Life grows on large enough planets. \nHowever you can't control it, it'll just do its own thing.","Az elég nagy bolygókon élet fejlődik ki. \nEzt azonban nem irányíthatod, a saját dolgát fogja tenni."
+mission_introlife_message2,Nuture it and grow it and you'll find it's a helpful ally. \nSome times though it'll just be a pest.,"Gondozd és növeld, és hasznos szövetségesre lelhetsz benne. \nNéha viszont csak bosszantani fog."
+mission_introstar_message1,Move across a planet to pull it into orbit. Takes a bit of practice. \nPress {0} to absorb the smallest object in your system.,"Haladj át egy bolygón, hogy pályára vond. Ehhez kell egy kis gyakorlás. \nA rendszered legkisebb objektumának elnyeléséhez nyomd meg ezt: {0}."
+mission_introstar_message1x,Move across a planet to pull it into orbit. Takes a bit of practice. \nPress {0} to absorb the smallest object in your system.,"Haladj át egy bolygón, hogy pályára vond. Ehhez kell egy kis gyakorlás. \nA rendszered legkisebb objektumának elnyeléséhez nyomd meg ezt: {0}."
+mission_introstar_message1t,Move across a planet to pull it into orbit. Takes a bit of practice. \nYou can drag a planet into your star to absorb it. \nOr Double tap it!,"Haladj át egy bolygón, hogy pályára vond. Ehhez kell egy kis gyakorlás. \nAz elnyeléshez a csillagodba húzhatod a bolygót. \nVagy koppints rá kétszer!"
+mission_introstar_message2,Press {0} to absorb all the asteroids in your system. \nThat way you won't accidentally absorb a planet.,A rendszered összes aszteroidájának elnyeléséhez nyomd meg ezt: {0}. \nÍgy véletlenül sem nyelsz el egy bolygót.
+mission_introstar_message2x,Press {0} to absorb all the asteroids in your system. \nThat way you won't accidentally absorb a planet.,A rendszered összes aszteroidájának elnyeléséhez nyomd meg ezt: {0}. \nÍgy véletlenül sem nyelsz el egy bolygót.
+mission_introstar_message2t,Tap your star to absorb all asteroids in your system. \nTap a planet to absorb all its asteroids.,Koppints a csillagodra a rendszer összes aszteroidájának elnyeléséhez. \nKoppints egy bolygóra az összes aszteroidájának elnyeléséhez.
+mission_introstar_message3,Use {0} and {1} to cycle through your system. \nPress {2} to absorb the currently selected planet.,A {0} és {1} gombokkal lépkedhetsz a rendszer objektumai között. \nA kijelölt bolygó elnyeléséhez nyomd meg ezt: {2}.
+mission_introstar_message3x,Use {0} and {1} to cycle through your system. \nPress {2} to absorb the currently selected planet.,A {0} és {1} gombokkal lépkedhetsz a rendszer objektumai között. \nA kijelölt bolygó elnyeléséhez nyomd meg ezt: {2}.
+mission_introstar_message3t,Tap the interface in the top left to cycle through your system. \nOr just tap an object to select it.,A rendszer objektumai közötti lépkedéshez koppints a bal felső felületre. \nVagy egyszerűen koppints egy objektumra a kijelöléséhez.
+mission_introstar_message4,You can also use <Left Mouse Click> to select an object. \n<Right Mouse Click> on an object to absorb all asteroids or a planet!,A <Left Mouse Click> használatával is kijelölhetsz egy objektumot. \nA <Right Mouse Click> egy objektumon az összes aszteroida vagy egy bolygó elnyelésére szolgál!
+mission_introrespawn_message1,If you are destroyed during a mission I'll respawn you to how you were \nwhen you started the mission. I'm nice like that.,"Ha egy küldetés során elpusztulsz, abban az állapotban élesztelek újra, amelyben a küldetést kezdted. \nIlyen jó fej vagyok."
+mission_introsaved_message1,That's a nice system you got there. \nBe a shame if anything were to happen to it...,"Szép kis rendszered van. \nKár lenne, ha történne vele valami..."
+mission_introsaved_message2,"You should pause and go to ""Saved Systems"" in the menu. \nThere you can save and reload systems any time! Neat!","Szüneteltesd a játékot, és válaszd a Mentett rendszerek menüpontot. \nOtt bármikor menthetsz és betölthetsz rendszereket! Remek!"
+mission_introblackhole_message1,The only thing that can defeat a black hole is an even bigger black hole! \nBlack holes larger than you will be notified with red arrows.,Egy fekete lyukat csak egy még nagyobb fekete lyuk győzhet le! \nA nálad nagyobb fekete lyukakat piros nyilak jelzik.
+mission_assassin1_message1,I need you to do a bit of dirty work for me. \nSome rogue ships need to be brought down. Here's the first one.,Egy kis piszkos munkára lenne szükségem tőled. \nNéhány lázadó hajót kell ártalmatlanítani. Itt az első.
+mission_assassin1_success,"Good, good. I'll be in touch.","Jó, jó. Még jelentkezem."
+mission_assassin1_dead,"Don't worry, I won't punish you for that. \nJust get back in there and finish the job. \nYou may not be able to kill it directly.","Ne aggódj, ezért nem büntetlek meg. \nMenj vissza, és fejezd be a munkát. \nLehet, hogy közvetlenül nem tudod elpusztítani."
+mission_assassin2_message1,You may need to get a bit more creative this time. \nDestroy this ship any way you can.,"Ezúttal talán ötletesebbnek kell lenned. \nPusztítsd el ezt a hajót, ahogy csak tudod."
+mission_assassin2_success,Great work. I think you're ready for the big leagues.,Remek munka. Szerintem készen állsz a nagyobb feladatokra.
+mission_assassin2_dead,You may need to lure this ship into danger such as enemy ships. \nGet back in there!,"Lehet, hogy veszélybe kell csalogatnod ezt a hajót, például az ellenséges hajók közé. \nMenj vissza!"
+mission_assassin3_message1,This is the hard one. Use what you have learned. \nDestroy this miserable little ship.,"Ez a nehéz feladat. Használd, amit tanultál. \nPusztítsd el ezt a nyomorult kis hajót."
+mission_assassin3_success,"Excellent, you have done well. \nBut you have outlived your usefulness here.","Kiváló, jól teljesítettél. \nDe itt már nincs rád szükség."
+mission_assassin3_dead,Very unprofessional. But I am a patient individual. \nGet back in there and kill that ship.,"Nagyon szakszerűtlen. De türelmes vagyok. \nMenj vissza, és pusztítsd el azt a hajót."
+mission_missileavoider1_message1,"I've thought up a fun little game for you to play. \nIt's called ""don't die when I spawn missiles either side of you in a few seconds"".","Kitaláltam neked egy kis szórakoztató játékot. \nA címe: „ne halj meg, amikor pár másodperc múlva rakétákat teremtek mindkét oldaladon”."
+mission_missileavoider1_success,That was fun wasn't it!,"Ez jó móka volt, ugye?"
+mission_missileavoider1_fail,"No no no, that's not how you play!","Nem, nem, nem, ezt nem így kell játszani!"
+mission_missileavoider1_popup,Missiles Left:,Hátralévő rakéták:
+mission_missileavoider2_message1,"So, that was fun with a few missiles to avoid. \nSo in theory, it'll be HEAPS more fun with HEAPS more missiles! \nLets try.","Nos, néhány rakéta elkerülése is szórakoztató volt. \nElméletben SOKKAL több rakétával SOKKAL szórakoztatóbb lesz! \nPróbáljuk ki."
+mission_missileavoider2_success,Great! I'll think up how to make it even more fun.,"Remek! Kitalálom, hogyan tehetném még szórakoztatóbbá."
+mission_missileavoider2_fail,Well that was heaps more fun for me at least.,"Nos, nekem legalábbis sokkal szórakoztatóbb volt."
+mission_stardodger_message1,"Bigger is better, we all know that. \nSo instead of throwing missiles at you, I'll throw stars at you! \nFlawless logic.","A nagyobb jobb, ezt mind tudjuk. \nÍgy hát rakéták helyett csillagokat dobálok rád! \nHibátlan logika."
+mission_stardodger_success,"Well, until I figure out how to throw universes at you, \nI think we're done here.","Nos, amíg ki nem találom, hogyan dobálhatnék rád univerzumokat, \nszerintem itt végeztünk."
+mission_stardodger_fail,Most fun ever.,Minden idők legjobb mókája.
+mission_kamikaze1_msg1_1,"Oh god, the dinosaurs on that planet have discovered space travel. \nDinosaurs in space? Yeah, we're screwed.","Jaj, istenem, az azon a bolygón élő dinoszauruszok felfedezték az űrutazást. \nDinoszauruszok az űrben? Igen, nekünk annyi."
+mission_kamikaze1_msg1_2,"But wait, there is hope! Their shields are vulnerable to asteroids! \nCrash into that planet and save the universe! Timing is everything.","De várj, van remény! A pajzsaik sebezhetők az aszteroidákkal szemben! \nÜtközz a bolygónak, és mentsd meg az univerzumot! A jó időzítés mindennél fontosabb."
+mission_kamikaze1_msg2_1,"Heh, looks like they weren't so tough after all. \nBut oh no, another dinosaur planet! Quick, crash into it!","Heh, úgy látszik, mégsem voltak olyan kemények. \nDe jaj, még egy dinoszauruszbolygó! Gyorsan, ütközz neki!"
+mission_kamikaze1_success,"The universe is safe once again. \nOn behalf of the 10 quadrillion life forms that live here, thank you.",Az univerzum ismét biztonságban van. \nAz itt élő 10 billiárd életforma nevében köszönöm.
+mission_kamikaze1_dead,This mission is too important to punish you for death! \nNow get in there and crash into that planet! Timing is everything.,"Ez a küldetés túl fontos ahhoz, hogy megbüntesselek a halálért! \nNyomás, ütközz annak a bolygónak! A jó időzítés mindennél fontosabb."
+mission_kamikaze2_msg1_1,It turns out the dinosaur planet you destroyed before was just a scout. \nWe have now located the dinosaur home system.,"Kiderült, hogy a korábban elpusztított dinoszauruszbolygó csak egy felderítő volt. \nMost megtaláltuk a dinoszauruszok otthoni csillagrendszerét."
+mission_kamikaze2_msg1_2,Head over to the forward command post. \nI'll have more instructions for you when you get there.,"Menj az előretolt parancsnoki állásra. \nHa odaérsz, további utasításokat kapsz."
+mission_kamikaze2_msg2_1,"I'll send in the troops to distract the enemy. \nUse our secret weapon, a dark matter asteroid, to destroy the system.","Beküldöm a csapatokat, hogy eltereljék az ellenség figyelmét. \nA titkos fegyverünkkel, egy sötét anyagból álló aszteroidával pusztítsd el a rendszert."
+mission_kamikaze2_msg2_2,"Be careful, it will destroy anything near it when it is destroyed. \nDestroy the dinosaurs, then return to base.","Vigyázz, ha elpusztítják, mindent megsemmisít a közelében. \nPusztítsd el a dinoszauruszokat, aztán térj vissza a bázisra."
+mission_kamikaze2_msg3_1,"That's it! Now, back to the command post!",Ez az! Most vissza a parancsnoki állásra!
+mission_kamikaze2_success,"It's over, it's finally over. \nNever will the dinosaurs terrorize asteroid kind again.","Vége, végre vége. \nA dinoszauruszok soha többé nem terrorizálják az aszteroidákat."
+mission_kamikaze2_dead,This mission is too important to tolerate death. \nCome back when you are ready.,"Ez a küldetés túl fontos ahhoz, hogy meghalj közben. \nGyere vissza, ha készen állsz."
+mission_bestfriend_message1,Your bestest friend asteroid in the whole wide world is back in town! \nBut they need your help!,"A legjobb barátod, az aszteroida, visszatért a városba! \nDe szüksége van a segítségedre!"
+mission_bestfriend_message2,Help your friend become a planet. \nIt's the least you can do after all they've done for you in the past.,"Segíts a barátodnak bolygóvá válni. \nEnnyivel igazán tartozol neki mindazért, amit korábban tett érted."
+mission_bestfriend_success,You are a true friend.,Igaz barát vagy.
+mission_bestfriend_dead,"You've let your bestest friend down. \nBut worse, you've let yourself down...","Cserben hagytad a legjobb barátodat. \nDe ami rosszabb, magadat is cserben hagytad..."
+mission_bestfriend_fail2,They trusted you and that is how you repay them... \nYou sir are a monster.,"Bízott benned, és így hálálod meg neki... \nTe bizony szörnyeteg vagy."
+mission_bestfriend_popup,Best Friend Mass:,A legjobb barát tömege:
+mission_xenosplanet1_message1,Looks like a group of those pesky white nomads are after you. \nDefend yourself!,"Úgy látszik, azokból a bosszantó fehér nomádokból egy csapat rád vadászik. \nVédd meg magad!"
+mission_xenosplanet1_success,You have such sexy beaches. \nNo wonder they want to 'settle' on you...,"Olyan szexi strandjaid vannak. \nNem csoda, hogy rajtad akarnak „letelepedni”..."
+mission_xenosplanet1_fail,Looks like they're too rough for you!,"Úgy látszik, túl durvák neked!"
+mission_xenosplanet2_message1,Looks like those ships didn't get the message before. \nWatch out!,"Úgy látszik, azok a hajók nem értették meg a korábbi üzenetet. \nVigyázz!"
+mission_xenosplanet2_success,"Look at you, flaunting your huge... mountains. \nThey can't help it!","Nézd csak, hogy illegeted az óriási... hegyeidet. \nNem tehetnek róla!"
+mission_xenosplanet2_fail,More self-defense classes for you I think!,"Azt hiszem, még több önvédelmi leckére lesz szükséged!"
+mission_xenosplanet3_message1,"Uh oh, those ships are making one last try! \nMake it known that you're already taken!","Egy pillanat, azok a hajók még egyszer megpróbálják! \nTudasd velük, hogy már foglalt vagy!"
+mission_xenosplanet3_success,You're a strong independent planet in a star's world! \nNo one's gonna get you down! Well done!,"Erős, független bolygó vagy a csillagok világában! \nSenki sem tör le! Szép munka!"
+mission_xenosplanet3_fail,"Annnnd... now you're pregnant. \n... Wait, what?","Ééés... most terhes vagy. \n... Várj, mi van?"
+mission_duelplanet1_message1,Here is a planet full of skunks. \nI need you to exterminate it.,"Itt egy görényekkel teli bolygó. \nAzt szeretném, hogy irtsd ki őket."
+mission_duelplanet1_success,"And they're dead. \nWhat if I told you that there were no skunks, just cute kitties? \nWould you have still killed them?","És már halottak is. \nMi lenne, ha azt mondanám, hogy nem görények voltak, hanem aranyos kiscicák? \nAkkor is megölted volna őket?"
+mission_duelplanet1_fail,"Oh boy, their stench really got to you.","Hűha, a bűzük igazán megviselt."
+mission_duelplanet1_run,"No need to run, they don't smell that bad.","Nem kell menekülni, nem is bűzlenek annyira."
+mission_duelplanet2_message1,"Here's a cute kitty star system. But are they really? \nYou have a choice, destroy the planets or run away.","Itt egy aranyos cicákból álló csillagrendszer. De tényleg azok? \nVálaszthatsz, elpusztítod a bolygókat, vagy elfutsz."
+mission_duelplanet2_msgdestroy,"Did you hear that? What was that? \nSounded like a foul, disgusting skunk dying.","Hallottad? Mi volt ez? \nOlyan volt, mint egy undorító, bűzlő görény halálhörgése."
+mission_duelplanet2_success,"Can you see what the life actually is? I can't. \nIt's whatever you want it to be I guess, you can never find out at this scale. \nExperiment passed.","Látod, miféle élet ez valójában? Én nem. \nAzt hiszem, olyan, amilyennek akarod, ezen a léptéken úgysem tudhatod meg. \nKísérlet teljesítve."
+mission_duelplanet2_fail,Experimental Findings: Inconclusive.,Kísérleti eredmények: Nem eldönthető.
+mission_duelplanet2_save,"You have saved them! \nWell done, you passed the test.","Megmentetted őket! \nSzép munka, átmentél a teszten."
+mission_pruning1_message1,This solar system sculpture is over 150 trillion years old. \nIt is a divine example of neo-cosmological design.,Ez a naprendszer-szobor több mint 150 billió éves. \nA neokozmológiai tervezés isteni példája.
+mission_pruning1_message2,"Clear all the dirty asteroid moons from this piece. \nBut do not touch anything else, not even slightly.","Távolítsd el erről a műről az összes mocskos aszteroida-holdat. \nDe semmi máshoz ne érj, még csak egy picit sem."
+mission_pruning1_success,"Ahh, a priceless piece restored to perfection. \nThe eyes of many will thank you.","Áh, egy felbecsülhetetlen értékű mű tökéletesen helyreállítva. \nSokan hálásak lesznek a látványért."
+mission_pruning1_fail,"Now is not the time for your ""suicide"" performance art!",Most nincs itt az ideje az „öngyilkos” performanszodnak!
+mission_pruning1_fail_destroyed,How could you? Do you have any idea what the restoration bill will be?,"Hogy tehetted? Van fogalmad, mennyibe kerül majd a helyreállítás?"
+mission_orbitfixer_message1,I accidentally set up this avant-garde piece wrong. \nAll the orbits need to be going anti-clockwise! Please fix it! \nNo punishment for destroying yourself.,"Véletlenül rosszul állítottam be ezt az avantgárd művet. \nMinden keringésnek az óramutató járásával ellentétesnek kell lennie! Kérlek, javítsd ki! \nAz önpusztításért nem jár büntetés."
+mission_orbitfixer_success,Interactive art at its finest. \nThank you for participating.,Az interaktív művészet a javából. \nKöszönöm a részvételt.
+mission_orbitfixer_fail,The world has lost its finest beauty at the hands of an oaf.,A világ egy kétbalkezes miatt elvesztette legszebb műalkotását.
+mission_pruning2_message1,"Sigh, some philistine lifeforms are at it again. \nThey have taken residence in one of my finest sculptures.","Sóhaj, néhány műveletlen életforma már megint belekezdett. \nBeköltöztek az egyik legszebb szobromba."
+mission_pruning2_message2,"Quickly, reduce the mass on those planets so no life can live there! \nBut don't destroy or lose anything! This art is irreplaceable!","Gyorsan csökkentsd azoknak a bolygóknak a tömegét, hogy semmilyen élet ne maradhasson rajtuk! \nDe semmit ne pusztíts el és ne veszíts el! Ez a mű pótolhatatlan!"
+mission_pruning2_success,"Ah, simply divine, the work of the gods!","Áh, egyszerűen isteni, az istenek műve!"
+mission_pruning2_fail,How droll.,Milyen mulatságos.
+mission_pruning2_fail2,You're one of them aren't you! Fiend! \nAway with you!,"Te is közéjük tartozol, ugye? Gonosztevő! \nTakarodj innen!"
+mission_untouchableplanet_message1,"Good news dude, I've found an audition for you!","Jó hírem van, barátom, találtam neked egy meghallgatást!"
+mission_untouchableplanet_message2,"But be careful, don't touch anything or your equipment will break! \nDon't worry about ships though, those scorch marks clean easy.","De vigyázz, ne érj semmihez, különben eltörik a felszerelésed! \nA hajók miatt ne aggódj, az égésnyomokat könnyű letisztítani."
+mission_untouchableplanet_success,"Alright! You got the gig! You're going to be.... the stage! \nYeah, I know, not the best job, but oh well, better than nothing.","Rendben! Megkaptad a szerepet! Te leszel... a színpad! \nIgen, tudom, nem a legjobb munka, de még mindig jobb a semminél."
+mission_untouchableplanet_fail,"Come on, we can't present you like that!","Na ne, így nem mutathatunk be!"
+mission_planetdodger_message1,"Right! All is ready, finish reading this message and start the show! \nWatch out for crazy fans though, they might want to get on the stage!","Rendben! Minden kész, olvasd végig az üzenetet, és kezdd a műsort! \nVigyázz viszont az őrült rajongókkal, lehet, hogy fel akarnak jönni a színpadra!"
+mission_planetdodger_success,"Man, that was so awesome. What a great show. \nNice work.","Hű, ez fantasztikus volt. Micsoda remek műsor. \nSzép munka."
+mission_planetdodger_fail,"Oh come on, it was just getting good! It's ruined now...","Na ne, épp kezdett jó lenni! Most elrontottad..."
+mission_duelstar2_message1,"Okay kid, think you can be the champ? \nTake down this star system. Lets see what you can do.","Rendben, kölyök, azt hiszed, bajnok lehetsz? \nGyőzd le ezt a csillagrendszert. Lássuk, mit tudsz."
+mission_duelstar2_success,"You have your first victory. But don't get cocky, long road ahead.","Megvan az első győzelmed. De ne bízd el magad, hosszú még az út."
+mission_duelstar2_fail,That's what I thought.,Gondoltam én.
+mission_duelstar2_run,You'll never become the champ by running kid.,"Futással sosem leszel bajnok, kölyök."
+mission_duelstar3_message1,"Time to go pro, here's your first professional bout. \nMake me proud kid.","Ideje profivá válni, itt az első profi mérkőzésed. \nTedd, hogy büszke lehessek rád, kölyök."
+mission_duelstar3_success,"Well, you've nearly topped the charts in your weight division. \nNearly...","Nos, majdnem az élre kerültél a súlycsoportodban. \nMajdnem..."
+mission_duelstar3_fail,"Eh, don't worry about it kid. \nNo one can see your failure in the black.","Eh, ne aggódj, kölyök. \nA sötétben senki sem látja a kudarcodat."
+mission_duelstar3_run,"Yeah, go on, keep running... coward.","Igen, csak menj, fuss tovább... gyáva."
+mission_duelstar4_message1,"Well kid, this is it. Fighting the champion. \nYou think you got what it takes?","Nos, kölyök, eljött az idő. Megküzdesz a bajnokkal. \nAzt hiszed, képes vagy rá?"
+mission_duelstar4_success,All hail the new champion!,Éljen az új bajnok!
+mission_duelstar4_fail,You were never gonna win kid. Glad I put money on the other guy.,"Sosem volt esélyed, kölyök. Örülök, hogy a másikra fogadtam."
+mission_duelstar4_run,You are a disgrace to the sport. \nWinners don't run.,A sportág szégyene vagy. \nA győztesek nem futnak el.
+mission_xenosstar1_message1,"Watch out, ALIENS!!!!!!!","Vigyázz, IDEGENEK!!!!!!!"
+mission_xenosstar1_success,"Phew, that was close. Are they even aliens? I dunno.","Fú, ez közel volt. Egyáltalán idegenek ezek? Nem tudom."
+mission_xenosstar1_fail,They got you.,Elkaptak.
+mission_xenosstar2_message1,More aliens! They're probably after your resources!,Még több idegen! Valószínűleg az erőforrásaidra fáj a foguk!
+mission_xenosstar2_success,Mission Accomplished.,Küldetés teljesítve.
+mission_xenosstar2_fail,Looks like those missiles got to you.,"Úgy látszik, azok a rakéták eltaláltak."
+mission_xenosstar3_message1,"Wait, the war isn't over! Here they come again!","Várj, a háborúnak még nincs vége! Már megint jönnek!"
+mission_xenosstar3_success,"Well, all the aliens are dead. Is that what peace is? \nOh well, whatever works.","Nos, minden idegen meghalt. Ez volna a béke? \nHát jó, ami működik, az működik."
+mission_xenosstar3_fail,You give in far too easily.,Túl könnyen feladod.
+mission_lifeprotector1_msg1_1,You wish to join the Brethren of the Holy Hole? \nYour first task is that of the missionary.,Csatlakozni kívánsz a Szent Lyuk Testvériségéhez? \nElső feladatod a térítés.
+mission_lifeprotector1_msg1_2,Convert this small planet by showing you can protect it. \nGo find it now.,"Térítsd meg ezt a kis bolygót azzal, hogy megmutatod, meg tudod védeni. \nIndulj, keresd meg!"
+mission_lifeprotector1_msg2_1,"Protect that planet, brother star! \nShow it why it should trust you!","Védd meg azt a bolygót, csillagtestvér! \nMutasd meg, miért bízhat benned!"
+mission_lifeprotector1_success,You have shown why your way is the righteous way. \nMany a planet will flock to you!,"Megmutattad, miért a te utad az igaz út. \nSok bolygó fog hozzád csatlakozni!"
+mission_lifeprotector1_fail,"That is not how you show strength, brother...","Nem így kell megmutatni az erőt, testvérem..."
+mission_lifeprotector1_deadplanet,How can you be trusted with followers if you cannot protect just one?,"Hogy bízhatnának rád követőket, ha még egyet sem tudsz megvédeni?"
+mission_untouchablestar_msg1_1,You will need to have at least 4 planet followers \nbefore you can start this mission. Collect them now or abort.,"A küldetés megkezdéséhez legalább 4 követő bolygóra lesz szükséged. \nGyűjtsd össze őket, vagy szakítsd meg a küldetést."
+mission_untouchablestar_msg2_1,"Your next test brother star, is that of the pilgrimage. \nYou must travel to far off places and protect your followers.","Következő próbád, csillagtestvér, a zarándoklat. \nTávoli vidékekre kell utaznod, és meg kell védened követőidet."
+mission_untouchablestar_msg2_2,"Don't let any asteroids, planets or stars collide with your system. \nIf you ever have less than 4 planet followers, you will fail.","Ne hagyd, hogy aszteroidák, bolygók vagy csillagok ütközzenek a rendszereddel. \nHa a követő bolygóid száma bármikor 4 alá csökken, kudarcot vallasz."
+mission_untouchablestar_success,You have protected your followers and made it to the destination. \nYou have done well brother.,"Megvédted követőidet, és elérted a célt. \nJól végezted a dolgod, testvérem."
+mission_untouchablestar_success10,You managed to protect 10 followers! Remarkable! \nThe holy hole has rewarded you by blessing your followers.,"10 követőt is megvédtél! Csodálatos! \nA Szent Lyuk azzal jutalmazott, hogy megáldotta követőidet."
+mission_untouchablestar_fail,"You must protect your followers brother, do not let harm come to them!","Meg kell védened a követőidet, testvérem, ne hagyd, hogy bajuk essen!"
+mission_untouchablestar_failmany,Do not attempt to protect more followers than you are able! \nYou are not strong enough to protect so many!,"Ne próbálj több követőt megvédeni, mint amennyit bírsz! \nNem vagy elég erős ennyiük védelméhez!"
+mission_untouchablestar_lostplanet,You need at least 4 followers to complete this mission!,Legalább 4 követőre van szükséged a küldetés teljesítéséhez!
+mission_stripperstar_message1,You have shown yourself to be worthy. You may now meet the holy hole. \nHonor it by feeding it 6 of your followers. \nYou may need to convert more.,"Méltónak bizonyultál. Most találkozhatsz a Szent Lyukkal. \nTiszteld meg azzal, hogy megeteted 6 követőddel. \nLehet, hogy még többet kell megtérítened."
+mission_stripperstar_success,"Your sacrifices have been accepted. \nYou have passed all the tests, brother star. Welcome.","Elfogadták az áldozataidat. \nMinden próbát kiálltál, csillagtestvér. Üdvözlünk."
+mission_stripperstar_fail,You dare fail in front of your god? \nFor shame...,Hogy mersz kudarcot vallani istened színe előtt? \nSzégyelld magad...
+mission_stripperstar_fail_hole,........................................................... \n............................................................ \n..............................................................,........................................................... \n............................................................ \n..............................................................
+mission_stripperstar_fail_suck,Do not get too close to our god! His power will consume you!,Ne kerülj túl közel az istenünkhöz! Hatalma elnyel téged!
+mission_stripperstar_popup,Sacrifices:,Áldozatok:
+mission_planetstealer1_msg1_1,I'm planning a big heist and I need you to get something for me. \nA guard has a security swipe card planet that we need.,"Nagy rablást tervezek, és szükségem van valamire, amit meg kell szerezned. \nEgy őrnél van az a belépőkártyaként szolgáló bolygó, amelyre szükségünk van."
+mission_planetstealer1_msg1_2,You'll need to take the swipe card planet quickly. \nAs soon as you take it they'll send in backup.,"Gyorsan meg kell szerezned a belépőkártyaként szolgáló bolygót. \nAmint elviszed, erősítést küldenek."
+mission_planetstealer1_msg2_1,Yes! Now quickly bring it to our scanning facility!,Igen! Most gyorsan hozd el a szkennelőállomásunkra!
+mission_planetstealer1_msg3_1,"Well, you've destroyed all the security. \nNow hurry up!","Nos, minden biztonsági őrt elpusztítottál. \nMost siess!"
+mission_planetstealer1_success,"Great work, we have what we needed. \nWe'll be in touch.","Remek munka, megvan, amire szükségünk volt. \nJelentkezni fogunk."
+mission_planetstealer1_fail_dead,"Oh well, at least replacing you will be easy.","Sebaj, legalább könnyű lesz pótolni téged."
+mission_planetstealer1_fail_swipe,You see that thing that you did just there... \nDon't do it again...,"Látod, mit műveltél az imént... \nNe csináld még egyszer..."
+mission_planetstealer1_fail_lost,Be careful with it! You must have it in orbit!,Vigyázz rá! A keringési pályádon kell tartanod!
+mission_planetstealer1_fail_lostcom,"Where is it? You don't have it.... \nLook, just get another swipe card later...","Hol van? Nincs nálad.... \nFigyelj, majd szerezz egy másik belépőkártyát..."
+mission_planetstealer2_msg1_1,That swipe card planet has given us access to the security center. \nWe will need those passwords and instructions to get any further.,A belépőkártyaként szolgáló bolygó hozzáférést adott a biztonsági központhoz. \nA továbblépéshez szükségünk lesz azokra a jelszavakra és utasításokra.
+mission_planetstealer2_msg1_2,Planets orbiting stars around here have some sort of security mainframe. \nGet any 3 stolen planets in orbit and we'll have all the data we need.,"Az itteni csillagok körül keringő bolygókon valamiféle biztonsági főszámítógép van. \nÁllíts pályára 3 tetszőleges lopott bolygót, és minden szükséges adatunk meglesz."
+mission_planetstealer2_success,"Excellent, that's what we needed. The team is all clear to go. \nWe'll need you again soon when we need to escape.","Kiváló, éppen erre volt szükségünk. A csapat indulhat. \nHamarosan megint szükségünk lesz rád, amikor menekülnünk kell."
+mission_planetstealer2_fail_dead,You've let the team down.,Cserben hagytad a csapatot.
+mission_planetstealer2_popup,Stolen Planets:,Lopott bolygók:
+mission_getaway_message1,"Target has been successfully secured, but this place is alarmed. \nThe police will get here fast, so you'll need to evade them. \nDon't get lost or destroyed!","A célt sikeresen biztosítottuk, de itt riasztó van. \nA rendőrség hamar ideér, ezért el kell kerülnöd a rendőröket. \nNe tévedj el, és ne pusztulj el!"
+mission_getaway_success,That's it! We've escaped!! \nWE DID IT DUDE!!!! WE DID IT!!!!!!,"Ennyi! Megszöktünk!! \nMEGCSINÁLTUK, HAVER!!!! MEGCSINÁLTUK!!!!!!"
+mission_getaway_fail,Great.... we've been caught and arrested.... \nIn a few billion years when we've served our jail time we'll try again...,"Remek.... elkaptak és letartóztattak.... \nPár milliárd év múlva, ha letöltöttük a büntetésünket, újra megpróbáljuk..."
+mission_getaway_offroad,"You've evaded them, I guess, but now we're totally lost. \n.........","Azt hiszem, leráztad őket, de most teljesen eltévedtünk. \n........."
+mission_finalbossmessage_message1,"Well bugger me, you've done all my tasks.","Nahát, az összes feladatomat elvégezted."
+mission_finalbossmessage_message2,As a reward I can give you special god powers!,Jutalmul különleges isteni hatalmat adhatok neked!
+mission_finalbossmessage_message3,Just step on over to my office and I'll sort you out.,"Csak gyere át az irodámba, és elintézem."
+mission_finalbossmessage_message4,You'll need to be a star first though. \nOnly works for stars.,Előbb azonban csillaggá kell válnod. \nCsak csillagoknál működik.
+mission_finalboss_msg1_1,Yeah.... Turns out giving you special god powers is a lot of paperwork...... \nInstead I'll just destroy you. Easier for us both I'd say.,"Aha.... Kiderült, hogy a különleges isteni hatalom átadása rengeteg papírmunkával jár...... \nInkább egyszerűen elpusztítalak. Így mindkettőnknek könnyebb."
+mission_finalboss_msg2_1,"Ha, you won't get anywhere doing that!","Ha, ezzel semmire sem mész!"
+mission_finalboss_msg2_2,"Pfft, I didn't even need that star. It was holding me back.","Pff, arra a csillagra nem is volt szükségem. Csak hátráltatott."
+mission_finalboss_msg2_3,sif,Ugyan már.
+mission_finalboss_msg2_4,"Hey, look over there! Squirrel nuggets!","Hé, nézz oda! Mókusfalatkák!"
+mission_finalboss_msg2_5,Stop that!,Hagyd abba!
+mission_finalboss_msg2_6,Uh oh.,Ó-ó.
+mission_finalboss_fail,"Sorry, my office isn't open to the dead.","Sajnálom, az irodám halottak előtt zárva van."
+mission_finalboss_fail2,Running away scared are we? Ha ha ha ha.,"Félelmedben menekülsz, mi? Ha ha ha ha."
+mission_finalboss_abort,Lame.,Béna.
+mission_finalboss_cheat,No cheating!,Nincs csalás!
+challenges_title,Challenge Missions:,Kihívásküldetések:
+challenges_secondtitle,Previous Challenge:,Előző kihívás:
+challenges_asteroid,Asteroid Challenges,Aszteroidakihívások
+challenges_planet,Planet Challenges,Bolygókihívások
+challenges_star,Star Challenges,Csillagkihívások
+challenges_multistar,Multi-Star Challenges,Többcsillagos kihívások
+challenges_blackhole,Black Hole Challenges,Fekete lyuk kihívások
+challenges_god,God Challenges,Isteni kihívások
+challenges_dark,???? Challenges,???? kihívások
+challenges_asteroid_lock,You need to have played as an asteroid first.,Előbb aszteroidaként kell játszanod.
+challenges_planet_lock,You need to have played as a planet first.,Előbb bolygóként kell játszanod.
+challenges_star_lock,You need to have played as a star first.,Előbb csillagként kell játszanod.
+challenges_multistar_lock,You need to have played as a multi-star first.,Előbb többcsillagos rendszerként kell játszanod.
+challenges_blackhole_lock,You need to have played as a black hole first.,Előbb fekete lyukként kell játszanod.
+challenges_god_lock,You need to unlock god options first.,Előbb fel kell oldanod az isteni beállításokat.
+challenges_dark_lock,You need to beat the story missions without god options first.,Előbb isteni beállítások nélkül kell teljesítened a történetküldetéseket.
+challenges_asteroid_title,Asteroid Challenges:,Aszteroidakihívások:
+challenges_planet_title,Planet Challenges:,Bolygókihívások:
+challenges_star_title,Star Challenges:,Csillagkihívások:
+challenges_multistar_title,Multi-Star Challenges:,Többcsillagos kihívások:
+challenges_blackhole_title,Black Hole Challenges:,Fekete lyuk kihívások:
+challenges_god_title,God Challenges:,Isteni kihívások:
+challenges_dark_title,Dark Matter Challenges:,Sötétanyag-kihívások:
+challenges_description,Challenges are special scenarios with custom starting systems. \nYou will respawn back as your original system when done. \nGod Options will be ignored.,A kihívások egyedi kezdőrendszerekkel rendelkező különleges helyzetek. \nA végén az eredeti rendszereddel születsz újra. \nAz Isteni beállításokat a játék figyelmen kívül hagyja.
+challenges_easy,Easy:,Könnyű:
+challenges_medium,Medium:,Közepes:
+challenges_hard,Hard:,Nehéz:
+challenges_best,Best:,Legjobb:
+challenges_incomplete,Incomplete,Befejezetlen
+challenges_popup,\nAre you sure you want to start this challenge?,\nBiztosan el akarod indítani ezt a kihívást?
+challenges_alreadyinmission,You are already playing a mission! \nFinish or abort it first! (See 'Controls').,Már egy küldetésben játszol! \nElőbb fejezd be vagy szakítsd meg! (Lásd az Irányítás menüt.)
+challenges_denied,Cannot play challenge missions at this time.,Most nem játszhatsz kihívásküldetést.
+challenges_triedtosetphysicspopup,Cannot adjust god options during a Challenge Mission.,Kihívásküldetés közben nem módosíthatók az isteni beállítások.
+challenges_newhighscore,New High Score!,Új rekord!
+challenges_latestscore,Latest Score:,Legutóbbi pontszám:
+challenges_latestfail,Fail,Sikertelen
+challenges_abort,Challenge mission aborted. \nRespawning to original player state.,A kihívás megszakadt. \nVisszaáll az eredeti játékosállapot.
+challenges_respawn,Manual respawn activated. \nChallenge mission aborted.,Kézi újraéledés aktiválva. \nA kihívás megszakadt.
+challenges_destroyed,Player destroyed. Mission failed.,A játékos megsemmisült. A küldetés sikertelen.
+challenges_controlchange,No cheating! Stay as the object you started as.,"Nincs csalás! Maradj abban az objektumtípusban, amellyel kezdtél."
+challenges_pass,Challenge mission passed!,Kihívás teljesítve!
+challenge_units_hits,Hits,Találatok
+challenge_units_stolen,Stolen,Ellopott
+challenge_units_time,Time,Idő
+challenge_units_timeleft,Time Left,Hátralévő idő
+challenge_units_kills,Kills,Ölések
+challenge_units_damage,Damage,Sebzés
+challenge_units_collisions,Collisions,Ütközések
+challenge_units_points,Points,Pontok
+challenge_cantleavecircle,You can't leave the circle! Mission failed.,Nem hagyhatod el a kört! A küldetés sikertelen.
+challenge_concertencore_name,Concert Encore,Ráadáskoncert
+challenge_concertencore_description,The fans demand an encore! Try and take as few hits as possible!,A rajongók ráadást követelnek! Próbálj minél kevesebb találatot kapni!
+challenge_concertencore_unlock,Beat the story mission 'Concert' to unlock this challenge!,A kihívás feloldásához teljesítsd a „Koncert” történetküldetést!
+challenge_planetsurvival_name,Planet Survival,Bolygótúlélés
+challenge_planetsurvival_description,Get as many nomad kills as you can in 60 seconds!,Szerezz minél több nomádölést 60 másodperc alatt!
+challenge_stayyoung_name,Stay Young,Maradj fiatal
+challenge_stayyoung_description,Don't grow into a planet for as long as possible! \nDon't leave the circle!,"Maradj minél tovább anélkül, hogy bolygóvá válnál! \nNe hagyd el a kört!"
+challenge_planetstealer_name,Planet Stealer,Bolygótolvaj
+challenge_planetstealer_description,"Explore and steal as many planets as you can from other stars. \nAs soon as you lose a stolen planet, challenge over. \nNo collision damage.","Fedezd fel a környéket, és lopj el minél több bolygót más csillagoktól. \nAmint elveszítesz egy lopott bolygót, vége a kihívásnak. \nNincs ütközési sebzés."
+challenge_getawayagain_name,Getaway Again,Újra menekülés
+challenge_getawayagain_description,Getaway time again! Try to take as little damage as possible!,Megint itt a menekülés ideje! Próbálj minél kevesebb sebzést elszenvedni!
+challenge_getawayagain_unlock,Beat the story mission 'Heist' to unlock this challenge!,A kihívás feloldásához teljesítsd a „Rablás” történetküldetést!
+challenge_darkdodger_name,Dark Dodger,Sötétanyag-kerülő
+challenge_darkdodger_description,Avoid the dark matter asteroids for as long as possible. \nDon't leave the circle!,"Kerüld el a sötét anyagból álló aszteroidákat, ameddig csak tudod. \nNe hagyd el a kört!"
+challenge_atom_name,Atom,Atom
+challenge_atom_description,Knock the red planets out of the circle. \nKeep the blue planets in the circle. \nNo collision damage.,Lökd ki a vörös bolygókat a körből. \nTartsd a kék bolygókat a körben. \nAz ütközések nem okoznak sebzést.
+challenge_atom_fail,Don't let the blue planet out of the circle!,"Ne hagyd, hogy a kék bolygó kikerüljön a körből!"
+challenge_slingshot_name,Slingshot,Csúzli
+challenge_slingshot_description,Travel outwards through a sea of black holes.,Haladj kifelé a fekete lyukak tengerén át.
+challenge_starduel_name,Chaos Duel,Káoszpárbaj
+challenge_starduel_description,A duel of epic proportions. \nDestroy the opposing system in the fastest possible time.,Epikus méretű párbaj. \nPusztítsd el az ellenfél rendszerét a lehető leggyorsabban.
+challenge_geometry_name,Zombie Geometry,Zombigeometria
+challenge_geometry_description,Survive as long as you can.,"Élj túl, ameddig csak tudsz."
+challenge_snowfight_name,Snowball Fight,Hógolyócsata
+challenge_snowfight_description,Gain a point by hitting the enemy star with an ice planet. \nLose a point if you get hit by an ice planet! \nFinishes when either star loses all their planets.,"Szerezz egy pontot azzal, hogy egy jégbolygóval eltalálod az ellenséges csillagot. \nHa téged talál el egy jégbolygó, pontot veszítesz! \nAkkor ér véget, amikor az egyik csillag elveszíti az összes bolygóját."
+challenge_snowfight_run,Don't run away!,Ne menekülj!
+challenge_snowfight_destroy,That's just not sporting now is it.,"Ez aztán nem valami sportszerű, ugye?"
+objective_supremacy_name,Supremacy,Fölény
+objective_supremacy_description,As a star have an orbiting life planet with 100 kills.,"Csillagként legyen egy életbolygód a pályádon, amely már 100 objektumot elpusztított."
+objective_asteroidnursery_name,Asteroid Nursery,Aszteroidabölcső
+objective_asteroidnursery_description,Have 15 asteroid moons around your planet.,Legyen 15 aszteroida-hold a bolygód körül.
+objective_bigcrunch_name,Big Crunch,Nagy Reccs
+objective_bigcrunch_description,Grow so large you absorb the whole universe.,"Növekedj akkorára, hogy elnyeld az egész világegyetemet."
+objective_betrayal_name,Betrayal,Árulás
+objective_betrayal_description,Grow to a black hole from a multi star system.,Többcsillagos rendszerből növekedj fekete lyukká.
+objective_entity_name,The Entity,A lény
+objective_entity_description,What is the entity?,Mi a lény?
+objective_superclock_name,Super Clock,Szuperóra
+objective_superclock_description,Get 10 planets in your system orbiting clockwise.,"Legyen 10 bolygó a rendszeredben, amely az óramutató járásával megegyezően kering."
+objective_overcrowding_name,Overcrowding,Túlzsúfoltság
+objective_overcrowding_description,Get the maximum possible life in your system.,Legyen a lehető legtöbb élet a rendszeredben.
+objective_elite_name,Elite,Elit
+objective_elite_description,Make a 6 star system.,Hozz létre egy 6 csillagból álló rendszert.
+objective_speedcycle_name,Speed Cycle,Gyorsasági ciklus
+objective_speedcycle_description,Go from Big Bang to Big Crunch in under 20 minutes. No god options or respawning in a menu.,Juss el az Ősrobbanástól a Nagy Reccsig 20 percnél rövidebb idő alatt. Isteni beállítások és menüből történő újraéledés nélkül.
+objective_flyingblind_name,Flying Blind,Vakrepülés
+objective_flyingblind_description,Go from a brand new black hole to Big Crunch without dying or respawning. No god options.,Egy frissen kialakult fekete lyuktól juss el a Nagy Reccsig halál és újraéledés nélkül. Isteni beállítások nélkül.
+objective_gentle_name,Gentle But Firm,"Gyengéden, de határozottan"
+objective_gentle_description,"Complete the 2nd part of the ""Fine Art"" mission without dying and without evolved life on your planet or god options.","Teljesítsd a „Szépművészet” küldetés 2. részét anélkül, hogy meghalnál, fejlett élet lenne a bolygódon vagy használnád az Isteni beállításokat."
+objective_ninja_name,Ninja,Nindzsa
+objective_ninja_description,"Complete each of the ""Assassin"" mission parts without dying and no god options.",Teljesítsd a „Bérgyilkos” küldetés minden részét halál és isteni beállítások nélkül.
+objective_igotthis_name,I Got This,Ezt megoldom
+objective_igotthis_description,"Kill all the attacking ships in the first part of the ""Heist"" mission before completing it. No god options.",A „Rablás” küldetés első részében a befejezés előtt pusztítsd el az összes támadó hajót. Isteni beállítások nélkül.
+objective_hoboStar_name,Hobo Star,Csavargó csillag
+objective_hoboStar_description,"Start the 3rd part of the ""Duel"" mission as a single star, no planets, no god options and beat it in under 3 minutes.","A „Párbaj” küldetés 3. részét egyetlen csillagként kezdd, bolygók és isteni beállítások nélkül, és 3 percnél rövidebb idő alatt teljesítsd."
+objective_imlate_name,I'm Late!,Elkéstem!
+objective_imlate_description,"Complete the first part of the ""Concert"" mission in under 1 minute and with no god options.","A „Koncert” küldetés első részét 1 percnél rövidebb idő alatt, isteni beállítások nélkül teljesítsd."
+objective_phantom_name,Planetary Soloist,Bolygószólista
+objective_phantom_description,"Complete the second part of the ""Concert"" mission with no evolved life on your planet and with no god options.","Teljesítsd a „Koncert” küldetés második részét fejlett élet nélkül a bolygódon, isteni beállítások nélkül."
+objective_kitties_name,Why did you kill me?,Miért öltél meg?
+objective_kitties_description,Why?,Miért?
+objective_lost_name,Get Lost,Tűnj el
+objective_lost_description,Get Lost.,Tűnj el.
+objective_grindstar_name,Grind Star,Daráló csillag
+objective_grindstar_description,Make a 40 star system.,Hozz létre egy 40 csillagból álló rendszert.
+objective_idontsuck_name,"Dude, I Don't Suck!","Haver, nem is vagyok béna!"
+objective_idontsuck_description,Beat all the missions without using God options.,Teljesíts minden küldetést az isteni beállítások használata nélkül.
+objective_darkchampion_name,Dark Champion,Sötét bajnok
+objective_darkchampion_description,Beat the final boss as a dark matter star. No god options.,Győzd le a végső főellenséget sötétanyag-csillagként. Isteni beállítások nélkül.
+objective_masterthief_name,Master Thief,Mestertolvaj
+objective_masterthief_description,"Steal 10 planets on the ""Planet Stealer"" challenge mission.",Lopj el 10 bolygót a „Bolygótolvaj” kihívásban.
+objective_challengenovice_name,Challenge Novice,Kihívásújonc
+objective_challengenovice_description,Complete every challenge mission with any score.,Teljesíts minden kihívást tetszőleges pontszámmal.
+objective_challengepro_name,Challenge Pro,Kihívásprofi
+objective_challengepro_description,Complete every challenge mission with a hard level score.,Teljesíts minden kihívást nehéz szintű pontszámmal.
+objective_snowfight_name,Snowflake Star,Hópehelycsillag
+objective_snowfight_description,"Get 4 points in the star challenge mission ""Snowball Fight"".",Szerezz 4 pontot a „Hógolyócsata” csillagkihívásban.
+stat_time_name,Play Time,Játékidő
+stat_traveldistance_name,Distance Travelled,Megtett távolság
+stat_asteroidsdestroyed_name,Asteroids Destroyed,Elpusztított aszteroidák
+stat_planetsdestroyed_name,Planets Destroyed,Elpusztított bolygók
+stat_starsdestroyed_name,Stars Destroyed,Elpusztított csillagok
+stat_shipsdestroyedbyyourlife_name,Ships Destroyed by Your Life,Élőlényeid által elpusztított hajók
+stat_mostasteroidsaroundplanet_name,Most Asteroids Around your Planet,Legtöbb aszteroida a bolygód körül
+stat_fastestspeedcycle_name,Fastest Speed Cycle Time,A leggyorsabb ciklus ideje
+stat_largestMultiStarSystem_name,Largest Multi-Star System,Legnagyobb többcsillagos rendszer

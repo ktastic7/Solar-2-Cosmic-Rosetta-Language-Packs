@@ -1,0 +1,570 @@
+key,english,translation
+menu_back,Back,بازگشت
+menu_okay,OK,تأیید
+menu_confirm,Confirm,تأیید کردن
+menu_cancel,Cancel,لغو
+menu_complete,Complete,کامل
+menu_incomplete,Incomplete,ناقص
+menu_continue,Continue,ادامه
+menu_exit,Exit,خروج
+menu_applyandexit,Apply Settings and Exit,اعمال تنظیمات و خروج
+menu_notdemo,Not available in demo.,در نسخهٔ آزمایشی در دسترس نیست.
+menu_start,Start,شروع
+message_select,<Enter> -,<Enter> -
+message_cancel,<Esc> -,<Esc> -
+message_selectx,<A> -,<A> -
+message_cancelx,<B> -,<B> -
+message_selectt,Tap -,لمس -
+message_cancelt,Tap -,لمس -
+message_demosave,Progress cannot be saved in the demo version.,پیشرفت در نسخهٔ آزمایشی ذخیره نمی‌شود.
+missions_timeremaining,Time Remaining:,زمان باقی‌مانده:
+missions_distancetravelled,Distance Travelled:,مسافت طی‌شده:
+missions_timepopup_over,Mission Time:,زمان مأموریت:
+missions_timepopup_under,{0} mins {1} secs,{0} دقیقه {1} ثانیه
+missions_speedcycle_over,Speed Cycle Time:,زمان چرخهٔ سرعت:
+missions_introcutscene,"If you wish to make an apple pie from scratch, \nyou must first invent the universe. \n                                                                   - Carl Sagan",اگر می‌خواهید از صفر یک پای سیب درست کنید، اول باید جهان را اختراع کنید. \n \n                                                                   - کارل سیگن
+missions_godmodeunlocked_1_1,God Options are now fully unlocked.,گزینه‌های خدایی حالا کاملاً باز شده‌اند.
+missions_godmodeunlocked_1_2,God Options are now almost fully unlocked. \nTo unlock Dark Matter beat the game without god options!,گزینه‌های خدایی حالا تقریباً به‌طور کامل باز شده‌اند. \nبرای باز کردن مادهٔ تاریک، بازی را بدون گزینه‌های خدایی تمام کنید!
+missions_godmodeunlocked_2,Need something to do? Try to get all the achievements. \nSee how large you can grow a multi-star system! \nPlenty of Challenge Missions to beat!,کاری برای انجام دادن ندارید؟ سعی کنید همهٔ دستاوردها را بگیرید. \nببینید یک منظومهٔ چندستاره‌ای را تا چه اندازه می‌توانید بزرگ کنید! \nمأموریت‌های چالشی زیادی هم برای تکمیل کردن هست!
+missions_godmodeunlocked_2x,Need something to do? Try to get all the awards. Some are very tough. \nSee how large you can grow a multi-star system! \nPlenty of Challenge Missions to beat!,کاری برای انجام دادن ندارید؟ سعی کنید همهٔ جایزه‌ها را بگیرید. بعضی خیلی دشوارند. \nببینید یک منظومهٔ چندستاره‌ای را تا چه اندازه می‌توانید بزرگ کنید! \nمأموریت‌های چالشی زیادی هم برای تکمیل کردن هست!
+missions_godmodeunlocked_cheat,Try completing all the missions without god options! \nThen you'll unlock dark matter in the God Options menu.,سعی کنید همهٔ مأموریت‌ها را بدون گزینه‌های خدایی تمام کنید! \nآن وقت مادهٔ تاریک در منوی گزینه‌های خدایی باز می‌شود.
+missions_godmodeunlocked_cheatbeaten,Dark Matter now unlocked in God Options.,مادهٔ تاریک حالا در گزینه‌های خدایی باز شده است.
+missions_bigcrunch,"You haven't finished you know, I still have tasks for you to do. \nDo you still want to be a god like me? Prove it. Beat my missions.",هنوز کارتان تمام نشده، می‌دانید؟ باز هم برایتان کار دارم. \nهنوز می‌خواهید مثل من خدا باشید؟ ثابت کنید. مأموریت‌هایم را تمام کنید.
+splash_pc,Press <ENTER> or <START>,<ENTER> یا <START> را فشار دهید
+splash_xbox,Press <START>,<START> را فشار دهید
+splash_tablet,Tap to START,برای شروع لمس کنید
+splash_tabletdemo,Tap to START Demo,برای شروع نسخهٔ آزمایشی لمس کنید
+safemode_message,"Safe Mode: \nIf the game crashed after the title screen, use safe mode. \nIt will reduce performance, but is otherwise is no different from normal mode.",حالت امن: \nاگر بازی پس از صفحهٔ عنوان از کار افتاد، از حالت امن استفاده کنید. \nعملکرد را کاهش می‌دهد، اما در بقیهٔ موارد مانند حالت عادی است.
+safemode_activate,Activate Safe Mode,فعال کردن حالت امن
+safemode_deactivate,Deactivate Safe Mode,غیرفعال کردن حالت امن
+safemode_on,Safe Mode: On,حالت امن: روشن
+safemode_off,Safe Mode: Off,حالت امن: خاموش
+safemode_description,Game not working? Tap here,بازی کار نمی‌کند؟ اینجا را لمس کنید
+pause_return,Return To Game,بازگشت به بازی
+pause_missions,Missions - Story,مأموریت‌ها - داستان
+pause_challenge,Missions - Challenges,مأموریت‌ها - چالش‌ها
+pause_savedsystems,Saved Systems,منظومه‌های ذخیره‌شده
+pause_basicrespawn,Basic Respawn,بازگشت پایه
+pause_objectives,Achievements,دستاوردها
+pause_objectivesx,Awards,جایزه‌ها
+pause_purchase,Get Full Version,دریافت نسخهٔ کامل
+pause_controls,Controls,کنترل‌ها
+pause_physics,God Options,گزینه‌های خدایی
+pause_options,Options,تنظیمات
+pause_exit,Save and Exit,ذخیره و خروج
+pause_save,Save Progress,ذخیرهٔ پیشرفت
+pause_stats,Stats:,آمار:
+pause_statstime,{0} hours {1} mins,{0} ساعت {1} دقیقه
+pause_godon,God Options are Active,گزینه‌های خدایی فعال‌اند
+pause_darkon,Dark Matter is Active,مادهٔ تاریک فعال است
+pause_credits1,Created and Developed by:,ساخت و توسعه:
+pause_credits2,Music and Sounds by:,موسیقی و صداها:
+pause_cannotrespawn,Cannot respawn at this time.,اکنون نمی‌توان دوباره ظاهر شد.
+pause_areyousure,Are you sure you want to exit? \nYour current system will be saved.,مطمئنید می‌خواهید خارج شوید؟ \nمنظومهٔ فعلی شما ذخیره می‌شود.
+pause_saveandexit,Save and Exit,ذخیره و خروج
+pause_saveprogress,Progress has been saved. \nYou can now exit the game.,پیشرفت ذخیره شد. \nاکنون می‌توانید از بازی خارج شوید.
+pause_areyouxboxnoprofile,You need to sign back into your account on this controller to save. \nYou can either exit without saving or sign in.,برای ذخیره باید با این کنترلر دوباره وارد حساب خود شوید. \nمی‌توانید بدون ذخیره خارج شوید یا وارد حساب شوید.
+pause_exittrial,Progress is not saved during the demo version. \nAre you sure you want to exit?,پیشرفت در نسخهٔ آزمایشی ذخیره نمی‌شود. \nمطمئنید می‌خواهید خارج شوید؟
+pause_savetrial,Progress is not saved during the demo version.,پیشرفت در نسخهٔ آزمایشی ذخیره نمی‌شود.
+pause_exitnosave,Exit without Saving,خروج بدون ذخیره
+pause_xboxtrialfail,You must be signed in to Xbox LIVE \nand be allowed to purchase games.,باید وارد Xbox LIVE شده باشید \nو اجازهٔ خرید بازی داشته باشید.
+pause_xboxsignin,Sign In,ورود
+basicrespawn_title,Select an Object to respawn as:,جسمی را انتخاب کنید که می‌خواهید در نقش آن بازگردید:
+basicrespawn_needunlock,You must play as the object ingame to unlock it.,برای باز کردن این جسم باید در بازی نقش آن را بازی کرده باشید.
+controls_title,Controls:,کنترل‌ها:
+controls_movement,Movement:,حرکت:
+controls_absorb,Absorb Smallest Object:,جذب کوچک‌ترین جسم:
+controls_asteroid,Absorb All Asteroids:,جذب همهٔ سیارک‌ها:
+controls_planet,Absorb Selected Planet:,جذب سیارهٔ انتخاب‌شده:
+controls_toggleinterface,Toggle Interface:,نمایش یا پنهان کردن رابط:
+controls_interfaceup,Cycle Interface Up:,رفتن به گزینهٔ بالاتر در رابط:
+controls_interfacedown,Cycle Interface Down:,رفتن به گزینهٔ پایین‌تر در رابط:
+controls_abort,Abort Mission:,رها کردن مأموریت:
+options_title,Options:,تنظیمات:
+options_fullscreen,Fullscreen,تمام‌صفحه
+options_windowed,Windowed,پنجره‌ای
+options_borderless,Borderless Windowed,پنجره‌ای بدون حاشیه
+options_resolution,Resolution,وضوح تصویر
+options_displaymode,Display Mode,حالت نمایش
+options_musicvolume,Music Volume,بلندی صدای موسیقی
+options_soundvolume,Effects Volume,بلندی صدای جلوه‌ها
+options_rumble,Controller Rumble,لرزش کنترلر
+options_language,Language,زبان
+options_tutorials,Reset Tutorials,بازنشانی آموزش‌ها
+options_clearall,Clear All Data,پاک کردن همهٔ داده‌ها
+options_clearmissions,Clear All Story Mission Progress,پاک کردن پیشرفت همهٔ مأموریت‌های داستانی
+options_god,Special Options,تنظیمات ویژه
+options_relative,Virtual Gamepad,گیم‌پد مجازی
+options_orientation,Orientation,جهت صفحه
+options_scaling,Interface Scaling,مقیاس رابط
+options_rumble1,On,روشن
+options_rumble2,Off,خاموش
+options_relative0,None,هیچ‌کدام
+options_relative1,Left,چپ
+options_relative2,Right,راست
+options_resolution_description,Automatic will set the resolution to your current monitor resolution. \nThis is the recommended setting unless you are having performance issues.,حالت خودکار وضوح تصویر را برابر وضوح فعلی نمایشگر شما قرار می‌دهد. \nاین تنظیم توصیه می‌شود، مگر اینکه مشکل عملکرد داشته باشید.
+options_displaymode_description,,
+options_musicvolume_description,,
+options_soundvolume_description,,
+options_rumble_description,,
+options_language_description,Choose from currently installed languages. \nYou may need to save and exit then restart the game.,از میان زبان‌های نصب‌شده انتخاب کنید. \nممکن است لازم باشد ذخیره کنید، خارج شوید و سپس بازی را دوباره اجرا کنید.
+options_tutorials_description,Select this option if you want to replay all of the ingame tutorials.,اگر می‌خواهید همهٔ آموزش‌های داخل بازی را دوباره ببینید، این گزینه را انتخاب کنید.
+options_clearall_description,Clear all of the saved game data and restarts the game.,همهٔ داده‌های ذخیره‌شدهٔ بازی را پاک می‌کند و بازی را از نو اجرا می‌کند.
+options_clearmissions_description,Clears all progress on story missions. This does not clear things unlocked through missions.,همهٔ پیشرفت مأموریت‌های داستانی را پاک می‌کند. چیزهایی که از طریق مأموریت‌ها باز شده‌اند پاک نمی‌شوند.
+options_god_description,,
+options_scaling_description,,
+options_relative_description,Use a virtual gamepad instead of touch anywhere. \nSee controls for more instructions.,به‌جای لمس هر جای صفحه از گیم‌پد مجازی استفاده کنید. \nبرای راهنمایی بیشتر کنترل‌ها را ببینید.
+options_clearareyousure,Are you sure you want to clear all game data? \nIt will be like you just started playing.,مطمئنید می‌خواهید همهٔ داده‌های بازی را پاک کنید؟ \nمثل این خواهد بود که تازه بازی را شروع کرده‌اید.
+options_clearmissionsareyousure,Are you sure you want to clear all mission progress? \nThis will not clear anything unlocked through missions.,مطمئنید می‌خواهید همهٔ پیشرفت مأموریت‌ها را پاک کنید؟ \nچیزهایی که از طریق مأموریت‌ها باز شده‌اند پاک نمی‌شوند.
+options_cleartutorialsareyousure,Are you sure you want to reset the tutorials?,مطمئنید می‌خواهید آموزش‌ها را بازنشانی کنید؟
+options_orientation_description,Set the Landscape Orientation,تنظیم جهت افقی صفحه
+options_orientation0,Sensor,حسگر
+options_orientation1,Forced Left,ثابت به چپ
+options_orientation2,Forced Right,ثابت به راست
+god_title,Special Options:,تنظیمات ویژه:
+god_physics,God Options:,گزینه‌های خدایی:
+god_gravfactor,Gravity Factor,ضریب گرانش
+god_collisiondamage,Collision Damage Factor,ضریب آسیب برخورد
+god_playerspeed,Player Speed Factor,ضریب سرعت بازیکن
+god_lifebuild,Life Build Time Factor,ضریب زمان ساخت‌وساز حیات
+god_lifeships,Life Extra Ships,سفینه‌های اضافی موجودات زنده
+god_lifeturrets,Life Extra Turrets,برجک‌های اضافی موجودات زنده
+god_shipspeed,Ships Speed Factor,ضریب سرعت سفینه‌ها
+god_clearboss,Clear Boss Mission Progress,پاک کردن پیشرفت مأموریت باس
+god_starcolor,Star Color Mode,حالت رنگ ستاره‌ها
+god_spawnmode,Instant Spawn Menu,منوی ایجاد فوری
+god_actionmode,Action Mode,حالت عملکرد
+god_darkmatter,Dark Matter,مادهٔ تاریک
+god_default,Reset to Default,بازنشانی به پیش‌فرض
+god_unlock,Unlocks when you first reach {0} % story mission completion.,با رسیدن برای نخستین بار به {0} % پیشرفت مأموریت‌های داستانی باز می‌شود.
+god_unlock2,Unlocks when you complete all story missions.,با تکمیل همهٔ مأموریت‌های داستانی باز می‌شود.
+god_unlock3,Unlocks when you complete all story missions with no cheating.,با تکمیل همهٔ مأموریت‌های داستانی بدون تقلب باز می‌شود.
+god_gravfactor_description,Gravity Multiplier Factor. \n1 is normal gravity. 2 is double strength gravity. Negative values will repel instead of attract.,ضریب گرانش. \n۱ گرانش عادی و ۲ گرانش دوبرابر است. مقادیر منفی به‌جای جذب، دفع می‌کنند.
+god_collisiondamage_description,Collision Damage Multiplier Factor. \n1 is normal damage. 2 is double damage in collisions. 0 is no damage during collisions.,ضریب آسیب برخورد. \n۱ آسیب عادی و ۲ آسیب دوبرابر در برخوردهاست. با ۰ برخوردها آسیبی نمی‌زنند.
+god_playerspeed_description,Player Speed Multiplier Factor. \n1 is normal player speed. 2 is double player speed.,ضریب سرعت بازیکن. \n۱ سرعت عادی و ۲ سرعت دوبرابر بازیکن است.
+god_lifebuild_description,Life Build Time Multiplier Factor. \n1 is normal build time. 0 is no build times (instant).,ضریب زمان ساخت‌وساز حیات. \n۱ زمان عادی ساخت و ۰ به‌معنای ساخت فوری است.
+god_lifeships_description,Extra Ship Slots. \nAllows life to build extra ships.,جایگاه‌های اضافی سفینه. \nبه موجودات زنده اجازه می‌دهد سفینه‌های بیشتری بسازند.
+god_lifeturrets_description,Extra Turret Slots. \nAllows life to build extra turrets.,جایگاه‌های اضافی برجک. \nبه موجودات زنده اجازه می‌دهد برجک‌های بیشتری بسازند.
+god_shipspeed_description,Ship Speed Factor. \n1 is normal speed. 2 is double speed.,ضریب سرعت سفینه. \n۱ سرعت عادی و ۲ سرعت دوبرابر است.
+god_clearboss_description,Clear progress on the boss mission so you can replay it.,پیشرفت مأموریت باس را پاک کنید تا بتوانید دوباره آن را بازی کنید.
+god_default_description,Resets all the variables to their default state.,همهٔ متغیرها را به مقدار پیش‌فرض برمی‌گرداند.
+god_starcolor_description,Graphical options for stars.,تنظیمات گرافیکی ستاره‌ها.
+god_spawnmode_description,Activate the spawn buttons. Use {0} to cycle through the options. \nUse:{1} and Left Click to spawn.,دکمه‌های ایجاد را فعال کنید. با {0} میان گزینه‌ها جابه‌جا شوید. \nبرای ایجاد از {1} و کلیک چپ استفاده کنید.
+god_spawnmode_descriptiont,"Activate the spawn buttons. \nWith ""Shoot At"" and ""Place At"" use double tap. \nIf the menu overlaps with the virtual gamepad reduce interface scaling in options.","دکمه‌های ایجاد را فعال کنید. \nبرای ""شلیک به"" و ""قرار دادن در"" دو بار لمس کنید. \nاگر منو با گیم‌پد مجازی هم‌پوشانی دارد، مقیاس رابط را در تنظیمات کم کنید."
+god_darkmatter_description,Select to respawn as a dark matter asteroid and enter a dangerous new universe.,انتخاب کنید تا به‌شکل سیارک مادهٔ تاریک دوباره ظاهر شوید و وارد جهانی تازه و خطرناک شوید.
+god_actionmode_description,'Absorb' is normal action. \n'Shoot Outwards' shoots orbiting things when absorb pressed.,"عمل عادی ""جذب"" است. \n""شلیک به بیرون"" با فشردن دکمهٔ جذب، اجسام در حال گردش را به بیرون پرتاب می‌کند."
+god_defaultareyousure,Are you sure you want to reset all the values?,مطمئنید می‌خواهید همهٔ مقادیر را بازنشانی کنید؟
+god_darkmatterareyousure,Are you sure you want to spawn as a dark matter asteroid? \nYou will lose your current system.,مطمئنید می‌خواهید به‌شکل سیارک مادهٔ تاریک ظاهر شوید؟ \nمنظومهٔ فعلی‌تان را از دست می‌دهید.
+god_clearbossareyousure,Are you sure you want to clear progress on the boss mission? \nGod mode will remain unlocked.,مطمئنید می‌خواهید پیشرفت مأموریت باس را پاک کنید؟ \nحالت خدایی باز می‌ماند.
+god_starcolor0,Normal,عادی
+god_starcolor1,Cycling Slow,تغییر آهسته
+god_starcolor2,Cycling Fast,تغییر سریع
+god_starcolor3,On Speed,بر اساس سرعت
+god_spawnmode0,Off,خاموش
+god_spawnmode1,Nearby,نزدیک
+god_spawnmode2,Shoot,شلیک
+god_spawnmode3,Place At,قرار دادن در
+god_spawnmode4,Shoot At,شلیک به
+god_spawntitle0,None,هیچ‌کدام
+god_spawntitle1,Asteroid,سیارک
+god_spawntitle2,Dark Matter,مادهٔ تاریک
+god_spawntitle3,Planet,سیاره
+god_spawntitle4,Star,ستاره
+god_spawntitle5,Black Hole,سیاه‌چاله
+god_actionmode0,Absorb,جذب
+god_actionmode1,Shoot Outwards,شلیک به بیرون
+objectivesscreen_instructions,Achievements are passive and can be completed in your own time.,دستاوردها خودکار پیگیری می‌شوند و می‌توانید با سرعت دلخواه آن‌ها را کامل کنید.
+objectivesscreen_instructionsx,Awards are passive and can be completed in your own time.,جایزه‌ها خودکار پیگیری می‌شوند و می‌توانید با سرعت دلخواه آن‌ها را بگیرید.
+slots_title,Saved Systems:,منظومه‌های ذخیره‌شده:
+slots_description,You can save your current system and respawn later. \nYour current system is saved and loaded automatically when you quit and reload the game.,می‌توانید منظومهٔ فعلی را ذخیره کنید و بعداً در نقش آن بازگردید. \nهنگام خروج از بازی، منظومهٔ فعلی خودکار ذخیره و هنگام اجرای دوبارهٔ بازی بارگذاری می‌شود.
+slots_empty,Empty,خالی
+slots_planet,Planet,سیاره
+slots_planets,Planets,سیاره‌ها
+slots_stars,Stars,ستاره‌ها
+slots_asteroid,Asteroid,سیارک
+slots_asteroids,Asteroids,سیارک‌ها
+slots_savecurrent,Save Current System,ذخیرهٔ منظومهٔ فعلی
+slots_respawn,Respawn as this System,بازگشت در نقش این منظومه
+slots_nosystemtosave,You have no system to save!,منظومه‌ای برای ذخیره ندارید!
+slots_override,Are you sure you want to override this slot? \nYou can't undo this change.,مطمئنید می‌خواهید این جایگاه را بازنویسی کنید؟ \nاین تغییر برگشت‌پذیر نیست.
+slots_loadempty,You need to save a system into this slot first!,ابتدا باید منظومه‌ای در این جایگاه ذخیره کنید!
+slots_challenge,You cannot save a system during a challenge mission!,در طول مأموریت چالشی نمی‌توانید منظومه‌ای ذخیره کنید!
+missionscreen_title,Story Missions Progress:,پیشرفت مأموریت‌های داستانی:
+missionscreen_description,Play missions by following mission arrows ingame (turn on the interface). \nSelect a completed mission here to replay it. \nComplete without God Options for green completion!,در بازی با دنبال کردن فلش‌ها مأموریت‌ها را انجام دهید (رابط را روشن کنید). \nبرای بازی دوباره، یک مأموریت تکمیل‌شده را اینجا انتخاب کنید. \nاگر آن را بدون گزینه‌های خدایی تمام کنید، نشان سبز می‌گیرد!
+missionscreen_asteroid_title,Asteroid,سیارک
+missionscreen_planet_title,Planet,سیاره
+missionscreen_star_title,Star,ستاره
+missionscreen_asteroidtree1,Assassin,قاتل
+missionscreen_asteroidtree2,Fun and Games,تفریح و بازی
+missionscreen_asteroidtree3,Extinction,انقراض
+missionscreen_asteroidtree4,Best Friend,بهترین دوست
+missionscreen_planettree1,Nomad Love,عشق کوچ‌نشین
+missionscreen_planettree2,Experiment,آزمایش
+missionscreen_planettree3,Fine Art,هنر زیبا
+missionscreen_planettree4,Concert,کنسرت
+missionscreen_startree1,Duel,دوئل
+missionscreen_startree2,Invaders,مهاجمان
+missionscreen_startree3,Brethren,برادری
+missionscreen_startree4,Heist,سرقت
+missionscreen_areyousure,Are you sure you want to clear progress for this mission?,مطمئنید می‌خواهید پیشرفت این مأموریت را پاک کنید؟
+missionscreen_wrongbody1,You have to be playing as an asteroid first!,اول باید در نقش یک سیارک بازی کنید!
+missionscreen_wrongbody2,You have to be playing as a planet first!,اول باید در نقش یک سیاره بازی کنید!
+missionscreen_wrongbody3,You have to be playing as a star first!,اول باید در نقش یک ستاره بازی کنید!
+missionscreen_notcompleted,You have to find and beat the mission first before you can replay it! \nTurn on the interface and follow the arrows!,برای بازی دوباره باید اول مأموریت را پیدا کنید و به پایان برسانید! \nرابط را روشن کنید و فلش‌ها را دنبال کنید!
+missionscreen_challenge,Can't start a mission while a challenge mission is active.,هنگام فعال بودن یک چالش نمی‌توانید مأموریتی را شروع کنید.
+missionscreen_no,Can't start a mission right now.,الان نمی‌توانید مأموریتی را شروع کنید.
+planet_small,Small Planet,سیاره کوچک
+planet_life,Life Planet,سیاره دارای حیات
+star_small,Small Star,ستاره کوچک
+star_medium,Medium Star,ستاره متوسط
+star_large,Large Star,ستاره بزرگ
+star_neutron,Neutron Star,ستاره نوترونی
+asteroid,Asteroid,سیارک
+black_hole,Black Hole,سیاه‌چاله
+interface_mass,Mass:,جرم:
+interface_progress,Progress:,پیشرفت:
+interface_shield,Shield:,سپر:
+interface_evolution,Evolution:,تکامل:
+interface_xp,Exp:,تجربه:
+interface_kills,Kills:,کشته‌ها:
+interface_planets,Planets:,سیاره‌ها:
+interface_to,To,تا
+interface_missionapi_presscontinue_pc,Press <ENTER> to continue,برای ادامه <ENTER> را فشار دهید
+interface_missionapi_presscontinue_xbox,Press <X> to continue,برای ادامه <X> را فشار دهید
+interface_missionapi_presscontinue_tablet,Tap text to continue,برای ادامه روی متن بزنید
+interface_missionapi_yesorno_pc,<Y>: OK     <N>: Cancel,<Y>: تأیید     <N>: انصراف
+interface_missionapi_yesorno_xbox,<X>: OK     <Y>: Cancel,<X>: تأیید     <Y>: انصراف
+interface_menu,Menu,منو
+interface_showinterface,Show Interface,نمایش رابط
+interface_hideinterface,Hide Interface,پنهان کردن رابط
+interface_abort,Abort Mission,ترک مأموریت
+mission_intro_message1,Welcome to the Universe.,به جهان خوش آمدید.
+mission_intro_message2,"First things first, a tutorial. \nUse the <ARROW KEYS> or <WASD> to move.",اول یک آموزش کوتاه. \nبرای حرکت از <ARROW KEYS> یا <WASD> استفاده کنید.
+mission_intro_message2x,"First things first, a tutorial. \nUse the {0} to move.",اول یک آموزش کوتاه. \nبرای حرکت از {0} استفاده کنید.
+mission_intro_message2t,"First things first, a tutorial. Touch the screen and hold to move. \nA virtual gamepad is also available in the Options menu.",اول یک آموزش کوتاه. برای حرکت صفحه را لمس کنید و نگه دارید. \nگیم‌پد مجازی هم در منوی تنظیمات در دسترس است.
+mission_intro_message4,Press {0} to toggle the interface and monitor your progress. \nYou can also use <Middle Mouse Button>.,برای تغییر وضعیت رابط و پیگیری پیشرفت، {0} را فشار دهید. \nاز <Middle Mouse Button> هم می‌توانید استفاده کنید.
+mission_intro_message4x,Use {2} to toggle the interface on or off.\nOr press {0} or {1} to turn it on. \nPress both at the same time to turn it off.,برای روشن یا خاموش کردن رابط از {2} استفاده کنید.\nیا برای روشن کردنش {0} یا {1} را فشار دهید. \nبرای خاموش کردن، هر دو را هم‌زمان فشار دهید.
+mission_intro_message4t,Tap the 'Show/Hide Interface' button above to monitor your progress.,برای پیگیری پیشرفت، روی دکمه نمایش/پنهان کردن رابط در بالا بزنید.
+mission_intro_message5,Press <ESC> to pause and bring up the menu. Some useful things there.,برای توقف بازی و باز کردن منو <ESC> را فشار دهید. چیزهای مفیدی آنجاست.
+mission_intro_message5x,Press <START> to pause and bring up the menu. Some useful things there.,برای توقف بازی و باز کردن منو <START> را فشار دهید. چیزهای مفیدی آنجاست.
+mission_intro_message5t,Tap the 'Menu' button above to pause the game and bring up the game menu. \nYou can respawn to a different object in the Basic Respawn menu.,برای توقف بازی و باز کردن منوی آن، روی دکمه منو در بالا بزنید. \nدر منوی «بازگشت پایه» می‌توانید در نقش جسم دیگری بازگردید.
+mission_intro_message3,"Want to grow? Try smashing hard into other asteroids. \nDo it now, I'll wait.",می‌خواهید بزرگ‌تر شوید؟ محکم به سیارک‌های دیگر برخورد کنید. \nهمین حالا امتحان کنید، منتظر می‌مانم.
+mission_intro_message6,I have many missions for you to do for me. \nJust follow the arrows while the interface is visible.,مأموریت‌های زیادی برایتان دارم. \nوقتی رابط روشن است فقط فلش‌ها را دنبال کنید.
+mission_intro_message7,You can abort a mission with {0}.,با {0} می‌توانید مأموریت را ترک کنید.
+mission_intro_message7x,You can abort a mission with {0}.,با {0} می‌توانید مأموریت را ترک کنید.
+mission_intro_message7t,"To abort a mission you are currently in, tap the 'Abort Mission' button above. \nYou can also abort tutorials, but I don't recommend it!",برای ترک مأموریت فعلی، روی دکمه ترک مأموریت در بالا بزنید. \nآموزش‌ها را هم می‌توانید ترک کنید، ولی پیشنهاد نمی‌کنم!
+mission_intro_message8,"That should be all the info you need for now! \nFeel free to explore, grow or do my missions. \nBeat all my missions and I'll have a reward for you.",فعلاً همین اطلاعات کافی است! \nآزادید کاوش کنید، بزرگ‌تر شوید یا مأموریت‌های مرا انجام دهید. \nهمه مأموریت‌هایم را تمام کنید تا به شما پاداش بدهم.
+mission_intro_demo1,If you were playing the full version I'd have missions for you. \nOh well... I'll just sit here twiddling my thumbs...,اگر نسخه کامل را بازی می‌کردید، برایتان مأموریت داشتم. \nخب... من هم همین‌جا می‌نشینم و با انگشتانم ور می‌روم...
+mission_intro_demo2,twiddle twiddle \nFeel free to explore around and grow though.,ور می‌روم، ور می‌روم... \nالبته آزادید اطراف را بگردید و بزرگ‌تر شوید.
+mission_trial_message1,"The demo version is okay.... if you like that sort of thing. \nI'm sure you don't though, you're too handsome for that.",نسخه نمایشی بد نیست... اگر از این جور چیزها خوشتان می‌آید. \nولی مطمئنم خوشتان نمی‌آید، برایش زیادی خوش‌قیافه‌اید.
+mission_trial_message2,New polls are in! Cool people have the full version. \nAre you cool? You could be.,نظرسنجی‌های جدید رسیده! آدم‌های باحال نسخه کامل را دارند. \nشما باحالید؟ می‌توانید باشید.
+mission_trial_message3,"Demo demo demo demo demo demo demo demo demo demo. \nStill doesn't feel right, no matter how much I say it.",دمو دمو دمو دمو دمو دمو دمو دمو دمو. \nهرچه می‌گویم باز هم درست به نظر نمی‌رسد.
+mission_trial_message4,The full version has 150% more awesome. \nHow can you live knowing you aren't fully awesome?,نسخه کامل 150% بیشتر باحال است. \nچطور با این فکر زندگی می‌کنید که کاملاً باحال نیستید؟
+mission_trial_message5,"Fine then, be that way. \nI'd love you forever if you got the full version, but no... \n... Meanie.",خیلی خب، هر طور میل شماست. \nاگر نسخه کامل را می‌گرفتید تا ابد دوستتان داشتم، ولی نه... \n... چه نامهربان.
+mission_trial_message6,:(,:(
+mission_trial_triedlevelup,"Sorry, you can't grow above a blue star in the demo. \nI'd fix it for you, but I'm far too underpaid...",ببخشید، در دمو نمی‌توانید از ستاره آبی بزرگ‌تر شوید. \nبرایتان درستش می‌کردم، ولی دستمزدم خیلی کم است...
+mission_introplanet_message1,Planets will lose mass if they collide with things. \nPlanets need to absorb orbiting asteroids to grow.,سیاره‌ها هنگام برخورد با چیزها جرم از دست می‌دهند. \nبرای رشد باید سیارک‌های در حال گردش را جذب کنند.
+mission_introplanet_message2,Move alongside asteroids to bring them into orbit. \nPress {0} to absorb the smallest. \nPress {1} to absorb them all.,کنار سیارک‌ها حرکت کنید تا وارد مدار شوند. \nبرای جذب کوچک‌ترین، {0} را فشار دهید. \nبرای جذب همه، {1} را فشار دهید.
+mission_introplanet_message2x,Move alongside asteroids to bring them into orbit. \nPress {0} to absorb the smallest. \nPress {1} to absorb them all.,کنار سیارک‌ها حرکت کنید تا وارد مدار شوند. \nبرای جذب کوچک‌ترین، {0} را فشار دهید. \nبرای جذب همه، {1} را فشار دهید.
+mission_introplanet_message2t,Move alongside asteroids to bring them into orbit. \nTap the planet to absorb all asteroids into it.,کنار سیارک‌ها حرکت کنید تا وارد مدار شوند. \nروی سیاره بزنید تا همهٔ سیارک‌ها را جذب کند.
+mission_introlife_message1,"Life grows on large enough planets. \nHowever you can't control it, it'll just do its own thing.",روی سیاره‌های به‌اندازه کافی بزرگ، حیات رشد می‌کند. \nاما نمی‌توانید آن را کنترل کنید، کار خودش را می‌کند.
+mission_introlife_message2,Nuture it and grow it and you'll find it's a helpful ally. \nSome times though it'll just be a pest.,از آن مراقبت کنید و بگذارید رشد کند تا متحدی مفید پیدا کنید. \nالبته گاهی فقط مزاحمتان می‌شود.
+mission_introstar_message1,Move across a planet to pull it into orbit. Takes a bit of practice. \nPress {0} to absorb the smallest object in your system.,از کنار سیاره رد شوید تا آن را به مدار بکشید. کمی تمرین می‌خواهد. \nبرای جذب کوچک‌ترین شیء منظومه‌تان، {0} را فشار دهید.
+mission_introstar_message1x,Move across a planet to pull it into orbit. Takes a bit of practice. \nPress {0} to absorb the smallest object in your system.,از کنار سیاره رد شوید تا آن را به مدار بکشید. کمی تمرین می‌خواهد. \nبرای جذب کوچک‌ترین شیء منظومه‌تان، {0} را فشار دهید.
+mission_introstar_message1t,Move across a planet to pull it into orbit. Takes a bit of practice. \nYou can drag a planet into your star to absorb it. \nOr Double tap it!,از کنار سیاره رد شوید تا آن را به مدار بکشید. کمی تمرین می‌خواهد. \nبرای جذب سیاره می‌توانید آن را به داخل ستاره‌تان بکشید. \nیا دو بار روی آن بزنید!
+mission_introstar_message2,Press {0} to absorb all the asteroids in your system. \nThat way you won't accidentally absorb a planet.,برای جذب همه سیارک‌های منظومه، {0} را فشار دهید. \nاین‌طوری اشتباهی یک سیاره را جذب نمی‌کنید.
+mission_introstar_message2x,Press {0} to absorb all the asteroids in your system. \nThat way you won't accidentally absorb a planet.,برای جذب همه سیارک‌های منظومه، {0} را فشار دهید. \nاین‌طوری اشتباهی یک سیاره را جذب نمی‌کنید.
+mission_introstar_message2t,Tap your star to absorb all asteroids in your system. \nTap a planet to absorb all its asteroids.,برای جذب همه سیارک‌های منظومه روی ستاره‌تان بزنید. \nبرای جذب همه سیارک‌های یک سیاره روی آن بزنید.
+mission_introstar_message3,Use {0} and {1} to cycle through your system. \nPress {2} to absorb the currently selected planet.,با {0} و {1} بین اجرام منظومه جابه‌جا شوید. \nبرای جذب سیاره انتخاب‌شده، {2} را فشار دهید.
+mission_introstar_message3x,Use {0} and {1} to cycle through your system. \nPress {2} to absorb the currently selected planet.,با {0} و {1} بین اجرام منظومه جابه‌جا شوید. \nبرای جذب سیاره انتخاب‌شده، {2} را فشار دهید.
+mission_introstar_message3t,Tap the interface in the top left to cycle through your system. \nOr just tap an object to select it.,برای جابه‌جایی بین اجرام منظومه روی رابط بالا سمت چپ بزنید. \nیا برای انتخاب یک جرم مستقیماً روی آن بزنید.
+mission_introstar_message4,You can also use <Left Mouse Click> to select an object. \n<Right Mouse Click> on an object to absorb all asteroids or a planet!,با <Left Mouse Click> هم می‌توانید جرمی را انتخاب کنید. \nبا <Right Mouse Click> روی یک جرم، همه سیارک‌ها یا یک سیاره را جذب کنید!
+mission_introrespawn_message1,If you are destroyed during a mission I'll respawn you to how you were \nwhen you started the mission. I'm nice like that.,اگر در مأموریت نابود شوید، شما را به همان وضعیتی برمی‌گردانم که مأموریت را شروع کردید. \nمن این‌قدر مهربانم.
+mission_introsaved_message1,That's a nice system you got there. \nBe a shame if anything were to happen to it...,چه منظومه خوبی دارید. \nحیف می‌شود اگر بلایی سرش بیاید...
+mission_introsaved_message2,"You should pause and go to ""Saved Systems"" in the menu. \nThere you can save and reload systems any time! Neat!",بازی را متوقف کنید و در منو به «منظومه‌های ذخیره‌شده» بروید. \nآنجا هر وقت بخواهید می‌توانید منظومه‌ها را ذخیره و بارگذاری کنید! عالی است!
+mission_introblackhole_message1,The only thing that can defeat a black hole is an even bigger black hole! \nBlack holes larger than you will be notified with red arrows.,تنها چیزی که می‌تواند یک سیاه‌چاله را شکست دهد، سیاه‌چاله‌ای بزرگ‌تر است! \nفلش‌های قرمز سیاه‌چاله‌های بزرگ‌تر از شما را نشان می‌دهند.
+mission_assassin1_message1,I need you to do a bit of dirty work for me. \nSome rogue ships need to be brought down. Here's the first one.,می‌خواهم کمی کار کثیف برایم انجام دهید. \nباید چند سفینه یاغی را ساقط کنید. این هم اولی.
+mission_assassin1_success,"Good, good. I'll be in touch.",خوب است، خوب است. با شما تماس می‌گیرم.
+mission_assassin1_dead,"Don't worry, I won't punish you for that. \nJust get back in there and finish the job. \nYou may not be able to kill it directly.",نگران نباشید، بابتش تنبیهتان نمی‌کنم. \nفقط برگردید و کار را تمام کنید. \nشاید نتوانید مستقیم نابودش کنید.
+mission_assassin2_message1,You may need to get a bit more creative this time. \nDestroy this ship any way you can.,این بار شاید کمی خلاقیت لازم باشد. \nبا هر روشی که می‌توانید این سفینه را نابود کنید.
+mission_assassin2_success,Great work. I think you're ready for the big leagues.,عالی بود. فکر کنم برای رقابت‌های بزرگ آماده‌اید.
+mission_assassin2_dead,You may need to lure this ship into danger such as enemy ships. \nGet back in there!,شاید لازم باشد این سفینه را به خطری مثل سفینه‌های دشمن بکشانید. \nبرگردید!
+mission_assassin3_message1,This is the hard one. Use what you have learned. \nDestroy this miserable little ship.,این یکی سخت است. از آموخته‌هایتان استفاده کنید. \nاین سفینه کوچک مفلوک را نابود کنید.
+mission_assassin3_success,"Excellent, you have done well. \nBut you have outlived your usefulness here.",عالی است، خوب عمل کردید. \nاما دیگر اینجا به کارتان نیازی نیست.
+mission_assassin3_dead,Very unprofessional. But I am a patient individual. \nGet back in there and kill that ship.,خیلی غیرحرفه‌ای بود. ولی من آدم صبوری هستم. \nبرگردید و آن سفینه را نابود کنید.
+mission_missileavoider1_message1,"I've thought up a fun little game for you to play. \nIt's called ""don't die when I spawn missiles either side of you in a few seconds"".",یک بازی کوچک جالب برایتان ساخته‌ام. \nاسمش این است: «وقتی چند ثانیه دیگر دو طرفتان موشک ظاهر می‌کنم، نمیرید».
+mission_missileavoider1_success,That was fun wasn't it!,خوش گذشت، نه!
+mission_missileavoider1_fail,"No no no, that's not how you play!",نه نه نه، این‌طوری بازی نمی‌کنند!
+mission_missileavoider1_popup,Missiles Left:,موشک‌های باقی‌مانده:
+mission_missileavoider2_message1,"So, that was fun with a few missiles to avoid. \nSo in theory, it'll be HEAPS more fun with HEAPS more missiles! \nLets try.",خب، دوری از چند موشک که جالب بود. \nپس از نظر تئوری با موشک‌های خیلی بیشتر، خیلی بیشتر خوش می‌گذرد! \nامتحان کنیم.
+mission_missileavoider2_success,Great! I'll think up how to make it even more fun.,عالی! فکر می‌کنم چطور جالب‌ترش کنم.
+mission_missileavoider2_fail,Well that was heaps more fun for me at least.,خب، دست‌کم برای من خیلی جالب‌تر بود.
+mission_stardodger_message1,"Bigger is better, we all know that. \nSo instead of throwing missiles at you, I'll throw stars at you! \nFlawless logic.",همه می‌دانیم بزرگ‌تر بهتر است. \nپس به جای موشک، ستاره به طرفتان پرت می‌کنم! \nمنطقی بی‌نقص.
+mission_stardodger_success,"Well, until I figure out how to throw universes at you, \nI think we're done here.",خب، تا وقتی یاد بگیرم چطور جهان‌ها را به طرفتان پرت کنم، \nفکر کنم اینجا کارمان تمام است.
+mission_stardodger_fail,Most fun ever.,جالب‌ترین تجربه عمرم.
+mission_kamikaze1_msg1_1,"Oh god, the dinosaurs on that planet have discovered space travel. \nDinosaurs in space? Yeah, we're screwed.",خدای من، دایناسورهای آن سیاره سفر فضایی را کشف کرده‌اند. \nدایناسور در فضا؟ بله، دیگر کارمان ساخته است.
+mission_kamikaze1_msg1_2,"But wait, there is hope! Their shields are vulnerable to asteroids! \nCrash into that planet and save the universe! Timing is everything.",اما صبر کنید، امیدی هست! سپرهایشان در برابر سیارک آسیب‌پذیر است! \nبه آن سیاره برخورد کنید و جهان را نجات دهید! زمان‌بندی همه‌چیز است.
+mission_kamikaze1_msg2_1,"Heh, looks like they weren't so tough after all. \nBut oh no, another dinosaur planet! Quick, crash into it!",هِی، انگار آن‌قدرها هم سرسخت نبودند. \nاما نه، یک سیاره دایناسوری دیگر! سریع به آن برخورد کنید!
+mission_kamikaze1_success,"The universe is safe once again. \nOn behalf of the 10 quadrillion life forms that live here, thank you.",جهان دوباره امن است. \nاز طرف ده میلیون میلیارد موجود زنده که اینجا زندگی می‌کنند، ممنونم.
+mission_kamikaze1_dead,This mission is too important to punish you for death! \nNow get in there and crash into that planet! Timing is everything.,این مأموریت آن‌قدر مهم است که بابت مردن تنبیهتان نمی‌کنم! \nحالا بروید و به آن سیاره برخورد کنید! زمان‌بندی همه‌چیز است.
+mission_kamikaze2_msg1_1,It turns out the dinosaur planet you destroyed before was just a scout. \nWe have now located the dinosaur home system.,معلوم شد سیارهٔ دایناسوری که قبلاً نابود کردید فقط یک پیشاهنگ بود. \nحالا منظومهٔ زادگاه دایناسورها را پیدا کرده‌ایم.
+mission_kamikaze2_msg1_2,Head over to the forward command post. \nI'll have more instructions for you when you get there.,به پایگاه فرماندهی پیشرو بروید. \nوقتی رسیدید دستورهای بیشتری می‌دهم.
+mission_kamikaze2_msg2_1,"I'll send in the troops to distract the enemy. \nUse our secret weapon, a dark matter asteroid, to destroy the system.",نیروها را می‌فرستم تا حواس دشمن را پرت کنند. \nبا سلاح مخفی ما، یک سیارک مادهٔ تاریک، منظومه را نابود کنید.
+mission_kamikaze2_msg2_2,"Be careful, it will destroy anything near it when it is destroyed. \nDestroy the dinosaurs, then return to base.",مواظب باشید، وقتی نابود شود هرچه نزدیکش باشد را هم نابود می‌کند. \nدایناسورها را نابود کنید و بعد به پایگاه برگردید.
+mission_kamikaze2_msg3_1,"That's it! Now, back to the command post!",همین است! حالا به پایگاه فرماندهی برگردید!
+mission_kamikaze2_success,"It's over, it's finally over. \nNever will the dinosaurs terrorize asteroid kind again.",تمام شد، بالاخره تمام شد. \nدایناسورها دیگر هرگز سیارک‌ها را به وحشت نمی‌اندازند.
+mission_kamikaze2_dead,This mission is too important to tolerate death. \nCome back when you are ready.,این مأموریت آن‌قدر مهم است که در آن نباید بمیرید. \nوقتی آماده شدید برگردید.
+mission_bestfriend_message1,Your bestest friend asteroid in the whole wide world is back in town! \nBut they need your help!,بهترین دوستتان، همان سیارک، برگشته! \nاما به کمک شما نیاز دارد!
+mission_bestfriend_message2,Help your friend become a planet. \nIt's the least you can do after all they've done for you in the past.,به دوستتان کمک کنید سیاره شود. \nبعد از تمام کارهایی که قبلاً برایتان کرده، کمترین کاری است که می‌توانید بکنید.
+mission_bestfriend_success,You are a true friend.,شما یک دوست واقعی هستید.
+mission_bestfriend_dead,"You've let your bestest friend down. \nBut worse, you've let yourself down...",بهترین دوستتان را ناامید کردید. \nبدتر از آن، خودتان را هم ناامید کردید...
+mission_bestfriend_fail2,They trusted you and that is how you repay them... \nYou sir are a monster.,به شما اعتماد کرد و این‌طور جبرانش می‌کنید... \nشما واقعاً هیولا هستید.
+mission_bestfriend_popup,Best Friend Mass:,جرم بهترین دوست:
+mission_xenosplanet1_message1,Looks like a group of those pesky white nomads are after you. \nDefend yourself!,انگار گروهی از آن کوچ‌نشین‌های سفید مزاحم دنبالتان هستند. \nاز خودتان دفاع کنید!
+mission_xenosplanet1_success,You have such sexy beaches. \nNo wonder they want to 'settle' on you...,چه ساحل‌های جذابی دارید. \nتعجبی ندارد که می‌خواهند روی شما «ساکن» شوند...
+mission_xenosplanet1_fail,Looks like they're too rough for you!,انگار برای شما زیادی خشن‌اند!
+mission_xenosplanet2_message1,Looks like those ships didn't get the message before. \nWatch out!,انگار آن سفینه‌ها دفعه قبل پیام را نگرفتند. \nمواظب باشید!
+mission_xenosplanet2_success,"Look at you, flaunting your huge... mountains. \nThey can't help it!",ببینید چطور کوه‌های عظیمتان را به رخ می‌کشید... \nدست خودشان نیست!
+mission_xenosplanet2_fail,More self-defense classes for you I think!,فکر کنم به کلاس‌های دفاع شخصی بیشتری نیاز دارید!
+mission_xenosplanet3_message1,"Uh oh, those ships are making one last try! \nMake it known that you're already taken!",اوه، آن سفینه‌ها یک بار دیگر تلاش می‌کنند! \nبه آن‌ها بفهمانید که از قبل با کسی هستید!
+mission_xenosplanet3_success,You're a strong independent planet in a star's world! \nNo one's gonna get you down! Well done!,شما سیاره‌ای قوی و مستقل در دنیای ستاره‌ها هستید! \nهیچ‌کس نمی‌تواند از پا درتان بیاورد! آفرین!
+mission_xenosplanet3_fail,"Annnnd... now you're pregnant. \n... Wait, what?",و حالا... باردارید. \n... صبر کنید، چی؟
+mission_duelplanet1_message1,Here is a planet full of skunks. \nI need you to exterminate it.,اینجا سیاره‌ای پر از راسوست. \nمی‌خواهم نابودش کنید.
+mission_duelplanet1_success,"And they're dead. \nWhat if I told you that there were no skunks, just cute kitties? \nWould you have still killed them?",و حالا مرده‌اند. \nاگر بگویم هیچ راسویی نبود، فقط بچه‌گربه‌های بامزه بودند چه؟ \nباز هم می‌کشتیدشان؟
+mission_duelplanet1_fail,"Oh boy, their stench really got to you.",وای، بوی گندشان حسابی گرفتارتان کرد.
+mission_duelplanet1_run,"No need to run, they don't smell that bad.",لازم نیست فرار کنید، آن‌قدرها هم بدبو نیستند.
+mission_duelplanet2_message1,"Here's a cute kitty star system. But are they really? \nYou have a choice, destroy the planets or run away.",این هم منظومه‌ای از بچه‌گربه‌های بامزه. ولی واقعاً همین‌اند؟ \nمی‌توانید سیاره‌ها را نابود کنید یا فرار کنید.
+mission_duelplanet2_msgdestroy,"Did you hear that? What was that? \nSounded like a foul, disgusting skunk dying.",شنیدید؟ آن چه بود؟ \nانگار صدای جان دادن یک راسوی بدبو و چندش‌آور بود.
+mission_duelplanet2_success,"Can you see what the life actually is? I can't. \nIt's whatever you want it to be I guess, you can never find out at this scale. \nExperiment passed.",می‌بینید این موجودات واقعاً چه هستند؟ من که نمی‌بینم. \nفکر کنم هرچه بخواهید همان‌اند، در این مقیاس هیچ‌وقت نمی‌فهمید. \nآزمایش با موفقیت تمام شد.
+mission_duelplanet2_fail,Experimental Findings: Inconclusive.,نتیجه آزمایش: نامشخص.
+mission_duelplanet2_save,"You have saved them! \nWell done, you passed the test.",نجاتشان دادید! \nآفرین، از آزمون گذشتید.
+mission_pruning1_message1,This solar system sculpture is over 150 trillion years old. \nIt is a divine example of neo-cosmological design.,این مجسمهٔ منظومهٔ شمسی بیش از 150 تریلیون سال قدمت دارد. \nنمونه‌ای الهی از طراحی نوکیهان‌شناختی است.
+mission_pruning1_message2,"Clear all the dirty asteroid moons from this piece. \nBut do not touch anything else, not even slightly.",همه قمرهای سیارکی کثیف را از این اثر پاک کنید. \nاما به هیچ چیز دیگری، حتی اندکی، دست نزنید.
+mission_pruning1_success,"Ahh, a priceless piece restored to perfection. \nThe eyes of many will thank you.",آه، یک اثر بی‌قیمت به‌خوبی مرمت شد. \nبسیاری از تماشای آن سپاسگزارتان خواهند بود.
+mission_pruning1_fail,"Now is not the time for your ""suicide"" performance art!",الان وقت اجرای هنری «خودکشی» شما نیست!
+mission_pruning1_fail_destroyed,How could you? Do you have any idea what the restoration bill will be?,چطور توانستید؟ اصلاً می‌دانید هزینه مرمت چقدر می‌شود؟
+mission_orbitfixer_message1,I accidentally set up this avant-garde piece wrong. \nAll the orbits need to be going anti-clockwise! Please fix it! \nNo punishment for destroying yourself.,این اثر آوانگارد را اشتباهی چیده‌ام. \nهمهٔ اجرام باید در مدارهایشان خلاف جهت عقربه‌های ساعت بچرخند! لطفاً درستش کنید! \nبرای نابود کردن خودتان مجازاتی نیست.
+mission_orbitfixer_success,Interactive art at its finest. \nThank you for participating.,هنر تعاملی در بهترین شکلش. \nاز مشارکتتان سپاسگزارم.
+mission_orbitfixer_fail,The world has lost its finest beauty at the hands of an oaf.,دنیا زیباترین اثرش را به دست یک دست‌وپاچلفتی از دست داد.
+mission_pruning2_message1,"Sigh, some philistine lifeforms are at it again. \nThey have taken residence in one of my finest sculptures.",آه، چند موجود بی‌ذوق باز شروع کردند. \nدر یکی از بهترین مجسمه‌هایم ساکن شده‌اند.
+mission_pruning2_message2,"Quickly, reduce the mass on those planets so no life can live there! \nBut don't destroy or lose anything! This art is irreplaceable!",سریع جرم آن سیاره‌ها را کم کنید تا هیچ حیاتی نتواند آنجا بماند! \nاما چیزی را نابود نکنید یا از دست ندهید! این هنر جایگزین ندارد!
+mission_pruning2_success,"Ah, simply divine, the work of the gods!",آه، چه الهی، کار خدایان است!
+mission_pruning2_fail,How droll.,چه بامزه.
+mission_pruning2_fail2,You're one of them aren't you! Fiend! \nAway with you!,شما هم یکی از آن‌هایید، نه! لعنتی! \nدور شوید!
+mission_untouchableplanet_message1,"Good news dude, I've found an audition for you!",خبر خوب، دوست من، برایتان یک تست بازیگری پیدا کرده‌ام!
+mission_untouchableplanet_message2,"But be careful, don't touch anything or your equipment will break! \nDon't worry about ships though, those scorch marks clean easy.",اما مواظب باشید، به چیزی دست نزنید وگرنه وسایلتان می‌شکند! \nالبته نگران سفینه‌ها نباشید، لکه‌های سوختگی‌شان راحت پاک می‌شود.
+mission_untouchableplanet_success,"Alright! You got the gig! You're going to be.... the stage! \nYeah, I know, not the best job, but oh well, better than nothing.",خب! نقش را گرفتید! قرار است... صحنه باشید! \nبله، می‌دانم بهترین کار نیست، ولی از هیچی بهتر است.
+mission_untouchableplanet_fail,"Come on, we can't present you like that!",ای بابا، نمی‌توانیم این‌طوری شما را معرفی کنیم!
+mission_planetdodger_message1,"Right! All is ready, finish reading this message and start the show! \nWatch out for crazy fans though, they might want to get on the stage!",خب! همه‌چیز آماده است، خواندن پیام را تمام کنید و نمایش را شروع کنید! \nاما مواظب طرفدارهای دیوانه باشید، شاید بخواهند روی صحنه بیایند!
+mission_planetdodger_success,"Man, that was so awesome. What a great show. \nNice work.",وای، چه فوق‌العاده بود. چه نمایش خوبی. \nآفرین.
+mission_planetdodger_fail,"Oh come on, it was just getting good! It's ruined now...",ای بابا، تازه داشت خوب می‌شد! حالا خراب شد...
+mission_duelstar2_message1,"Okay kid, think you can be the champ? \nTake down this star system. Lets see what you can do.",خب جوان، فکر می‌کنید قهرمان می‌شوید؟ \nاین منظومه را شکست دهید. ببینیم چه در چنته دارید.
+mission_duelstar2_success,"You have your first victory. But don't get cocky, long road ahead.",اولین پیروزی‌تان را به دست آوردید. ولی مغرور نشوید، راه درازی مانده.
+mission_duelstar2_fail,That's what I thought.,همین فکر را می‌کردم.
+mission_duelstar2_run,You'll never become the champ by running kid.,با فرار کردن هیچ‌وقت قهرمان نمی‌شوید، جوان.
+mission_duelstar3_message1,"Time to go pro, here's your first professional bout. \nMake me proud kid.",وقت حرفه‌ای شدن است، این اولین مسابقه حرفه‌ای شماست. \nسربلندم کنید، جوان.
+mission_duelstar3_success,"Well, you've nearly topped the charts in your weight division. \nNearly...",خب، تقریباً در رده وزنی‌تان صدرنشین شدید. \nتقریباً...
+mission_duelstar3_fail,"Eh, don't worry about it kid. \nNo one can see your failure in the black.",اَه، نگران نباشید جوان. \nدر این تاریکی کسی شکستی را که خوردید نمی‌بیند.
+mission_duelstar3_run,"Yeah, go on, keep running... coward.",بله، بفرمایید، باز هم فرار کنید... ترسو.
+mission_duelstar4_message1,"Well kid, this is it. Fighting the champion. \nYou think you got what it takes?",خب جوان، وقتش رسیده. مبارزه با قهرمان. \nفکر می‌کنید توانش را دارید؟
+mission_duelstar4_success,All hail the new champion!,زنده باد قهرمان جدید!
+mission_duelstar4_fail,You were never gonna win kid. Glad I put money on the other guy.,هیچ‌وقت شانسی نداشتید جوان. خوشحالم روی آن یکی شرط بستم.
+mission_duelstar4_run,You are a disgrace to the sport. \nWinners don't run.,مایه ننگ این ورزشید. \nبرنده‌ها فرار نمی‌کنند.
+mission_xenosstar1_message1,"Watch out, ALIENS!!!!!!!",مواظب باشید، فضایی‌ها!!!!!!!
+mission_xenosstar1_success,"Phew, that was close. Are they even aliens? I dunno.",اوه، نزدیک بود. اصلاً این‌ها فضایی‌اند؟ نمی‌دانم.
+mission_xenosstar1_fail,They got you.,گرفتنتان.
+mission_xenosstar2_message1,More aliens! They're probably after your resources!,فضایی‌های بیشتر! احتمالاً دنبال منابع شما هستند!
+mission_xenosstar2_success,Mission Accomplished.,مأموریت انجام شد.
+mission_xenosstar2_fail,Looks like those missiles got to you.,انگار آن موشک‌ها گرفتنتان.
+mission_xenosstar3_message1,"Wait, the war isn't over! Here they come again!",صبر کنید، جنگ هنوز تمام نشده! دوباره دارند می‌آیند!
+mission_xenosstar3_success,"Well, all the aliens are dead. Is that what peace is? \nOh well, whatever works.",خب، همه فضایی‌ها مردند. صلح یعنی همین؟ \nبه هر حال، هرچه جواب بدهد.
+mission_xenosstar3_fail,You give in far too easily.,خیلی راحت تسلیم می‌شوید.
+mission_lifeprotector1_msg1_1,You wish to join the Brethren of the Holy Hole? \nYour first task is that of the missionary.,می‌خواهی به برادران سیاه‌چاله مقدس بپیوندی؟ \nنخستین وظیفه‌ات تبلیغ آیین است.
+mission_lifeprotector1_msg1_2,Convert this small planet by showing you can protect it. \nGo find it now.,با نشان دادن اینکه می‌توانی از این سیارهٔ کوچک محافظت کنی، آن را پیرو خودت کن. \nهمین حالا برو پیدایش کن.
+mission_lifeprotector1_msg2_1,"Protect that planet, brother star! \nShow it why it should trust you!",از آن سیاره محافظت کن، ای برادر ستاره! \nبه او نشان بده چرا باید به تو اعتماد کند!
+mission_lifeprotector1_success,You have shown why your way is the righteous way. \nMany a planet will flock to you!,نشان دادی چرا راه تو راه درست است. \nسیاره‌های بسیاری به تو خواهند پیوست!
+mission_lifeprotector1_fail,"That is not how you show strength, brother...",این‌طور قدرتت را نشان نمی‌دهند، برادر...
+mission_lifeprotector1_deadplanet,How can you be trusted with followers if you cannot protect just one?,اگر حتی از یکی هم نمی‌توانی محافظت کنی، چطور می‌شود پیروان را به تو سپرد؟
+mission_untouchablestar_msg1_1,You will need to have at least 4 planet followers \nbefore you can start this mission. Collect them now or abort.,پیش از شروع این مأموریت باید دست‌کم 4 سیاره پیرو داشته باشی. \nهمین حالا آن‌ها را جمع کن یا مأموریت را رها کن.
+mission_untouchablestar_msg2_1,"Your next test brother star, is that of the pilgrimage. \nYou must travel to far off places and protect your followers.",آزمون بعدی تو، ای برادر ستاره، زیارت است. \nباید به جاهای دور سفر کنی و از پیروانت محافظت کنی.
+mission_untouchablestar_msg2_2,"Don't let any asteroids, planets or stars collide with your system. \nIf you ever have less than 4 planet followers, you will fail.",نگذار هیچ سیارک، سیاره یا ستاره‌ای با منظومه‌ات برخورد کند. \nاگر در هر لحظه تعداد سیاره‌های پیرو به کمتر از 4 برسد، شکست می‌خوری.
+mission_untouchablestar_success,You have protected your followers and made it to the destination. \nYou have done well brother.,از پیروانت محافظت کردی و به مقصد رسیدی. \nخوب عمل کردی، برادر.
+mission_untouchablestar_success10,You managed to protect 10 followers! Remarkable! \nThe holy hole has rewarded you by blessing your followers.,توانستی از 10 پیرو محافظت کنی! شگفت‌انگیز است! \nسیاه‌چاله مقدس با برکت دادن به پیروانت به تو پاداش داده است.
+mission_untouchablestar_fail,"You must protect your followers brother, do not let harm come to them!",باید از پیروانت محافظت کنی، برادر، نگذار آسیبی به آن‌ها برسد!
+mission_untouchablestar_failmany,Do not attempt to protect more followers than you are able! \nYou are not strong enough to protect so many!,بیش از توانت پیرو نپذیر که از آن‌ها محافظت کنی! \nبرای محافظت از این همه پیرو به اندازه کافی قوی نیستی!
+mission_untouchablestar_lostplanet,You need at least 4 followers to complete this mission!,برای تکمیل این مأموریت دست‌کم به 4 پیرو نیاز داری!
+mission_stripperstar_message1,You have shown yourself to be worthy. You may now meet the holy hole. \nHonor it by feeding it 6 of your followers. \nYou may need to convert more.,شایستگی خودت را ثابت کردی. حالا می‌توانی با سیاه‌چاله مقدس دیدار کنی. \nبا خوراندن 6 تن از پیروانت به آن، گرامی‌اش بدار. \nشاید لازم باشد پیروان بیشتری جذب کنی.
+mission_stripperstar_success,"Your sacrifices have been accepted. \nYou have passed all the tests, brother star. Welcome.",قربانی‌هایت پذیرفته شدند. \nاز همه آزمون‌ها گذشتی، ای برادر ستاره. خوش آمدی.
+mission_stripperstar_fail,You dare fail in front of your god? \nFor shame...,چطور جرئت می‌کنی در برابر خدایت شکست بخوری؟ \nشرم‌آور است...
+mission_stripperstar_fail_hole,........................................................... \n............................................................ \n..............................................................,........................................................... \n............................................................ \n..............................................................
+mission_stripperstar_fail_suck,Do not get too close to our god! His power will consume you!,زیادی به خدای ما نزدیک نشو! قدرتش تو را می‌بلعد!
+mission_stripperstar_popup,Sacrifices:,قربانی‌ها:
+mission_planetstealer1_msg1_1,I'm planning a big heist and I need you to get something for me. \nA guard has a security swipe card planet that we need.,دارم برای یک سرقت بزرگ برنامه‌ریزی می‌کنم و لازم است چیزی برایم به دست بیاوری. \nیک نگهبان سیاره‌ای دارد که نقش کارت ورود امنیتی را بازی می‌کند و به آن نیاز داریم.
+mission_planetstealer1_msg1_2,You'll need to take the swipe card planet quickly. \nAs soon as you take it they'll send in backup.,باید سیاره‌ای را که نقش کارت ورود را دارد سریع بگیری. \nبه محض اینکه آن را بگیری، نیروی کمکی می‌فرستند.
+mission_planetstealer1_msg2_1,Yes! Now quickly bring it to our scanning facility!,بله! حالا سریع آن را به مرکز اسکن ما بیاور!
+mission_planetstealer1_msg3_1,"Well, you've destroyed all the security. \nNow hurry up!",خب، همه نگهبان‌ها را نابود کردی. \nحالا عجله کن!
+mission_planetstealer1_success,"Great work, we have what we needed. \nWe'll be in touch.",کارت عالی بود، چیزی را که لازم داشتیم به دست آوردیم. \nبا تو در تماس خواهیم بود.
+mission_planetstealer1_fail_dead,"Oh well, at least replacing you will be easy.",خب، دست‌کم جایگزین کردن تو آسان خواهد بود.
+mission_planetstealer1_fail_swipe,You see that thing that you did just there... \nDon't do it again...,دیدی همین الان چه کار کردی... \nدیگر تکرارش نکن...
+mission_planetstealer1_fail_lost,Be careful with it! You must have it in orbit!,مراقبش باش! باید در مدارت باشد!
+mission_planetstealer1_fail_lostcom,"Where is it? You don't have it.... \nLook, just get another swipe card later...",کجاست؟ که همراهت نیست.... \nخب، بعداً یک کارت ورود دیگر بگیر...
+mission_planetstealer2_msg1_1,That swipe card planet has given us access to the security center. \nWe will need those passwords and instructions to get any further.,آن سیاره که نقش کارت ورود را دارد، دسترسی به مرکز امنیتی را برایمان فراهم کرد. \nبرای ادامهٔ کار به آن گذرواژه‌ها و دستورالعمل‌ها نیاز داریم.
+mission_planetstealer2_msg1_2,Planets orbiting stars around here have some sort of security mainframe. \nGet any 3 stolen planets in orbit and we'll have all the data we need.,سیاره‌هایی که اینجا دور ستاره‌ها می‌گردند نوعی رایانهٔ مرکزی امنیتی دارند. \nسه تا از سیاره‌های دزدیده‌شده را در مدارت نگه دار تا همهٔ داده‌های لازم را داشته باشیم.
+mission_planetstealer2_success,"Excellent, that's what we needed. The team is all clear to go. \nWe'll need you again soon when we need to escape.",عالی است، همین را لازم داشتیم. تیم آماده حرکت است. \nوقتی وقت فرار برسد، به‌زودی دوباره به تو نیاز خواهیم داشت.
+mission_planetstealer2_fail_dead,You've let the team down.,تیم را ناامید کردی.
+mission_planetstealer2_popup,Stolen Planets:,سیاره‌های دزدیده‌شده:
+mission_getaway_message1,"Target has been successfully secured, but this place is alarmed. \nThe police will get here fast, so you'll need to evade them. \nDon't get lost or destroyed!",هدف را با موفقیت به دست آوردیم، اما اینجا زنگ خطر به صدا درآمده. \nپلیس زود می‌رسد، پس باید از دستش فرار کنی. \nنه گم شو و نه بگذار نابودت کنند!
+mission_getaway_success,That's it! We've escaped!! \nWE DID IT DUDE!!!! WE DID IT!!!!!!,تمام شد! فرار کردیم!! \nموفق شدیم رفیق!!!! موفق شدیم!!!!!!
+mission_getaway_fail,Great.... we've been caught and arrested.... \nIn a few billion years when we've served our jail time we'll try again...,عالی شد.... گیر افتادیم و بازداشت شدیم.... \nچند میلیارد سال دیگر، وقتی دوران زندانمان تمام شد، دوباره تلاش می‌کنیم...
+mission_getaway_offroad,"You've evaded them, I guess, but now we're totally lost. \n.........",فکر کنم از دستشان فرار کردی، ولی حالا حسابی گم شده‌ایم. \n.........
+mission_finalbossmessage_message1,"Well bugger me, you've done all my tasks.",عجب، همه کارهایی را که به تو سپرده بودم انجام دادی.
+mission_finalbossmessage_message2,As a reward I can give you special god powers!,به عنوان پاداش می‌توانم قدرت‌های خدایی ویژه‌ای به تو بدهم!
+mission_finalbossmessage_message3,Just step on over to my office and I'll sort you out.,فقط بیا دفترم تا کارهایت را راه بیندازم.
+mission_finalbossmessage_message4,You'll need to be a star first though. \nOnly works for stars.,البته اول باید ستاره شوی. \nاین فقط برای ستاره‌ها کار می‌کند.
+mission_finalboss_msg1_1,Yeah.... Turns out giving you special god powers is a lot of paperwork...... \nInstead I'll just destroy you. Easier for us both I'd say.,آره.... معلوم شد دادن قدرت‌های خدایی ویژه به تو کلی کاغذبازی دارد...... \nبهتر است به جایش همین‌طور نابودت کنم. برای هر دومان آسان‌تر است.
+mission_finalboss_msg2_1,"Ha, you won't get anywhere doing that!",هه، با این کار به جایی نمی‌رسی!
+mission_finalboss_msg2_2,"Pfft, I didn't even need that star. It was holding me back.",پوف، اصلاً به آن ستاره نیاز نداشتم. فقط دست‌وپایم را می‌بست.
+mission_finalboss_msg2_3,sif,برو بابا.
+mission_finalboss_msg2_4,"Hey, look over there! Squirrel nuggets!",هی، آنجا را ببین! ناگت سنجاب!
+mission_finalboss_msg2_5,Stop that!,بس کن!
+mission_finalboss_msg2_6,Uh oh.,اوه اوه.
+mission_finalboss_fail,"Sorry, my office isn't open to the dead.",ببخشید، دفترم به روی مرده‌ها باز نیست.
+mission_finalboss_fail2,Running away scared are we? Ha ha ha ha.,ترسیدی و داری فرار می‌کنی؟ ها ها ها ها.
+mission_finalboss_abort,Lame.,بی‌مزه.
+mission_finalboss_cheat,No cheating!,تقلب ممنوع!
+challenges_title,Challenge Missions:,مأموریت‌های چالشی:
+challenges_secondtitle,Previous Challenge:,چالش قبلی:
+challenges_asteroid,Asteroid Challenges,چالش‌های سیارک
+challenges_planet,Planet Challenges,چالش‌های سیاره
+challenges_star,Star Challenges,چالش‌های ستاره
+challenges_multistar,Multi-Star Challenges,چالش‌های چندستاره‌ای
+challenges_blackhole,Black Hole Challenges,چالش‌های سیاه‌چاله
+challenges_god,God Challenges,چالش‌های خدایی
+challenges_dark,???? Challenges,چالش‌های ????
+challenges_asteroid_lock,You need to have played as an asteroid first.,اول باید در نقش یک سیارک بازی کرده باشی.
+challenges_planet_lock,You need to have played as a planet first.,اول باید در نقش یک سیاره بازی کرده باشی.
+challenges_star_lock,You need to have played as a star first.,اول باید در نقش یک ستاره بازی کرده باشی.
+challenges_multistar_lock,You need to have played as a multi-star first.,اول باید در نقش یک منظومه چندستاره‌ای بازی کرده باشی.
+challenges_blackhole_lock,You need to have played as a black hole first.,اول باید در نقش یک سیاه‌چاله بازی کرده باشی.
+challenges_god_lock,You need to unlock god options first.,اول باید گزینه‌های خدایی را باز کنی.
+challenges_dark_lock,You need to beat the story missions without god options first.,اول باید مأموریت‌های داستانی را بدون گزینه‌های خدایی تمام کنی.
+challenges_asteroid_title,Asteroid Challenges:,چالش‌های سیارک:
+challenges_planet_title,Planet Challenges:,چالش‌های سیاره:
+challenges_star_title,Star Challenges:,چالش‌های ستاره:
+challenges_multistar_title,Multi-Star Challenges:,چالش‌های چندستاره‌ای:
+challenges_blackhole_title,Black Hole Challenges:,چالش‌های سیاه‌چاله:
+challenges_god_title,God Challenges:,چالش‌های خدایی:
+challenges_dark_title,Dark Matter Challenges:,چالش‌های ماده تاریک:
+challenges_description,Challenges are special scenarios with custom starting systems. \nYou will respawn back as your original system when done. \nGod Options will be ignored.,چالش‌ها سناریوهای ویژه‌ای با منظومه‌های آغازین اختصاصی هستند. \nپس از پایان، با منظومه اصلی خود دوباره ظاهر می‌شوی. \nگزینه‌های خدایی نادیده گرفته می‌شوند.
+challenges_easy,Easy:,آسان:
+challenges_medium,Medium:,متوسط:
+challenges_hard,Hard:,سخت:
+challenges_best,Best:,بهترین:
+challenges_incomplete,Incomplete,ناقص
+challenges_popup,\nAre you sure you want to start this challenge?,\nمطمئنی می‌خواهی این چالش را شروع کنی؟
+challenges_alreadyinmission,You are already playing a mission! \nFinish or abort it first! (See 'Controls').,همین حالا در یک مأموریت هستی! \nاول آن را تمام کن یا رها کن! (بخش «کنترل‌ها» را ببین.)
+challenges_denied,Cannot play challenge missions at this time.,فعلاً نمی‌توانی مأموریت‌های چالشی را بازی کنی.
+challenges_triedtosetphysicspopup,Cannot adjust god options during a Challenge Mission.,هنگام مأموریت چالشی نمی‌توان گزینه‌های خدایی را تغییر داد.
+challenges_newhighscore,New High Score!,رکورد جدید!
+challenges_latestscore,Latest Score:,آخرین امتیاز:
+challenges_latestfail,Fail,ناموفق
+challenges_abort,Challenge mission aborted. \nRespawning to original player state.,مأموریت چالشی رها شد. \nبه وضعیت اولیه بازمی‌گردی.
+challenges_respawn,Manual respawn activated. \nChallenge mission aborted.,بازگشت دستی فعال شد. \nمأموریت چالشی رها شد.
+challenges_destroyed,Player destroyed. Mission failed.,بازیکن نابود شد. مأموریت شکست خورد.
+challenges_controlchange,No cheating! Stay as the object you started as.,تقلب نکن! در همان نقشی بمان که با آن شروع کردی.
+challenges_pass,Challenge mission passed!,مأموریت چالشی موفقیت‌آمیز بود!
+challenge_units_hits,Hits,ضربه‌ها
+challenge_units_stolen,Stolen,دزدیده‌شده
+challenge_units_time,Time,زمان
+challenge_units_timeleft,Time Left,زمان باقی‌مانده
+challenge_units_kills,Kills,کشتارها
+challenge_units_damage,Damage,آسیب
+challenge_units_collisions,Collisions,برخوردها
+challenge_units_points,Points,امتیازها
+challenge_cantleavecircle,You can't leave the circle! Mission failed.,نمی‌توانی از دایره خارج شوی! مأموریت شکست خورد.
+challenge_concertencore_name,Concert Encore,اجرای دوباره کنسرت
+challenge_concertencore_description,The fans demand an encore! Try and take as few hits as possible!,طرفداران اجرای دوباره می‌خواهند! سعی کن تا جای ممکن ضربه کمتری بخوری!
+challenge_concertencore_unlock,Beat the story mission 'Concert' to unlock this challenge!,برای باز کردن این چالش، مأموریت داستانی «کنسرت» را تمام کن!
+challenge_planetsurvival_name,Planet Survival,بقای سیاره
+challenge_planetsurvival_description,Get as many nomad kills as you can in 60 seconds!,در 60 ثانیه تا می‌توانی خانه‌به‌دوش‌های فضایی را بکش!
+challenge_stayyoung_name,Stay Young,جوان بمان
+challenge_stayyoung_description,Don't grow into a planet for as long as possible! \nDon't leave the circle!,تا جای ممکن از تبدیل شدن به سیاره خودداری کن! \nاز دایره بیرون نرو!
+challenge_planetstealer_name,Planet Stealer,دزد سیاره
+challenge_planetstealer_description,"Explore and steal as many planets as you can from other stars. \nAs soon as you lose a stolen planet, challenge over. \nNo collision damage.",کاوش کن و تا می‌توانی از ستاره‌های دیگر سیاره بدزد. \nبه محض از دست دادن یک سیاره دزدیده‌شده، چالش تمام می‌شود. \nآسیب برخورد وجود ندارد.
+challenge_getawayagain_name,Getaway Again,باز هم فرار
+challenge_getawayagain_description,Getaway time again! Try to take as little damage as possible!,وقت فرار دوباره است! سعی کن تا جای ممکن آسیب کمتری ببینی!
+challenge_getawayagain_unlock,Beat the story mission 'Heist' to unlock this challenge!,برای باز کردن این چالش، مأموریت داستانی «سرقت» را تمام کن!
+challenge_darkdodger_name,Dark Dodger,گریز از تاریکی
+challenge_darkdodger_description,Avoid the dark matter asteroids for as long as possible. \nDon't leave the circle!,تا جای ممکن از سیارک‌های ماده تاریک دوری کن. \nاز دایره بیرون نرو!
+challenge_atom_name,Atom,اتم
+challenge_atom_description,Knock the red planets out of the circle. \nKeep the blue planets in the circle. \nNo collision damage.,سیاره‌های قرمز را از دایره بیرون بینداز. \nسیاره‌های آبی را در دایره نگه دار. \nبرخوردها آسیبی نمی‌زنند.
+challenge_atom_fail,Don't let the blue planet out of the circle!,نگذار سیاره آبی از دایره خارج شود!
+challenge_slingshot_name,Slingshot,قلاب‌سنگ
+challenge_slingshot_description,Travel outwards through a sea of black holes.,از میان دریایی از سیاه‌چاله‌ها به سمت بیرون سفر کن.
+challenge_starduel_name,Chaos Duel,دوئل آشوب
+challenge_starduel_description,A duel of epic proportions. \nDestroy the opposing system in the fastest possible time.,دوئلی در ابعاد حماسی. \nمنظومه حریف را در کوتاه‌ترین زمان نابود کن.
+challenge_geometry_name,Zombie Geometry,هندسه زامبی
+challenge_geometry_description,Survive as long as you can.,تا می‌توانی زنده بمان.
+challenge_snowfight_name,Snowball Fight,جنگ گلوله‌برفی
+challenge_snowfight_description,Gain a point by hitting the enemy star with an ice planet. \nLose a point if you get hit by an ice planet! \nFinishes when either star loses all their planets.,با برخورد دادن یک سیاره یخی به ستاره دشمن یک امتیاز بگیر. \nاگر یک سیاره یخی به تو برخورد کند، یک امتیاز از دست می‌دهی! \nوقتی یکی از ستاره‌ها همه سیاره‌هایش را از دست بدهد، بازی تمام می‌شود.
+challenge_snowfight_run,Don't run away!,فرار نکن!
+challenge_snowfight_destroy,That's just not sporting now is it.,این که جوانمردانه نیست، هست؟
+objective_supremacy_name,Supremacy,برتری
+objective_supremacy_description,As a star have an orbiting life planet with 100 kills.,در نقش ستاره، سیاره‌ای دارای حیات در مدارت داشته باش که 100 جسم را نابود کرده باشد.
+objective_asteroidnursery_name,Asteroid Nursery,مهد سیارک‌ها
+objective_asteroidnursery_description,Have 15 asteroid moons around your planet.,15 سیارک را به عنوان قمر دور سیاره‌ات داشته باش.
+objective_bigcrunch_name,Big Crunch,رمبش بزرگ
+objective_bigcrunch_description,Grow so large you absorb the whole universe.,آن‌قدر بزرگ شو که تمام کیهان را ببلعی.
+objective_betrayal_name,Betrayal,خیانت
+objective_betrayal_description,Grow to a black hole from a multi star system.,از یک منظومه چندستاره‌ای رشد کن و به سیاه‌چاله تبدیل شو.
+objective_entity_name,The Entity,آن موجود
+objective_entity_description,What is the entity?,آن موجود چیست؟
+objective_superclock_name,Super Clock,ساعت بزرگ
+objective_superclock_description,Get 10 planets in your system orbiting clockwise.,10 سیاره در منظومه‌ات داشته باش که در جهت عقربه‌های ساعت می‌گردند.
+objective_overcrowding_name,Overcrowding,ازدحام
+objective_overcrowding_description,Get the maximum possible life in your system.,تا جای ممکن حیات در منظومه‌ات ایجاد کن.
+objective_elite_name,Elite,نخبه
+objective_elite_description,Make a 6 star system.,یک منظومه 6 ستاره‌ای بساز.
+objective_speedcycle_name,Speed Cycle,چرخه سرعت
+objective_speedcycle_description,Go from Big Bang to Big Crunch in under 20 minutes. No god options or respawning in a menu.,از مهبانگ تا رمبش بزرگ در کمتر از 20 دقیقه پیش برو. از گزینه‌های خدایی یا بازگشت از منو استفاده نکن.
+objective_flyingblind_name,Flying Blind,پرواز کور
+objective_flyingblind_description,Go from a brand new black hole to Big Crunch without dying or respawning. No god options.,از یک سیاه‌چالهٔ تازه‌تشکیل‌شده تا رمبش بزرگ، بدون مردن یا بازگشت پیش برو. از گزینه‌های خدایی استفاده نکن.
+objective_gentle_name,Gentle But Firm,ملایم اما محکم
+objective_gentle_description,"Complete the 2nd part of the ""Fine Art"" mission without dying and without evolved life on your planet or god options.",بخش 2 مأموریت «هنر زیبا» را بدون مردن، بدون حیات تکامل‌یافته روی سیاره‌ات و بدون گزینه‌های خدایی تمام کن.
+objective_ninja_name,Ninja,نینجا
+objective_ninja_description,"Complete each of the ""Assassin"" mission parts without dying and no god options.",همهٔ بخش‌های مأموریت «قاتل» را بدون مردن و بدون گزینه‌های خدایی تمام کن.
+objective_igotthis_name,I Got This,خودم بلدم
+objective_igotthis_description,"Kill all the attacking ships in the first part of the ""Heist"" mission before completing it. No god options.",در بخش اول مأموریت «سرقت» پیش از پایان، همه سفینه‌های مهاجم را نابود کن. بدون گزینه‌های خدایی.
+objective_hoboStar_name,Hobo Star,ستاره ولگرد
+objective_hoboStar_description,"Start the 3rd part of the ""Duel"" mission as a single star, no planets, no god options and beat it in under 3 minutes.",بخش 3 مأموریت «دوئل» را به صورت یک ستاره تنها، بدون سیاره و بدون گزینه‌های خدایی شروع کن و در کمتر از 3 دقیقه تمام کن.
+objective_imlate_name,I'm Late!,دیرم شده!
+objective_imlate_description,"Complete the first part of the ""Concert"" mission in under 1 minute and with no god options.",بخش اول مأموریت «کنسرت» را در کمتر از 1 دقیقه و بدون گزینه‌های خدایی تمام کن.
+objective_phantom_name,Planetary Soloist,تک‌نواز سیاره‌ای
+objective_phantom_description,"Complete the second part of the ""Concert"" mission with no evolved life on your planet and with no god options.",بخش دوم مأموریت «کنسرت» را بدون حیات تکامل‌یافته روی سیاره‌ات و بدون گزینه‌های خدایی تمام کن.
+objective_kitties_name,Why did you kill me?,چرا مرا کشتی؟
+objective_kitties_description,Why?,چرا؟
+objective_lost_name,Get Lost,گم شو
+objective_lost_description,Get Lost.,گم شو.
+objective_grindstar_name,Grind Star,ستاره آسیاب
+objective_grindstar_description,Make a 40 star system.,یک منظومه 40 ستاره‌ای بساز.
+objective_idontsuck_name,"Dude, I Don't Suck!",رفیق، من بد نیستم!
+objective_idontsuck_description,Beat all the missions without using God options.,همه مأموریت‌ها را بدون استفاده از گزینه‌های خدایی تمام کن.
+objective_darkchampion_name,Dark Champion,قهرمان تاریک
+objective_darkchampion_description,Beat the final boss as a dark matter star. No god options.,در نقش ستاره ماده تاریک، رئیس نهایی را شکست بده. بدون گزینه‌های خدایی.
+objective_masterthief_name,Master Thief,دزد ماهر
+objective_masterthief_description,"Steal 10 planets on the ""Planet Stealer"" challenge mission.",در مأموریت چالشی «دزد سیاره» 10 سیاره بدزد.
+objective_challengenovice_name,Challenge Novice,تازه‌کار چالش
+objective_challengenovice_description,Complete every challenge mission with any score.,هر مأموریت چالشی را با هر امتیازی تمام کن.
+objective_challengepro_name,Challenge Pro,استاد چالش
+objective_challengepro_description,Complete every challenge mission with a hard level score.,هر مأموریت چالشی را با امتیاز سطح سخت تمام کن.
+objective_snowfight_name,Snowflake Star,ستارهٔ دانهٔ برف
+objective_snowfight_description,"Get 4 points in the star challenge mission ""Snowball Fight"".",در مأموریت چالشی ستاره «جنگ گلوله‌برفی» 4 امتیاز بگیر.
+stat_time_name,Play Time,زمان بازی
+stat_traveldistance_name,Distance Travelled,مسافت طی‌شده
+stat_asteroidsdestroyed_name,Asteroids Destroyed,سیارک‌های نابودشده
+stat_planetsdestroyed_name,Planets Destroyed,سیاره‌های نابودشده
+stat_starsdestroyed_name,Stars Destroyed,ستاره‌های نابودشده
+stat_shipsdestroyedbyyourlife_name,Ships Destroyed by Your Life,سفینه‌های نابودشده به دست موجودات سیاره‌ات
+stat_mostasteroidsaroundplanet_name,Most Asteroids Around your Planet,بیشترین سیارک دور سیاره‌ات
+stat_fastestspeedcycle_name,Fastest Speed Cycle Time,سریع‌ترین زمان چرخه سرعت
+stat_largestMultiStarSystem_name,Largest Multi-Star System,بزرگ‌ترین منظومه چندستاره‌ای

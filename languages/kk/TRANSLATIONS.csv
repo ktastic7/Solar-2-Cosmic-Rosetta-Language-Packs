@@ -1,0 +1,570 @@
+key,english,translation
+menu_back,Back,Артқа
+menu_okay,OK,OK
+menu_confirm,Confirm,Растау
+menu_cancel,Cancel,Бас тарту
+menu_complete,Complete,Аяқталды
+menu_incomplete,Incomplete,Аяқталмаған
+menu_continue,Continue,Жалғастыру
+menu_exit,Exit,Шығу
+menu_applyandexit,Apply Settings and Exit,"Параметрлерді қолданып, шығу"
+menu_notdemo,Not available in demo.,Демо нұсқасында қолжетімсіз.
+menu_start,Start,Бастау
+message_select,<Enter> -,<Enter> -
+message_cancel,<Esc> -,<Esc> -
+message_selectx,<A> -,<A> -
+message_cancelx,<B> -,<B> -
+message_selectt,Tap -,Түрту -
+message_cancelt,Tap -,Түрту -
+message_demosave,Progress cannot be saved in the demo version.,Демо нұсқасында ойын барысын сақтау мүмкін емес.
+missions_timeremaining,Time Remaining:,Қалған уақыт:
+missions_distancetravelled,Distance Travelled:,Жүріп өткен қашықтық:
+missions_timepopup_over,Mission Time:,Тапсырма уақыты:
+missions_timepopup_under,{0} mins {1} secs,{0} мин {1} с
+missions_speedcycle_over,Speed Cycle Time:,Жылдамдық циклінің уақыты:
+missions_introcutscene,"If you wish to make an apple pie from scratch, \nyou must first invent the universe. \n                                                                   - Carl Sagan","Алма бәлішін нөлден бастап пісіргіңіз келсе, \nалдымен ғаламды ойлап табуыңыз керек. \n                                                                   - Карл Саган"
+missions_godmodeunlocked_1_1,God Options are now fully unlocked.,Құдірет параметрлерінің бәрі ашылды.
+missions_godmodeunlocked_1_2,God Options are now almost fully unlocked. \nTo unlock Dark Matter beat the game without god options!,Құдірет параметрлерінің бәрі дерлік ашылды. \nҚараңғы материяны ашу үшін құдірет параметрлерін қолданбай ойынды аяқтаңыз!
+missions_godmodeunlocked_2,Need something to do? Try to get all the achievements. \nSee how large you can grow a multi-star system! \nPlenty of Challenge Missions to beat!,Істейтін іс іздеп жүрсіз бе? Барлық жетістікті алуға тырысыңыз. \nКөп жұлдызды жүйені қаншалықты үлкейте алатыныңызды көріңіз! \nОрындауға болатын сынақ тапсырмалары да көп!
+missions_godmodeunlocked_2x,Need something to do? Try to get all the awards. Some are very tough. \nSee how large you can grow a multi-star system! \nPlenty of Challenge Missions to beat!,Істейтін іс іздеп жүрсіз бе? Барлық марапатты алуға тырысыңыз. Кейбірін алу өте қиын. \nКөп жұлдызды жүйені қаншалықты үлкейте алатыныңызды көріңіз! \nОрындауға болатын сынақ тапсырмалары да көп!
+missions_godmodeunlocked_cheat,Try completing all the missions without god options! \nThen you'll unlock dark matter in the God Options menu.,Барлық тапсырманы құдірет параметрлерін қолданбай орындап көріңіз! \nСонда Құдірет параметрлері мәзірінде қараңғы материя ашылады.
+missions_godmodeunlocked_cheatbeaten,Dark Matter now unlocked in God Options.,Құдірет параметрлерінде қараңғы материя ашылды.
+missions_bigcrunch,"You haven't finished you know, I still have tasks for you to do. \nDo you still want to be a god like me? Prove it. Beat my missions.","Әлі аяқтаған жоқсыз, сізге тағы тапсырмаларым бар. \nМендей құдай болғыңыз келе ме? Оны дәлелдеңіз. Тапсырмаларымды орындаңыз."
+splash_pc,Press <ENTER> or <START>,<ENTER> немесе <START> басыңыз
+splash_xbox,Press <START>,<START> басыңыз
+splash_tablet,Tap to START,БАСТАУ үшін түртіңіз
+splash_tabletdemo,Tap to START Demo,Демоны БАСТАУ үшін түртіңіз
+safemode_message,"Safe Mode: \nIf the game crashed after the title screen, use safe mode. \nIt will reduce performance, but is otherwise is no different from normal mode.","Қауіпсіз режим: \nБасты экраннан кейін ойын істен шықса, қауіпсіз режимді қолданыңыз. \nӨнімділік төмендейді, бірақ басқа жағынан қалыпты режимнен айырмашылығы жоқ."
+safemode_activate,Activate Safe Mode,Қауіпсіз режимді қосу
+safemode_deactivate,Deactivate Safe Mode,Қауіпсіз режимді өшіру
+safemode_on,Safe Mode: On,Қауіпсіз режим: қосулы
+safemode_off,Safe Mode: Off,Қауіпсіз режим: өшірулі
+safemode_description,Game not working? Tap here,Ойын жұмыс істемей тұр ма? Осында түртіңіз
+pause_return,Return To Game,Ойынға оралу
+pause_missions,Missions - Story,Тапсырмалар - Оқиға желісі
+pause_challenge,Missions - Challenges,Тапсырмалар - Сынақтар
+pause_savedsystems,Saved Systems,Сақталған жүйелер
+pause_basicrespawn,Basic Respawn,Қарапайым қайта пайда болу
+pause_objectives,Achievements,Жетістіктер
+pause_objectivesx,Awards,Марапаттар
+pause_purchase,Get Full Version,Толық нұсқаны алу
+pause_controls,Controls,Басқару
+pause_physics,God Options,Құдірет параметрлері
+pause_options,Options,Параметрлер
+pause_exit,Save and Exit,Сақтау және шығу
+pause_save,Save Progress,Ойын барысын сақтау
+pause_stats,Stats:,Статистика:
+pause_statstime,{0} hours {1} mins,{0} сағ {1} мин
+pause_godon,God Options are Active,Құдірет параметрлері белсенді
+pause_darkon,Dark Matter is Active,Қараңғы материя белсенді
+pause_credits1,Created and Developed by:,Жасаған және әзірлеген:
+pause_credits2,Music and Sounds by:,Музыка мен дыбыстар:
+pause_cannotrespawn,Cannot respawn at this time.,Қазір қайта пайда болу мүмкін емес.
+pause_areyousure,Are you sure you want to exit? \nYour current system will be saved.,Шығатыныңызға сенімдісіз бе? \nҚазіргі жүйеңіз сақталады.
+pause_saveandexit,Save and Exit,Сақтау және шығу
+pause_saveprogress,Progress has been saved. \nYou can now exit the game.,Ойын барысы сақталды. \nЕнді ойыннан шыға аласыз.
+pause_areyouxboxnoprofile,You need to sign back into your account on this controller to save. \nYou can either exit without saving or sign in.,Сақтау үшін осы контроллерде тіркелгіңізге қайта кіруіңіз керек. \nСақтамай шыға аласыз немесе тіркелгіге кіре аласыз.
+pause_exittrial,Progress is not saved during the demo version. \nAre you sure you want to exit?,Демо нұсқасында ілгерілеу сақталмайды. \nШығатыныңызға сенімдісіз бе?
+pause_savetrial,Progress is not saved during the demo version.,Демо нұсқасында ілгерілеу сақталмайды.
+pause_exitnosave,Exit without Saving,Сақтамай шығу
+pause_xboxtrialfail,You must be signed in to Xbox LIVE \nand be allowed to purchase games.,Xbox LIVE жүйесіне кірген болуыңыз \nжәне ойын сатып алуға рұқсатыңыз болуы керек.
+pause_xboxsignin,Sign In,Кіру
+basicrespawn_title,Select an Object to respawn as:,Қай нысан түрінде қайта пайда болатыныңызды таңдаңыз:
+basicrespawn_needunlock,You must play as the object ingame to unlock it.,Осы нысанды ашу үшін ойында сол нысан болып ойнауыңыз керек.
+controls_title,Controls:,Басқару:
+controls_movement,Movement:,Қозғалыс:
+controls_absorb,Absorb Smallest Object:,Ең кіші нысанды жұту:
+controls_asteroid,Absorb All Asteroids:,Барлық астероидты жұту:
+controls_planet,Absorb Selected Planet:,Таңдалған ғаламшарды жұту:
+controls_toggleinterface,Toggle Interface:,Интерфейсті көрсету/жасыру:
+controls_interfaceup,Cycle Interface Up:,Интерфейсте жоғары ауысу:
+controls_interfacedown,Cycle Interface Down:,Интерфейсте төмен ауысу:
+controls_abort,Abort Mission:,Тапсырмадан бас тарту:
+options_title,Options:,Параметрлер:
+options_fullscreen,Fullscreen,Толық экран
+options_windowed,Windowed,Терезелі режим
+options_borderless,Borderless Windowed,Жиексіз терезе
+options_resolution,Resolution,Ажыратымдылық
+options_displaymode,Display Mode,Көрсету режимі
+options_musicvolume,Music Volume,Музыка дыбысының деңгейі
+options_soundvolume,Effects Volume,Дыбыс әсерлерінің деңгейі
+options_rumble,Controller Rumble,Контроллер дірілі
+options_language,Language,Тіл
+options_tutorials,Reset Tutorials,Оқу сабақтарын бастапқы күйге қайтару
+options_clearall,Clear All Data,Барлық деректі өшіру
+options_clearmissions,Clear All Story Mission Progress,Оқиға тапсырмаларының бүкіл ілгерілеуін өшіру
+options_god,Special Options,Арнайы параметрлер
+options_relative,Virtual Gamepad,Виртуалды геймпад
+options_orientation,Orientation,Бағыт
+options_scaling,Interface Scaling,Интерфейс масштабы
+options_rumble1,On,Қосулы
+options_rumble2,Off,Өшірулі
+options_relative0,None,Жоқ
+options_relative1,Left,Сол жақ
+options_relative2,Right,Оң жақ
+options_resolution_description,Automatic will set the resolution to your current monitor resolution. \nThis is the recommended setting unless you are having performance issues.,"Автоматты режим ажыратымдылықты мониторыңыздың қазіргі ажыратымдылығына теңестіреді. \nӨнімділік мәселелері болмаса, осы баптау ұсынылады."
+options_displaymode_description,,
+options_musicvolume_description,,
+options_soundvolume_description,,
+options_rumble_description,,
+options_language_description,Choose from currently installed languages. \nYou may need to save and exit then restart the game.,"Орнатылған тілдердің бірін таңдаңыз. \nСақтап, шығып, ойынды қайта іске қосу қажет болуы мүмкін."
+options_tutorials_description,Select this option if you want to replay all of the ingame tutorials.,Ойындағы барлық оқу сабағын қайта өту үшін осы параметрді таңдаңыз.
+options_clearall_description,Clear all of the saved game data and restarts the game.,"Сақталған ойын деректерінің бәрін өшіріп, ойынды қайта іске қосады."
+options_clearmissions_description,Clears all progress on story missions. This does not clear things unlocked through missions.,Оқиға тапсырмаларындағы бүкіл ілгерілеуді өшіреді. Тапсырмалар арқылы ашылған нәрселер өшірілмейді.
+options_god_description,,
+options_scaling_description,,
+options_relative_description,Use a virtual gamepad instead of touch anywhere. \nSee controls for more instructions.,Экранның кез келген жерін түртудің орнына виртуалды геймпадты қолданыңыз. \nТолығырақ басқару бөлімінен қараңыз.
+options_clearareyousure,Are you sure you want to clear all game data? \nIt will be like you just started playing.,Ойынның барлық дерегін өшіргіңіз келетініне сенімдісіз бе? \nОйын жаңадан басталғандай болады.
+options_clearmissionsareyousure,Are you sure you want to clear all mission progress? \nThis will not clear anything unlocked through missions.,Барлық тапсырмадағы ілгерілеуді өшіргіңіз келетініне сенімдісіз бе? \nТапсырмалар арқылы ашылған нәрселер өшірілмейді.
+options_cleartutorialsareyousure,Are you sure you want to reset the tutorials?,Оқу сабақтарын бастапқы күйге қайтарғыңыз келетініне сенімдісіз бе?
+options_orientation_description,Set the Landscape Orientation,Көлденең бағытты орнату
+options_orientation0,Sensor,Датчик
+options_orientation1,Forced Left,Сол жаққа бекітілген
+options_orientation2,Forced Right,Оң жаққа бекітілген
+god_title,Special Options:,Арнайы параметрлер:
+god_physics,God Options:,Құдірет параметрлері:
+god_gravfactor,Gravity Factor,Тартылыс коэффициенті
+god_collisiondamage,Collision Damage Factor,Соқтығыс зақымының коэффициенті
+god_playerspeed,Player Speed Factor,Ойыншы жылдамдығының коэффициенті
+god_lifebuild,Life Build Time Factor,Тіршіліктің құрылыс уақытының коэффициенті
+god_lifeships,Life Extra Ships,Тіршілік иелерінің қосымша кемелері
+god_lifeturrets,Life Extra Turrets,Тіршілік иелерінің қосымша мұнаралары
+god_shipspeed,Ships Speed Factor,Кемелер жылдамдығының коэффициенті
+god_clearboss,Clear Boss Mission Progress,Босс тапсырмасының ілгерілеуін өшіру
+god_starcolor,Star Color Mode,Жұлдыз түсінің режимі
+god_spawnmode,Instant Spawn Menu,Жедел пайда болу мәзірі
+god_actionmode,Action Mode,Әрекет режимі
+god_darkmatter,Dark Matter,Қараңғы материя
+god_default,Reset to Default,Әдепкі мәндерге қайтару
+god_unlock,Unlocks when you first reach {0} % story mission completion.,Оқиға тапсырмаларының орындалуы алғаш рет {0} % болғанда ашылады.
+god_unlock2,Unlocks when you complete all story missions.,Барлық оқиға тапсырмасын орындағанда ашылады.
+god_unlock3,Unlocks when you complete all story missions with no cheating.,Барлық оқиға тапсырмасын алдамай орындағанда ашылады.
+god_gravfactor_description,Gravity Multiplier Factor. \n1 is normal gravity. 2 is double strength gravity. Negative values will repel instead of attract.,Тартылыс көбейткіші. \n1 — қалыпты тартылыс. 2 — екі есе күшті тартылыс. Теріс мәндер тартып алудың орнына тебеді.
+god_collisiondamage_description,Collision Damage Multiplier Factor. \n1 is normal damage. 2 is double damage in collisions. 0 is no damage during collisions.,Соқтығыс зақымының көбейткіші. \n1 — қалыпты зақым. 2 — соқтығыс кезіндегі екі есе зақым. 0 — соқтығыс зақымын жояды.
+god_playerspeed_description,Player Speed Multiplier Factor. \n1 is normal player speed. 2 is double player speed.,Ойыншы жылдамдығының көбейткіші. \n1 — қалыпты жылдамдық. 2 — ойыншы жылдамдығын екі еселейді.
+god_lifebuild_description,Life Build Time Multiplier Factor. \n1 is normal build time. 0 is no build times (instant).,Тіршілік иелерінің құрылыс уақытының көбейткіші. \n1 — қалыпты құрылыс уақыты. 0 — құрылыс бірден аяқталады.
+god_lifeships_description,Extra Ship Slots. \nAllows life to build extra ships.,Кемелерге арналған қосымша орындар. \nТіршілік иелеріне қосымша кемелер жасауға мүмкіндік береді.
+god_lifeturrets_description,Extra Turret Slots. \nAllows life to build extra turrets.,Мұнараларға арналған қосымша орындар. \nТіршілік иелеріне қосымша мұнаралар салуға мүмкіндік береді.
+god_shipspeed_description,Ship Speed Factor. \n1 is normal speed. 2 is double speed.,Кеме жылдамдығының коэффициенті. \n1 — қалыпты жылдамдық. 2 — жылдамдықты екі еселейді.
+god_clearboss_description,Clear progress on the boss mission so you can replay it.,Босс тапсырмасын қайта ойнау үшін оның ілгерілеуін өшіреді.
+god_default_description,Resets all the variables to their default state.,Барлық айнымалыны әдепкі күйіне қайтарады.
+god_starcolor_description,Graphical options for stars.,Жұлдыздардың графикалық параметрлері.
+god_spawnmode_description,Activate the spawn buttons. Use {0} to cycle through the options. \nUse:{1} and Left Click to spawn.,Пайда болу түймелерін қосады. Параметрлер арасында ауысу үшін {0} қолданыңыз. \nПайда болу үшін {1} және тінтуірдің сол жақ батырмасын қолданыңыз.
+god_spawnmode_descriptiont,"Activate the spawn buttons. \nWith ""Shoot At"" and ""Place At"" use double tap. \nIf the menu overlaps with the virtual gamepad reduce interface scaling in options.","Пайда болу түймелерін қосады. \n«Нысанаға ату» және «Нысанаға орналастыру» үшін екі рет түртіңіз. \nМәзір виртуалды геймпадпен қабаттасса, параметрлерде интерфейс масштабын азайтыңыз."
+god_darkmatter_description,Select to respawn as a dark matter asteroid and enter a dangerous new universe.,"Қараңғы материя астероиды болып қайта пайда болып, қауіпті жаңа ғаламға кіру үшін таңдаңыз."
+god_actionmode_description,'Absorb' is normal action. \n'Shoot Outwards' shoots orbiting things when absorb pressed.,«Жұту» — қалыпты әрекет. \n«Сыртқа ату» жұту батырмасы басылғанда орбитадағы нысандарды сыртқа атады.
+god_defaultareyousure,Are you sure you want to reset all the values?,Барлық мәнді қалпына келтіргіңіз келетініне сенімдісіз бе?
+god_darkmatterareyousure,Are you sure you want to spawn as a dark matter asteroid? \nYou will lose your current system.,Қараңғы материя астероиды болып пайда болғыңыз келетініне сенімдісіз бе? \nҚазіргі жүйеңізден айырыласыз.
+god_clearbossareyousure,Are you sure you want to clear progress on the boss mission? \nGod mode will remain unlocked.,Босс тапсырмасының ілгерілеуін өшіргіңіз келетініне сенімдісіз бе? \nҚұдірет режимі ашық қалады.
+god_starcolor0,Normal,Қалыпты
+god_starcolor1,Cycling Slow,Баяу ауысу
+god_starcolor2,Cycling Fast,Жылдам ауысу
+god_starcolor3,On Speed,Жылдамдыққа қарай
+god_spawnmode0,Off,Өшірулі
+god_spawnmode1,Nearby,Жақын маңда
+god_spawnmode2,Shoot,Ату
+god_spawnmode3,Place At,Орналастыру
+god_spawnmode4,Shoot At,Нысанаға ату
+god_spawntitle0,None,Жоқ
+god_spawntitle1,Asteroid,Астероид
+god_spawntitle2,Dark Matter,Қараңғы материя
+god_spawntitle3,Planet,Ғаламшар
+god_spawntitle4,Star,Жұлдыз
+god_spawntitle5,Black Hole,Қара құрдым
+god_actionmode0,Absorb,Жұту
+god_actionmode1,Shoot Outwards,Сыртқа ату
+objectivesscreen_instructions,Achievements are passive and can be completed in your own time.,Жетістіктерді арнайы іске қосудың қажеті жоқ. Оларды өз ыңғайыңызбен алуға болады.
+objectivesscreen_instructionsx,Awards are passive and can be completed in your own time.,Марапаттарды арнайы іске қосудың қажеті жоқ. Оларды өз ыңғайыңызбен алуға болады.
+slots_title,Saved Systems:,Сақталған жүйелер:
+slots_description,You can save your current system and respawn later. \nYour current system is saved and loaded automatically when you quit and reload the game.,"Қазіргі жүйеңізді сақтап, кейін сол жүйе болып қайта пайда бола аласыз. \nОйыннан шығып, оны қайта ашқанда қазіргі жүйе автоматты түрде сақталып, жүктеледі."
+slots_empty,Empty,Бос
+slots_planet,Planet,Ғаламшар
+slots_planets,Planets,Ғаламшарлар
+slots_stars,Stars,Жұлдыздар
+slots_asteroid,Asteroid,Астероид
+slots_asteroids,Asteroids,Астероидтар
+slots_savecurrent,Save Current System,Қазіргі жүйені сақтау
+slots_respawn,Respawn as this System,Осы жүйе түрінде қайта пайда болу
+slots_nosystemtosave,You have no system to save!,Сақтайтын жүйеңіз жоқ!
+slots_override,Are you sure you want to override this slot? \nYou can't undo this change.,Осы ұяшықтағыны ауыстырғыңыз келетініне сенімдісіз бе? \nБұл өзгерісті кері қайтару мүмкін емес.
+slots_loadempty,You need to save a system into this slot first!,Алдымен осы ұяшыққа жүйені сақтауыңыз керек!
+slots_challenge,You cannot save a system during a challenge mission!,Сынақ тапсырмасы кезінде жүйені сақтау мүмкін емес!
+missionscreen_title,Story Missions Progress:,Оқиға тапсырмаларының барысы:
+missionscreen_description,Play missions by following mission arrows ingame (turn on the interface). \nSelect a completed mission here to replay it. \nComplete without God Options for green completion!,"Ойында интерфейсті қосып, тапсырма көрсеткілеріне еріп, тапсырмаларды орында. \nҚайта ойнау үшін аяқталған тапсырманы осында таңда. \nЖасыл белгі алу үшін құдірет параметрлерін қолданбай аяқта!"
+missionscreen_asteroid_title,Asteroid,Астероид
+missionscreen_planet_title,Planet,Ғаламшар
+missionscreen_star_title,Star,Жұлдыз
+missionscreen_asteroidtree1,Assassin,Қастандықшы
+missionscreen_asteroidtree2,Fun and Games,Ойын-сауық
+missionscreen_asteroidtree3,Extinction,Жойылу
+missionscreen_asteroidtree4,Best Friend,Ең жақын дос
+missionscreen_planettree1,Nomad Love,Көшпенділер махаббаты
+missionscreen_planettree2,Experiment,Тәжірибе
+missionscreen_planettree3,Fine Art,Бейнелеу өнері
+missionscreen_planettree4,Concert,Концерт
+missionscreen_startree1,Duel,Жекпе-жек
+missionscreen_startree2,Invaders,Басқыншылар
+missionscreen_startree3,Brethren,Бауырлар
+missionscreen_startree4,Heist,Тонау
+missionscreen_areyousure,Are you sure you want to clear progress for this mission?,Осы тапсырманың барысын өшіргің келетініне сенімдісің бе?
+missionscreen_wrongbody1,You have to be playing as an asteroid first!,Алдымен астероид ретінде ойнауың керек!
+missionscreen_wrongbody2,You have to be playing as a planet first!,Алдымен ғаламшар ретінде ойнауың керек!
+missionscreen_wrongbody3,You have to be playing as a star first!,Алдымен жұлдыз ретінде ойнауың керек!
+missionscreen_notcompleted,You have to find and beat the mission first before you can replay it! \nTurn on the interface and follow the arrows!,"Қайта ойнау үшін алдымен тапсырманы тауып, орындауың керек! \nИнтерфейсті қосып, көрсеткілерге ер!"
+missionscreen_challenge,Can't start a mission while a challenge mission is active.,Сынақ тапсырмасы жүріп жатқанда басқа тапсырманы бастай алмайсың.
+missionscreen_no,Can't start a mission right now.,Қазір тапсырманы бастау мүмкін емес.
+planet_small,Small Planet,Кіші ғаламшар
+planet_life,Life Planet,Тіршілігі бар ғаламшар
+star_small,Small Star,Кіші жұлдыз
+star_medium,Medium Star,Орташа жұлдыз
+star_large,Large Star,Үлкен жұлдыз
+star_neutron,Neutron Star,Нейтрондық жұлдыз
+asteroid,Asteroid,Астероид
+black_hole,Black Hole,Қара құрдым
+interface_mass,Mass:,Масса:
+interface_progress,Progress:,Барысы:
+interface_shield,Shield:,Қалқан:
+interface_evolution,Evolution:,Эволюция:
+interface_xp,Exp:,Тәж.:
+interface_kills,Kills:,Жойылғандар саны:
+interface_planets,Planets:,Ғаламшарлар:
+interface_to,To,Дейін
+interface_missionapi_presscontinue_pc,Press <ENTER> to continue,Жалғастыру үшін <ENTER> пернесін бас
+interface_missionapi_presscontinue_xbox,Press <X> to continue,Жалғастыру үшін <X> пернесін бас
+interface_missionapi_presscontinue_tablet,Tap text to continue,Жалғастыру үшін мәтінді түрт
+interface_missionapi_yesorno_pc,<Y>: OK     <N>: Cancel,<Y>: ОК     <N>: Бас тарту
+interface_missionapi_yesorno_xbox,<X>: OK     <Y>: Cancel,<X>: ОК     <Y>: Бас тарту
+interface_menu,Menu,Мәзір
+interface_showinterface,Show Interface,Интерфейсті көрсету
+interface_hideinterface,Hide Interface,Интерфейсті жасыру
+interface_abort,Abort Mission,Тапсырмадан бас тарту
+mission_intro_message1,Welcome to the Universe.,Ғаламға қош келдің!
+mission_intro_message2,"First things first, a tutorial. \nUse the <ARROW KEYS> or <WASD> to move.",Алдымен қысқаша нұсқаулық. \nҚозғалу үшін <ARROW KEYS> немесе <WASD> пернелерін қолдан.
+mission_intro_message2x,"First things first, a tutorial. \nUse the {0} to move.",Алдымен қысқаша нұсқаулық. \nҚозғалу үшін {0} қолдан.
+mission_intro_message2t,"First things first, a tutorial. Touch the screen and hold to move. \nA virtual gamepad is also available in the Options menu.","Алдымен қысқаша нұсқаулық. Қозғалу үшін экранды түртіп, басып тұр. \nПараметрлер мәзірінде виртуалды геймпад та бар."
+mission_intro_message4,Press {0} to toggle the interface and monitor your progress. \nYou can also use <Middle Mouse Button>.,"Интерфейсті қосып не өшіріп, ілгерілеуіңді бақылау үшін {0} бас. \n<Middle Mouse Button> түймесін де қолдануға болады."
+mission_intro_message4x,Use {2} to toggle the interface on or off.\nOr press {0} or {1} to turn it on. \nPress both at the same time to turn it off.,Интерфейсті қосу не өшіру үшін {2} қолдан.\nНемесе оны қосу үшін {0} не {1} бас. \nӨшіру үшін екеуін бір уақытта бас.
+mission_intro_message4t,Tap the 'Show/Hide Interface' button above to monitor your progress.,Ілгерілеуіңді бақылау үшін жоғарыдағы «Интерфейсті көрсету/жасыру» түймесін түрт.
+mission_intro_message5,Press <ESC> to pause and bring up the menu. Some useful things there.,"Ойынды кідіртіп, мәзірді ашу үшін <ESC> бас. Онда пайдалы нәрселер бар."
+mission_intro_message5x,Press <START> to pause and bring up the menu. Some useful things there.,"Ойынды кідіртіп, мәзірді ашу үшін <START> бас. Онда пайдалы нәрселер бар."
+mission_intro_message5t,Tap the 'Menu' button above to pause the game and bring up the game menu. \nYou can respawn to a different object in the Basic Respawn menu.,"Ойынды кідіртіп, мәзірді ашу үшін жоғарыдағы «Мәзір» түймесін түрт. \n«Қарапайым қайта пайда болу» мәзірінен басқа нысан ретінде қайта пайда бола аласың."
+mission_intro_message3,"Want to grow? Try smashing hard into other asteroids. \nDo it now, I'll wait.","Өскің келе ме? Басқа астероидтарға қатты соғылып көр. \nҚазір жасап көр, мен күтемін."
+mission_intro_message6,I have many missions for you to do for me. \nJust follow the arrows while the interface is visible.,Саған беретін тапсырмаларым көп. \nИнтерфейс көрініп тұрғанда көрсеткілерге ерсең болды.
+mission_intro_message7,You can abort a mission with {0}.,{0} арқылы тапсырмадан бас тарта аласың.
+mission_intro_message7x,You can abort a mission with {0}.,{0} арқылы тапсырмадан бас тарта аласың.
+mission_intro_message7t,"To abort a mission you are currently in, tap the 'Abort Mission' button above. \nYou can also abort tutorials, but I don't recommend it!","Ағымдағы тапсырмадан бас тарту үшін жоғарыдағы «Тапсырмадан бас тарту» түймесін түрт. \nНұсқаулықтардан да бас тартуға болады, бірақ кеңес бермеймін!"
+mission_intro_message8,"That should be all the info you need for now! \nFeel free to explore, grow or do my missions. \nBeat all my missions and I'll have a reward for you.","Әзірге осы ақпарат жеткілікті! \nЕркін зертте, өс немесе тапсырмаларымды орында. \nБарлық тапсырмамды орындасаң, саған сыйлығым бар."
+mission_intro_demo1,If you were playing the full version I'd have missions for you. \nOh well... I'll just sit here twiddling my thumbs...,"Толық нұсқаны ойнасаң, саған тапсырмалар берер едім. \nӘттең... Осында отырып, бос күте тұрайын..."
+mission_intro_demo2,twiddle twiddle \nFeel free to explore around and grow though.,"Бекер отырыс... \nДегенмен еркін зерттеп, өсе бер."
+mission_trial_message1,"The demo version is okay.... if you like that sort of thing. \nI'm sure you don't though, you're too handsome for that.","Демо нұсқасы жаман емес... егер осындай нәрсені ұнатсаң. \nБірақ саған ұнамайтынына сенімдімін, оған тым сымбаттысың ғой."
+mission_trial_message2,New polls are in! Cool people have the full version. \nAre you cool? You could be.,Жаңа сауалнама нәтижелері шықты! Мықты адамдарда толық нұсқа бар. \nСен де сондайсың ба? Бола аласың.
+mission_trial_message3,"Demo demo demo demo demo demo demo demo demo demo. \nStill doesn't feel right, no matter how much I say it.","Демо демо демо демо демо демо демо демо демо. \nҚанша қайталасам да, біртүрлі естіледі."
+mission_trial_message4,The full version has 150% more awesome. \nHow can you live knowing you aren't fully awesome?,Толық нұсқа 150% кереметірек. \nТолықтай керемет емес екеніңді біліп қалай өмір сүресің?
+mission_trial_message5,"Fine then, be that way. \nI'd love you forever if you got the full version, but no... \n... Meanie.","Жарайды, өзің біл. \nТолық нұсқаны алсаң, сені мәңгі жақсы көрер едім, бірақ жоқ... \n... Мейірімсізсің."
+mission_trial_message6,:(,:(
+mission_trial_triedlevelup,"Sorry, you can't grow above a blue star in the demo. \nI'd fix it for you, but I'm far too underpaid...","Кешір, демода көк жұлдыздан әрі өсе алмайсың. \nТүзеп берер едім, бірақ маған тым аз төлейді..."
+mission_introplanet_message1,Planets will lose mass if they collide with things. \nPlanets need to absorb orbiting asteroids to grow.,"Ғаламшарлар бір нәрсеге соқтығысса, массасын жоғалтады. \nӨсу үшін олар орбитадағы астероидтарды жұтуы керек."
+mission_introplanet_message2,Move alongside asteroids to bring them into orbit. \nPress {0} to absorb the smallest. \nPress {1} to absorb them all.,Астероидтарды орбитаңа тарту үшін жанынан өт. \nЕң кішісін жұту үшін {0} бас. \nБәрін жұту үшін {1} бас.
+mission_introplanet_message2x,Move alongside asteroids to bring them into orbit. \nPress {0} to absorb the smallest. \nPress {1} to absorb them all.,Астероидтарды орбитаңа тарту үшін жанынан өт. \nЕң кішісін жұту үшін {0} бас. \nБәрін жұту үшін {1} бас.
+mission_introplanet_message2t,Move alongside asteroids to bring them into orbit. \nTap the planet to absorb all asteroids into it.,Астероидтарды орбитаңа тарту үшін жанынан өт. \nОлардың бәрін жұту үшін ғаламшарды түрт.
+mission_introlife_message1,"Life grows on large enough planets. \nHowever you can't control it, it'll just do its own thing.","Жеткілікті үлкен ғаламшарларда тіршілік дамиды. \nБірақ оны басқара алмайсың, ол өз білгенін істейді."
+mission_introlife_message2,Nuture it and grow it and you'll find it's a helpful ally. \nSome times though it'll just be a pest.,"Оған қамқор болып, өсуіне көмектессең, пайдалы одақтасқа айналады. \nКейде мазаны да алады."
+mission_introstar_message1,Move across a planet to pull it into orbit. Takes a bit of practice. \nPress {0} to absorb the smallest object in your system.,"Ғаламшардың үстінен өтіп, оны орбитаңа тарт. Бұған біраз жаттығу керек. \nЖүйеңдегі ең кішкентай нысанды жұту үшін {0} бас."
+mission_introstar_message1x,Move across a planet to pull it into orbit. Takes a bit of practice. \nPress {0} to absorb the smallest object in your system.,"Ғаламшардың үстінен өтіп, оны орбитаңа тарт. Бұған біраз жаттығу керек. \nЖүйеңдегі ең кішкентай нысанды жұту үшін {0} бас."
+mission_introstar_message1t,Move across a planet to pull it into orbit. Takes a bit of practice. \nYou can drag a planet into your star to absorb it. \nOr Double tap it!,"Ғаламшардың үстінен өтіп, оны орбитаңа тарт. Бұған біраз жаттығу керек. \nОны жұту үшін ғаламшарды жұлдызыңа сүйреп апаруға болады. \nНемесе оны екі рет түрт!"
+mission_introstar_message2,Press {0} to absorb all the asteroids in your system. \nThat way you won't accidentally absorb a planet.,Жүйеңдегі барлық астероидты жұту үшін {0} бас. \nСонда ғаламшарды байқаусызда жұтып қоймайсың.
+mission_introstar_message2x,Press {0} to absorb all the asteroids in your system. \nThat way you won't accidentally absorb a planet.,Жүйеңдегі барлық астероидты жұту үшін {0} бас. \nСонда ғаламшарды байқаусызда жұтып қоймайсың.
+mission_introstar_message2t,Tap your star to absorb all asteroids in your system. \nTap a planet to absorb all its asteroids.,"Жүйеңдегі барлық астероидты жұту үшін жұлдызыңды түрт. \nҒаламшарды түртсең, оны айналатын барлық астероид жұтылады."
+mission_introstar_message3,Use {0} and {1} to cycle through your system. \nPress {2} to absorb the currently selected planet.,Жүйеңдегі нысандарды кезекпен таңдау үшін {0} және {1} қолдан. \nТаңдалған ғаламшарды жұту үшін {2} бас.
+mission_introstar_message3x,Use {0} and {1} to cycle through your system. \nPress {2} to absorb the currently selected planet.,Жүйеңдегі нысандарды кезекпен таңдау үшін {0} және {1} қолдан. \nТаңдалған ғаламшарды жұту үшін {2} бас.
+mission_introstar_message3t,Tap the interface in the top left to cycle through your system. \nOr just tap an object to select it.,Жүйеңдегі нысандарды кезекпен таңдау үшін жоғарғы сол жақтағы интерфейсті түрт. \nНемесе нысанды таңдау үшін оны түрт.
+mission_introstar_message4,You can also use <Left Mouse Click> to select an object. \n<Right Mouse Click> on an object to absorb all asteroids or a planet!,Нысанды таңдау үшін <Left Mouse Click> қолдануға да болады. \nБарлық астероидты немесе бір ғаламшарды жұту үшін нысанға <Right Mouse Click> жаса!
+mission_introrespawn_message1,If you are destroyed during a mission I'll respawn you to how you were \nwhen you started the mission. I'm nice like that.,"Тапсырма кезінде жойылсаң, сені тапсырманы бастаған кездегі қалпыңа қайта әкелемін. \nМен сондай мейірімдімін ғой."
+mission_introsaved_message1,That's a nice system you got there. \nBe a shame if anything were to happen to it...,"Әдемі жүйең бар екен. \nОған бірдеңе болса, өкінішті болар еді..."
+mission_introsaved_message2,"You should pause and go to ""Saved Systems"" in the menu. \nThere you can save and reload systems any time! Neat!","Ойынды кідіртіп, мәзірдегі «Сақталған жүйелер» бөліміне кір. \nОнда жүйелерді кез келген уақытта сақтап, қайта жүктей аласың! Керемет!"
+mission_introblackhole_message1,The only thing that can defeat a black hole is an even bigger black hole! \nBlack holes larger than you will be notified with red arrows.,Қара құрдымды тек одан да үлкен қара құрдым жеңе алады! \nСенен үлкен қара құрдымдар қызыл көрсеткілермен белгіленеді.
+mission_assassin1_message1,I need you to do a bit of dirty work for me. \nSome rogue ships need to be brought down. Here's the first one.,"Маған бір ауыр жұмысты істеп беруің керек. \nБірнеше бүлікші кемені құлату керек. Міне, біріншісі."
+mission_assassin1_success,"Good, good. I'll be in touch.","Жақсы, жақсы. Хабарласамын."
+mission_assassin1_dead,"Don't worry, I won't punish you for that. \nJust get back in there and finish the job. \nYou may not be able to kill it directly.","Уайымдама, ол үшін жазаламаймын. \nҚайтып барып, жұмысты аяқта. \nОны тікелей жоя алмауың мүмкін."
+mission_assassin2_message1,You may need to get a bit more creative this time. \nDestroy this ship any way you can.,Бұл жолы тапқырлық танытуың керек шығар. \nБұл кемені қалай да жой.
+mission_assassin2_success,Great work. I think you're ready for the big leagues.,Тамаша жұмыс. Енді үлкендермен сайысуға дайынсың деп ойлаймын.
+mission_assassin2_dead,You may need to lure this ship into danger such as enemy ships. \nGet back in there!,Бұл кемені жау кемелерінің жаны сияқты қауіпті жерге еліктіріп апаруың керек шығар. \nҚайтып бар!
+mission_assassin3_message1,This is the hard one. Use what you have learned. \nDestroy this miserable little ship.,Мынау қиын. Үйренгеніңді қолдан. \nМына бейшара кішкентай кемені жой.
+mission_assassin3_success,"Excellent, you have done well. \nBut you have outlived your usefulness here.","Тамаша, жақсы жұмыс істедің. \nБірақ енді мұнда сенен пайда жоқ."
+mission_assassin3_dead,Very unprofessional. But I am a patient individual. \nGet back in there and kill that ship.,"Кәсібилікке жатпайды. Бірақ мен сабырлы жанмын. \nҚайтып барып, сол кемені жой."
+mission_missileavoider1_message1,"I've thought up a fun little game for you to play. \nIt's called ""don't die when I spawn missiles either side of you in a few seconds"".",Саған арнап қызық ойын ойлап таптым. \nАты «Бірнеше секундтан соң екі жағыңда зымырандар пайда болғанда өлме» деп аталады.
+mission_missileavoider1_success,That was fun wasn't it!,Қызық болды ғой!
+mission_missileavoider1_fail,"No no no, that's not how you play!","Жоқ, жоқ, жоқ, олай ойнамайды!"
+mission_missileavoider1_popup,Missiles Left:,Қалған зымырандар:
+mission_missileavoider2_message1,"So, that was fun with a few missiles to avoid. \nSo in theory, it'll be HEAPS more fun with HEAPS more missiles! \nLets try.","Бірнеше зымыраннан қашу қызық болды ғой. \nЕндеше, зымыран КӨП болғанда, КӨБІРЕК қызық болады! \nКөрейік."
+mission_missileavoider2_success,Great! I'll think up how to make it even more fun.,Керемет! Мұны одан да қызықты етудің жолын ойлаймын.
+mission_missileavoider2_fail,Well that was heaps more fun for me at least.,"Маған, ең болмаса, әлдеқайда қызық болды."
+mission_stardodger_message1,"Bigger is better, we all know that. \nSo instead of throwing missiles at you, I'll throw stars at you! \nFlawless logic.","Үлкен болғаны жақсы, мұны бәріміз білеміз. \nСондықтан саған зымыранның орнына жұлдыз лақтырамын! \nМінсіз қисын."
+mission_stardodger_success,"Well, until I figure out how to throw universes at you, \nI think we're done here.","Ал саған ғаламдарды қалай лақтыруды ойлап тапқанша, \nосымен бітірейік."
+mission_stardodger_fail,Most fun ever.,Бұдан қызық ештеңе болмапты.
+mission_kamikaze1_msg1_1,"Oh god, the dinosaurs on that planet have discovered space travel. \nDinosaurs in space? Yeah, we're screwed.","О, құдай, ана ғаламшардағы динозаврлар ғарышқа ұшуды үйреніпті. \nҒарыштағы динозаврлар ма? Біттік."
+mission_kamikaze1_msg1_2,"But wait, there is hope! Their shields are vulnerable to asteroids! \nCrash into that planet and save the universe! Timing is everything.","Бірақ тоқта, үміт бар! Олардың қалқандары астероидтарға осал! \nСол ғаламшарға соғылып, ғаламды құтқар! Дәл уақытты таңдау маңызды."
+mission_kamikaze1_msg2_1,"Heh, looks like they weren't so tough after all. \nBut oh no, another dinosaur planet! Quick, crash into it!","Хе, олар сонша мықты емес екен. \nӘттеген-ай, тағы бір динозаврлар ғаламшары! Тез, соғыл оған!"
+mission_kamikaze1_success,"The universe is safe once again. \nOn behalf of the 10 quadrillion life forms that live here, thank you.",Ғалам тағы да қауіпсіз. \nМұнда тұратын 10 квадриллион тіршілік иесінің атынан рақмет.
+mission_kamikaze1_dead,This mission is too important to punish you for death! \nNow get in there and crash into that planet! Timing is everything.,"Бұл тапсырма тым маңызды, өлгенің үшін жазаламаймын! \nАл енді барып, сол ғаламшарға соғыл! Дәл уақытты таңдау маңызды."
+mission_kamikaze2_msg1_1,It turns out the dinosaur planet you destroyed before was just a scout. \nWe have now located the dinosaur home system.,Бұрын жойған динозаврлар ғаламшары тек барлаушы болып шықты. \nЕнді олардың туған жүйесін таптық.
+mission_kamikaze2_msg1_2,Head over to the forward command post. \nI'll have more instructions for you when you get there.,Алдыңғы шептегі басқару бекетіне бар. \nЖеткенде қосымша нұсқау беремін.
+mission_kamikaze2_msg2_1,"I'll send in the troops to distract the enemy. \nUse our secret weapon, a dark matter asteroid, to destroy the system.","Жаудың назарын бұру үшін әскер жіберемін. \nЖүйені жою үшін құпия қаруымызды, қараңғы материя астероидын қолдан."
+mission_kamikaze2_msg2_2,"Be careful, it will destroy anything near it when it is destroyed. \nDestroy the dinosaurs, then return to base.","Абайла, ол жойылғанда маңындағының бәрін жояды. \nДинозаврларды жойып, базаға қайт."
+mission_kamikaze2_msg3_1,"That's it! Now, back to the command post!",Болды! Енді басқару бекетіне қайт!
+mission_kamikaze2_success,"It's over, it's finally over. \nNever will the dinosaurs terrorize asteroid kind again.","Бітті, ақыры бітті. \nДинозаврлар енді астероидтарды ешқашан қорқытпайды."
+mission_kamikaze2_dead,This mission is too important to tolerate death. \nCome back when you are ready.,Бұл тапсырмада өлімге жол беруге болмайды. \nДайын болғанда қайтып кел.
+mission_bestfriend_message1,Your bestest friend asteroid in the whole wide world is back in town! \nBut they need your help!,"Дүниедегі ең жақын досың, әлгі астероид, қайта оралды! \nБірақ оған көмегің керек!"
+mission_bestfriend_message2,Help your friend become a planet. \nIt's the least you can do after all they've done for you in the past.,Досыңа ғаламшар болуға көмектес. \nОның саған жасаған жақсылығынан кейін бұл ең азы ғой.
+mission_bestfriend_success,You are a true friend.,Сен нағыз доссың.
+mission_bestfriend_dead,"You've let your bestest friend down. \nBut worse, you've let yourself down...","Ең жақын досыңды жерге қараттың. \nОдан да сорақысы, өзіңді де жерге қараттың..."
+mission_bestfriend_fail2,They trusted you and that is how you repay them... \nYou sir are a monster.,"Ол саған сенді, ал сен оған осылай жауап бердің... \nСен нағыз құбыжықсың."
+mission_bestfriend_popup,Best Friend Mass:,Ең жақын достың массасы:
+mission_xenosplanet1_message1,Looks like a group of those pesky white nomads are after you. \nDefend yourself!,Әлгі мазасыз ақ көшпенділер тобы сені қуып келе жатқан сияқты. \nҚорған!
+mission_xenosplanet1_success,You have such sexy beaches. \nNo wonder they want to 'settle' on you...,Жағажайларың сондай әдемі екен. \nОлардың саған «қоныстанғысы» келетіні түсінікті...
+mission_xenosplanet1_fail,Looks like they're too rough for you!,Олар саған тым қатал сияқты!
+mission_xenosplanet2_message1,Looks like those ships didn't get the message before. \nWatch out!,Бұл кемелер алдыңғы ескертуді түсінбеген секілді. \nАбайла!
+mission_xenosplanet2_success,"Look at you, flaunting your huge... mountains. \nThey can't help it!","Қарашы, алып... тауларыңды көрсетіп тұрсың. \nОлар өздерін ұстай алмайды!"
+mission_xenosplanet2_fail,More self-defense classes for you I think!,Саған тағы да өзін-өзі қорғау сабағы керек шығар!
+mission_xenosplanet3_message1,"Uh oh, those ships are making one last try! \nMake it known that you're already taken!","Ой, әлгі кемелер соңғы рет бағын сынамақ! \nБос емес екеніңді білдір!"
+mission_xenosplanet3_success,You're a strong independent planet in a star's world! \nNo one's gonna get you down! Well done!,"Сен жұлдыздар әлеміндегі мықты, тәуелсіз ғаламшарсың! \nЕшкім сені жеңе алмайды! Жарайсың!"
+mission_xenosplanet3_fail,"Annnnd... now you're pregnant. \n... Wait, what?","Мі-іне... енді аяғың ауыр. \n... Тоқта, не?"
+mission_duelplanet1_message1,Here is a planet full of skunks. \nI need you to exterminate it.,Мынау сасық скунстарға толы ғаламшар. \nОны түгел жоюың керек.
+mission_duelplanet1_success,"And they're dead. \nWhat if I told you that there were no skunks, just cute kitties? \nWould you have still killed them?","Міне, бәрі өлді. \nСасық скунстар емес, сүйкімді марғаулар еді десем ше? \nСонда да оларды өлтірер ме едің?"
+mission_duelplanet1_fail,"Oh boy, their stench really got to you.","Ойпырмай, иістері саған қатты әсер еткен екен."
+mission_duelplanet1_run,"No need to run, they don't smell that bad.","Қашудың қажеті жоқ, олар сонша сасымайды."
+mission_duelplanet2_message1,"Here's a cute kitty star system. But are they really? \nYou have a choice, destroy the planets or run away.","Міне, сүйкімді марғаулардың жұлдыз жүйесі. Бірақ олар шынымен сондай ма? \nТаңдау өзіңде, ғаламшарларды жой немесе қаш."
+mission_duelplanet2_msgdestroy,"Did you hear that? What was that? \nSounded like a foul, disgusting skunk dying.",Естідің бе? Ол не еді? \nЖиренішті сасық скунстың өліп жатқан даусына ұқсады.
+mission_duelplanet2_success,"Can you see what the life actually is? I can't. \nIt's whatever you want it to be I guess, you can never find out at this scale. \nExperiment passed.","Тіршілік иелерінің кім екенін көре аласың ба? Мен көре алмаймын. \nҚалаған нәрсең болуы мүмкін, мұндай масштабта оны біле алмайсың. \nТәжірибе сәтті өтті."
+mission_duelplanet2_fail,Experimental Findings: Inconclusive.,Тәжірибе нәтижесі: анықталмады.
+mission_duelplanet2_save,"You have saved them! \nWell done, you passed the test.","Сен оларды құтқардың! \nЖарайсың, сынақтан өттің."
+mission_pruning1_message1,This solar system sculpture is over 150 trillion years old. \nIt is a divine example of neo-cosmological design.,Бұл Күн жүйесі мүсінінің жасы 150 триллион жылдан асады. \nБұл — неокосмологиялық өнердің құдайлық үлгісі.
+mission_pruning1_message2,"Clear all the dirty asteroid moons from this piece. \nBut do not touch anything else, not even slightly.","Бұл туындыдан барлық лас астероид серіктерді алып таста. \nБірақ басқа ештеңеге, тіпті сәл де болса, тиіспе."
+mission_pruning1_success,"Ahh, a priceless piece restored to perfection. \nThe eyes of many will thank you.","Аһ, баға жетпес туынды мінсіз қалпына келді. \nОны көрген талай адам саған алғыс айтады."
+mission_pruning1_fail,"Now is not the time for your ""suicide"" performance art!",«Өзін-өзі өлтіру» өнеріңді көрсететін уақыт емес қазір!
+mission_pruning1_fail_destroyed,How could you? Do you have any idea what the restoration bill will be?,Қалай ғана дәтің барды? Қалпына келтіру қанша тұратынын білесің бе?
+mission_orbitfixer_message1,I accidentally set up this avant-garde piece wrong. \nAll the orbits need to be going anti-clockwise! Please fix it! \nNo punishment for destroying yourself.,"Байқамай, бұл авангард туындысын дұрыс орналастырмаппын. \nБарлық орбита сағат тіліне қарсы бағытталуы керек! Түзетші! \nӨзіңді жойсаң, жазаламаймын."
+mission_orbitfixer_success,Interactive art at its finest. \nThank you for participating.,Интерактивті өнердің нағыз үлгісі. \nҚатысқаның үшін рақмет.
+mission_orbitfixer_fail,The world has lost its finest beauty at the hands of an oaf.,Бір олақтың кесірінен әлем ең әсем туындысынан айырылды.
+mission_pruning2_message1,"Sigh, some philistine lifeforms are at it again. \nThey have taken residence in one of my finest sculptures.","Уһ, өнерді түсінбейтін тіршілік иелері тағы бастады. \nОлар ең жақсы мүсіндерімнің біріне қоныстанды."
+mission_pruning2_message2,"Quickly, reduce the mass on those planets so no life can live there! \nBut don't destroy or lose anything! This art is irreplaceable!","Тез, ол ғаламшарлардың массасын онда тіршілік ете алмайтындай азайт! \nБірақ ештеңені жойма да, жоғалтпа! Бұл өнер туындысы қайталанбас!"
+mission_pruning2_success,"Ah, simply divine, the work of the gods!","Аһ, нағыз құдайлық дүние, құдайлардың туындысы!"
+mission_pruning2_fail,How droll.,Қандай күлкілі.
+mission_pruning2_fail2,You're one of them aren't you! Fiend! \nAway with you!,Сен де солардың бірісің ғой! Сұмырай! \nКөзіме көрінбе!
+mission_untouchableplanet_message1,"Good news dude, I've found an audition for you!","Жақсы жаңалық, досым, саған кастинг тауып бердім!"
+mission_untouchableplanet_message2,"But be careful, don't touch anything or your equipment will break! \nDon't worry about ships though, those scorch marks clean easy.","Бірақ абайла, ештеңеге тиме, әйтпесе жабдығың сынады! \nКемелерді уайымдама, олардың күйік іздері оңай кетеді."
+mission_untouchableplanet_success,"Alright! You got the gig! You're going to be.... the stage! \nYeah, I know, not the best job, but oh well, better than nothing.","Жарайсың! Рөлді алдың! Сен... сахна боласың! \nИә, білемін, ең жақсы жұмыс емес, бірақ ештеңеден жақсы ғой."
+mission_untouchableplanet_fail,"Come on, we can't present you like that!","Қойшы, сені бұлай көрсете алмаймыз!"
+mission_planetdodger_message1,"Right! All is ready, finish reading this message and start the show! \nWatch out for crazy fans though, they might want to get on the stage!","Болды! Бәрі дайын, хабарды оқып бітір де, шоуды баста! \nАса құмар жанкүйерлерден сақ бол, сахнаға шыққысы келуі мүмкін!"
+mission_planetdodger_success,"Man, that was so awesome. What a great show. \nNice work.","Әй, керемет болды. Қандай тамаша шоу. \nЖақсы жұмыс."
+mission_planetdodger_fail,"Oh come on, it was just getting good! It's ruined now...","Қойшы, енді қызық болып келе жатыр еді! Бәрін бүлдірдің..."
+mission_duelstar2_message1,"Okay kid, think you can be the champ? \nTake down this star system. Lets see what you can do.","Ал, балақай, чемпион бола аламын дейсің бе? \nМына жұлдыз жүйесін жең. Қолыңнан не келетінін көрейік."
+mission_duelstar2_success,"You have your first victory. But don't get cocky, long road ahead.","Алғашқы жеңісің бар. Бірақ масаттанба, алда ұзақ жол."
+mission_duelstar2_fail,That's what I thought.,Солай боларын біліп едім.
+mission_duelstar2_run,You'll never become the champ by running kid.,"Қашып жүріп чемпион бола алмайсың, балақай."
+mission_duelstar3_message1,"Time to go pro, here's your first professional bout. \nMake me proud kid.","Кәсіпқойға айналар кез келді, міне, алғашқы кәсіби жекпе-жегің. \nМені мақтан ет, балақай."
+mission_duelstar3_success,"Well, you've nearly topped the charts in your weight division. \nNearly...",Өз салмақ дәрежәңде көш басына шығуға аз қалды. \nАз қалды...
+mission_duelstar3_fail,"Eh, don't worry about it kid. \nNo one can see your failure in the black.","Әй, уайымдама, балақай. \nҚараңғыда сәтсіздігіңді ешкім көрмейді."
+mission_duelstar3_run,"Yeah, go on, keep running... coward.","Иә, қаш, қаша бер... қорқақ."
+mission_duelstar4_message1,"Well kid, this is it. Fighting the champion. \nYou think you got what it takes?","Міне, балақай, шешуші сәт келді. Чемпионмен шайқасасың. \nҚолыңнан келеді деп ойлайсың ба?"
+mission_duelstar4_success,All hail the new champion!,Жаңа чемпионға даңқ!
+mission_duelstar4_fail,You were never gonna win kid. Glad I put money on the other guy.,"Сенің жеңбейтініңді білгенмін, балақай. Ақшамды анаған тіккенім қандай жақсы болды."
+mission_duelstar4_run,You are a disgrace to the sport. \nWinners don't run.,Спорттың масқарасысың. \nЖеңімпаздар қашпайды.
+mission_xenosstar1_message1,"Watch out, ALIENS!!!!!!!","Абайла, ҒАРЫШТЫҚТАР!!!!!!!"
+mission_xenosstar1_success,"Phew, that was close. Are they even aliens? I dunno.","Уһ, аз қалды. Олар шынымен ғарыштықтар ма? Білмеймін."
+mission_xenosstar1_fail,They got you.,Олар сені ұстап алды.
+mission_xenosstar2_message1,More aliens! They're probably after your resources!,"Тағы ғарыштықтар! Сірә, ресурстарыңа көз тігіп жүр!"
+mission_xenosstar2_success,Mission Accomplished.,Тапсырма орындалды.
+mission_xenosstar2_fail,Looks like those missiles got to you.,Сол зымырандар саған тиген сияқты.
+mission_xenosstar3_message1,"Wait, the war isn't over! Here they come again!","Тоқта, соғыс біткен жоқ! Міне, тағы келе жатыр!"
+mission_xenosstar3_success,"Well, all the aliens are dead. Is that what peace is? \nOh well, whatever works.","Ал, ғарыштықтардың бәрі өлді. Бейбітшілік деген осы ма? \nӘйтеуір, осылай болғаны жақсы шығар."
+mission_xenosstar3_fail,You give in far too easily.,Тым оңай беріле саласың.
+mission_lifeprotector1_msg1_1,You wish to join the Brethren of the Holy Hole? \nYour first task is that of the missionary.,Қасиетті Құрдым бауырластығына қосылғың келе ме? \nАлғашқы міндетің — уағызшы болу.
+mission_lifeprotector1_msg1_2,Convert this small planet by showing you can protect it. \nGo find it now.,"Оны қорғай алатыныңды көрсетіп, осы шағын ғаламшарды өз жағыңа тарт. \nҚазір соны тауып ал."
+mission_lifeprotector1_msg2_1,"Protect that planet, brother star! \nShow it why it should trust you!","Сол ғаламшарды қорға, бауырлас жұлдыз! \nНеліктен саған сенуі керегін көрсет!"
+mission_lifeprotector1_success,You have shown why your way is the righteous way. \nMany a planet will flock to you!,Өз жолыңның дұрыс екенін дәлелдедің. \nКөп ғаламшар саған қосылады!
+mission_lifeprotector1_fail,"That is not how you show strength, brother...","Күшті бұлай көрсетпейді, бауырым…"
+mission_lifeprotector1_deadplanet,How can you be trusted with followers if you cannot protect just one?,"Біреуін де қорғай алмасаң, саған ізбасарларды қалай сеніп тапсырамыз?"
+mission_untouchablestar_msg1_1,You will need to have at least 4 planet followers \nbefore you can start this mission. Collect them now or abort.,Бұл тапсырманы бастау үшін кемінде 4 ғаламшар ізбасарың болуы керек. \nОларды қазір жина немесе тапсырмадан бас тарт.
+mission_untouchablestar_msg2_1,"Your next test brother star, is that of the pilgrimage. \nYou must travel to far off places and protect your followers.","Келесі сынағың, бауырлас жұлдыз, қажылық болмақ. \nАлыс жерлерге сапар шегіп, ізбасарларыңды қорғауың керек."
+mission_untouchablestar_msg2_2,"Don't let any asteroids, planets or stars collide with your system. \nIf you ever have less than 4 planet followers, you will fail.","Жүйеңе ешбір астероидтың, ғаламшардың не жұлдыздың соғылуына жол берме. \nКез келген сәтте ғаламшар ізбасарларың 4-тен азайса, жеңілесің."
+mission_untouchablestar_success,You have protected your followers and made it to the destination. \nYou have done well brother.,"Ізбасарларыңды қорғап, межеге жеттің. \nЖарайсың, бауырым."
+mission_untouchablestar_success10,You managed to protect 10 followers! Remarkable! \nThe holy hole has rewarded you by blessing your followers.,"10 ізбасарды қорғай алдың! Ғажап! \nҚасиетті Құрдым ізбасарларыңа батасын беріп, сені марапаттады."
+mission_untouchablestar_fail,"You must protect your followers brother, do not let harm come to them!","Ізбасарларыңды қорғауың керек, бауырым. Оларға зиян келуіне жол берме!"
+mission_untouchablestar_failmany,Do not attempt to protect more followers than you are able! \nYou are not strong enough to protect so many!,Шамаң жетпейтін көп ізбасарды қорғауға тырыспа! \nСоншасын қорғауға күшің жетпейді!
+mission_untouchablestar_lostplanet,You need at least 4 followers to complete this mission!,Бұл тапсырманы аяқтау үшін кемінде 4 ізбасар керек!
+mission_stripperstar_message1,You have shown yourself to be worthy. You may now meet the holy hole. \nHonor it by feeding it 6 of your followers. \nYou may need to convert more.,"Өзіңнің лайық екеніңді дәлелдедің. Енді Қасиетті Құрдыммен кездесуге болады. \nОған 6 ізбасарыңды жем етіп, құрмет көрсет. \nТағы да ізбасарларды өз жағыңа тартуың мүмкін."
+mission_stripperstar_success,"Your sacrifices have been accepted. \nYou have passed all the tests, brother star. Welcome.","Құрбандықтарың қабылданды. \nБарлық сынақтан өттің, бауырлас жұлдыз. Қош келдің."
+mission_stripperstar_fail,You dare fail in front of your god? \nFor shame...,Құдайыңның алдында жеңілуге дәтің барды ма? \nҰят болды…
+mission_stripperstar_fail_hole,........................................................... \n............................................................ \n..............................................................,........................................................... \n............................................................ \n..............................................................
+mission_stripperstar_fail_suck,Do not get too close to our god! His power will consume you!,Құдайымызға тым жақындама! Оның күші сені жұтып қояды!
+mission_stripperstar_popup,Sacrifices:,Құрбандықтар:
+mission_planetstealer1_msg1_1,I'm planning a big heist and I need you to get something for me. \nA guard has a security swipe card planet that we need.,"Үлкен тонау ұйымдастырғалы жатырмын, маған бір нәрсе әкелуің керек. \nКүзетшінің рұқсат картасы қызметін атқаратын ғаламшары бар, соны алуымыз керек."
+mission_planetstealer1_msg1_2,You'll need to take the swipe card planet quickly. \nAs soon as you take it they'll send in backup.,Рұқсат картасы болған ғаламшарды тез қолға түсіруің керек. \nОны алысымен олар көмекке қосымша күш жібереді.
+mission_planetstealer1_msg2_1,Yes! Now quickly bring it to our scanning facility!,Иә! Енді оны тездетіп сканерлеу орталығымызға жеткіз!
+mission_planetstealer1_msg3_1,"Well, you've destroyed all the security. \nNow hurry up!","Жарайды, бүкіл күзетті жойдың. \nЕнді асық!"
+mission_planetstealer1_success,"Great work, we have what we needed. \nWe'll be in touch.","Жарайсың, керегімізді алдық. \nБайланысамыз."
+mission_planetstealer1_fail_dead,"Oh well, at least replacing you will be easy.","Әттең, ең болмаса сені алмастыру оңай болады."
+mission_planetstealer1_fail_swipe,You see that thing that you did just there... \nDon't do it again...,Жаңа не істегеніңді көрдің бе… \nЕнді олай істеме…
+mission_planetstealer1_fail_lost,Be careful with it! You must have it in orbit!,Абайла! Оны орбитада ұстауың керек!
+mission_planetstealer1_fail_lostcom,"Where is it? You don't have it.... \nLook, just get another swipe card later...","Ол қайда? Сенде жоқ қой… \nЖарайды, кейін басқа рұқсат картасын тап…"
+mission_planetstealer2_msg1_1,That swipe card planet has given us access to the security center. \nWe will need those passwords and instructions to get any further.,Рұқсат картасы болған ғаламшар бізге қауіпсіздік орталығына кіруге мүмкіндік берді. \nӘрі қарай өту үшін құпиясөздер мен нұсқаулар керек.
+mission_planetstealer2_msg1_2,Planets orbiting stars around here have some sort of security mainframe. \nGet any 3 stolen planets in orbit and we'll have all the data we need.,"Мұндағы жұлдыздарды айналатын ғаламшарларда қауіпсіздікті басқаратын орталық жүйе бар. \nҰрланған кез келген 3 ғаламшарды орбитаға алсаң, барлық деректі жинаймыз."
+mission_planetstealer2_success,"Excellent, that's what we needed. The team is all clear to go. \nWe'll need you again soon when we need to escape.","Керемет, керегіміз осы еді. Топ жолға шығуға дайын. \nҚашатын кезде сен тағы керек боласың."
+mission_planetstealer2_fail_dead,You've let the team down.,Топты жерге қараттың.
+mission_planetstealer2_popup,Stolen Planets:,Ұрланған ғаламшарлар:
+mission_getaway_message1,"Target has been successfully secured, but this place is alarmed. \nThe police will get here fast, so you'll need to evade them. \nDon't get lost or destroyed!","Нысана қолға түсті, бірақ мұнда дабыл қосылыпты. \nПолиция тез жетеді, сондықтан олардан жалтаруың керек. \nАдасып қалма және жойылып кетпе!"
+mission_getaway_success,That's it! We've escaped!! \nWE DID IT DUDE!!!! WE DID IT!!!!!!,"Болды! Қашып құтылдық!! \nҚОЛЫМЫЗДАН КЕЛДІ, ДОСЫМ!!!! ҚОЛЫМЫЗДАН КЕЛДІ!!!!!!"
+mission_getaway_fail,Great.... we've been caught and arrested.... \nIn a few billion years when we've served our jail time we'll try again...,"Керемет… Ұсталып, қамауға алдық… \nБірнеше миллиард жылдан соң жазамызды өтеп, қайта көрерміз…"
+mission_getaway_offroad,"You've evaded them, I guess, but now we're totally lost. \n.........","Олардан құтылдың-ау, бірақ енді әбден адастық. \n........."
+mission_finalbossmessage_message1,"Well bugger me, you've done all my tasks.","Ойпырмай, менің барлық тапсырмамды орындап шықтың."
+mission_finalbossmessage_message2,As a reward I can give you special god powers!,Сыйлық ретінде саған ерекше құдайлық күштер бере аламын!
+mission_finalbossmessage_message3,Just step on over to my office and I'll sort you out.,"Кеңсеме келе ғой, бәрін реттеймін."
+mission_finalbossmessage_message4,You'll need to be a star first though. \nOnly works for stars.,Бірақ алдымен жұлдыз болуың керек. \nБұл тек жұлдыздарға жарайды.
+mission_finalboss_msg1_1,Yeah.... Turns out giving you special god powers is a lot of paperwork...... \nInstead I'll just destroy you. Easier for us both I'd say.,Иә… Саған ерекше құдайлық күштер беру үшін көп қағаз толтыру керек екен… \nОның орнына сені жоя салайын. Екеуімізге де оңайырақ.
+mission_finalboss_msg2_1,"Ha, you won't get anywhere doing that!","Ха, бұлай ешқайда бармайсың!"
+mission_finalboss_msg2_2,"Pfft, I didn't even need that star. It was holding me back.","Пф, ол жұлдыздың маған керегі де жоқ еді. Маған кедергі болып жүрді."
+mission_finalboss_msg2_3,sif,Қойшы
+mission_finalboss_msg2_4,"Hey, look over there! Squirrel nuggets!","Әй, ана жаққа қара! Тиін түйіршіктері!"
+mission_finalboss_msg2_5,Stop that!,Қой оны!
+mission_finalboss_msg2_6,Uh oh.,Ойбай.
+mission_finalboss_fail,"Sorry, my office isn't open to the dead.","Кешір, кеңсем өлілерді қабылдамайды."
+mission_finalboss_fail2,Running away scared are we? Ha ha ha ha.,Қорыққаннан қашып барасың ба? Ха-ха-ха-ха.
+mission_finalboss_abort,Lame.,Әлсіз екен.
+mission_finalboss_cheat,No cheating!,Алдауға болмайды!
+challenges_title,Challenge Missions:,Сынақ тапсырмалары:
+challenges_secondtitle,Previous Challenge:,Алдыңғы сынақ:
+challenges_asteroid,Asteroid Challenges,Астероид сынақтары
+challenges_planet,Planet Challenges,Ғаламшар сынақтары
+challenges_star,Star Challenges,Жұлдыз сынақтары
+challenges_multistar,Multi-Star Challenges,Көпжұлдызды жүйе сынақтары
+challenges_blackhole,Black Hole Challenges,Қара құрдым сынақтары
+challenges_god,God Challenges,Құдірет сынақтары
+challenges_dark,???? Challenges,???? сынақтары
+challenges_asteroid_lock,You need to have played as an asteroid first.,Алдымен астероид болып ойнауың керек.
+challenges_planet_lock,You need to have played as a planet first.,Алдымен ғаламшар болып ойнауың керек.
+challenges_star_lock,You need to have played as a star first.,Алдымен жұлдыз болып ойнауың керек.
+challenges_multistar_lock,You need to have played as a multi-star first.,Алдымен көпжұлдызды жүйе болып ойнауың керек.
+challenges_blackhole_lock,You need to have played as a black hole first.,Алдымен қара құрдым болып ойнауың керек.
+challenges_god_lock,You need to unlock god options first.,Алдымен құдірет параметрлерін ашуың керек.
+challenges_dark_lock,You need to beat the story missions without god options first.,Алдымен оқиға тапсырмаларын құдірет параметрлерін қолданбай орындауың керек.
+challenges_asteroid_title,Asteroid Challenges:,Астероид сынақтары:
+challenges_planet_title,Planet Challenges:,Ғаламшар сынақтары:
+challenges_star_title,Star Challenges:,Жұлдыз сынақтары:
+challenges_multistar_title,Multi-Star Challenges:,Көпжұлдызды жүйе сынақтары:
+challenges_blackhole_title,Black Hole Challenges:,Қара құрдым сынақтары:
+challenges_god_title,God Challenges:,Құдірет сынақтары:
+challenges_dark_title,Dark Matter Challenges:,Қараңғы материя сынақтары:
+challenges_description,Challenges are special scenarios with custom starting systems. \nYou will respawn back as your original system when done. \nGod Options will be ignored.,Сынақтар — бастапқы жүйелері арнайы жасалған ерекше сценарийлер. \nАяқтағанда бастапқы жүйеңмен қайта пайда боласың. \nҚұдірет параметрлері ескерілмейді.
+challenges_easy,Easy:,Оңай:
+challenges_medium,Medium:,Орташа:
+challenges_hard,Hard:,Қиын:
+challenges_best,Best:,Үздік:
+challenges_incomplete,Incomplete,Аяқталмаған
+challenges_popup,\nAre you sure you want to start this challenge?,\nБұл сынақты бастағың келетініне сенімдісің бе?
+challenges_alreadyinmission,You are already playing a mission! \nFinish or abort it first! (See 'Controls').,Сен қазірдің өзінде тапсырмадасың! \nАлдымен оны аяқта немесе одан бас тарт! («Басқару» бөлімін қара.)
+challenges_denied,Cannot play challenge missions at this time.,Қазір сынақ тапсырмасын ойнау мүмкін емес.
+challenges_triedtosetphysicspopup,Cannot adjust god options during a Challenge Mission.,Сынақ миссиясы кезінде құдірет параметрлерін өзгертуге болмайды.
+challenges_newhighscore,New High Score!,Жаңа рекорд!
+challenges_latestscore,Latest Score:,Соңғы ұпай:
+challenges_latestfail,Fail,Сәтсіздік
+challenges_abort,Challenge mission aborted. \nRespawning to original player state.,Сынақ тапсырмасынан бас тартылды. \nОйыншы бастапқы күйіне қайтарылады.
+challenges_respawn,Manual respawn activated. \nChallenge mission aborted.,Қолмен қайта пайда болу іске қосылды. \nСынақ тапсырмасынан бас тартылды.
+challenges_destroyed,Player destroyed. Mission failed.,Ойыншы жойылды. Тапсырма орындалмады.
+challenges_controlchange,No cheating! Stay as the object you started as.,Алдама! Бастапқы нысан түрінде қал.
+challenges_pass,Challenge mission passed!,Сынақ тапсырмасы сәтті аяқталды!
+challenge_units_hits,Hits,Соққылар
+challenge_units_stolen,Stolen,Ұрланған
+challenge_units_time,Time,Уақыт
+challenge_units_timeleft,Time Left,Қалған уақыт
+challenge_units_kills,Kills,Жойылғандар
+challenge_units_damage,Damage,Зақым
+challenge_units_collisions,Collisions,Соқтығысулар
+challenge_units_points,Points,Ұпай
+challenge_cantleavecircle,You can't leave the circle! Mission failed.,Шеңберден шыға алмайсың! Тапсырма орындалмады.
+challenge_concertencore_name,Concert Encore,Концертті қайталау
+challenge_concertencore_description,The fans demand an encore! Try and take as few hits as possible!,Жанкүйерлер тағы бір өнер көрсетуді сұрайды! Мүмкіндігінше аз соққы алуға тырыс!
+challenge_concertencore_unlock,Beat the story mission 'Concert' to unlock this challenge!,Бұл сынақты ашу үшін «Концерт» оқиға тапсырмасын аяқта!
+challenge_planetsurvival_name,Planet Survival,Ғаламшардың аман қалуы
+challenge_planetsurvival_description,Get as many nomad kills as you can in 60 seconds!,60 секундта көшпенділердің мүмкіндігінше көбін жой!
+challenge_stayyoung_name,Stay Young,Жас болып қал
+challenge_stayyoung_description,Don't grow into a planet for as long as possible! \nDon't leave the circle!,Мүмкіндігінше ұзақ ғаламшарға айналма! \nШеңберден шықпа!
+challenge_planetstealer_name,Planet Stealer,Ғаламшар ұрлаушы
+challenge_planetstealer_description,"Explore and steal as many planets as you can from other stars. \nAs soon as you lose a stolen planet, challenge over. \nNo collision damage.","Зерттеп, басқа жұлдыздардан мүмкіндігінше көп ғаламшар ұрла. \nҰрланған бір ғаламшардан айырылсаң, сынақ бітеді. \nСоқтығысудан зақым болмауы керек."
+challenge_getawayagain_name,Getaway Again,Тағы да қашу
+challenge_getawayagain_description,Getaway time again! Try to take as little damage as possible!,Тағы қашатын кез келді! Мүмкіндігінше аз зақым алуға тырыс!
+challenge_getawayagain_unlock,Beat the story mission 'Heist' to unlock this challenge!,Бұл сынақты ашу үшін «Тонау» оқиға тапсырмасын аяқта!
+challenge_darkdodger_name,Dark Dodger,Қараңғы материядан жалтару
+challenge_darkdodger_description,Avoid the dark matter asteroids for as long as possible. \nDon't leave the circle!,Қараңғы материя астероидтарынан мүмкіндігінше ұзақ жалтар. \nШеңберден шықпа!
+challenge_atom_name,Atom,Атом
+challenge_atom_description,Knock the red planets out of the circle. \nKeep the blue planets in the circle. \nNo collision damage.,Қызыл ғаламшарларды шеңберден шығарып жібер. \nКөк ғаламшарларды шеңбер ішінде ұста. \nСоқтығысудан зақым алма.
+challenge_atom_fail,Don't let the blue planet out of the circle!,Көк ғаламшарды шеңберден шығарма!
+challenge_slingshot_name,Slingshot,Сақпан
+challenge_slingshot_description,Travel outwards through a sea of black holes.,Қара құрдымдар теңізі арқылы сыртқа қарай сапар шек.
+challenge_starduel_name,Chaos Duel,Аласапыран дуэль
+challenge_starduel_description,A duel of epic proportions. \nDestroy the opposing system in the fastest possible time.,Ерен ауқымды дуэль. \nҚарсылас жүйені барынша тез жой.
+challenge_geometry_name,Zombie Geometry,Зомби геометриясы
+challenge_geometry_description,Survive as long as you can.,Мүмкіндігінше ұзақ аман қал.
+challenge_snowfight_name,Snowball Fight,Қар кесегі шайқасы
+challenge_snowfight_description,Gain a point by hitting the enemy star with an ice planet. \nLose a point if you get hit by an ice planet! \nFinishes when either star loses all their planets.,"Мұзды ғаламшарды қарсылас жұлдызға тигізіп, ұпай ал. \nМұзды ғаламшар саған тисе, бір ұпай жоғалтасың! \nЖұлдыздардың бірі барлық ғаламшарынан айырылғанда сынақ аяқталады."
+challenge_snowfight_run,Don't run away!,Қашпа!
+challenge_snowfight_destroy,That's just not sporting now is it.,"Бұл енді спортқа тән қылық емес қой, солай ма?"
+objective_supremacy_name,Supremacy,Үстемдік
+objective_supremacy_description,As a star have an orbiting life planet with 100 kills.,"Жұлдыз болып, тіршілігі 100 қарсыласты жойған ғаламшарды орбитаңда ұста."
+objective_asteroidnursery_name,Asteroid Nursery,Астероидтар бесігі
+objective_asteroidnursery_description,Have 15 asteroid moons around your planet.,Ғаламшарыңның айналасында 15 астероид серік болсын.
+objective_bigcrunch_name,Big Crunch,Үлкен сығылу
+objective_bigcrunch_description,Grow so large you absorb the whole universe.,Бүкіл ғаламды жұтып қоятындай үлкей.
+objective_betrayal_name,Betrayal,Опасыздық
+objective_betrayal_description,Grow to a black hole from a multi star system.,Көпжұлдызды жүйеден қара құрдымға дейін өс.
+objective_entity_name,The Entity,Болмыс
+objective_entity_description,What is the entity?,Болмыс деген не?
+objective_superclock_name,Super Clock,Супер сағат
+objective_superclock_description,Get 10 planets in your system orbiting clockwise.,Жүйеңде сағат тілі бағытымен айналатын 10 ғаламшар жина.
+objective_overcrowding_name,Overcrowding,Шектен тыс қоныстану
+objective_overcrowding_description,Get the maximum possible life in your system.,Жүйеңде мүмкін болған ең көп тіршілік жина.
+objective_elite_name,Elite,Элита
+objective_elite_description,Make a 6 star system.,6 жұлдыздан тұратын жүйе құр.
+objective_speedcycle_name,Speed Cycle,Жылдам цикл
+objective_speedcycle_description,Go from Big Bang to Big Crunch in under 20 minutes. No god options or respawning in a menu.,Үлкен жарылыстан Үлкен сығылуға 20 минутқа жетпей жет. Құдірет параметрлерін қолданба және мәзір арқылы қайта пайда болма.
+objective_flyingblind_name,Flying Blind,Соқыр ұшу
+objective_flyingblind_description,Go from a brand new black hole to Big Crunch without dying or respawning. No god options.,Жаңа қара құрдымнан Үлкен сығылуға өлмей және қайта пайда болмай жет. Құдірет параметрлерін қолданба.
+objective_gentle_name,Gentle But Firm,"Жұмсақ, бірақ нық"
+objective_gentle_description,"Complete the 2nd part of the ""Fine Art"" mission without dying and without evolved life on your planet or god options.","«Бейнелеу өнері» тапсырмасының 2-бөлігін өлмей, ғаламшарыңда тіршіліктің дамуына жол бермей және құдірет параметрлерін қолданбай аяқта."
+objective_ninja_name,Ninja,Ниндзя
+objective_ninja_description,"Complete each of the ""Assassin"" mission parts without dying and no god options.",«Қастандықшы» тапсырмасының әр бөлігін өлмей және құдірет параметрлерін қолданбай аяқта.
+objective_igotthis_name,I Got This,Мұны өзім істей аламын
+objective_igotthis_description,"Kill all the attacking ships in the first part of the ""Heist"" mission before completing it. No god options.",«Тонау» тапсырмасының бірінші бөлігін аяқтамас бұрын барлық шабуылдаушы кемені жой. Құдірет параметрлерін қолданба.
+objective_hoboStar_name,Hobo Star,Кезбе жұлдыз
+objective_hoboStar_description,"Start the 3rd part of the ""Duel"" mission as a single star, no planets, no god options and beat it in under 3 minutes.","«Жекпе-жек» тапсырмасының 3-бөлігін жалғыз жұлдыз болып, ғаламшарсыз және құдірет параметрлерін қолданбай баста да, 3 минутқа жетпей аяқта."
+objective_imlate_name,I'm Late!,Кешіктім!
+objective_imlate_description,"Complete the first part of the ""Concert"" mission in under 1 minute and with no god options.",«Концерт» тапсырмасының бірінші бөлігін 1 минутқа жетпей және құдірет параметрлерін қолданбай аяқта.
+objective_phantom_name,Planetary Soloist,Ғаламшар солисі
+objective_phantom_description,"Complete the second part of the ""Concert"" mission with no evolved life on your planet and with no god options.",«Концерт» тапсырмасының екінші бөлігін ғаламшарыңда дамыған тіршілік болмай және құдірет параметрлерін қолданбай аяқта.
+objective_kitties_name,Why did you kill me?,Мені неге өлтірдің?
+objective_kitties_description,Why?,Неге?
+objective_lost_name,Get Lost,Жоғал
+objective_lost_description,Get Lost.,Жоғал.
+objective_grindstar_name,Grind Star,Тынбайтын жұлдыз
+objective_grindstar_description,Make a 40 star system.,40 жұлдыздан тұратын жүйе құр.
+objective_idontsuck_name,"Dude, I Don't Suck!","Досым, қолымнан келеді!"
+objective_idontsuck_description,Beat all the missions without using God options.,Құдірет параметрлерін қолданбай барлық тапсырманы аяқта.
+objective_darkchampion_name,Dark Champion,Қараңғы чемпион
+objective_darkchampion_description,Beat the final boss as a dark matter star. No god options.,"Қараңғы материя жұлдызы болып, соңғы басты қарсыласты жең. Құдірет параметрлерін қолданба."
+objective_masterthief_name,Master Thief,Бас ұры
+objective_masterthief_description,"Steal 10 planets on the ""Planet Stealer"" challenge mission.",«Ғаламшар ұрлаушы» сынағында 10 ғаламшар ұрла.
+objective_challengenovice_name,Challenge Novice,Сынақ бастаушысы
+objective_challengenovice_description,Complete every challenge mission with any score.,Барлық сынақ тапсырмасын кез келген ұпаймен аяқта.
+objective_challengepro_name,Challenge Pro,Сынақ шебері
+objective_challengepro_description,Complete every challenge mission with a hard level score.,Барлық сынақ тапсырмасын қиын деңгейдегі ұпаймен аяқта.
+objective_snowfight_name,Snowflake Star,Қар ұлпасы жұлдызы
+objective_snowfight_description,"Get 4 points in the star challenge mission ""Snowball Fight"".",«Қар кесегі шайқасы» жұлдыз сынағында 4 ұпай жина.
+stat_time_name,Play Time,Ойын уақыты
+stat_traveldistance_name,Distance Travelled,Жүріп өткен қашықтық
+stat_asteroidsdestroyed_name,Asteroids Destroyed,Жойылған астероидтар
+stat_planetsdestroyed_name,Planets Destroyed,Жойылған ғаламшарлар
+stat_starsdestroyed_name,Stars Destroyed,Жойылған жұлдыздар
+stat_shipsdestroyedbyyourlife_name,Ships Destroyed by Your Life,Тіршілігің жойған кемелер
+stat_mostasteroidsaroundplanet_name,Most Asteroids Around your Planet,Ғаламшарыңның айналасындағы астероидтардың ең көп саны
+stat_fastestspeedcycle_name,Fastest Speed Cycle Time,Жылдам циклдің ең қысқа уақыты
+stat_largestMultiStarSystem_name,Largest Multi-Star System,Ең үлкен көпжұлдызды жүйе

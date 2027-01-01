@@ -17,7 +17,7 @@ GitHub's read-only **Validate translations** workflow runs the same commands on 
 
 ## Build direct text packs
 
-Direct modes: Arabic Latin (`ar-Latn`), Brazilian Portuguese (`pt-BR`), Russian (`ru`), Mexican Spanish (`es-MX`), Puerto Rican Spanish (`es-PR`), Tagalog (`tl`). Example, assuming Portuguese is currently v002:
+Direct modes: all text-only packs listed as `direct` in the source registry (23 packs). Example, assuming Portuguese is currently v002:
 
 ```sh
 python tools/rosetta.py build --locale pt-BR --version v003 --output dist
@@ -27,7 +27,7 @@ Use the version in `source-registry.json` to choose a strictly newer explicit v#
 
 ## Offline builds for font packs
 
-Native-script Arabic (`ar`), Bengali (`bn-BD`) and Simplified Chinese (`zh-Hans`) need specialized preparation. Do **not** copy logical Arabic or Bengali directly into the installed language file. Their prepared payloads require four generated Venus XNB files:
+All twelve font-replacing packs need specialized preparation. See the source registry for each build mode. Do **not** copy logical Arabic, Persian, Urdu, Bengali, Hindi or Gujarati directly into the installed language file. Their prepared payloads require four generated Venus XNB files:
 
 - Arabic: logical text is transformed to shaped visual-order text with Windows ICU; original glyphs remain and required Arabic forms are added.
 - Bengali: whole shaped words are assigned private-use codepoints using a generated word atlas; the word map must decode back to the current logical source.
@@ -97,7 +97,7 @@ python tools/rosetta.py attest-prepared --locale ar --prepared local-worker/ar-p
 python tools/rosetta.py build --locale ar --version v004 --output dist --prepared local-worker/ar-package
 ```
 
-Apply the same commands with `bn-BD` / `local-worker/bn-package` or `zh-Hans` / `local-worker/zh-package` and their newer versions. Attestation performs structural checks and records the maintainer's confirmation; it is not an independently certified rendering test. The ZIP builder rechecks its hashes and refuses stale or missing evidence. For Arabic specifically, Python checks that provided visual rows match the installed file, but cannot rerun Windows ICU or establish the correctness of visual ordering; this is a manual verification requirement. For the XNB files it checks format header, file length and hashes; full glyph/bounds/original-pixel auditing is performed offline by the worker.
+Apply the same commands with `bn-BD` / `local-worker/bn-package` or `zh-Hans` / `local-worker/zh-package` and their newer versions. Attestation performs structural checks and records the maintainer's confirmation; it is not an independently certified rendering test. The ZIP builder rechecks its hashes and refuses stale or missing evidence. For Arabic-script Arabic, Persian and Urdu, Python checks that provided visual rows match the installed file, but cannot rerun Windows ICU or establish the correctness of visual ordering; this is a manual verification requirement. For the XNB files it checks format header, file length and hashes; full glyph/bounds/original-pixel auditing is performed offline by the worker.
 
 Do not distribute the local game archive, baseline raw file, worker temporary DLLs, evidence files, or font source files. Re-run the preparation and attestation in a fresh directory after any source/font change.
 
@@ -113,3 +113,11 @@ Do not distribute the local game archive, baseline raw file, worker temporary DL
 The [release naming map](../RELEASE-NAMES.md) records the v0.1.0 and v0.2.0 renames and historical repository paths. Release manifests and checksums refer to the current release asset names. For an archived repository ZIP, use the manifest’s repository_archive field to locate the unchanged file.
 
 These tools do not create tags, push commits, publish releases, or upload files. Keep `dist/`, `local-worker/` and Python caches untracked.
+
+## Additional v0.3.0 build modes
+
+- `glyph-font`: Amharic, Japanese, Korean, Traditional Chinese (Taiwan) and Vietnamese use the same indexed text and extended-font workflow as Chinese. Use a font with verified coverage and authorized redistribution; do not assume the original worker font is available.
+- `arabic-visual`: Persian and Urdu use the same visual-source pipeline as native Arabic. Preserve the source and visual rows separately.
+- `indic-word-atlas`: Hindi and Gujarati use the same word-atlas workflow as Bengali with the language-specific script range (Hindi `[\u0900-\u097F\u200C\u200D]+`; Gujarati `[\u0964\u0965\u0A80-\u0AFF\u200C\u200D]+`). The Python validator checks that all PUA glyphs decode exactly to the logical source, and rejects unused or missing map entries. Verify font coverage, rendering and licensing before attesting.
+
+Existing v0.3.0 ZIPs are rewrapped worker payloads with bilingual instructions, not regenerated Windows fonts. Game members are byte-identical to the intake. New releases are release assets only; historical repository ZIP paths are retained.

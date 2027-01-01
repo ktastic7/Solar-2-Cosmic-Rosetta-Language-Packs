@@ -1,0 +1,570 @@
+key,english,translation
+menu_back,Back,Orqaga
+menu_okay,OK,OK
+menu_confirm,Confirm,Tasdiqlash
+menu_cancel,Cancel,Bekor qilish
+menu_complete,Complete,Tugallandi
+menu_incomplete,Incomplete,Tugallanmagan
+menu_continue,Continue,Davom etish
+menu_exit,Exit,Chiqish
+menu_applyandexit,Apply Settings and Exit,Sozlamalarni qoʻllash va chiqish
+menu_notdemo,Not available in demo.,Demo versiyasida mavjud emas.
+menu_start,Start,Boshlash
+message_select,<Enter> -,<Enter> -
+message_cancel,<Esc> -,<Esc> -
+message_selectx,<A> -,<A> -
+message_cancelx,<B> -,<B> -
+message_selectt,Tap -,Bosish -
+message_cancelt,Tap -,Bosish -
+message_demosave,Progress cannot be saved in the demo version.,Demo versiyasida oʻyin jarayonini saqlab boʻlmaydi.
+missions_timeremaining,Time Remaining:,Qolgan vaqt:
+missions_distancetravelled,Distance Travelled:,Bosib oʻtilgan masofa:
+missions_timepopup_over,Mission Time:,Missiya vaqti:
+missions_timepopup_under,{0} mins {1} secs,{0} daq {1} soniya
+missions_speedcycle_over,Speed Cycle Time:,Tezlik sikli vaqti:
+missions_introcutscene,"If you wish to make an apple pie from scratch, \nyou must first invent the universe. \n                                                                   - Carl Sagan","Olma pirogini boshidan tayyorlamoqchi boʻlsang, \navval koinotni oʻylab topishing kerak. \n                                                                   - Karl Sagan"
+missions_godmodeunlocked_1_1,God Options are now fully unlocked.,Ilohiy sozlamalarning barchasi ochildi.
+missions_godmodeunlocked_1_2,God Options are now almost fully unlocked. \nTo unlock Dark Matter beat the game without god options!,Ilohiy sozlamalarning deyarli barchasi ochildi. \nQorongʻi materiyani ochish uchun oʻyinni ilohiy sozlamalarsiz yakunla!
+missions_godmodeunlocked_2,Need something to do? Try to get all the achievements. \nSee how large you can grow a multi-star system! \nPlenty of Challenge Missions to beat!,Nima qilishni bilmayapsanmi? Barcha yutuqlarni olishga urinib koʻr. \nKoʻp yulduzli tizimni qanchalik kattalashtira olishingni sinab koʻr! \nHali koʻplab sinov missiyalarini oʻtishing mumkin!
+missions_godmodeunlocked_2x,Need something to do? Try to get all the awards. Some are very tough. \nSee how large you can grow a multi-star system! \nPlenty of Challenge Missions to beat!,Nima qilishni bilmayapsanmi? Barcha mukofotlarni olishga urinib koʻr. Ayrimlarini olish juda qiyin. \nKoʻp yulduzli tizimni qanchalik kattalashtira olishingni sinab koʻr! \nHali koʻplab sinov missiyalari bor!
+missions_godmodeunlocked_cheat,Try completing all the missions without god options! \nThen you'll unlock dark matter in the God Options menu.,Barcha missiyalarni ilohiy sozlamalarsiz bajarib koʻr! \nShunda Ilohiy sozlamalar menyusida qorongʻi materiya ochiladi.
+missions_godmodeunlocked_cheatbeaten,Dark Matter now unlocked in God Options.,Qorongʻi materiya Ilohiy sozlamalarda ochildi.
+missions_bigcrunch,"You haven't finished you know, I still have tasks for you to do. \nDo you still want to be a god like me? Prove it. Beat my missions.",Hali tugatganing yoʻq. Senga yana vazifalarim bor. \nHali ham menga oʻxshab xudo boʻlmoqchimisan? Buni isbotla. Missiyalarimni bajar.
+splash_pc,Press <ENTER> or <START>,<ENTER> yoki <START> tugmasini bos
+splash_xbox,Press <START>,<START> tugmasini bos
+splash_tablet,Tap to START,BOSHLASH uchun bos
+splash_tabletdemo,Tap to START Demo,Demoni BOSHLASH uchun bos
+safemode_message,"Safe Mode: \nIf the game crashed after the title screen, use safe mode. \nIt will reduce performance, but is otherwise is no different from normal mode.","Xavfsiz rejim: \nAgar oʻyin sarlavha ekranidan keyin ishdan chiqsa, xavfsiz rejimdan foydalan. \nUnumdorlik pasayadi, lekin qolgan jihatlari odatiy rejimdagidek ishlaydi."
+safemode_activate,Activate Safe Mode,Xavfsiz rejimni yoqish
+safemode_deactivate,Deactivate Safe Mode,Xavfsiz rejimni oʻchirish
+safemode_on,Safe Mode: On,Xavfsiz rejim: yoqilgan
+safemode_off,Safe Mode: Off,Xavfsiz rejim: oʻchirilgan
+safemode_description,Game not working? Tap here,Oʻyin ishlamayaptimi? Shu yerni bos
+pause_return,Return To Game,Oʻyinga qaytish
+pause_missions,Missions - Story,Missiyalar - Hikoya
+pause_challenge,Missions - Challenges,Missiyalar - Sinovlar
+pause_savedsystems,Saved Systems,Saqlangan tizimlar
+pause_basicrespawn,Basic Respawn,Asosiy qayta paydo boʻlish
+pause_objectives,Achievements,Yutuqlar
+pause_objectivesx,Awards,Mukofotlar
+pause_purchase,Get Full Version,Toʻliq versiyani olish
+pause_controls,Controls,Boshqaruv
+pause_physics,God Options,Ilohiy sozlamalar
+pause_options,Options,Sozlamalar
+pause_exit,Save and Exit,Saqlash va chiqish
+pause_save,Save Progress,Jarayonni saqlash
+pause_stats,Stats:,Statistika:
+pause_statstime,{0} hours {1} mins,{0} soat {1} daq
+pause_godon,God Options are Active,Ilohiy sozlamalar faol
+pause_darkon,Dark Matter is Active,Qorongʻi materiya faol
+pause_credits1,Created and Developed by:,Yaratgan va ishlab chiqqan:
+pause_credits2,Music and Sounds by:,Musiqa va tovushlar:
+pause_cannotrespawn,Cannot respawn at this time.,Hozir qayta paydo boʻlib boʻlmaydi.
+pause_areyousure,Are you sure you want to exit? \nYour current system will be saved.,Rostdan ham chiqmoqchimisan? \nHozirgi tiziming saqlanadi.
+pause_saveandexit,Save and Exit,Saqlash va chiqish
+pause_saveprogress,Progress has been saved. \nYou can now exit the game.,Oʻyin jarayoni saqlandi. \nEndi oʻyindan chiqishing mumkin.
+pause_areyouxboxnoprofile,You need to sign back into your account on this controller to save. \nYou can either exit without saving or sign in.,Saqlash uchun shu kontrollerda hisobingga qayta kirishing kerak. \nSaqlamasdan chiqishing yoki hisobga kirishing mumkin.
+pause_exittrial,Progress is not saved during the demo version. \nAre you sure you want to exit?,Demo versiyada oʻyin jarayoni saqlanmaydi. \nRostdan ham chiqmoqchimisan?
+pause_savetrial,Progress is not saved during the demo version.,Demo versiyada oʻyin jarayoni saqlanmaydi.
+pause_exitnosave,Exit without Saving,Saqlamasdan chiqish
+pause_xboxtrialfail,You must be signed in to Xbox LIVE \nand be allowed to purchase games.,Xbox LIVE hisobiga kirgan boʻlishing \nva oʻyin sotib olishga ruxsating boʻlishi kerak.
+pause_xboxsignin,Sign In,Hisobga kirish
+basicrespawn_title,Select an Object to respawn as:,Qaysi jism sifatida qayta paydo boʻlishni tanla:
+basicrespawn_needunlock,You must play as the object ingame to unlock it.,Uni ochish uchun avval oʻyinda shu jism sifatida oʻynashing kerak.
+controls_title,Controls:,Boshqaruv:
+controls_movement,Movement:,Harakat:
+controls_absorb,Absorb Smallest Object:,Eng kichik jismni yutish:
+controls_asteroid,Absorb All Asteroids:,Barcha asteroidlarni yutish:
+controls_planet,Absorb Selected Planet:,Tanlangan sayyorani yutish:
+controls_toggleinterface,Toggle Interface:,Interfeysni koʻrsatish/yashirish:
+controls_interfaceup,Cycle Interface Up:,Tanlovni yuqoriga oʻtkazish:
+controls_interfacedown,Cycle Interface Down:,Tanlovni pastga oʻtkazish:
+controls_abort,Abort Mission:,Missiyani toʻxtatish:
+options_title,Options:,Sozlamalar:
+options_fullscreen,Fullscreen,Toʻliq ekran
+options_windowed,Windowed,Oyna rejimi
+options_borderless,Borderless Windowed,Hoshiyasiz oyna
+options_resolution,Resolution,Ekran aniqligi
+options_displaymode,Display Mode,Koʻrsatish rejimi
+options_musicvolume,Music Volume,Musiqa ovozi
+options_soundvolume,Effects Volume,Effektlar ovozi
+options_rumble,Controller Rumble,Kontroller tebranishi
+options_language,Language,Til
+options_tutorials,Reset Tutorials,Qoʻllanmalarni tiklash
+options_clearall,Clear All Data,Barcha maʼlumotlarni oʻchirish
+options_clearmissions,Clear All Story Mission Progress,Barcha syujet missiyalari jarayonini oʻchirish
+options_god,Special Options,Maxsus sozlamalar
+options_relative,Virtual Gamepad,Virtual geympad
+options_orientation,Orientation,Yoʻnalish
+options_scaling,Interface Scaling,Interfeys oʻlchami
+options_rumble1,On,Yoqilgan
+options_rumble2,Off,Oʻchirilgan
+options_relative0,None,Yoʻq
+options_relative1,Left,Chap
+options_relative2,Right,Oʻng
+options_resolution_description,Automatic will set the resolution to your current monitor resolution. \nThis is the recommended setting unless you are having performance issues.,"Avtomatik rejim ekran aniqligini monitorning hozirgi aniqligiga moslaydi. \nUnumdorlik bilan bogʻliq muammo boʻlmasa, shu sozlama tavsiya etiladi."
+options_displaymode_description,,
+options_musicvolume_description,,
+options_soundvolume_description,,
+options_rumble_description,,
+options_language_description,Choose from currently installed languages. \nYou may need to save and exit then restart the game.,"Hozir oʻrnatilgan tillardan birini tanla. \nSaqlab, chiqib, oʻyinni qayta ishga tushirish kerak boʻlishi mumkin."
+options_tutorials_description,Select this option if you want to replay all of the ingame tutorials.,Oʻyindagi barcha qoʻllanmalarni qayta oʻtish uchun shu sozlamani tanla.
+options_clearall_description,Clear all of the saved game data and restarts the game.,Oʻyinning barcha saqlangan maʼlumotlarini oʻchiradi va oʻyinni qayta ishga tushiradi.
+options_clearmissions_description,Clears all progress on story missions. This does not clear things unlocked through missions.,Syujet missiyalaridagi barcha jarayonni oʻchiradi. Missiyalar orqali ochilgan narsalar qayta qulflanmaydi.
+options_god_description,,
+options_scaling_description,,
+options_relative_description,Use a virtual gamepad instead of touch anywhere. \nSee controls for more instructions.,Ekranning istalgan joyini bosish oʻrniga virtual geympaddan foydalan. \nBatafsil koʻrsatmalar uchun boshqaruv boʻlimiga qara.
+options_clearareyousure,Are you sure you want to clear all game data? \nIt will be like you just started playing.,Oʻyinning barcha maʼlumotlarini oʻchirmoqchimisan? \nHammasi endigina oʻynay boshlagandek boʻladi.
+options_clearmissionsareyousure,Are you sure you want to clear all mission progress? \nThis will not clear anything unlocked through missions.,Barcha missiyalar jarayonini oʻchirmoqchimisan? \nMissiyalar orqali ochilgan narsalar qayta qulflanmaydi.
+options_cleartutorialsareyousure,Are you sure you want to reset the tutorials?,Qoʻllanmalarni qayta boshlamoqchimisan?
+options_orientation_description,Set the Landscape Orientation,Gorizontal yoʻnalishni sozlash
+options_orientation0,Sensor,Sensor
+options_orientation1,Forced Left,Chapga mahkamlash
+options_orientation2,Forced Right,Oʻngga mahkamlash
+god_title,Special Options:,Maxsus sozlamalar:
+god_physics,God Options:,Ilohiy sozlamalar:
+god_gravfactor,Gravity Factor,Gravitatsiya koeffitsiyenti
+god_collisiondamage,Collision Damage Factor,Toʻqnashuv zarari koeffitsiyenti
+god_playerspeed,Player Speed Factor,Oʻyinchi tezligi koeffitsiyenti
+god_lifebuild,Life Build Time Factor,Hayot shakllarining qurish vaqti koeffitsiyenti
+god_lifeships,Life Extra Ships,Hayot shakllarining qoʻshimcha kemalari
+god_lifeturrets,Life Extra Turrets,Hayot shakllarining qoʻshimcha qurol minoralari
+god_shipspeed,Ships Speed Factor,Kemalar tezligi koeffitsiyenti
+god_clearboss,Clear Boss Mission Progress,Boshliq missiyasi jarayonini oʻchirish
+god_starcolor,Star Color Mode,Yulduz rangi rejimi
+god_spawnmode,Instant Spawn Menu,Darhol yaratish menyusi
+god_actionmode,Action Mode,Harakat rejimi
+god_darkmatter,Dark Matter,Qorongʻi materiya
+god_default,Reset to Default,Standart qiymatlarni tiklash
+god_unlock,Unlocks when you first reach {0} % story mission completion.,Syujet missiyalari birinchi marta {0} % bajarilganda ochiladi.
+god_unlock2,Unlocks when you complete all story missions.,Barcha hikoya missiyalari bajarilganda ochiladi.
+god_unlock3,Unlocks when you complete all story missions with no cheating.,Barcha hikoya missiyalari hiyla ishlatmasdan bajarilganda ochiladi.
+god_gravfactor_description,Gravity Multiplier Factor. \n1 is normal gravity. 2 is double strength gravity. Negative values will repel instead of attract.,"Gravitatsiya koʻpaytirgichi. \n1 — odatiy gravitatsiya, 2 — ikki baravar kuchli gravitatsiya. Manfiy qiymatlar tortish oʻrniga itaradi."
+god_collisiondamage_description,Collision Damage Multiplier Factor. \n1 is normal damage. 2 is double damage in collisions. 0 is no damage during collisions.,"Toʻqnashuv zarari koʻpaytirgichi. \n1 — odatiy zarar, 2 — ikki baravar zarar, 0 — toʻqnashuvda zarar yoʻq."
+god_playerspeed_description,Player Speed Multiplier Factor. \n1 is normal player speed. 2 is double player speed.,"Oʻyinchi tezligi koʻpaytirgichi. \n1 — odatiy tezlik, 2 — ikki baravar tezlik."
+god_lifebuild_description,Life Build Time Multiplier Factor. \n1 is normal build time. 0 is no build times (instant).,"Hayot shakllarining qurish vaqti koʻpaytirgichi. \n1 — odatiy qurish vaqti, 0 — darhol qurish."
+god_lifeships_description,Extra Ship Slots. \nAllows life to build extra ships.,Kemalar uchun qoʻshimcha joylar. \nHayot shakllariga qoʻshimcha kemalar qurish imkonini beradi.
+god_lifeturrets_description,Extra Turret Slots. \nAllows life to build extra turrets.,Qurol minoralari uchun qoʻshimcha joylar. \nHayot shakllariga qoʻshimcha qurol minoralari qurish imkonini beradi.
+god_shipspeed_description,Ship Speed Factor. \n1 is normal speed. 2 is double speed.,"Kemalar tezligi koeffitsiyenti. \n1 — odatiy tezlik, 2 — ikki baravar tezlik."
+god_clearboss_description,Clear progress on the boss mission so you can replay it.,Qayta oʻynash uchun boshliq missiyasi jarayonini oʻchiradi.
+god_default_description,Resets all the variables to their default state.,Barcha oʻzgaruvchilarni standart qiymatlarga qaytaradi.
+god_starcolor_description,Graphical options for stars.,Yulduzlarning grafik sozlamalari.
+god_spawnmode_description,Activate the spawn buttons. Use {0} to cycle through the options. \nUse:{1} and Left Click to spawn.,Yaratish tugmalarini yoqadi. Sozlamalarni almashtirish uchun {0} dan foydalan. \nObyekt yaratish uchun {1} va sichqonchaning chap tugmasidan foydalan.
+god_spawnmode_descriptiont,"Activate the spawn buttons. \nWith ""Shoot At"" and ""Place At"" use double tap. \nIf the menu overlaps with the virtual gamepad reduce interface scaling in options.","Yaratish tugmalarini yoqadi. \n«Nishonga otish» va «Joylashtirish» uchun ikki marta bos. \nMenyu virtual geympad ustiga chiqsa, sozlamalarda interfeys oʻlchamini kamaytir."
+god_darkmatter_description,Select to respawn as a dark matter asteroid and enter a dangerous new universe.,"Qorongʻi materiya asteroidi sifatida qayta paydo boʻlib, xavfli yangi koinotga kirish uchun tanla."
+god_actionmode_description,'Absorb' is normal action. \n'Shoot Outwards' shoots orbiting things when absorb pressed.,«Yutish» — odatiy harakat. \n«Tashqariga otish» yutish tugmasi bosilganda orbitadagi jismlarni tashqariga otadi.
+god_defaultareyousure,Are you sure you want to reset all the values?,Barcha qiymatlarni tiklamoqchimisan?
+god_darkmatterareyousure,Are you sure you want to spawn as a dark matter asteroid? \nYou will lose your current system.,Qorongʻi materiya asteroidi sifatida paydo boʻlmoqchimisan? \nHozirgi tizimingni yoʻqotasan.
+god_clearbossareyousure,Are you sure you want to clear progress on the boss mission? \nGod mode will remain unlocked.,Boshliq missiyasi jarayonini oʻchirmoqchimisan? \nIlohiy rejim ochiq qoladi.
+god_starcolor0,Normal,Odatiy
+god_starcolor1,Cycling Slow,Sekin almashish
+god_starcolor2,Cycling Fast,Tez almashish
+god_starcolor3,On Speed,Tezlikka qarab
+god_spawnmode0,Off,Oʻchirilgan
+god_spawnmode1,Nearby,Yaqin atrofda
+god_spawnmode2,Shoot,Otish
+god_spawnmode3,Place At,Joylashtirish
+god_spawnmode4,Shoot At,Nishonga otish
+god_spawntitle0,None,Yoʻq
+god_spawntitle1,Asteroid,Asteroid
+god_spawntitle2,Dark Matter,Qorongʻi materiya
+god_spawntitle3,Planet,Sayyora
+god_spawntitle4,Star,Yulduz
+god_spawntitle5,Black Hole,Qora tuynuk
+god_actionmode0,Absorb,Yutish
+god_actionmode1,Shoot Outwards,Tashqariga otish
+objectivesscreen_instructions,Achievements are passive and can be completed in your own time.,Yutuqlarni yoqish shart emas. Ularni oʻz tezligingda olishing mumkin.
+objectivesscreen_instructionsx,Awards are passive and can be completed in your own time.,Mukofotlarni yoqish shart emas. Ularni oʻz tezligingda olishing mumkin.
+slots_title,Saved Systems:,Saqlangan tizimlar:
+slots_description,You can save your current system and respawn later. \nYour current system is saved and loaded automatically when you quit and reload the game.,"Hozirgi tizimingni saqlab, keyin shu tizim sifatida qayta paydo boʻlishing mumkin. \nOʻyindan chiqishda hozirgi tizim avtomatik saqlanadi, qayta kirishda esa yuklanadi."
+slots_empty,Empty,Boʻsh
+slots_planet,Planet,Sayyora
+slots_planets,Planets,Sayyoralar
+slots_stars,Stars,Yulduzlar
+slots_asteroid,Asteroid,Asteroid
+slots_asteroids,Asteroids,Asteroidlar
+slots_savecurrent,Save Current System,Hozirgi tizimni saqlash
+slots_respawn,Respawn as this System,Shu tizim sifatida qayta paydo boʻlish
+slots_nosystemtosave,You have no system to save!,Saqlash uchun tiziming yoʻq!
+slots_override,Are you sure you want to override this slot? \nYou can't undo this change.,Bu saqlash joyini almashtirmoqchimisan? \nBu oʻzgarishni ortga qaytarib boʻlmaydi.
+slots_loadempty,You need to save a system into this slot first!,Avval shu joyga tizimni saqlashing kerak!
+slots_challenge,You cannot save a system during a challenge mission!,Sinov missiyasi vaqtida tizimni saqlab boʻlmaydi!
+missionscreen_title,Story Missions Progress:,Syujet topshiriqlari jarayoni:
+missionscreen_description,Play missions by following mission arrows ingame (turn on the interface). \nSelect a completed mission here to replay it. \nComplete without God Options for green completion!,"Oʻyinda topshiriq strelkalariga ergashib, topshiriqlarni bajaring (interfeysni yoqing). \nQayta oʻynash uchun tugallangan topshiriqni shu yerdan tanlang. \nYashil belgi olish uchun ilohiy sozlamalarsiz yakunlang!"
+missionscreen_asteroid_title,Asteroid,Asteroid
+missionscreen_planet_title,Planet,Sayyora
+missionscreen_star_title,Star,Yulduz
+missionscreen_asteroidtree1,Assassin,Qotil
+missionscreen_asteroidtree2,Fun and Games,Koʻngilxushlik va oʻyinlar
+missionscreen_asteroidtree3,Extinction,Qirilib ketish
+missionscreen_asteroidtree4,Best Friend,Eng yaqin doʻst
+missionscreen_planettree1,Nomad Love,Koʻchmanchi muhabbati
+missionscreen_planettree2,Experiment,Tajriba
+missionscreen_planettree3,Fine Art,Tasviriy sanʼat
+missionscreen_planettree4,Concert,Konsert
+missionscreen_startree1,Duel,Yakkama-yakka jang
+missionscreen_startree2,Invaders,Bosqinchilar
+missionscreen_startree3,Brethren,Birodarlar
+missionscreen_startree4,Heist,Katta oʻgʻrilik
+missionscreen_areyousure,Are you sure you want to clear progress for this mission?,Bu topshiriqning bajarilish holatini tozalashni istaysizmi?
+missionscreen_wrongbody1,You have to be playing as an asteroid first!,Avval asteroid sifatida oʻynashingiz kerak!
+missionscreen_wrongbody2,You have to be playing as a planet first!,Avval sayyora sifatida oʻynashingiz kerak!
+missionscreen_wrongbody3,You have to be playing as a star first!,Avval yulduz sifatida oʻynashingiz kerak!
+missionscreen_notcompleted,You have to find and beat the mission first before you can replay it! \nTurn on the interface and follow the arrows!,"Qayta oʻynashdan oldin topshiriqni topib, yakunlashingiz kerak! \nInterfeysni yoqing va strelkalarga ergashing!"
+missionscreen_challenge,Can't start a mission while a challenge mission is active.,Sinov topshirigʻi davom etayotganda boshqa topshiriqni boshlab boʻlmaydi.
+missionscreen_no,Can't start a mission right now.,Hozir topshiriqni boshlab boʻlmaydi.
+planet_small,Small Planet,Kichik sayyora
+planet_life,Life Planet,Hayot bor sayyora
+star_small,Small Star,Kichik yulduz
+star_medium,Medium Star,Oʻrta yulduz
+star_large,Large Star,Katta yulduz
+star_neutron,Neutron Star,Neytron yulduzi
+asteroid,Asteroid,Asteroid
+black_hole,Black Hole,Qora tuynuk
+interface_mass,Mass:,Massa:
+interface_progress,Progress:,Jarayon:
+interface_shield,Shield:,Qalqon:
+interface_evolution,Evolution:,Evolyutsiya:
+interface_xp,Exp:,Tajr.:
+interface_kills,Kills:,Yoʻq qilinganlar:
+interface_planets,Planets:,Sayyoralar:
+interface_to,To,Gacha
+interface_missionapi_presscontinue_pc,Press <ENTER> to continue,Davom etish uchun <ENTER> tugmasini bosing
+interface_missionapi_presscontinue_xbox,Press <X> to continue,Davom etish uchun <X> tugmasini bosing
+interface_missionapi_presscontinue_tablet,Tap text to continue,Davom etish uchun matnga teging
+interface_missionapi_yesorno_pc,<Y>: OK     <N>: Cancel,<Y>: OK     <N>: Bekor qilish
+interface_missionapi_yesorno_xbox,<X>: OK     <Y>: Cancel,<X>: OK     <Y>: Bekor qilish
+interface_menu,Menu,Menyu
+interface_showinterface,Show Interface,Interfeysni koʻrsatish
+interface_hideinterface,Hide Interface,Interfeysni yashirish
+interface_abort,Abort Mission,Topshiriqni toʻxtatish
+mission_intro_message1,Welcome to the Universe.,Koinotga xush kelibsiz.
+mission_intro_message2,"First things first, a tutorial. \nUse the <ARROW KEYS> or <WASD> to move.",Avval qisqa qoʻllanma. \nHarakatlanish uchun <ARROW KEYS> yoki <WASD> dan foydalaning.
+mission_intro_message2x,"First things first, a tutorial. \nUse the {0} to move.",Avval qisqa qoʻllanma. \nHarakatlanish uchun {0} dan foydalaning.
+mission_intro_message2t,"First things first, a tutorial. Touch the screen and hold to move. \nA virtual gamepad is also available in the Options menu.","Avval qisqa qoʻllanma. Harakatlanish uchun ekranga tegib, bosib turing. \nSozlamalar menyusida virtual geympad ham bor."
+mission_intro_message4,Press {0} to toggle the interface and monitor your progress. \nYou can also use <Middle Mouse Button>.,Interfeysni koʻrsatish yoki yashirish va jarayonni kuzatish uchun {0} ni bosing. \n<Middle Mouse Button> dan ham foydalanishingiz mumkin.
+mission_intro_message4x,Use {2} to toggle the interface on or off.\nOr press {0} or {1} to turn it on. \nPress both at the same time to turn it off.,Interfeysni yoqish yoki oʻchirish uchun {2} dan foydalaning.\nYoki uni yoqish uchun {0} yoki {1} ni bosing. \nOʻchirish uchun ikkalasini bir vaqtda bosing.
+mission_intro_message4t,Tap the 'Show/Hide Interface' button above to monitor your progress.,Jarayonni kuzatish uchun yuqoridagi «Interfeysni koʻrsatish/yashirish» tugmasiga teging.
+mission_intro_message5,Press <ESC> to pause and bring up the menu. Some useful things there.,"Oʻyinni toʻxtatib, menyuni ochish uchun <ESC> ni bosing. U yerda foydali narsalar bor."
+mission_intro_message5x,Press <START> to pause and bring up the menu. Some useful things there.,"Oʻyinni toʻxtatib, menyuni ochish uchun <START> ni bosing. U yerda foydali narsalar bor."
+mission_intro_message5t,Tap the 'Menu' button above to pause the game and bring up the game menu. \nYou can respawn to a different object in the Basic Respawn menu.,"Oʻyinni vaqtincha toʻxtatib, menyuni ochish uchun yuqoridagi «Menyu» tugmasiga teging. \n«Asosiy qayta paydo boʻlish» menyusida boshqa obyekt sifatida qayta paydo boʻlishingiz mumkin."
+mission_intro_message3,"Want to grow? Try smashing hard into other asteroids. \nDo it now, I'll wait.","Oʻsmoqchimisiz? Boshqa asteroidlarga qattiq urilib koʻring. \nHozir qilib koʻring, kutaman."
+mission_intro_message6,I have many missions for you to do for me. \nJust follow the arrows while the interface is visible.,Sizga topshiradigan vazifalarim koʻp. \nInterfeys koʻrinib turganda strelkalarga ergashing.
+mission_intro_message7,You can abort a mission with {0}.,{0} yordamida topshiriqni toʻxtatishingiz mumkin.
+mission_intro_message7x,You can abort a mission with {0}.,{0} yordamida topshiriqni toʻxtatishingiz mumkin.
+mission_intro_message7t,"To abort a mission you are currently in, tap the 'Abort Mission' button above. \nYou can also abort tutorials, but I don't recommend it!","Joriy topshiriqni toʻxtatish uchun yuqoridagi «Topshiriqni toʻxtatish» tugmasiga teging. \nQoʻllanmalarni ham toʻxtatish mumkin, lekin buni tavsiya qilmayman!"
+mission_intro_message8,"That should be all the info you need for now! \nFeel free to explore, grow or do my missions. \nBeat all my missions and I'll have a reward for you.","Hozircha shu maʼlumotlar yetarli boʻlsa kerak! \nBemalol koinotni oʻrganing, oʻsing yoki topshiriqlarimni bajaring. \nBarcha topshiriqlarimni tugatsangiz, sizga mukofotim bor."
+mission_intro_demo1,If you were playing the full version I'd have missions for you. \nOh well... I'll just sit here twiddling my thumbs...,"Toʻliq versiyada oʻynaganingizda, sizga topshiriqlarim boʻlardi. \nMayli... Shu yerda bekor oʻtiraveraman..."
+mission_intro_demo2,twiddle twiddle \nFeel free to explore around and grow though.,"Bekor oʻtiribman... \nSiz esa bemalol atrofni oʻrganib, oʻsishingiz mumkin."
+mission_trial_message1,"The demo version is okay.... if you like that sort of thing. \nI'm sure you don't though, you're too handsome for that.","Demo versiya yomon emas... agar shunday narsalar yoqsa. \nLekin sizga yoqmasa kerak, buning uchun juda kelishgansiz."
+mission_trial_message2,New polls are in! Cool people have the full version. \nAre you cool? You could be.,Yangi soʻrov natijalari chiqdi! Zoʻr odamlar toʻliq versiyaga ega. \nSiz ham zoʻrmisiz? Boʻlishingiz mumkin.
+mission_trial_message3,"Demo demo demo demo demo demo demo demo demo demo. \nStill doesn't feel right, no matter how much I say it.","Demo demo demo demo demo demo demo demo demo. \nQancha aytsam ham, baribir gʻalati eshitiladi."
+mission_trial_message4,The full version has 150% more awesome. \nHow can you live knowing you aren't fully awesome?,Toʻliq versiya 150% zoʻrroq. \nUnchalik ham zoʻr emasligingizni bilib qanday yashaysiz?
+mission_trial_message5,"Fine then, be that way. \nI'd love you forever if you got the full version, but no... \n... Meanie.","Mayli, oʻzingiz bilasiz. \nToʻliq versiyani olganingizda, sizni abadiy yaxshi koʻrardim, ammo yoʻq... \n... Yomon ekansiz."
+mission_trial_message6,:(,:(
+mission_trial_triedlevelup,"Sorry, you can't grow above a blue star in the demo. \nI'd fix it for you, but I'm far too underpaid...","Kechirasiz, demoda koʻk yulduzdan kattaroq boʻla olmaysiz. \nBuni tuzatardim, lekin menga juda kam haq toʻlashadi..."
+mission_introplanet_message1,Planets will lose mass if they collide with things. \nPlanets need to absorb orbiting asteroids to grow.,"Sayyoralar biror narsaga toʻqnashsa, massasini yoʻqotadi. \nOʻsish uchun ular orbitadagi asteroidlarni yutishi kerak."
+mission_introplanet_message2,Move alongside asteroids to bring them into orbit. \nPress {0} to absorb the smallest. \nPress {1} to absorb them all.,Asteroidlarni orbitaga tortish uchun yonidan oʻting. \nEng kichigini yutish uchun {0} ni bosing. \nHammasini yutish uchun {1} ni bosing.
+mission_introplanet_message2x,Move alongside asteroids to bring them into orbit. \nPress {0} to absorb the smallest. \nPress {1} to absorb them all.,Asteroidlarni orbitaga tortish uchun yonidan oʻting. \nEng kichigini yutish uchun {0} ni bosing. \nHammasini yutish uchun {1} ni bosing.
+mission_introplanet_message2t,Move alongside asteroids to bring them into orbit. \nTap the planet to absorb all asteroids into it.,"Asteroidlarni orbitaga tortish uchun yonidan oʻting. \nSayyoraga teging, shunda u barcha asteroidlarini yutadi."
+mission_introlife_message1,"Life grows on large enough planets. \nHowever you can't control it, it'll just do its own thing.","Yetarlicha katta sayyoralarda hayot rivojlanadi. \nAmmo uni boshqara olmaysiz, u oʻz bilganini qiladi."
+mission_introlife_message2,Nuture it and grow it and you'll find it's a helpful ally. \nSome times though it'll just be a pest.,"Uni parvarishlab oʻstirsangiz, foydali ittifoqchiga aylanadi. \nBaʼzan esa faqat xalaqit beradi."
+mission_introstar_message1,Move across a planet to pull it into orbit. Takes a bit of practice. \nPress {0} to absorb the smallest object in your system.,Sayyorani orbitaga tortish uchun uning ustidan oʻting. Bunga biroz mashq kerak. \nTizimingizdagi eng kichik obyektni yutish uchun {0} ni bosing.
+mission_introstar_message1x,Move across a planet to pull it into orbit. Takes a bit of practice. \nPress {0} to absorb the smallest object in your system.,Sayyorani orbitaga tortish uchun uning ustidan oʻting. Bunga biroz mashq kerak. \nTizimingizdagi eng kichik obyektni yutish uchun {0} ni bosing.
+mission_introstar_message1t,Move across a planet to pull it into orbit. Takes a bit of practice. \nYou can drag a planet into your star to absorb it. \nOr Double tap it!,Sayyorani orbitaga tortish uchun uning ustidan oʻting. Bunga biroz mashq kerak. \nUni yutish uchun sayyorani yulduzingizga sudrab olib borishingiz mumkin. \nYoki unga ikki marta teging!
+mission_introstar_message2,Press {0} to absorb all the asteroids in your system. \nThat way you won't accidentally absorb a planet.,Tizimingizdagi barcha asteroidlarni yutish uchun {0} ni bosing. \nShunda tasodifan sayyorani yutib yubormaysiz.
+mission_introstar_message2x,Press {0} to absorb all the asteroids in your system. \nThat way you won't accidentally absorb a planet.,Tizimingizdagi barcha asteroidlarni yutish uchun {0} ni bosing. \nShunda tasodifan sayyorani yutib yubormaysiz.
+mission_introstar_message2t,Tap your star to absorb all asteroids in your system. \nTap a planet to absorb all its asteroids.,"Tizimingizdagi barcha asteroidlarni yutish uchun yulduzingizga teging. \nSayyoraga tegsangiz, u oʻz atrofidagi barcha asteroidlarni yutadi."
+mission_introstar_message3,Use {0} and {1} to cycle through your system. \nPress {2} to absorb the currently selected planet.,Tizimingizdagi obyektlar orasida almashish uchun {0} va {1} dan foydalaning. \nTanlangan sayyorani yutish uchun {2} ni bosing.
+mission_introstar_message3x,Use {0} and {1} to cycle through your system. \nPress {2} to absorb the currently selected planet.,Tizimingizdagi obyektlar orasida almashish uchun {0} va {1} dan foydalaning. \nTanlangan sayyorani yutish uchun {2} ni bosing.
+mission_introstar_message3t,Tap the interface in the top left to cycle through your system. \nOr just tap an object to select it.,Tizimingizdagi obyektlar orasida almashish uchun yuqori chapdagi interfeysga teging. \nYoki obyektni tanlash uchun unga bevosita teging.
+mission_introstar_message4,You can also use <Left Mouse Click> to select an object. \n<Right Mouse Click> on an object to absorb all asteroids or a planet!,Obyektni tanlash uchun <Left Mouse Click> dan ham foydalanishingiz mumkin. \nBarcha asteroidlarni yoki bir sayyorani yutish uchun obyekt ustida <Right Mouse Click> dan foydalaning!
+mission_introrespawn_message1,If you are destroyed during a mission I'll respawn you to how you were \nwhen you started the mission. I'm nice like that.,"Topshiriq paytida yoʻq qilinsangiz, sizni topshiriq boshidagi holatingizga \nqaytaraman. Men shunday mehribonman."
+mission_introsaved_message1,That's a nice system you got there. \nBe a shame if anything were to happen to it...,"Chiroyli tizimingiz bor ekan. \nUnga biror narsa boʻlsa, juda achinarli boʻlardi..."
+mission_introsaved_message2,"You should pause and go to ""Saved Systems"" in the menu. \nThere you can save and reload systems any time! Neat!","Oʻyinni toʻxtatib, menyudagi «Saqlangan tizimlar» boʻlimiga kiring. \nU yerda tizimlarni istalgan payt saqlab, qayta yuklashingiz mumkin! Qulay-a!"
+mission_introblackhole_message1,The only thing that can defeat a black hole is an even bigger black hole! \nBlack holes larger than you will be notified with red arrows.,Qora tuynukni faqat undan ham kattaroq qora tuynuk yenga oladi! \nSizdan katta qora tuynuklar qizil strelkalar bilan belgilanadi.
+mission_assassin1_message1,I need you to do a bit of dirty work for me. \nSome rogue ships need to be brought down. Here's the first one.,Men uchun bir oz iflos ishni bajarishingiz kerak. \nBir nechta isyonchi kemani yoʻq qilish lozim. Mana birinchisi.
+mission_assassin1_success,"Good, good. I'll be in touch.","Yaxshi, yaxshi. Yana bogʻlanaman."
+mission_assassin1_dead,"Don't worry, I won't punish you for that. \nJust get back in there and finish the job. \nYou may not be able to kill it directly.","Xavotir olmang, buning uchun jazolamayman. \nU yerga qaytib, ishni tugating. \nUni bevosita yoʻq qila olmasligingiz mumkin."
+mission_assassin2_message1,You may need to get a bit more creative this time. \nDestroy this ship any way you can.,Bu safar biroz topqirroq boʻlishingiz kerakdir. \nBu kemani har qanday usulda yoʻq qiling.
+mission_assassin2_success,Great work. I think you're ready for the big leagues.,"Ajoyib ish. Nazarimda, katta musobaqalarga tayyorsiz."
+mission_assassin2_dead,You may need to lure this ship into danger such as enemy ships. \nGet back in there!,"Bu kemani masalan, dushman kemalari yoniga aldab olib borishingiz kerak boʻlishi mumkin. \nQaytib boring!"
+mission_assassin3_message1,This is the hard one. Use what you have learned. \nDestroy this miserable little ship.,Bu qiyin topshiriq. Oʻrganganlaringizdan foydalaning. \nBu arzimas kichik kemani yoʻq qiling.
+mission_assassin3_success,"Excellent, you have done well. \nBut you have outlived your usefulness here.","Aʼlo, yaxshi ish qildingiz. \nAmmo endi bu yerda sizdan foyda yoʻq."
+mission_assassin3_dead,Very unprofessional. But I am a patient individual. \nGet back in there and kill that ship.,"Juda noprofessional ish. Lekin men sabrli odamman. \nQaytib borib, oʻsha kemani yoʻq qiling."
+mission_missileavoider1_message1,"I've thought up a fun little game for you to play. \nIt's called ""don't die when I spawn missiles either side of you in a few seconds"".",Siz uchun qiziqarli kichik oʻyin oʻylab topdim. \nU «bir necha soniyadan keyin ikki yoningizda raketalar paydo qilganimda oʻlmang» deb ataladi.
+mission_missileavoider1_success,That was fun wasn't it!,"Qiziq boʻldi, shundaymi!"
+mission_missileavoider1_fail,"No no no, that's not how you play!","Yoʻq, yoʻq, yoʻq, bunday oʻynalmaydi!"
+mission_missileavoider1_popup,Missiles Left:,Qolgan raketalar:
+mission_missileavoider2_message1,"So, that was fun with a few missiles to avoid. \nSo in theory, it'll be HEAPS more fun with HEAPS more missiles! \nLets try.","Bir nechta raketadan qochish qiziq boʻldi. \nNazariy jihatdan, raketalar JUDA KOʻP boʻlsa, ancha qiziqroq boʻladi! \nSinab koʻramiz."
+mission_missileavoider2_success,Great! I'll think up how to make it even more fun.,Ajoyib! Buni yanada qiziqarli qilish yoʻlini oʻylayman.
+mission_missileavoider2_fail,Well that was heaps more fun for me at least.,Men uchun hech boʻlmasa ancha qiziqroq boʻldi.
+mission_stardodger_message1,"Bigger is better, we all know that. \nSo instead of throwing missiles at you, I'll throw stars at you! \nFlawless logic.","Kattaroq boʻlsa yaxshi, buni hammamiz bilamiz. \nShuning uchun raketalar oʻrniga sizga yulduzlar otaman! \nBenuqson mantiq."
+mission_stardodger_success,"Well, until I figure out how to throw universes at you, \nI think we're done here.","Mayli, sizga koinotlarni qanday otishni oʻylab topgunimcha, \nshu bilan tugatamiz, shekilli."
+mission_stardodger_fail,Most fun ever.,Eng qiziqarli oʻyin boʻldi.
+mission_kamikaze1_msg1_1,"Oh god, the dinosaurs on that planet have discovered space travel. \nDinosaurs in space? Yeah, we're screwed.","Yo xudo, u sayyoradagi dinozavrlar kosmik sayohatni kashf etibdi. \nKosmosdagi dinozavrlar? Ha, holimiz chatoq."
+mission_kamikaze1_msg1_2,"But wait, there is hope! Their shields are vulnerable to asteroids! \nCrash into that planet and save the universe! Timing is everything.","Ammo toʻxtang, umid bor! Ularning qalqonlari asteroidlarga bardosh bera olmaydi! \nU sayyoraga urilib, koinotni qutqaring! Vaqtni toʻgʻri tanlash muhim."
+mission_kamikaze1_msg2_1,"Heh, looks like they weren't so tough after all. \nBut oh no, another dinosaur planet! Quick, crash into it!","He, ular unchalik kuchli emas ekan. \nVoy yoʻq, yana bir dinozavrlar sayyorasi! Tezroq unga uriling!"
+mission_kamikaze1_success,"The universe is safe once again. \nOn behalf of the 10 quadrillion life forms that live here, thank you.",Koinot yana xavfsiz. \nBu yerda yashovchi 10 million milliard tirik mavjudot nomidan rahmat.
+mission_kamikaze1_dead,This mission is too important to punish you for death! \nNow get in there and crash into that planet! Timing is everything.,"Bu topshiriq juda muhim, oʻlganingiz uchun jazolamayman! \nEndi borib, u sayyoraga uriling! Vaqtni toʻgʻri tanlash muhim."
+mission_kamikaze2_msg1_1,It turns out the dinosaur planet you destroyed before was just a scout. \nWe have now located the dinosaur home system.,"Maʼlum boʻlishicha, avval yoʻq qilgan dinozavrlar sayyorasi faqat razvedkachi ekan. \nEndi ularning ona tizimini topdik."
+mission_kamikaze2_msg1_2,Head over to the forward command post. \nI'll have more instructions for you when you get there.,Oldingi qoʻmondonlik punktiga boring. \nU yerga yetganingizda qoʻshimcha koʻrsatma beraman.
+mission_kamikaze2_msg2_1,"I'll send in the troops to distract the enemy. \nUse our secret weapon, a dark matter asteroid, to destroy the system.","Dushmanni chalgʻitish uchun qoʻshin yuboraman. \nTizimni yoʻq qilish uchun maxfiy qurolimizni, qorongʻi materiyadan iborat asteroidni ishlating."
+mission_kamikaze2_msg2_2,"Be careful, it will destroy anything near it when it is destroyed. \nDestroy the dinosaurs, then return to base.","Ehtiyot boʻling, u yoʻq qilinganda yonidagi hamma narsani yoʻq qiladi. \nDinozavrlarni yoʻq qiling, keyin bazaga qayting."
+mission_kamikaze2_msg3_1,"That's it! Now, back to the command post!",Ana shunday! Endi qoʻmondonlik punktiga qayting!
+mission_kamikaze2_success,"It's over, it's finally over. \nNever will the dinosaurs terrorize asteroid kind again.","Tugadi, nihoyat tugadi. \nDinozavrlar endi asteroidlarni hech qachon vahimaga solmaydi."
+mission_kamikaze2_dead,This mission is too important to tolerate death. \nCome back when you are ready.,"Bu topshiriq juda muhim, oʻlimga yoʻl qoʻyib boʻlmaydi. \nTayyor boʻlganingizda qayting."
+mission_bestfriend_message1,Your bestest friend asteroid in the whole wide world is back in town! \nBut they need your help!,Dunyodagi eng yaqin doʻstingiz asteroid yana qaytib keldi! \nAmmo unga yordamingiz kerak!
+mission_bestfriend_message2,Help your friend become a planet. \nIt's the least you can do after all they've done for you in the past.,Doʻstingizga sayyora boʻlishga yordam bering. \nU siz uchun qilgan barcha yaxshiliklardan keyin hech boʻlmasa shuni qiling.
+mission_bestfriend_success,You are a true friend.,Siz haqiqiy doʻstsiz.
+mission_bestfriend_dead,"You've let your bestest friend down. \nBut worse, you've let yourself down...","Eng yaqin doʻstingizni ranjitdingiz. \nEng yomoni, oʻzingizni ham uyaltirdingiz..."
+mission_bestfriend_fail2,They trusted you and that is how you repay them... \nYou sir are a monster.,"U sizga ishongan edi, siz esa ishonchiga mana shunday javob beryapsiz... \nSiz haqiqiy maxluqsiz."
+mission_bestfriend_popup,Best Friend Mass:,Eng yaqin doʻst massasi:
+mission_xenosplanet1_message1,Looks like a group of those pesky white nomads are after you. \nDefend yourself!,Anavi bezovta qiluvchi oq koʻchmanchilar guruhi sizni quvayotganga oʻxshaydi. \nOʻzingizni himoya qiling!
+mission_xenosplanet1_success,You have such sexy beaches. \nNo wonder they want to 'settle' on you...,Sohillaringiz juda jozibali. \nUlar sizda «oʻrnashmoqchi» boʻlishi bejiz emas...
+mission_xenosplanet1_fail,Looks like they're too rough for you!,Ular siz uchun juda qattiqqoʻlga oʻxshaydi!
+mission_xenosplanet2_message1,Looks like those ships didn't get the message before. \nWatch out!,U kemalar oldingi gapni tushunmaganga oʻxshaydi. \nEhtiyot boʻling!
+mission_xenosplanet2_success,"Look at you, flaunting your huge... mountains. \nThey can't help it!","Qarang, ulkan... togʻlaringizni koʻz-koʻz qilyapsiz. \nUlar oʻzlarini tuta olmayapti!"
+mission_xenosplanet2_fail,More self-defense classes for you I think!,Sizga yana oʻzini himoya qilish darslari kerak shekilli!
+mission_xenosplanet3_message1,"Uh oh, those ships are making one last try! \nMake it known that you're already taken!","Voy, u kemalar soʻnggi marta urinib koʻrmoqda! \nUlar bilib qoʻysin, sizning allaqachon juftingiz bor!"
+mission_xenosplanet3_success,You're a strong independent planet in a star's world! \nNo one's gonna get you down! Well done!,"Siz yulduzlar dunyosida kuchli, mustaqil sayyorasiz! \nHech kim sizni sindirolmaydi! Barakalla!"
+mission_xenosplanet3_fail,"Annnnd... now you're pregnant. \n... Wait, what?","Vaaa... endi homilador boʻldingiz. \n... Toʻxtang, nima?"
+mission_duelplanet1_message1,Here is a planet full of skunks. \nI need you to exterminate it.,"Mana, sassiqkoʻzanlarga toʻla sayyora. \nUni butunlay yoʻq qilishingiz kerak."
+mission_duelplanet1_success,"And they're dead. \nWhat if I told you that there were no skunks, just cute kitties? \nWould you have still killed them?","Mana, ular oʻldi. \nAgar ular sassiqkoʻzan emas, yoqimtoy mushukchalar edi desam-chi? \nShunda ham ularni oʻldirarmidingiz?"
+mission_duelplanet1_fail,"Oh boy, their stench really got to you.","Voy, ularning badboʻy hidi sizga qattiq taʼsir qilibdi."
+mission_duelplanet1_run,"No need to run, they don't smell that bad.","Qochish shart emas, ular unchalik sassiq emas."
+mission_duelplanet2_message1,"Here's a cute kitty star system. But are they really? \nYou have a choice, destroy the planets or run away.","Mana, yoqimtoy mushukchalar yashaydigan yulduz tizimi. Lekin ular haqiqatan shundaymi? \nTanlov sizda, sayyoralarni yoʻq qiling yoki qoching."
+mission_duelplanet2_msgdestroy,"Did you hear that? What was that? \nSounded like a foul, disgusting skunk dying.","Eshitdingizmi? Nima edi bu? \nJirkanch, sassiq sassiqkoʻzan oʻlayotgandek eshitildi."
+mission_duelplanet2_success,"Can you see what the life actually is? I can't. \nIt's whatever you want it to be I guess, you can never find out at this scale. \nExperiment passed.","Bu hayot aslida nima ekanini koʻra olyapsizmi? Men koʻra olmayapman. \nIstagan narsangiz boʻlsa kerak, bu miqyosda hech qachon bilmaysiz. \nTajriba muvaffaqiyatli oʻtdi."
+mission_duelplanet2_fail,Experimental Findings: Inconclusive.,Tajriba natijalari: noaniq.
+mission_duelplanet2_save,"You have saved them! \nWell done, you passed the test.","Ularni qutqardingiz! \nBarakalla, sinovdan oʻtdingiz."
+mission_pruning1_message1,This solar system sculpture is over 150 trillion years old. \nIt is a divine example of neo-cosmological design.,Bu quyosh tizimi haykali 150 ming milliard yildan ham eski. \nU neokosmologik dizaynning ilohiy namunasidir.
+mission_pruning1_message2,"Clear all the dirty asteroid moons from this piece. \nBut do not touch anything else, not even slightly.","Bu asardan barcha kir asteroid-yoʻldoshlarni olib tashlang. \nAmmo boshqa hech narsaga, hatto sal ham tegmang."
+mission_pruning1_success,"Ahh, a priceless piece restored to perfection. \nThe eyes of many will thank you.","Oh, bebaho asar mukammal tiklandi. \nKoʻplarning koʻzlari sizga rahmat aytadi."
+mission_pruning1_fail,"Now is not the time for your ""suicide"" performance art!",Hozir «oʻz joniga qasd» sanʼatingizni koʻrsatadigan payt emas!
+mission_pruning1_fail_destroyed,How could you? Do you have any idea what the restoration bill will be?,Qanday qilib bunga qoʻlingiz bordi? Tiklash qancha turishini bilasizmi?
+mission_orbitfixer_message1,I accidentally set up this avant-garde piece wrong. \nAll the orbits need to be going anti-clockwise! Please fix it! \nNo punishment for destroying yourself.,"Bu avangard asarni adashib notoʻgʻri joylashtiribman. \nBarcha orbitalar soat miliga teskari yoʻnalishda harakatlanishi kerak! Iltimos, tuzating! \nOʻzingizni yoʻq qilsangiz, jazo boʻlmaydi."
+mission_orbitfixer_success,Interactive art at its finest. \nThank you for participating.,Interaktiv sanʼatning eng yaxshi namunasi. \nIshtirokingiz uchun rahmat.
+mission_orbitfixer_fail,The world has lost its finest beauty at the hands of an oaf.,Bir besoʻnaqayning dastidan dunyo eng goʻzal asaridan ayrildi.
+mission_pruning2_message1,"Sigh, some philistine lifeforms are at it again. \nThey have taken residence in one of my finest sculptures.","Eh, sanʼatni tushunmaydigan hayot shakllari yana boshladi. \nUlar eng yaxshi haykallarimdan biriga joylashib olishdi."
+mission_pruning2_message2,"Quickly, reduce the mass on those planets so no life can live there! \nBut don't destroy or lose anything! This art is irreplaceable!","Tezroq, u sayyoralarning massasini kamaytiring, toki ularda hayot yashay olmasin! \nAmmo hech narsani yoʻq qilmang yoki yoʻqotmang! Bu sanʼat asari oʻrnini bosib boʻlmaydi!"
+mission_pruning2_success,"Ah, simply divine, the work of the gods!","Oh, shunchaki ilohiy, xudolarning ijodi!"
+mission_pruning2_fail,How droll.,Qanday kulgili.
+mission_pruning2_fail2,You're one of them aren't you! Fiend! \nAway with you!,"Siz ham ulardan birisiz, shundaymi! Yovuz! \nYoʻqoling!"
+mission_untouchableplanet_message1,"Good news dude, I've found an audition for you!","Yaxshi xabar, doʻstim, siz uchun rolga tanlov topdim!"
+mission_untouchableplanet_message2,"But be careful, don't touch anything or your equipment will break! \nDon't worry about ships though, those scorch marks clean easy.","Lekin ehtiyot boʻling, hech narsaga tegmang, aks holda jihozlaringiz sinadi! \nKemalardan xavotir olmang, kuygan izlar oson tozalanadi."
+mission_untouchableplanet_success,"Alright! You got the gig! You're going to be.... the stage! \nYeah, I know, not the best job, but oh well, better than nothing.","Zoʻr! Rolni oldingiz! Siz... sahna boʻlasiz! \nHa, bilaman, eng yaxshi ish emas, ammo hech narsadan yaxshi."
+mission_untouchableplanet_fail,"Come on, we can't present you like that!","Qoʻysangiz-chi, sizni bunday koʻrsata olmaymiz!"
+mission_planetdodger_message1,"Right! All is ready, finish reading this message and start the show! \nWatch out for crazy fans though, they might want to get on the stage!","Xoʻsh! Hammasi tayyor, xabarni oʻqib tugating va tomoshani boshlang! \nJazavaga tushgan muxlislardan ehtiyot boʻling, ular sahnaga chiqmoqchi boʻlishi mumkin!"
+mission_planetdodger_success,"Man, that was so awesome. What a great show. \nNice work.","Voy, bu juda zoʻr boʻldi. Qanday ajoyib tomosha. \nYaxshi ish!"
+mission_planetdodger_fail,"Oh come on, it was just getting good! It's ruined now...","E, endi qiziq boʻlayotgan edi! Endi hammasi buzildi..."
+mission_duelstar2_message1,"Okay kid, think you can be the champ? \nTake down this star system. Lets see what you can do.","Xoʻsh, yigit, chempion boʻla olaman deb oʻylaysizmi? \nBu yulduz tizimini yenging. Nimalarga qodirligingizni koʻraylik."
+mission_duelstar2_success,"You have your first victory. But don't get cocky, long road ahead.","Birinchi gʻalabangizni qoʻlga kiritdingiz. Lekin kerilmang, oldinda uzoq yoʻl bor."
+mission_duelstar2_fail,That's what I thought.,Shunday deb oʻylagandim.
+mission_duelstar2_run,You'll never become the champ by running kid.,"Qochib yurib hech qachon chempion boʻlmaysiz, yigit."
+mission_duelstar3_message1,"Time to go pro, here's your first professional bout. \nMake me proud kid.","Professional boʻlish vaqti keldi, mana birinchi professional jangingiz. \nMeni faxrlantiring, yigit."
+mission_duelstar3_success,"Well, you've nearly topped the charts in your weight division. \nNearly...","Xoʻsh, oʻz vazn toifangizda choʻqqiga chiqishga oz qoldi. \nOz qoldi..."
+mission_duelstar3_fail,"Eh, don't worry about it kid. \nNo one can see your failure in the black.","Eh, xavotir olmang, yigit. \nQorongʻida muvaffaqiyatsizligingizni hech kim koʻrmaydi."
+mission_duelstar3_run,"Yeah, go on, keep running... coward.","Ha, qochavering... qoʻrqoq."
+mission_duelstar4_message1,"Well kid, this is it. Fighting the champion. \nYou think you got what it takes?","Xoʻsh, yigit, mana hal qiluvchi dam. Chempion bilan jang qilasiz. \nBunga kuchingiz yetadi deb oʻylaysizmi?"
+mission_duelstar4_success,All hail the new champion!,Yangi chempionga olqishlar!
+mission_duelstar4_fail,You were never gonna win kid. Glad I put money on the other guy.,"Baribir yuta olmas edingiz, yigit. Boshqasiga pul tikkanim yaxshi boʻlibdi."
+mission_duelstar4_run,You are a disgrace to the sport. \nWinners don't run.,Siz sportning sharmandasisiz. \nGʻoliblar qochmaydi.
+mission_xenosstar1_message1,"Watch out, ALIENS!!!!!!!","Ehtiyot boʻling, OʻZGʻA SAYYORALIKLAR!!!!!!!"
+mission_xenosstar1_success,"Phew, that was close. Are they even aliens? I dunno.","Uf, sal qoldi. Ular rostdan ham oʻzga sayyoraliklarmi? Bilmayman."
+mission_xenosstar1_fail,They got you.,Ular sizni tutib oldi.
+mission_xenosstar2_message1,More aliens! They're probably after your resources!,Yana oʻzga sayyoraliklar! Ular resurslaringizni istayotgandir!
+mission_xenosstar2_success,Mission Accomplished.,Topshiriq bajarildi.
+mission_xenosstar2_fail,Looks like those missiles got to you.,Oʻsha raketalar sizga tekkan koʻrinadi.
+mission_xenosstar3_message1,"Wait, the war isn't over! Here they come again!","Toʻxtang, urush hali tugamadi! Ular yana kelishyapti!"
+mission_xenosstar3_success,"Well, all the aliens are dead. Is that what peace is? \nOh well, whatever works.","Xoʻsh, barcha oʻzga sayyoraliklar oʻldi. Tinchlik degani shumi? \nMayli, ish bersa boʻldi."
+mission_xenosstar3_fail,You give in far too easily.,Juda oson taslim boʻlasiz.
+mission_lifeprotector1_msg1_1,You wish to join the Brethren of the Holy Hole? \nYour first task is that of the missionary.,Muqaddas Teshik birodarligiga qoʻshilmoqchimisiz? \nBirinchi vazifangiz missionerlik qilish.
+mission_lifeprotector1_msg1_2,Convert this small planet by showing you can protect it. \nGo find it now.,"Bu kichik sayyoraga uni himoya qila olishingizni koʻrsatib, uni eʼtiqodga chorlang. \nHozir borib uni toping."
+mission_lifeprotector1_msg2_1,"Protect that planet, brother star! \nShow it why it should trust you!","Oʻsha sayyorani himoya qiling, birodar yulduz! \nNega sizga ishonishi kerakligini koʻrsating!"
+mission_lifeprotector1_success,You have shown why your way is the righteous way. \nMany a planet will flock to you!,Yoʻlingiz toʻgʻri ekanini koʻrsatdingiz. \nKoʻplab sayyoralar sizga qoʻshiladi!
+mission_lifeprotector1_fail,"That is not how you show strength, brother...","Kuchni bunday koʻrsatishmaydi, birodar…"
+mission_lifeprotector1_deadplanet,How can you be trusted with followers if you cannot protect just one?,"Hatto bittasini ham himoya qila olmasangiz, izdoshlarni sizga qanday ishonib topshiramiz?"
+mission_untouchablestar_msg1_1,You will need to have at least 4 planet followers \nbefore you can start this mission. Collect them now or abort.,Bu missiyani boshlash uchun kamida 4 ta izdosh sayyorangiz boʻlishi kerak. \nUlarni hozir yigʻing yoki missiyadan voz keching.
+mission_untouchablestar_msg2_1,"Your next test brother star, is that of the pilgrimage. \nYou must travel to far off places and protect your followers.","Keyingi sinovingiz, birodar yulduz, ziyorat safaridir. \nUzoq joylarga borib, izdoshlaringizni himoya qilishingiz kerak."
+mission_untouchablestar_msg2_2,"Don't let any asteroids, planets or stars collide with your system. \nIf you ever have less than 4 planet followers, you will fail.","Asteroidlar, sayyoralar yoki yulduzlarning tizimingiz bilan toʻqnashishiga yoʻl qoʻymang. \nIzdosh sayyoralar soni biror payt 4 tadan kam boʻlib qolsa, yutqazasiz."
+mission_untouchablestar_success,You have protected your followers and made it to the destination. \nYou have done well brother.,"Izdoshlaringizni himoya qilib, manzilga yetdingiz. \nYaxshi ish qildingiz, birodar."
+mission_untouchablestar_success10,You managed to protect 10 followers! Remarkable! \nThe holy hole has rewarded you by blessing your followers.,"10 ta izdoshni himoya qildingiz! Ajoyib! \nMuqaddas Teshik izdoshlaringizga duo berib, sizni mukofotladi."
+mission_untouchablestar_fail,"You must protect your followers brother, do not let harm come to them!","Izdoshlaringizni himoya qilishingiz kerak, birodar. Ularga zarar yetishiga yoʻl qoʻymang!"
+mission_untouchablestar_failmany,Do not attempt to protect more followers than you are able! \nYou are not strong enough to protect so many!,Qoʻlingizdan kelganidan koʻp izdoshni himoya qilishga urinmang! \nBuncha izdoshni himoya qilishga kuchingiz yetmaydi!
+mission_untouchablestar_lostplanet,You need at least 4 followers to complete this mission!,Bu missiyani tugatish uchun kamida 4 ta izdosh kerak!
+mission_stripperstar_message1,You have shown yourself to be worthy. You may now meet the holy hole. \nHonor it by feeding it 6 of your followers. \nYou may need to convert more.,"Loyiq ekaningizni koʻrsatdingiz. Endi Muqaddas Teshik bilan uchrashishingiz mumkin. \nUnga 6 ta izdoshni yedirib, hurmat bajo keltiring. \nYana boshqalarni eʼtiqodga chorlashingizga toʻgʻri kelishi mumkin."
+mission_stripperstar_success,"Your sacrifices have been accepted. \nYou have passed all the tests, brother star. Welcome.","Qurbonliklaringiz qabul qilindi. \nBarcha sinovlardan oʻtdingiz, birodar yulduz. Xush kelibsiz."
+mission_stripperstar_fail,You dare fail in front of your god? \nFor shame...,Xudoyingiz oldida muvaffaqiyatsizlikka uchrashga jurʼat etdingizmi? \nUyat…
+mission_stripperstar_fail_hole,........................................................... \n............................................................ \n..............................................................,........................................................... \n............................................................ \n..............................................................
+mission_stripperstar_fail_suck,Do not get too close to our god! His power will consume you!,Xudoyimizga juda yaqinlashmang! Uning kuchi sizni yutib yuboradi!
+mission_stripperstar_popup,Sacrifices:,Qurbonliklar:
+mission_planetstealer1_msg1_1,I'm planning a big heist and I need you to get something for me. \nA guard has a security swipe card planet that we need.,"Katta oʻgʻrilik rejalashtiryapman, siz menga bir narsani olib kelishingiz kerak. \nQoʻriqchida kirish kartasi vazifasini bajaradigan sayyora bor. U bizga kerak."
+mission_planetstealer1_msg1_2,You'll need to take the swipe card planet quickly. \nAs soon as you take it they'll send in backup.,Kirish kartasi boʻlgan sayyorani tezda egallashingiz kerak. \nUni olishingiz bilan ular yordamga kuch yuborishadi.
+mission_planetstealer1_msg2_1,Yes! Now quickly bring it to our scanning facility!,Ha! Endi uni tezda skanerlash markazimizga olib boring!
+mission_planetstealer1_msg3_1,"Well, you've destroyed all the security. \nNow hurry up!","Xoʻsh, barcha xavfsizlik tizimlarini yoʻq qildingiz. \nEndi shoshiling!"
+mission_planetstealer1_success,"Great work, we have what we needed. \nWe'll be in touch.","Zoʻr ish, kerakli narsani oldik. \nYana bogʻlanamiz."
+mission_planetstealer1_fail_dead,"Oh well, at least replacing you will be easy.","Mayli, hech boʻlmasa sizni almashtirish oson boʻladi."
+mission_planetstealer1_fail_swipe,You see that thing that you did just there... \nDon't do it again...,Hozirgina nima qilganingizni koʻryapsizmi… \nBoshqa bunday qilmang…
+mission_planetstealer1_fail_lost,Be careful with it! You must have it in orbit!,Ehtiyot boʻling! Uni orbitada ushlab turishingiz kerak!
+mission_planetstealer1_fail_lostcom,"Where is it? You don't have it.... \nLook, just get another swipe card later...","U qayerda? Sizda yoʻq-ku… \nMayli, keyin boshqa kirish kartasini toping…"
+mission_planetstealer2_msg1_1,That swipe card planet has given us access to the security center. \nWe will need those passwords and instructions to get any further.,Kirish kartasi boʻlgan sayyora bizga xavfsizlik markaziga kirish imkonini berdi. \nOldinga siljish uchun oʻsha parollar va koʻrsatmalar kerak.
+mission_planetstealer2_msg1_2,Planets orbiting stars around here have some sort of security mainframe. \nGet any 3 stolen planets in orbit and we'll have all the data we need.,"Bu yerdagi yulduzlar atrofida aylanadigan sayyoralarda qandaydir markaziy xavfsizlik tizimi bor. \nIstalgan 3 ta oʻgʻirlangan sayyorani orbitangizga oling, shunda barcha kerakli maʼlumotni olamiz."
+mission_planetstealer2_success,"Excellent, that's what we needed. The team is all clear to go. \nWe'll need you again soon when we need to escape.","Ajoyib, aynan shu kerak edi. Jamoa yoʻlga chiqishga tayyor. \nQochish vaqti kelganda yana sizga ehtiyojimiz boʻladi."
+mission_planetstealer2_fail_dead,You've let the team down.,Jamoaning ishonchini oqlamadingiz.
+mission_planetstealer2_popup,Stolen Planets:,Oʻgʻirlangan sayyoralar:
+mission_getaway_message1,"Target has been successfully secured, but this place is alarmed. \nThe police will get here fast, so you'll need to evade them. \nDon't get lost or destroyed!","Nishonni qoʻlga oldik, lekin bu yerda signal chalindi. \nPolitsiya tez yetib keladi, ulardan qochishingiz kerak. \nAdashib qolmang va oʻzingizni yoʻq qildirmang!"
+mission_getaway_success,That's it! We've escaped!! \nWE DID IT DUDE!!!! WE DID IT!!!!!!,"Boʻldi! Qochib qutuldik!! \nUDDALADIK, DOʻSTIM!!!! UDDALADIK!!!!!!"
+mission_getaway_fail,Great.... we've been caught and arrested.... \nIn a few billion years when we've served our jail time we'll try again...,"Ajoyib… bizni tutib, hibsga olishdi… \nBir necha milliard yildan keyin, jazoni oʻtab boʻlgach, yana urinib koʻramiz…"
+mission_getaway_offroad,"You've evaded them, I guess, but now we're totally lost. \n.........","Ulardan qochib qutuldingiz, shekilli, lekin endi butunlay adashib qoldik. \n........."
+mission_finalbossmessage_message1,"Well bugger me, you've done all my tasks.","Ana xolos, barcha topshiriqlarimni bajardingiz."
+mission_finalbossmessage_message2,As a reward I can give you special god powers!,Mukofot sifatida sizga maxsus ilohiy kuchlar bera olaman!
+mission_finalbossmessage_message3,Just step on over to my office and I'll sort you out.,"Idoramga kelavering, hammasini hal qilaman."
+mission_finalbossmessage_message4,You'll need to be a star first though. \nOnly works for stars.,Lekin avval yulduz boʻlishingiz kerak. \nBu faqat yulduzlar uchun ishlaydi.
+mission_finalboss_msg1_1,Yeah.... Turns out giving you special god powers is a lot of paperwork...... \nInstead I'll just destroy you. Easier for us both I'd say.,"Ha… Sizga maxsus ilohiy kuchlar berish uchun juda koʻp hujjat toʻldirish kerak ekan… \nYaxshisi, sizni shunchaki yoʻq qilaman. Ikkovimizga ham osonroq."
+mission_finalboss_msg2_1,"Ha, you won't get anywhere doing that!","Ha, bunday qilsangiz, hech qayerga yetolmaysiz!"
+mission_finalboss_msg2_2,"Pfft, I didn't even need that star. It was holding me back.","Pff, u yulduz menga kerak ham emasdi. Faqat xalaqit berayotgandi."
+mission_finalboss_msg2_3,sif,"Ha, ishondim de."
+mission_finalboss_msg2_4,"Hey, look over there! Squirrel nuggets!","Hoy, ana yoqqa qara! Olmaxon goʻshtidan luqmalar!"
+mission_finalboss_msg2_5,Stop that!,Bas qiling!
+mission_finalboss_msg2_6,Uh oh.,Voy.
+mission_finalboss_fail,"Sorry, my office isn't open to the dead.","Kechiring, idoram oʻliklar uchun ochiq emas."
+mission_finalboss_fail2,Running away scared are we? Ha ha ha ha.,Qoʻrqqaningdan qochyapsanmi? Ha ha ha ha.
+mission_finalboss_abort,Lame.,Achinarli.
+mission_finalboss_cheat,No cheating!,Aldash yoʻq!
+challenges_title,Challenge Missions:,Sinov missiyalari:
+challenges_secondtitle,Previous Challenge:,Oldingi sinov:
+challenges_asteroid,Asteroid Challenges,Asteroid sinovlari
+challenges_planet,Planet Challenges,Sayyora sinovlari
+challenges_star,Star Challenges,Yulduz sinovlari
+challenges_multistar,Multi-Star Challenges,Koʻp yulduzli tizim sinovlari
+challenges_blackhole,Black Hole Challenges,Qora tuynuk sinovlari
+challenges_god,God Challenges,Ilohiy sinovlar
+challenges_dark,???? Challenges,???? sinovlari
+challenges_asteroid_lock,You need to have played as an asteroid first.,Avval asteroid sifatida oʻynagan boʻlishingiz kerak.
+challenges_planet_lock,You need to have played as a planet first.,Avval sayyora sifatida oʻynagan boʻlishingiz kerak.
+challenges_star_lock,You need to have played as a star first.,Avval yulduz sifatida oʻynagan boʻlishingiz kerak.
+challenges_multistar_lock,You need to have played as a multi-star first.,Avval koʻp yulduzli tizim sifatida oʻynagan boʻlishingiz kerak.
+challenges_blackhole_lock,You need to have played as a black hole first.,Avval qora tuynuk sifatida oʻynagan boʻlishingiz kerak.
+challenges_god_lock,You need to unlock god options first.,Avval ilohiy sozlamalarni ochishingiz kerak.
+challenges_dark_lock,You need to beat the story missions without god options first.,Avval hikoya missiyalarini ilohiy sozlamalarsiz tugatishingiz kerak.
+challenges_asteroid_title,Asteroid Challenges:,Asteroid sinovlari:
+challenges_planet_title,Planet Challenges:,Sayyora sinovlari:
+challenges_star_title,Star Challenges:,Yulduz sinovlari:
+challenges_multistar_title,Multi-Star Challenges:,Koʻp yulduzli tizim sinovlari:
+challenges_blackhole_title,Black Hole Challenges:,Qora tuynuk sinovlari:
+challenges_god_title,God Challenges:,Ilohiy sinovlar:
+challenges_dark_title,Dark Matter Challenges:,Qorongʻi materiya sinovlari:
+challenges_description,Challenges are special scenarios with custom starting systems. \nYou will respawn back as your original system when done. \nGod Options will be ignored.,"Sinovlar oʻziga xos boshlangʻich tizimlarga ega maxsus ssenariylardir. \nTugatgach, asl tizimingizda qayta paydo boʻlasiz. \nIlohiy sozlamalar hisobga olinmaydi."
+challenges_easy,Easy:,Oson:
+challenges_medium,Medium:,Oʻrta:
+challenges_hard,Hard:,Qiyin:
+challenges_best,Best:,Eng yaxshi natija:
+challenges_incomplete,Incomplete,Tugallanmagan
+challenges_popup,\nAre you sure you want to start this challenge?,\nBu sinovni boshlashni istaysanmi?
+challenges_alreadyinmission,You are already playing a mission! \nFinish or abort it first! (See 'Controls').,Sen allaqachon missiyadasan! \nAvval uni tugat yoki toʻxtat! («Boshqaruv» boʻlimiga qara.)
+challenges_denied,Cannot play challenge missions at this time.,Hozir sinov missiyalarini oʻynab boʻlmaydi.
+challenges_triedtosetphysicspopup,Cannot adjust god options during a Challenge Mission.,Sinov missiyasi paytida ilohiy sozlamalarni oʻzgartirib boʻlmaydi.
+challenges_newhighscore,New High Score!,Yangi rekord!
+challenges_latestscore,Latest Score:,Oxirgi natija:
+challenges_latestfail,Fail,Muvaffaqiyatsiz
+challenges_abort,Challenge mission aborted. \nRespawning to original player state.,Sinov missiyasi toʻxtatildi. \nOʻyinchining dastlabki holatiga qaytilmoqda.
+challenges_respawn,Manual respawn activated. \nChallenge mission aborted.,Qoʻlda qayta paydo boʻlish faollashtirildi. \nSinov missiyasi toʻxtatildi.
+challenges_destroyed,Player destroyed. Mission failed.,Oʻyinchi yoʻq qilindi. Missiya muvaffaqiyatsiz tugadi.
+challenges_controlchange,No cheating! Stay as the object you started as.,"Aldash yoʻq! Oʻyinni qaysi jism sifatida boshlagan boʻlsangiz, oʻsha turda qoling."
+challenges_pass,Challenge mission passed!,Sinov missiyasi muvaffaqiyatli tugadi!
+challenge_units_hits,Hits,Zarba soni
+challenge_units_stolen,Stolen,Oʻgʻirlangan
+challenge_units_time,Time,Vaqt
+challenge_units_timeleft,Time Left,Qolgan vaqt
+challenge_units_kills,Kills,Yoʻq qilinganlar
+challenge_units_damage,Damage,Zarar
+challenge_units_collisions,Collisions,Toʻqnashuvlar
+challenge_units_points,Points,Ochko
+challenge_cantleavecircle,You can't leave the circle! Mission failed.,Doiradan chiqib boʻlmaydi! Missiya muvaffaqiyatsiz tugadi.
+challenge_concertencore_name,Concert Encore,Konsertga bis
+challenge_concertencore_description,The fans demand an encore! Try and take as few hits as possible!,Muxlislar bis talab qilmoqda! Iloji boricha kam zarba olishga harakat qil!
+challenge_concertencore_unlock,Beat the story mission 'Concert' to unlock this challenge!,Bu sinovni ochish uchun «Konsert» hikoya missiyasini tugat!
+challenge_planetsurvival_name,Planet Survival,Sayyoraning omon qolishi
+challenge_planetsurvival_description,Get as many nomad kills as you can in 60 seconds!,60 soniyada imkon qadar koʻp koʻchmanchini yoʻq qil!
+challenge_stayyoung_name,Stay Young,Yosh boʻlib qol
+challenge_stayyoung_description,Don't grow into a planet for as long as possible! \nDon't leave the circle!,Iloji boricha uzoq vaqt sayyoraga aylanma! \nDoiradan chiqma!
+challenge_planetstealer_name,Planet Stealer,Sayyora oʻgʻrisi
+challenge_planetstealer_description,"Explore and steal as many planets as you can from other stars. \nAs soon as you lose a stolen planet, challenge over. \nNo collision damage.",Boshqa yulduzlarning imkon qadar koʻp sayyorasini izlab toping va oʻgʻirlang. \nOʻgʻirlangan sayyoralardan birini yoʻqotishingiz bilan sinov tugaydi. \nToʻqnashuvlar zarar yetkazmaydi.
+challenge_getawayagain_name,Getaway Again,Yana qochish
+challenge_getawayagain_description,Getaway time again! Try to take as little damage as possible!,Yana qochish vaqti keldi! Iloji boricha kam zarar olishga harakat qil!
+challenge_getawayagain_unlock,Beat the story mission 'Heist' to unlock this challenge!,Bu sinovni ochish uchun «Katta oʻgʻrilik» hikoya missiyasini tugat!
+challenge_darkdodger_name,Dark Dodger,Qorongʻi materiyadan qochish
+challenge_darkdodger_description,Avoid the dark matter asteroids for as long as possible. \nDon't leave the circle!,Qorongʻi materiya asteroidlaridan imkon qadar uzoq qoch. \nDoiradan chiqma!
+challenge_atom_name,Atom,Atom
+challenge_atom_description,Knock the red planets out of the circle. \nKeep the blue planets in the circle. \nNo collision damage.,Qizil sayyoralarni doiradan chiqaring. \nKoʻk sayyoralarni doira ichida ushlang. \nToʻqnashuvlar zarar yetkazmaydi.
+challenge_atom_fail,Don't let the blue planet out of the circle!,Koʻk sayyorani doiradan chiqarma!
+challenge_slingshot_name,Slingshot,Sopqon
+challenge_slingshot_description,Travel outwards through a sea of black holes.,Qora tuynuklar dengizi orasidan tashqariga qarab harakatlan.
+challenge_starduel_name,Chaos Duel,Betartiblik dueli
+challenge_starduel_description,A duel of epic proportions. \nDestroy the opposing system in the fastest possible time.,Ulkan koʻlamli duel. \nRaqib tizimini imkon qadar tez yoʻq qil.
+challenge_geometry_name,Zombie Geometry,Zombi geometriyasi
+challenge_geometry_description,Survive as long as you can.,Imkon qadar uzoq omon qol.
+challenge_snowfight_name,Snowball Fight,Qor toʻpi jangi
+challenge_snowfight_description,Gain a point by hitting the enemy star with an ice planet. \nLose a point if you get hit by an ice planet! \nFinishes when either star loses all their planets.,"Muz sayyorasini raqib yulduziga urib, bir ochko oling. \nSizga muz sayyorasi tegsa, bir ochko yoʻqotasiz! \nYulduzlardan biri barcha sayyoralarini yoʻqotganda tugaydi."
+challenge_snowfight_run,Don't run away!,Qochma!
+challenge_snowfight_destroy,That's just not sporting now is it.,"Bu sportchiga xos ish emas-ku, shundaymi?"
+objective_supremacy_name,Supremacy,Ustunlik
+objective_supremacy_description,As a star have an orbiting life planet with 100 kills.,"Yulduz boʻlib, orbitangizda 100 ta raqibni yoʻq qilgan tirik sayyora boʻlsin."
+objective_asteroidnursery_name,Asteroid Nursery,Asteroidlar bogʻchasi
+objective_asteroidnursery_description,Have 15 asteroid moons around your planet.,Sayyorang atrofida 15 ta asteroid yoʻldosh boʻlsin.
+objective_bigcrunch_name,Big Crunch,Katta qulash
+objective_bigcrunch_description,Grow so large you absorb the whole universe.,Butun koinotni yutib yuboradigan darajada kattalash.
+objective_betrayal_name,Betrayal,Xiyonat
+objective_betrayal_description,Grow to a black hole from a multi star system.,Koʻp yulduzli tizimdan qora tuynukkacha oʻs.
+objective_entity_name,The Entity,Mavjudot
+objective_entity_description,What is the entity?,Mavjudot nima?
+objective_superclock_name,Super Clock,Super soat
+objective_superclock_description,Get 10 planets in your system orbiting clockwise.,Tizimingda soat mili yoʻnalishida aylanadigan 10 ta sayyorani yigʻing.
+objective_overcrowding_name,Overcrowding,Haddan tashqari gavjumlik
+objective_overcrowding_description,Get the maximum possible life in your system.,Tizimingda imkon qadar koʻp hayot toʻpla.
+objective_elite_name,Elite,Elita
+objective_elite_description,Make a 6 star system.,6 yulduzli tizim yarat.
+objective_speedcycle_name,Speed Cycle,Tezkor sikl
+objective_speedcycle_description,Go from Big Bang to Big Crunch in under 20 minutes. No god options or respawning in a menu.,Katta portlashdan Katta qulashgacha 20 daqiqadan kam vaqtda yetib bor. Ilohiy sozlamalar va menyudan qayta paydo boʻlish taqiqlanadi.
+objective_flyingblind_name,Flying Blind,Koʻr-koʻrona parvoz
+objective_flyingblind_description,Go from a brand new black hole to Big Crunch without dying or respawning. No god options.,Yangi qora tuynukdan Katta qulashgacha oʻlmasdan va qayta paydo boʻlmasdan yetib bor. Ilohiy sozlamalarsiz.
+objective_gentle_name,Gentle But Firm,"Muloyim, ammo qatʼiy"
+objective_gentle_description,"Complete the 2nd part of the ""Fine Art"" mission without dying and without evolved life on your planet or god options.","«Tasviriy sanʼat» missiyasining 2-qismini oʻlmasdan, sayyorangizda rivojlangan hayotsiz va ilohiy sozlamalarsiz tugat."
+objective_ninja_name,Ninja,Ninja
+objective_ninja_description,"Complete each of the ""Assassin"" mission parts without dying and no god options.",«Qotil» missiyasining har bir qismini oʻlmasdan va ilohiy sozlamalarsiz tugat.
+objective_igotthis_name,I Got This,Buni uddalayman
+objective_igotthis_description,"Kill all the attacking ships in the first part of the ""Heist"" mission before completing it. No god options.",«Katta oʻgʻrilik» missiyasining birinchi qismini tugatishdan oldin barcha hujumchi kemalarni yoʻq qil. Ilohiy sozlamalarsiz.
+objective_hoboStar_name,Hobo Star,Darbadar yulduz
+objective_hoboStar_description,"Start the 3rd part of the ""Duel"" mission as a single star, no planets, no god options and beat it in under 3 minutes.","«Yakkama-yakka jang» missiyasining 3-qismini yolgʻiz yulduz boʻlib, sayyoralarsiz va ilohiy sozlamalarsiz boshla va 3 daqiqadan kam vaqtda tugat."
+objective_imlate_name,I'm Late!,Kech qoldim!
+objective_imlate_description,"Complete the first part of the ""Concert"" mission in under 1 minute and with no god options.",«Konsert» missiyasining birinchi qismini 1 daqiqadan kam vaqtda va ilohiy sozlamalarsiz tugat.
+objective_phantom_name,Planetary Soloist,Sayyoraviy solist
+objective_phantom_description,"Complete the second part of the ""Concert"" mission with no evolved life on your planet and with no god options.",«Konsert» missiyasining ikkinchi qismini sayyorangizda rivojlangan hayotsiz va ilohiy sozlamalarsiz tugat.
+objective_kitties_name,Why did you kill me?,Nega meni oʻldirdingiz?
+objective_kitties_description,Why?,Nega?
+objective_lost_name,Get Lost,Yoʻqol
+objective_lost_description,Get Lost.,Yoʻqol.
+objective_grindstar_name,Grind Star,Tinimsiz yulduz
+objective_grindstar_description,Make a 40 star system.,40 yulduzli tizim yarat.
+objective_idontsuck_name,"Dude, I Don't Suck!","Doʻstim, men yomon emasman!"
+objective_idontsuck_description,Beat all the missions without using God options.,Ilohiy sozlamalardan foydalanmasdan barcha missiyalarni tugat.
+objective_darkchampion_name,Dark Champion,Qorongʻi chempion
+objective_darkchampion_description,Beat the final boss as a dark matter star. No god options.,Qorongʻi materiya yulduzi sifatida oxirgi boshliqni yeng. Ilohiy sozlamalarsiz.
+objective_masterthief_name,Master Thief,Usta oʻgʻri
+objective_masterthief_description,"Steal 10 planets on the ""Planet Stealer"" challenge mission.",«Sayyora oʻgʻrisi» sinovida 10 ta sayyora oʻgʻirla.
+objective_challengenovice_name,Challenge Novice,Sinovlar boʻyicha yangi oʻyinchi
+objective_challengenovice_description,Complete every challenge mission with any score.,Har bir sinov missiyasini istalgan natija bilan tugat.
+objective_challengepro_name,Challenge Pro,Sinovlar ustasi
+objective_challengepro_description,Complete every challenge mission with a hard level score.,Har bir sinov missiyasini qiyin darajadagi natija bilan tugat.
+objective_snowfight_name,Snowflake Star,Qor parchasi yulduzi
+objective_snowfight_description,"Get 4 points in the star challenge mission ""Snowball Fight"".",«Qor toʻpi jangi» yulduz sinovida 4 ochko ol.
+stat_time_name,Play Time,Oʻyin vaqti
+stat_traveldistance_name,Distance Travelled,Bosib oʻtilgan masofa
+stat_asteroidsdestroyed_name,Asteroids Destroyed,Yoʻq qilingan asteroidlar
+stat_planetsdestroyed_name,Planets Destroyed,Yoʻq qilingan sayyoralar
+stat_starsdestroyed_name,Stars Destroyed,Yoʻq qilingan yulduzlar
+stat_shipsdestroyedbyyourlife_name,Ships Destroyed by Your Life,Hayot shakllaring yoʻq qilgan kemalar
+stat_mostasteroidsaroundplanet_name,Most Asteroids Around your Planet,Sayyorang atrofidagi eng koʻp asteroidlar
+stat_fastestspeedcycle_name,Fastest Speed Cycle Time,Eng tez sikl vaqti
+stat_largestMultiStarSystem_name,Largest Multi-Star System,Eng katta koʻp yulduzli tizim

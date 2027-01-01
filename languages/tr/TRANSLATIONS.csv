@@ -1,0 +1,570 @@
+key,english,translation
+menu_back,Back,Geri
+menu_okay,OK,Tamam
+menu_confirm,Confirm,Onayla
+menu_cancel,Cancel,İptal
+menu_complete,Complete,Tamamlandı
+menu_incomplete,Incomplete,Tamamlanmadı
+menu_continue,Continue,Devam et
+menu_exit,Exit,Çıkış
+menu_applyandexit,Apply Settings and Exit,Ayarları uygula ve çık
+menu_notdemo,Not available in demo.,Demoda kullanılamaz.
+menu_start,Start,Başlat
+message_select,<Enter> -,<Enter> -
+message_cancel,<Esc> -,<Esc> -
+message_selectx,<A> -,<A> -
+message_cancelx,<B> -,<B> -
+message_selectt,Tap -,Dokun -
+message_cancelt,Tap -,Dokun -
+message_demosave,Progress cannot be saved in the demo version.,Demo sürümünde ilerleme kaydedilemez.
+missions_timeremaining,Time Remaining:,Kalan süre:
+missions_distancetravelled,Distance Travelled:,Kat edilen mesafe:
+missions_timepopup_over,Mission Time:,Görev süresi:
+missions_timepopup_under,{0} mins {1} secs,{0} dk {1} sn
+missions_speedcycle_over,Speed Cycle Time:,Hızlı Döngü Süresi:
+missions_introcutscene,"If you wish to make an apple pie from scratch, \nyou must first invent the universe. \n                                                                   - Carl Sagan","Sıfırdan bir elmalı turta yapmak istiyorsan, \nönce evreni icat etmelisin. \n                                                                   - Carl Sagan"
+missions_godmodeunlocked_1_1,God Options are now fully unlocked.,Tanrı Seçeneklerinin kilidi artık tamamen açıldı.
+missions_godmodeunlocked_1_2,God Options are now almost fully unlocked. \nTo unlock Dark Matter beat the game without god options!,Tanrı Seçeneklerinin kilidi artık neredeyse tamamen açıldı. \nKaranlık Maddenin kilidini açmak için oyunu Tanrı Seçeneklerini kullanmadan bitir!
+missions_godmodeunlocked_2,Need something to do? Try to get all the achievements. \nSee how large you can grow a multi-star system! \nPlenty of Challenge Missions to beat!,Yapacak bir şey mi arıyorsun? Tüm başarımları elde etmeyi dene. \nÇok yıldızlı bir sistemi ne kadar büyütebileceğine bak! \nTamamlanacak bir sürü meydan okuma görevi var!
+missions_godmodeunlocked_2x,Need something to do? Try to get all the awards. Some are very tough. \nSee how large you can grow a multi-star system! \nPlenty of Challenge Missions to beat!,Yapacak bir şey mi arıyorsun? Tüm ödülleri kazanmayı dene. Bazıları çok zor. \nÇok yıldızlı bir sistemi ne kadar büyütebileceğine bak! \nTamamlanacak bir sürü meydan okuma görevi var!
+missions_godmodeunlocked_cheat,Try completing all the missions without god options! \nThen you'll unlock dark matter in the God Options menu.,Tüm görevleri Tanrı Seçeneklerini kullanmadan tamamlamayı dene! \nBöylece Tanrı Seçenekleri menüsünde karanlık maddenin kilidini açarsın.
+missions_godmodeunlocked_cheatbeaten,Dark Matter now unlocked in God Options.,Karanlık Maddenin kilidi artık Tanrı Seçeneklerinde açıldı.
+missions_bigcrunch,"You haven't finished you know, I still have tasks for you to do. \nDo you still want to be a god like me? Prove it. Beat my missions.","Daha işin bitmedi, biliyorsun. Senin için başka görevlerim var. \nHâlâ benim gibi bir tanrı olmak istiyor musun? Kanıtla. Görevlerimi tamamla."
+splash_pc,Press <ENTER> or <START>,<ENTER> veya <START> tuşuna bas
+splash_xbox,Press <START>,<START> tuşuna bas
+splash_tablet,Tap to START,Başlatmak için dokun
+splash_tabletdemo,Tap to START Demo,Demoyu başlatmak için dokun
+safemode_message,"Safe Mode: \nIf the game crashed after the title screen, use safe mode. \nIt will reduce performance, but is otherwise is no different from normal mode.","Güvenli Mod: \nOyun başlık ekranından sonra çöktüyse güvenli modu kullan. \nPerformansı düşürür, ancak bunun dışında normal moddan farkı yoktur."
+safemode_activate,Activate Safe Mode,Güvenli Modu Etkinleştir
+safemode_deactivate,Deactivate Safe Mode,Güvenli Modu Devre Dışı Bırak
+safemode_on,Safe Mode: On,Güvenli Mod: Açık
+safemode_off,Safe Mode: Off,Güvenli Mod: Kapalı
+safemode_description,Game not working? Tap here,Oyun çalışmıyor mu? Buraya dokun
+pause_return,Return To Game,Oyuna Dön
+pause_missions,Missions - Story,Görevler - Hikâye
+pause_challenge,Missions - Challenges,Görevler - Meydan Okumalar
+pause_savedsystems,Saved Systems,Kayıtlı Sistemler
+pause_basicrespawn,Basic Respawn,Temel Yeniden Doğma
+pause_objectives,Achievements,Başarımlar
+pause_objectivesx,Awards,Ödüller
+pause_purchase,Get Full Version,Tam Sürümü Al
+pause_controls,Controls,Kontroller
+pause_physics,God Options,Tanrı Seçenekleri
+pause_options,Options,Seçenekler
+pause_exit,Save and Exit,Kaydet ve Çık
+pause_save,Save Progress,İlerlemeyi Kaydet
+pause_stats,Stats:,İstatistikler:
+pause_statstime,{0} hours {1} mins,{0} saat {1} dk
+pause_godon,God Options are Active,Tanrı Seçenekleri Etkin
+pause_darkon,Dark Matter is Active,Karanlık Madde Etkin
+pause_credits1,Created and Developed by:,Yapımcı ve Geliştirici:
+pause_credits2,Music and Sounds by:,Müzik ve Sesler:
+pause_cannotrespawn,Cannot respawn at this time.,Şu anda yeniden doğamazsın.
+pause_areyousure,Are you sure you want to exit? \nYour current system will be saved.,Çıkmak istediğinden emin misin? \nMevcut sistemin kaydedilecek.
+pause_saveandexit,Save and Exit,Kaydet ve Çık
+pause_saveprogress,Progress has been saved. \nYou can now exit the game.,İlerleme kaydedildi. \nArtık oyundan çıkabilirsin.
+pause_areyouxboxnoprofile,You need to sign back into your account on this controller to save. \nYou can either exit without saving or sign in.,Kaydetmek için bu kontrolcüyle hesabına yeniden giriş yapmalısın. \nKaydetmeden çıkabilir veya giriş yapabilirsin.
+pause_exittrial,Progress is not saved during the demo version. \nAre you sure you want to exit?,Demo sürümünde ilerleme kaydedilmez. \nÇıkmak istediğinden emin misin?
+pause_savetrial,Progress is not saved during the demo version.,Demo sürümünde ilerleme kaydedilmez.
+pause_exitnosave,Exit without Saving,Kaydetmeden Çık
+pause_xboxtrialfail,You must be signed in to Xbox LIVE \nand be allowed to purchase games.,Xbox LIVE'a giriş yapmış \nve oyun satın alma iznine sahip olmalısın.
+pause_xboxsignin,Sign In,Giriş Yap
+basicrespawn_title,Select an Object to respawn as:,Yeniden doğmak için bir nesne seç:
+basicrespawn_needunlock,You must play as the object ingame to unlock it.,Kilidini açmak için oyunda bu nesne olarak oynamalısın.
+controls_title,Controls:,Kontroller:
+controls_movement,Movement:,Hareket:
+controls_absorb,Absorb Smallest Object:,En Küçük Nesneyi Yut:
+controls_asteroid,Absorb All Asteroids:,Tüm Asteroitleri Yut:
+controls_planet,Absorb Selected Planet:,Seçili Gezegeni Yut:
+controls_toggleinterface,Toggle Interface:,Arayüzü Aç/Kapat:
+controls_interfaceup,Cycle Interface Up:,Arayüzde Yukarı Geç:
+controls_interfacedown,Cycle Interface Down:,Arayüzde Aşağı Geç:
+controls_abort,Abort Mission:,Görevi İptal Et:
+options_title,Options:,Seçenekler:
+options_fullscreen,Fullscreen,Tam Ekran
+options_windowed,Windowed,Pencereli
+options_borderless,Borderless Windowed,Kenarlıksız Pencereli
+options_resolution,Resolution,Çözünürlük
+options_displaymode,Display Mode,Görüntü Modu
+options_musicvolume,Music Volume,Müzik Sesi
+options_soundvolume,Effects Volume,Efekt Sesi
+options_rumble,Controller Rumble,Kontrolcü Titreşimi
+options_language,Language,Dil
+options_tutorials,Reset Tutorials,Eğitimleri Sıfırla
+options_clearall,Clear All Data,Tüm Verileri Sil
+options_clearmissions,Clear All Story Mission Progress,Tüm Hikâye Görevi İlerlemesini Sil
+options_god,Special Options,Özel Seçenekler
+options_relative,Virtual Gamepad,Sanal Oyun Kumandası
+options_orientation,Orientation,Yön
+options_scaling,Interface Scaling,Arayüz Ölçeği
+options_rumble1,On,Açık
+options_rumble2,Off,Kapalı
+options_relative0,None,Yok
+options_relative1,Left,Sol
+options_relative2,Right,Sağ
+options_resolution_description,Automatic will set the resolution to your current monitor resolution. \nThis is the recommended setting unless you are having performance issues.,Otomatik seçeneği çözünürlüğü monitörünün geçerli çözünürlüğüne ayarlar. \nPerformans sorunu yaşamıyorsan bu ayar önerilir.
+options_displaymode_description,,
+options_musicvolume_description,,
+options_soundvolume_description,,
+options_rumble_description,,
+options_language_description,Choose from currently installed languages. \nYou may need to save and exit then restart the game.,Yüklü dillerden birini seç. \nKaydedip çıktıktan sonra oyunu yeniden başlatman gerekebilir.
+options_tutorials_description,Select this option if you want to replay all of the ingame tutorials.,Oyun içindeki tüm eğitimleri yeniden görmek istiyorsan bu seçeneği seç.
+options_clearall_description,Clear all of the saved game data and restarts the game.,Kaydedilmiş tüm oyun verilerini siler ve oyunu yeniden başlatır.
+options_clearmissions_description,Clears all progress on story missions. This does not clear things unlocked through missions.,Hikâye görevlerindeki tüm ilerlemeyi siler. Görevlerle açılan içerikleri silmez.
+options_god_description,,
+options_scaling_description,,
+options_relative_description,Use a virtual gamepad instead of touch anywhere. \nSee controls for more instructions.,Ekranda herhangi bir yere dokunmak yerine sanal oyun kumandasını kullan. \nAyrıntılar için kontrollere bak.
+options_clearareyousure,Are you sure you want to clear all game data? \nIt will be like you just started playing.,Tüm oyun verilerini silmek istediğinden emin misin? \nOyuna yeni başlamış gibi olacaksın.
+options_clearmissionsareyousure,Are you sure you want to clear all mission progress? \nThis will not clear anything unlocked through missions.,Tüm görev ilerlemesini silmek istediğinden emin misin? \nGörevlerle açılan içerikler silinmez.
+options_cleartutorialsareyousure,Are you sure you want to reset the tutorials?,Eğitimleri sıfırlamak istediğinden emin misin?
+options_orientation_description,Set the Landscape Orientation,Yatay ekran yönünü ayarla
+options_orientation0,Sensor,Sensör
+options_orientation1,Forced Left,Sola Sabitle
+options_orientation2,Forced Right,Sağa Sabitle
+god_title,Special Options:,Özel Seçenekler:
+god_physics,God Options:,Tanrı Seçenekleri:
+god_gravfactor,Gravity Factor,Yer Çekimi Çarpanı
+god_collisiondamage,Collision Damage Factor,Çarpışma Hasarı Çarpanı
+god_playerspeed,Player Speed Factor,Oyuncu Hızı Çarpanı
+god_lifebuild,Life Build Time Factor,Yaşam İçin İnşa Süresi Çarpanı
+god_lifeships,Life Extra Ships,Yaşam İçin Ek Gemiler
+god_lifeturrets,Life Extra Turrets,Yaşam İçin Ek Taretler
+god_shipspeed,Ships Speed Factor,Gemi Hızı Çarpanı
+god_clearboss,Clear Boss Mission Progress,Patron Görevi İlerlemesini Sil
+god_starcolor,Star Color Mode,Yıldız Rengi Modu
+god_spawnmode,Instant Spawn Menu,Anında Oluşturma Menüsü
+god_actionmode,Action Mode,Eylem Modu
+god_darkmatter,Dark Matter,Karanlık Madde
+god_default,Reset to Default,Varsayılana Sıfırla
+god_unlock,Unlocks when you first reach {0} % story mission completion.,Hikâye görevlerinin %{0} kadarını ilk kez tamamladığında kilidi açılır.
+god_unlock2,Unlocks when you complete all story missions.,Tüm hikâye görevlerini tamamladığında kilidi açılır.
+god_unlock3,Unlocks when you complete all story missions with no cheating.,Tüm hikâye görevlerini hile yapmadan tamamladığında kilidi açılır.
+god_gravfactor_description,Gravity Multiplier Factor. \n1 is normal gravity. 2 is double strength gravity. Negative values will repel instead of attract.,Yer çekimi çarpanı. \n1 normal yer çekimidir. 2 iki kat güçlü yer çekimidir. Negatif değerler çekmek yerine iter.
+god_collisiondamage_description,Collision Damage Multiplier Factor. \n1 is normal damage. 2 is double damage in collisions. 0 is no damage during collisions.,Çarpışma hasarı çarpanı. \n1 normal hasardır. 2 çarpışma hasarını ikiye katlar. 0 çarpışmalarda hasar alınmaması demektir.
+god_playerspeed_description,Player Speed Multiplier Factor. \n1 is normal player speed. 2 is double player speed.,Oyuncu hızı çarpanı. \n1 normal oyuncu hızıdır. 2 oyuncu hızını ikiye katlar.
+god_lifebuild_description,Life Build Time Multiplier Factor. \n1 is normal build time. 0 is no build times (instant).,Yaşam için inşa süresi çarpanı. \n1 normal inşa süresidir. 0 anında inşa edilmesini sağlar.
+god_lifeships_description,Extra Ship Slots. \nAllows life to build extra ships.,Ek gemi yuvaları. \nCanlıların ek gemiler inşa etmesini sağlar.
+god_lifeturrets_description,Extra Turret Slots. \nAllows life to build extra turrets.,Ek taret yuvaları. \nCanlıların ek taretler inşa etmesini sağlar.
+god_shipspeed_description,Ship Speed Factor. \n1 is normal speed. 2 is double speed.,Gemi hızı çarpanı. \n1 normal hızdır. 2 hızı ikiye katlar.
+god_clearboss_description,Clear progress on the boss mission so you can replay it.,Patron görevini yeniden oynayabilmen için görev ilerlemesini sil.
+god_default_description,Resets all the variables to their default state.,Tüm değişkenleri varsayılan durumlarına döndürür.
+god_starcolor_description,Graphical options for stars.,Yıldızlar için grafik seçenekleri.
+god_spawnmode_description,Activate the spawn buttons. Use {0} to cycle through the options. \nUse:{1} and Left Click to spawn.,Nesne oluşturma düğmelerini etkinleştir. Seçenekler arasında geçmek için {0} kullan. \nOluşturmak için {1} ve sol fare tuşunu kullan.
+god_spawnmode_descriptiont,"Activate the spawn buttons. \nWith ""Shoot At"" and ""Place At"" use double tap. \nIf the menu overlaps with the virtual gamepad reduce interface scaling in options.","Nesne oluşturma düğmelerini etkinleştir. \n""Şuraya Ateşle"" ve ""Şuraya Yerleştir"" için iki kez dokun. \nMenü sanal oyun kumandasıyla çakışıyorsa seçeneklerden arayüz ölçeğini küçült."
+god_darkmatter_description,Select to respawn as a dark matter asteroid and enter a dangerous new universe.,Karanlık madde asteroidi olarak yeniden doğmak ve tehlikeli yeni bir evrene girmek için seç.
+god_actionmode_description,'Absorb' is normal action. \n'Shoot Outwards' shoots orbiting things when absorb pressed.,"Normal eylem 'Yut'tur. \n'Dışa Ateşle', yutma düğmesine basıldığında yörüngedeki nesneleri dışa fırlatır."
+god_defaultareyousure,Are you sure you want to reset all the values?,Tüm değerleri sıfırlamak istediğinden emin misin?
+god_darkmatterareyousure,Are you sure you want to spawn as a dark matter asteroid? \nYou will lose your current system.,Karanlık madde asteroidi olarak doğmak istediğinden emin misin? \nMevcut sistemini kaybedeceksin.
+god_clearbossareyousure,Are you sure you want to clear progress on the boss mission? \nGod mode will remain unlocked.,Patron görevi ilerlemesini silmek istediğinden emin misin? \nTanrı modu açık kalacak.
+god_starcolor0,Normal,Normal
+god_starcolor1,Cycling Slow,Yavaş Değişim
+god_starcolor2,Cycling Fast,Hızlı Değişim
+god_starcolor3,On Speed,Hıza Göre
+god_spawnmode0,Off,Kapalı
+god_spawnmode1,Nearby,Yakında
+god_spawnmode2,Shoot,Ateşle
+god_spawnmode3,Place At,Şuraya Yerleştir
+god_spawnmode4,Shoot At,Şuraya Ateşle
+god_spawntitle0,None,Yok
+god_spawntitle1,Asteroid,Asteroit
+god_spawntitle2,Dark Matter,Karanlık Madde
+god_spawntitle3,Planet,Gezegen
+god_spawntitle4,Star,Yıldız
+god_spawntitle5,Black Hole,Kara Delik
+god_actionmode0,Absorb,Yut
+god_actionmode1,Shoot Outwards,Dışa Ateşle
+objectivesscreen_instructions,Achievements are passive and can be completed in your own time.,Başarımlar pasif olarak takip edilir ve kendi hızında tamamlanabilir.
+objectivesscreen_instructionsx,Awards are passive and can be completed in your own time.,Ödüller pasif olarak takip edilir ve kendi hızında tamamlanabilir.
+slots_title,Saved Systems:,Kayıtlı Sistemler:
+slots_description,You can save your current system and respawn later. \nYour current system is saved and loaded automatically when you quit and reload the game.,Mevcut sistemini kaydedip daha sonra onunla yeniden doğabilirsin. \nOyundan çıkarken mevcut sistemin otomatik olarak kaydedilir ve oyunu yeniden açtığında yüklenir.
+slots_empty,Empty,Boş
+slots_planet,Planet,Gezegen
+slots_planets,Planets,Gezegenler
+slots_stars,Stars,Yıldızlar
+slots_asteroid,Asteroid,Asteroit
+slots_asteroids,Asteroids,Asteroitler
+slots_savecurrent,Save Current System,Mevcut Sistemi Kaydet
+slots_respawn,Respawn as this System,Bu Sistem Olarak Yeniden Doğ
+slots_nosystemtosave,You have no system to save!,Kaydedilecek bir sistemin yok!
+slots_override,Are you sure you want to override this slot? \nYou can't undo this change.,Bu kayıt yuvasının üzerine yazmak istediğinden emin misin? \nBu değişikliği geri alamazsın.
+slots_loadempty,You need to save a system into this slot first!,Önce bu kayıt yuvasına bir sistem kaydetmelisin!
+slots_challenge,You cannot save a system during a challenge mission!,Meydan okuma görevi sırasında sistem kaydedemezsin!
+missionscreen_title,Story Missions Progress:,Hikâye görevlerinin ilerlemesi:
+missionscreen_description,Play missions by following mission arrows ingame (turn on the interface). \nSelect a completed mission here to replay it. \nComplete without God Options for green completion!,Oyunda görev oklarını takip ederek görevleri oyna (arayüzü aç). \nYeniden oynamak için tamamlanmış bir görevi buradan seç. \nYeşil işaret almak için Tanrı Seçeneklerini kullanmadan tamamla!
+missionscreen_asteroid_title,Asteroid,Asteroit
+missionscreen_planet_title,Planet,Gezegen
+missionscreen_star_title,Star,Yıldız
+missionscreen_asteroidtree1,Assassin,Suikastçı
+missionscreen_asteroidtree2,Fun and Games,Eğlence ve oyunlar
+missionscreen_asteroidtree3,Extinction,Yok oluş
+missionscreen_asteroidtree4,Best Friend,En iyi arkadaş
+missionscreen_planettree1,Nomad Love,Göçebe aşkı
+missionscreen_planettree2,Experiment,Deney
+missionscreen_planettree3,Fine Art,Güzel sanatlar
+missionscreen_planettree4,Concert,Konser
+missionscreen_startree1,Duel,Düello
+missionscreen_startree2,Invaders,İstilacılar
+missionscreen_startree3,Brethren,Kardeşler
+missionscreen_startree4,Heist,Soygun
+missionscreen_areyousure,Are you sure you want to clear progress for this mission?,Bu görevin ilerlemesini silmek istediğinden emin misin?
+missionscreen_wrongbody1,You have to be playing as an asteroid first!,Önce asteroit olarak oynamalısın!
+missionscreen_wrongbody2,You have to be playing as a planet first!,Önce gezegen olarak oynamalısın!
+missionscreen_wrongbody3,You have to be playing as a star first!,Önce yıldız olarak oynamalısın!
+missionscreen_notcompleted,You have to find and beat the mission first before you can replay it! \nTurn on the interface and follow the arrows!,Yeniden oynamadan önce görevi bulup tamamlamalısın! \nArayüzü aç ve okları takip et!
+missionscreen_challenge,Can't start a mission while a challenge mission is active.,Bir meydan okuma görevi sürerken başka bir görev başlatamazsın.
+missionscreen_no,Can't start a mission right now.,Şu anda görev başlatamazsın.
+planet_small,Small Planet,Küçük gezegen
+planet_life,Life Planet,Yaşam Gezegeni
+star_small,Small Star,Küçük yıldız
+star_medium,Medium Star,Orta boy yıldız
+star_large,Large Star,Büyük yıldız
+star_neutron,Neutron Star,Nötron yıldızı
+asteroid,Asteroid,Asteroit
+black_hole,Black Hole,Kara delik
+interface_mass,Mass:,Kütle:
+interface_progress,Progress:,İlerleme:
+interface_shield,Shield:,Kalkan:
+interface_evolution,Evolution:,Evrim:
+interface_xp,Exp:,Deneyim:
+interface_kills,Kills:,Öldürmeler:
+interface_planets,Planets:,Gezegenler:
+interface_to,To,Hedef:
+interface_missionapi_presscontinue_pc,Press <ENTER> to continue,Devam etmek için <ENTER> tuşuna bas
+interface_missionapi_presscontinue_xbox,Press <X> to continue,Devam etmek için <X> tuşuna bas
+interface_missionapi_presscontinue_tablet,Tap text to continue,Devam etmek için metne dokun
+interface_missionapi_yesorno_pc,<Y>: OK     <N>: Cancel,<Y>: Tamam     <N>: İptal
+interface_missionapi_yesorno_xbox,<X>: OK     <Y>: Cancel,<X>: Tamam     <Y>: İptal
+interface_menu,Menu,Menü
+interface_showinterface,Show Interface,Arayüzü göster
+interface_hideinterface,Hide Interface,Arayüzü gizle
+interface_abort,Abort Mission,Görevi bırak
+mission_intro_message1,Welcome to the Universe.,Evrene hoş geldin.
+mission_intro_message2,"First things first, a tutorial. \nUse the <ARROW KEYS> or <WASD> to move.",Önce kısa bir eğitim. \nHareket etmek için <ARROW KEYS> veya <WASD> kullan.
+mission_intro_message2x,"First things first, a tutorial. \nUse the {0} to move.",Önce kısa bir eğitim. \nHareket etmek için {0} kullan.
+mission_intro_message2t,"First things first, a tutorial. Touch the screen and hold to move. \nA virtual gamepad is also available in the Options menu.",Önce kısa bir eğitim. Hareket etmek için ekrana dokunup basılı tut. \nSeçenekler menüsünde sanal bir oyun kumandası da var.
+mission_intro_message4,Press {0} to toggle the interface and monitor your progress. \nYou can also use <Middle Mouse Button>.,Arayüzü açıp kapatmak ve ilerlemeni izlemek için {0} tuşuna bas. \n<Middle Mouse Button> da kullanabilirsin.
+mission_intro_message4x,Use {2} to toggle the interface on or off.\nOr press {0} or {1} to turn it on. \nPress both at the same time to turn it off.,Arayüzü açıp kapatmak için {2} kullan.\nYa da açmak için {0} veya {1} tuşuna bas. \nKapatmak için ikisine aynı anda bas.
+mission_intro_message4t,Tap the 'Show/Hide Interface' button above to monitor your progress.,İlerlemeni izlemek için yukarıdaki 'Arayüzü Göster/Gizle' düğmesine dokun.
+mission_intro_message5,Press <ESC> to pause and bring up the menu. Some useful things there.,Oyunu duraklatıp menüyü açmak için <ESC> tuşuna bas. Orada yararlı şeyler var.
+mission_intro_message5x,Press <START> to pause and bring up the menu. Some useful things there.,Oyunu duraklatıp menüyü açmak için <START> tuşuna bas. Orada yararlı şeyler var.
+mission_intro_message5t,Tap the 'Menu' button above to pause the game and bring up the game menu. \nYou can respawn to a different object in the Basic Respawn menu.,Oyunu duraklatıp menüyü açmak için yukarıdaki 'Menü' düğmesine dokun. \nTemel Yeniden Doğma menüsünden başka bir cisim olarak yeniden doğabilirsin.
+mission_intro_message3,"Want to grow? Try smashing hard into other asteroids. \nDo it now, I'll wait.","Büyümek mi istiyorsun? Başka asteroitlere sertçe çarpmayı dene. \nŞimdi yap, bekliyorum."
+mission_intro_message6,I have many missions for you to do for me. \nJust follow the arrows while the interface is visible.,Senin yapmanı istediğim birçok görev var. \nArayüz görünürken okları takip et.
+mission_intro_message7,You can abort a mission with {0}.,{0} ile bir görevi bırakabilirsin.
+mission_intro_message7x,You can abort a mission with {0}.,{0} ile bir görevi bırakabilirsin.
+mission_intro_message7t,"To abort a mission you are currently in, tap the 'Abort Mission' button above. \nYou can also abort tutorials, but I don't recommend it!",Sürmekte olan görevi bırakmak için yukarıdaki 'Görevi Bırak' düğmesine dokun. \nEğitimleri de bırakabilirsin ama önermem!
+mission_intro_message8,"That should be all the info you need for now! \nFeel free to explore, grow or do my missions. \nBeat all my missions and I'll have a reward for you.","Şimdilik bilmen gerekenler bu kadar! \nİstediğin gibi keşfe çıkabilir, büyüyebilir ya da görevlerimi yapabilirsin. \nTüm görevlerimi tamamlarsan sana bir ödülüm var."
+mission_intro_demo1,If you were playing the full version I'd have missions for you. \nOh well... I'll just sit here twiddling my thumbs...,Tam sürümü oynasaydın sana görevlerim olurdu. \nNeyse... Ben de burada boş boş beklerim...
+mission_intro_demo2,twiddle twiddle \nFeel free to explore around and grow though.,Boş boş bekliyorum... \nYine de dilediğin gibi keşfe çıkıp büyüyebilirsin.
+mission_trial_message1,"The demo version is okay.... if you like that sort of thing. \nI'm sure you don't though, you're too handsome for that.","Demo sürümü fena değil... böyle şeyleri seviyorsan tabii. \nAma senin sevmediğine eminim, bunun için fazla yakışıklısın."
+mission_trial_message2,New polls are in! Cool people have the full version. \nAre you cool? You could be.,Yeni anket sonuçları geldi! Havalı insanların tam sürümü var. \nSen de havalı mısın? Olabilirsin.
+mission_trial_message3,"Demo demo demo demo demo demo demo demo demo demo. \nStill doesn't feel right, no matter how much I say it.",Demo demo demo demo demo demo demo demo demo. \nNe kadar söylesem de hâlâ kulağa tuhaf geliyor.
+mission_trial_message4,The full version has 150% more awesome. \nHow can you live knowing you aren't fully awesome?,Tam sürüm yüzde 150 daha harika. \nTam anlamıyla harika olmadığını bilerek nasıl yaşayabiliyorsun?
+mission_trial_message5,"Fine then, be that way. \nI'd love you forever if you got the full version, but no... \n... Meanie.","Peki, sen bilirsin. \nTam sürümü alsaydın seni sonsuza dek severdim ama neyse... \n... Kötü kalpli."
+mission_trial_message6,:(,:(
+mission_trial_triedlevelup,"Sorry, you can't grow above a blue star in the demo. \nI'd fix it for you, but I'm far too underpaid...","Üzgünüm, demoda mavi yıldızdan daha büyük olamazsın. \nSenin için düzeltirdim ama maaşım çok düşük..."
+mission_introplanet_message1,Planets will lose mass if they collide with things. \nPlanets need to absorb orbiting asteroids to grow.,Gezegenler bir şeylere çarptıklarında kütle kaybeder. \nBüyümek için yörüngelerindeki asteroitleri yutmaları gerekir.
+mission_introplanet_message2,Move alongside asteroids to bring them into orbit. \nPress {0} to absorb the smallest. \nPress {1} to absorb them all.,Asteroitleri yörüngene çekmek için yanlarından geç. \nEn küçüğünü yutmak için {0} tuşuna bas. \nHepsini yutmak için {1} tuşuna bas.
+mission_introplanet_message2x,Move alongside asteroids to bring them into orbit. \nPress {0} to absorb the smallest. \nPress {1} to absorb them all.,Asteroitleri yörüngene çekmek için yanlarından geç. \nEn küçüğünü yutmak için {0} tuşuna bas. \nHepsini yutmak için {1} tuşuna bas.
+mission_introplanet_message2t,Move alongside asteroids to bring them into orbit. \nTap the planet to absorb all asteroids into it.,Asteroitleri yörüngene çekmek için yanlarından geç. \nHepsini içine yutmak için gezegene dokun.
+mission_introlife_message1,"Life grows on large enough planets. \nHowever you can't control it, it'll just do its own thing.","Yeterince büyük gezegenlerde yaşam gelişir. \nAma onu kontrol edemezsin, kendi bildiğini yapar."
+mission_introlife_message2,Nuture it and grow it and you'll find it's a helpful ally. \nSome times though it'll just be a pest.,Ona iyi bakıp büyümesine yardım edersen yararlı bir müttefik olur. \nAma bazen de sadece başına dert açar.
+mission_introstar_message1,Move across a planet to pull it into orbit. Takes a bit of practice. \nPress {0} to absorb the smallest object in your system.,Gezegeni yörüngene çekmek için üzerinden geç. Biraz alıştırma gerektirir. \nSistemindeki en küçük cismi yutmak için {0} tuşuna bas.
+mission_introstar_message1x,Move across a planet to pull it into orbit. Takes a bit of practice. \nPress {0} to absorb the smallest object in your system.,Gezegeni yörüngene çekmek için üzerinden geç. Biraz alıştırma gerektirir. \nSistemindeki en küçük cismi yutmak için {0} tuşuna bas.
+mission_introstar_message1t,Move across a planet to pull it into orbit. Takes a bit of practice. \nYou can drag a planet into your star to absorb it. \nOr Double tap it!,Gezegeni yörüngene çekmek için üzerinden geç. Biraz alıştırma gerektirir. \nYutmak için bir gezegeni yıldızına sürükleyebilirsin. \nYa da iki kez dokun!
+mission_introstar_message2,Press {0} to absorb all the asteroids in your system. \nThat way you won't accidentally absorb a planet.,Sistemindeki tüm asteroitleri yutmak için {0} tuşuna bas. \nBöylece yanlışlıkla bir gezegeni yutmazsın.
+mission_introstar_message2x,Press {0} to absorb all the asteroids in your system. \nThat way you won't accidentally absorb a planet.,Sistemindeki tüm asteroitleri yutmak için {0} tuşuna bas. \nBöylece yanlışlıkla bir gezegeni yutmazsın.
+mission_introstar_message2t,Tap your star to absorb all asteroids in your system. \nTap a planet to absorb all its asteroids.,Sistemindeki tüm asteroitleri yutmak için yıldızına dokun. \nBir gezegenin tüm asteroitlerini yutmak için o gezegene dokun.
+mission_introstar_message3,Use {0} and {1} to cycle through your system. \nPress {2} to absorb the currently selected planet.,Sistemindeki cisimler arasında geçiş yapmak için {0} ve {1} kullan. \nSeçili gezegeni yutmak için {2} tuşuna bas.
+mission_introstar_message3x,Use {0} and {1} to cycle through your system. \nPress {2} to absorb the currently selected planet.,Sistemindeki cisimler arasında geçiş yapmak için {0} ve {1} kullan. \nSeçili gezegeni yutmak için {2} tuşuna bas.
+mission_introstar_message3t,Tap the interface in the top left to cycle through your system. \nOr just tap an object to select it.,Sistemindeki cisimler arasında geçiş yapmak için sol üstteki arayüze dokun. \nYa da bir cismi seçmek için doğrudan ona dokun.
+mission_introstar_message4,You can also use <Left Mouse Click> to select an object. \n<Right Mouse Click> on an object to absorb all asteroids or a planet!,Bir cismi seçmek için <Left Mouse Click> de kullanabilirsin. \nTüm asteroitleri veya bir gezegeni yutmak için bir cisim üzerinde <Right Mouse Click> kullan!
+mission_introrespawn_message1,If you are destroyed during a mission I'll respawn you to how you were \nwhen you started the mission. I'm nice like that.,Görev sırasında yok olursan seni göreve başladığın andaki hâlinle geri getiririm. \nİşte ben böyle iyi biriyim.
+mission_introsaved_message1,That's a nice system you got there. \nBe a shame if anything were to happen to it...,Ne güzel bir sistemin var. \nBaşına bir şey gelse yazık olurdu...
+mission_introsaved_message2,"You should pause and go to ""Saved Systems"" in the menu. \nThere you can save and reload systems any time! Neat!",Oyunu duraklatıp menüdeki «Kayıtlı Sistemler» bölümüne git. \nOrada istediğin zaman sistemleri kaydedip yeniden yükleyebilirsin! Ne güzel!
+mission_introblackhole_message1,The only thing that can defeat a black hole is an even bigger black hole! \nBlack holes larger than you will be notified with red arrows.,Bir kara deliği ancak ondan da büyük bir kara delik yenebilir! \nSenden büyük kara delikler kırmızı oklarla gösterilir.
+mission_assassin1_message1,I need you to do a bit of dirty work for me. \nSome rogue ships need to be brought down. Here's the first one.,Benim için biraz kirli iş yapmanı istiyorum. \nBirkaç başına buyruk gemiyi indirmek gerek. İşte ilki.
+mission_assassin1_success,"Good, good. I'll be in touch.","Güzel, güzel. İletişimde kalırız."
+mission_assassin1_dead,"Don't worry, I won't punish you for that. \nJust get back in there and finish the job. \nYou may not be able to kill it directly.","Merak etme, bunun için seni cezalandırmayacağım. \nGeri dönüp işi bitir. \nOnu doğrudan yok edemeyebilirsin."
+mission_assassin2_message1,You may need to get a bit more creative this time. \nDestroy this ship any way you can.,Bu kez biraz daha yaratıcı olman gerekebilir. \nBu gemiyi elinden gelen herhangi bir yolla yok et.
+mission_assassin2_success,Great work. I think you're ready for the big leagues.,Harika iş. Sanırım büyük liglere hazırsın.
+mission_assassin2_dead,You may need to lure this ship into danger such as enemy ships. \nGet back in there!,Bu gemiyi düşman gemileri gibi tehlikelerin içine çekmen gerekebilir. \nGeri dön!
+mission_assassin3_message1,This is the hard one. Use what you have learned. \nDestroy this miserable little ship.,İşte zor olan bu. Öğrendiklerini kullan. \nŞu zavallı küçük gemiyi yok et.
+mission_assassin3_success,"Excellent, you have done well. \nBut you have outlived your usefulness here.","Mükemmel, iyi iş çıkardın. \nAma artık burada sana ihtiyacım yok."
+mission_assassin3_dead,Very unprofessional. But I am a patient individual. \nGet back in there and kill that ship.,Hiç profesyonelce değil. Ama ben sabırlı biriyim. \nGeri dön ve o gemiyi yok et.
+mission_missileavoider1_message1,"I've thought up a fun little game for you to play. \nIt's called ""don't die when I spawn missiles either side of you in a few seconds"".",Oynaman için eğlenceli küçük bir oyun düşündüm. \nAdı «birkaç saniye içinde iki yanında füzeler ortaya çıkardığımda ölme».
+mission_missileavoider1_success,That was fun wasn't it!,"Eğlenceliydi, değil mi!"
+mission_missileavoider1_fail,"No no no, that's not how you play!","Hayır, hayır, hayır, böyle oynanmaz!"
+mission_missileavoider1_popup,Missiles Left:,Kalan füzeler:
+mission_missileavoider2_message1,"So, that was fun with a few missiles to avoid. \nSo in theory, it'll be HEAPS more fun with HEAPS more missiles! \nLets try.",Birkaç füzeden kaçmak eğlenceliydi. \nO hâlde ÇOK daha fazla füzeyle ÇOK daha eğlenceli olur! \nDeneyelim.
+mission_missileavoider2_success,Great! I'll think up how to make it even more fun.,Harika! Daha da eğlenceli hâle nasıl getireceğimi düşüneceğim.
+mission_missileavoider2_fail,Well that was heaps more fun for me at least.,En azından benim için çok daha eğlenceliydi.
+mission_stardodger_message1,"Bigger is better, we all know that. \nSo instead of throwing missiles at you, I'll throw stars at you! \nFlawless logic.","Büyük olan daha iyidir, bunu hepimiz biliriz. \nO yüzden sana füze yerine yıldız fırlatacağım! \nKusursuz mantık."
+mission_stardodger_success,"Well, until I figure out how to throw universes at you, \nI think we're done here.","Peki, sana evrenleri nasıl fırlatacağımı bulana kadar \nsanırım burada işimiz bitti."
+mission_stardodger_fail,Most fun ever.,Şimdiye kadarki en eğlenceli şeydi.
+mission_kamikaze1_msg1_1,"Oh god, the dinosaurs on that planet have discovered space travel. \nDinosaurs in space? Yeah, we're screwed.","Aman Tanrım, o gezegendeki dinozorlar uzay yolculuğunu keşfetmiş. \nUzayda dinozorlar mı? Evet, işimiz bitti."
+mission_kamikaze1_msg1_2,"But wait, there is hope! Their shields are vulnerable to asteroids! \nCrash into that planet and save the universe! Timing is everything.","Ama bekle, umut var! Kalkanları asteroitlere karşı savunmasız! \nO gezegene çarp ve evreni kurtar! Zamanlama her şeydir."
+mission_kamikaze1_msg2_1,"Heh, looks like they weren't so tough after all. \nBut oh no, another dinosaur planet! Quick, crash into it!","Heh, demek o kadar da güçlü değillermiş. \nAma olamaz, bir dinozor gezegeni daha! Çabuk, ona çarp!"
+mission_kamikaze1_success,"The universe is safe once again. \nOn behalf of the 10 quadrillion life forms that live here, thank you.",Evren yeniden güvende. \nBurada yaşayan 10 katrilyon yaşam biçimi adına teşekkür ederim.
+mission_kamikaze1_dead,This mission is too important to punish you for death! \nNow get in there and crash into that planet! Timing is everything.,"Bu görev çok önemli, öldüğün için seni cezalandırmayacağım! \nŞimdi git ve o gezegene çarp! Zamanlama her şeydir."
+mission_kamikaze2_msg1_1,It turns out the dinosaur planet you destroyed before was just a scout. \nWe have now located the dinosaur home system.,Meğer daha önce yok ettiğin dinozor gezegeni sadece bir keşifçiymiş. \nŞimdi onların ana sistemini bulduk.
+mission_kamikaze2_msg1_2,Head over to the forward command post. \nI'll have more instructions for you when you get there.,İleri komuta noktasına git. \nOraya vardığında sana daha fazla talimat vereceğim.
+mission_kamikaze2_msg2_1,"I'll send in the troops to distract the enemy. \nUse our secret weapon, a dark matter asteroid, to destroy the system.",Dikkatlerini dağıtmak için birlikleri göndereceğim. \nSistemi yok etmek için gizli silahımız olan karanlık madde asteroidini kullan.
+mission_kamikaze2_msg2_2,"Be careful, it will destroy anything near it when it is destroyed. \nDestroy the dinosaurs, then return to base.","Dikkat et, yok edildiğinde yakınındaki her şeyi yok eder. \nDinozorları yok et, sonra üsse dön."
+mission_kamikaze2_msg3_1,"That's it! Now, back to the command post!",İşte bu! Şimdi komuta noktasına dön!
+mission_kamikaze2_success,"It's over, it's finally over. \nNever will the dinosaurs terrorize asteroid kind again.","Bitti, sonunda bitti. \nDinozorlar bir daha asteroitleri dehşete düşüremeyecek."
+mission_kamikaze2_dead,This mission is too important to tolerate death. \nCome back when you are ready.,Bu görev ölümün hoş görülemeyeceği kadar önemli. \nHazır olduğunda geri gel.
+mission_bestfriend_message1,Your bestest friend asteroid in the whole wide world is back in town! \nBut they need your help!,Dünyadaki en iyi asteroit arkadaşın geri döndü! \nAma yardımına ihtiyacı var!
+mission_bestfriend_message2,Help your friend become a planet. \nIt's the least you can do after all they've done for you in the past.,"Arkadaşının gezegen olmasına yardım et. \nGeçmişte senin için yaptığı onca şeyden sonra bu, yapabileceğin en az şey."
+mission_bestfriend_success,You are a true friend.,Gerçek bir dostsun.
+mission_bestfriend_dead,"You've let your bestest friend down. \nBut worse, you've let yourself down...","En iyi arkadaşını yüzüstü bıraktın. \nDaha kötüsü, kendini de yüzüstü bıraktın..."
+mission_bestfriend_fail2,They trusted you and that is how you repay them... \nYou sir are a monster.,Sana güvendi ve sen de bunun karşılığını böyle verdin... \nSen bir canavarsın.
+mission_bestfriend_popup,Best Friend Mass:,En iyi arkadaşın kütlesi:
+mission_xenosplanet1_message1,Looks like a group of those pesky white nomads are after you. \nDefend yourself!,Şu can sıkıcı beyaz göçebelerden bir grup peşinde gibi görünüyor. \nKendini savun!
+mission_xenosplanet1_success,You have such sexy beaches. \nNo wonder they want to 'settle' on you...,Ne kadar çekici sahillerin var. \nÜzerine «yerleşmek» istemelerine şaşmamalı...
+mission_xenosplanet1_fail,Looks like they're too rough for you!,Sana fazla sert geldiler galiba!
+mission_xenosplanet2_message1,Looks like those ships didn't get the message before. \nWatch out!,O gemiler önceki mesajı anlamamış gibi görünüyor. \nDikkat et!
+mission_xenosplanet2_success,"Look at you, flaunting your huge... mountains. \nThey can't help it!","Şu hâline bak, kocaman... dağlarını sergiliyorsun. \nKendilerine engel olamıyorlar!"
+mission_xenosplanet2_fail,More self-defense classes for you I think!,Sanırım biraz daha savunma dersi almalısın!
+mission_xenosplanet3_message1,"Uh oh, those ships are making one last try! \nMake it known that you're already taken!","Eyvah, o gemiler son bir kez deniyor! \nZaten bir eşin olduğunu bilmelerini sağla!"
+mission_xenosplanet3_success,You're a strong independent planet in a star's world! \nNo one's gonna get you down! Well done!,"Yıldızların dünyasında güçlü, bağımsız bir gezegensin! \nKimse seni alt edemez! Aferin!"
+mission_xenosplanet3_fail,"Annnnd... now you're pregnant. \n... Wait, what?","Veee... şimdi hamilesin. \n... Bir dakika, ne?"
+mission_duelplanet1_message1,Here is a planet full of skunks. \nI need you to exterminate it.,İşte kokarcalarla dolu bir gezegen. \nOnu tamamen yok etmeni istiyorum.
+mission_duelplanet1_success,"And they're dead. \nWhat if I told you that there were no skunks, just cute kitties? \nWould you have still killed them?",Ve hepsi öldü. \nBunların kokarca değil de sevimli yavru kediler olduğunu söylesem? \nYine de onları öldürür müydün?
+mission_duelplanet1_fail,"Oh boy, their stench really got to you.","Aman, kokuları seni gerçekten etkiledi."
+mission_duelplanet1_run,"No need to run, they don't smell that bad.","Kaçmana gerek yok, o kadar da kötü kokmuyorlar."
+mission_duelplanet2_message1,"Here's a cute kitty star system. But are they really? \nYou have a choice, destroy the planets or run away.","İşte sevimli kedilerle dolu bir yıldız sistemi. Ama gerçekten öyle mi? \nSeçim senin, gezegenleri yok et ya da kaç."
+mission_duelplanet2_msgdestroy,"Did you hear that? What was that? \nSounded like a foul, disgusting skunk dying.","Duydun mu? O neydi? \nİğrenç, pis bir kokarcanın can çekişmesi gibi geldi."
+mission_duelplanet2_success,"Can you see what the life actually is? I can't. \nIt's whatever you want it to be I guess, you can never find out at this scale. \nExperiment passed.","Yaşamın aslında ne olduğunu görebiliyor musun? Ben göremiyorum. \nSanırım ne olmasını istersen o, bu ölçekte asla bilemezsin. \nDeney başarıyla tamamlandı."
+mission_duelplanet2_fail,Experimental Findings: Inconclusive.,Deney bulguları: Sonuçsuz.
+mission_duelplanet2_save,"You have saved them! \nWell done, you passed the test.","Onları kurtardın! \nAferin, testi geçtin."
+mission_pruning1_message1,This solar system sculpture is over 150 trillion years old. \nIt is a divine example of neo-cosmological design.,Bu güneş sistemi heykeli 150 trilyon yıldan eski. \nYeni kozmolojik tasarımın ilahi bir örneği.
+mission_pruning1_message2,"Clear all the dirty asteroid moons from this piece. \nBut do not touch anything else, not even slightly.","Bu eserdeki tüm kirli asteroit uyduları kaldır. \nAma başka hiçbir şeye, en ufak şekilde bile dokunma."
+mission_pruning1_success,"Ahh, a priceless piece restored to perfection. \nThe eyes of many will thank you.","Ah, paha biçilemez bir eser kusursuzca onarıldı. \nBirçok göz sana teşekkür edecek."
+mission_pruning1_fail,"Now is not the time for your ""suicide"" performance art!",«İntihar» performans sanatını sergilemenin sırası değil!
+mission_pruning1_fail_destroyed,How could you? Do you have any idea what the restoration bill will be?,Nasıl yapabildin? Onarımın ne kadara mal olacağını biliyor musun?
+mission_orbitfixer_message1,I accidentally set up this avant-garde piece wrong. \nAll the orbits need to be going anti-clockwise! Please fix it! \nNo punishment for destroying yourself.,Bu avangart eseri yanlışlıkla hatalı kurdum. \nTüm yörüngelerde hareket saat yönünün tersine olmalı! Lütfen düzelt! \nKendini yok edersen ceza yok.
+mission_orbitfixer_success,Interactive art at its finest. \nThank you for participating.,Etkileşimli sanatın en güzel örneği. \nKatıldığın için teşekkürler.
+mission_orbitfixer_fail,The world has lost its finest beauty at the hands of an oaf.,"Dünya, bir beceriksizin elinde en güzel eserini kaybetti."
+mission_pruning2_message1,"Sigh, some philistine lifeforms are at it again. \nThey have taken residence in one of my finest sculptures.","Of, sanattan anlamayan bazı canlılar yine iş başında. \nEn güzel heykellerimden birine yerleştiler."
+mission_pruning2_message2,"Quickly, reduce the mass on those planets so no life can live there! \nBut don't destroy or lose anything! This art is irreplaceable!","Çabuk, o gezegenlerin kütlesini azalt ki üzerlerinde yaşam barınamasın! \nAma hiçbir şeyi yok etme ya da kaybetme! Bu sanatın yerine yenisi konamaz!"
+mission_pruning2_success,"Ah, simply divine, the work of the gods!","Ah, düpedüz ilahi, tanrıların eseri!"
+mission_pruning2_fail,How droll.,Ne komik.
+mission_pruning2_fail2,You're one of them aren't you! Fiend! \nAway with you!,"Sen de onlardan birisin, değil mi! Şeytan! \nDefol git!"
+mission_untouchableplanet_message1,"Good news dude, I've found an audition for you!","İyi haber dostum, sana bir seçme buldum!"
+mission_untouchableplanet_message2,"But be careful, don't touch anything or your equipment will break! \nDon't worry about ships though, those scorch marks clean easy.","Ama dikkat et, hiçbir şeye dokunma yoksa ekipmanın kırılır! \nGemileri dert etme, onların yanık izleri kolay temizlenir."
+mission_untouchableplanet_success,"Alright! You got the gig! You're going to be.... the stage! \nYeah, I know, not the best job, but oh well, better than nothing.","Tamam! Rolü aldın! Sen... sahne olacaksın! \nEvet, biliyorum, en iyi iş değil ama hiç yoktan iyidir."
+mission_untouchableplanet_fail,"Come on, we can't present you like that!","Hadi ama, seni böyle sunamayız!"
+mission_planetdodger_message1,"Right! All is ready, finish reading this message and start the show! \nWatch out for crazy fans though, they might want to get on the stage!","Peki! Her şey hazır, mesajı okumayı bitir ve gösteriyi başlat! \nÇılgın hayranlara dikkat et, sahneye çıkmak isteyebilirler!"
+mission_planetdodger_success,"Man, that was so awesome. What a great show. \nNice work.","Vay canına, harikaydı. Ne gösteriydi ama. \nİyi iş çıkardın."
+mission_planetdodger_fail,"Oh come on, it was just getting good! It's ruined now...","Hadi ama, tam eğlenceli olmaya başlamıştı! Şimdi mahvoldu..."
+mission_duelstar2_message1,"Okay kid, think you can be the champ? \nTake down this star system. Lets see what you can do.","Peki evlat, şampiyon olabileceğini mi düşünüyorsun? \nBu yıldız sistemini yen. Bakalım neler yapabilirsin."
+mission_duelstar2_success,"You have your first victory. But don't get cocky, long road ahead.","İlk zaferini kazandın. Ama havaya girme, önünde uzun yol var."
+mission_duelstar2_fail,That's what I thought.,Tahmin etmiştim.
+mission_duelstar2_run,You'll never become the champ by running kid.,"Kaçarak asla şampiyon olamazsın, evlat."
+mission_duelstar3_message1,"Time to go pro, here's your first professional bout. \nMake me proud kid.","Profesyonel olma zamanı, işte ilk profesyonel karşılaşman. \nBeni gururlandır, evlat."
+mission_duelstar3_success,"Well, you've nearly topped the charts in your weight division. \nNearly...","Peki, kendi sıkletinde zirveye çıkmana az kaldı. \nAz kaldı..."
+mission_duelstar3_fail,"Eh, don't worry about it kid. \nNo one can see your failure in the black.","Eh, dert etme evlat. \nKaranlıkta başarısızlığını kimse göremez."
+mission_duelstar3_run,"Yeah, go on, keep running... coward.","Evet, kaçmaya devam et... korkak."
+mission_duelstar4_message1,"Well kid, this is it. Fighting the champion. \nYou think you got what it takes?","Peki evlat, işte bu. Şampiyonla dövüşeceksin. \nSence gereken özelliklere sahip misin?"
+mission_duelstar4_success,All hail the new champion!,Yaşasın yeni şampiyon!
+mission_duelstar4_fail,You were never gonna win kid. Glad I put money on the other guy.,Zaten kazanamazdın evlat. İyi ki ötekine para yatırmışım.
+mission_duelstar4_run,You are a disgrace to the sport. \nWinners don't run.,Sporun yüz karasısın. \nKazananlar kaçmaz.
+mission_xenosstar1_message1,"Watch out, ALIENS!!!!!!!","Dikkat, UZAYLILAR!!!!!!!"
+mission_xenosstar1_success,"Phew, that was close. Are they even aliens? I dunno.","Oh, az kalsın. Bunlar gerçekten uzaylı mı? Bilmiyorum."
+mission_xenosstar1_fail,They got you.,Seni yakaladılar.
+mission_xenosstar2_message1,More aliens! They're probably after your resources!,Daha fazla uzaylı! Muhtemelen kaynaklarının peşindeler!
+mission_xenosstar2_success,Mission Accomplished.,Görev tamamlandı.
+mission_xenosstar2_fail,Looks like those missiles got to you.,Füzeler seni vurmuş gibi görünüyor.
+mission_xenosstar3_message1,"Wait, the war isn't over! Here they come again!","Bekle, savaş bitmedi! Yine geliyorlar!"
+mission_xenosstar3_success,"Well, all the aliens are dead. Is that what peace is? \nOh well, whatever works.","Peki, tüm uzaylılar öldü. Barış bu mu demek? \nNeyse, işe yarasın da."
+mission_xenosstar3_fail,You give in far too easily.,Çok kolay pes ediyorsun.
+mission_lifeprotector1_msg1_1,You wish to join the Brethren of the Holy Hole? \nYour first task is that of the missionary.,Kutsal Kara Deliğin Kardeşliği'ne katılmak mı istiyorsun? \nİlk görevin misyonerlik.
+mission_lifeprotector1_msg1_2,Convert this small planet by showing you can protect it. \nGo find it now.,"Onu koruyabileceğini göstererek bu küçük gezegeni kendine bağla. \nHadi, onu bul."
+mission_lifeprotector1_msg2_1,"Protect that planet, brother star! \nShow it why it should trust you!","O gezegeni koru, yıldız kardeş! \nSana neden güvenmesi gerektiğini göster!"
+mission_lifeprotector1_success,You have shown why your way is the righteous way. \nMany a planet will flock to you!,Doğru yolun seninki olduğunu gösterdin. \nNice gezegen sana katılacak!
+mission_lifeprotector1_fail,"That is not how you show strength, brother...","Güç böyle gösterilmez, kardeşim..."
+mission_lifeprotector1_deadplanet,How can you be trusted with followers if you cannot protect just one?,Tek bir gezegeni bile koruyamazsan takipçiler nasıl sana emanet edilir?
+mission_untouchablestar_msg1_1,You will need to have at least 4 planet followers \nbefore you can start this mission. Collect them now or abort.,Bu göreve başlamadan önce en az 4 gezegen takipçin olmalı. \nOnları şimdi topla ya da görevi bırak.
+mission_untouchablestar_msg2_1,"Your next test brother star, is that of the pilgrimage. \nYou must travel to far off places and protect your followers.","Bir sonraki sınavın hac yolculuğu, yıldız kardeş. \nUzak diyarlara gitmeli ve takipçilerini korumalısın."
+mission_untouchablestar_msg2_2,"Don't let any asteroids, planets or stars collide with your system. \nIf you ever have less than 4 planet followers, you will fail.","Hiçbir asteroitin, gezegenin ya da yıldızın sisteminle çarpışmasına izin verme. \nGezegen takipçilerinin sayısı herhangi bir anda 4'ün altına düşerse başarısız olursun."
+mission_untouchablestar_success,You have protected your followers and made it to the destination. \nYou have done well brother.,"Takipçilerini koruyup hedefe ulaştın. \nİyi iş çıkardın, kardeşim."
+mission_untouchablestar_success10,You managed to protect 10 followers! Remarkable! \nThe holy hole has rewarded you by blessing your followers.,10 takipçiyi korumayı başardın! İnanılmaz! \nKutsal kara delik takipçilerini kutsayarak seni ödüllendirdi.
+mission_untouchablestar_fail,"You must protect your followers brother, do not let harm come to them!","Takipçilerini korumalısın, kardeşim. Onlara zarar gelmesine izin verme!"
+mission_untouchablestar_failmany,Do not attempt to protect more followers than you are able! \nYou are not strong enough to protect so many!,Gücünün yettiğinden fazla takipçiyi korumaya çalışma! \nBu kadarını koruyacak kadar güçlü değilsin!
+mission_untouchablestar_lostplanet,You need at least 4 followers to complete this mission!,Bu görevi tamamlamak için en az 4 takipçiye ihtiyacın var!
+mission_stripperstar_message1,You have shown yourself to be worthy. You may now meet the holy hole. \nHonor it by feeding it 6 of your followers. \nYou may need to convert more.,Kendini kanıtladın. Artık kutsal kara delikle tanışabilirsin. \nTakipçilerinden 6'sını ona yedirerek onu onurlandır. \nDaha fazlasını kendine bağlaman gerekebilir.
+mission_stripperstar_success,"Your sacrifices have been accepted. \nYou have passed all the tests, brother star. Welcome.","Kurbanların kabul edildi. \nTüm sınavları geçtin, yıldız kardeş. Hoş geldin."
+mission_stripperstar_fail,You dare fail in front of your god? \nFor shame...,Tanrının önünde başarısız olmaya nasıl cüret edersin? \nNe utanç...
+mission_stripperstar_fail_hole,........................................................... \n............................................................ \n..............................................................,........................................................... \n............................................................ \n..............................................................
+mission_stripperstar_fail_suck,Do not get too close to our god! His power will consume you!,Tanrımıza fazla yaklaşma! Gücü seni yutacak!
+mission_stripperstar_popup,Sacrifices:,Kurbanlar:
+mission_planetstealer1_msg1_1,I'm planning a big heist and I need you to get something for me. \nA guard has a security swipe card planet that we need.,"Büyük bir soygun planlıyorum ve benim için bir şey almanı istiyorum. \nBir muhafızın ihtiyacımız olan, güvenlik kartı görevi gören bir gezegeni var."
+mission_planetstealer1_msg1_2,You'll need to take the swipe card planet quickly. \nAs soon as you take it they'll send in backup.,Kart görevi gören gezegeni çabucak almalısın. \nAlır almaz takviye gönderecekler.
+mission_planetstealer1_msg2_1,Yes! Now quickly bring it to our scanning facility!,Evet! Şimdi onu hemen tarama tesisimize getir!
+mission_planetstealer1_msg3_1,"Well, you've destroyed all the security. \nNow hurry up!","Pekâlâ, tüm güvenlik güçlerini yok ettin. \nŞimdi acele et!"
+mission_planetstealer1_success,"Great work, we have what we needed. \nWe'll be in touch.","Harika iş çıkardın, ihtiyacımız olanı aldık. \nSeninle yeniden iletişime geçeceğiz."
+mission_planetstealer1_fail_dead,"Oh well, at least replacing you will be easy.","Eh, en azından yerini doldurmak kolay olacak."
+mission_planetstealer1_fail_swipe,You see that thing that you did just there... \nDon't do it again...,Az önce yaptığın şeyi gördün mü... \nBir daha yapma...
+mission_planetstealer1_fail_lost,Be careful with it! You must have it in orbit!,Ona dikkat et! Yörüngende tutmalısın!
+mission_planetstealer1_fail_lostcom,"Where is it? You don't have it.... \nLook, just get another swipe card later...","Nerede? Sende yok.... \nBak, sonra kart görevi gören başka bir gezegen alırsın..."
+mission_planetstealer2_msg1_1,That swipe card planet has given us access to the security center. \nWe will need those passwords and instructions to get any further.,O kart gezegen sayesinde güvenlik merkezine eriştik. \nİlerlemek için o şifrelere ve talimatlara ihtiyacımız var.
+mission_planetstealer2_msg1_2,Planets orbiting stars around here have some sort of security mainframe. \nGet any 3 stolen planets in orbit and we'll have all the data we need.,"Buralarda yıldızların çevresinde dönen gezegenlerde bir tür güvenlik ana bilgisayarı var. \nÇaldığın herhangi 3 gezegeni yörüngene al, gereken tüm veriyi elde ederiz."
+mission_planetstealer2_success,"Excellent, that's what we needed. The team is all clear to go. \nWe'll need you again soon when we need to escape.","Mükemmel, ihtiyacımız olan buydu. Ekip artık harekete geçebilir. \nKaçmamız gerektiğinde sana yine ihtiyacımız olacak."
+mission_planetstealer2_fail_dead,You've let the team down.,Ekibi yüzüstü bıraktın.
+mission_planetstealer2_popup,Stolen Planets:,Çalınan Gezegenler:
+mission_getaway_message1,"Target has been successfully secured, but this place is alarmed. \nThe police will get here fast, so you'll need to evade them. \nDon't get lost or destroyed!","Hedef başarıyla ele geçirildi ama burada alarm var. \nPolis çabuk gelecek, onlardan kaçmalısın. \nKaybolma ya da yok olma!"
+mission_getaway_success,That's it! We've escaped!! \nWE DID IT DUDE!!!! WE DID IT!!!!!!,İşte bu! Kaçtık!! \nBAŞARDIK DOSTUM!!!! BAŞARDIK!!!!!!
+mission_getaway_fail,Great.... we've been caught and arrested.... \nIn a few billion years when we've served our jail time we'll try again...,Harika.... yakalandık ve tutuklandık.... \nBirkaç milyar yıl sonra cezamızı çekince tekrar deneriz...
+mission_getaway_offroad,"You've evaded them, I guess, but now we're totally lost. \n.........",Sanırım onlardan kaçtın ama şimdi tamamen kaybolduk. \n.........
+mission_finalbossmessage_message1,"Well bugger me, you've done all my tasks.","Vay canına, bütün görevlerimi yaptın."
+mission_finalbossmessage_message2,As a reward I can give you special god powers!,Ödül olarak sana özel tanrı güçleri verebilirim!
+mission_finalbossmessage_message3,Just step on over to my office and I'll sort you out.,"Ofisime uğra, ben hallederim."
+mission_finalbossmessage_message4,You'll need to be a star first though. \nOnly works for stars.,Ama önce yıldız olman gerek. \nYalnızca yıldızlarda işe yarar.
+mission_finalboss_msg1_1,Yeah.... Turns out giving you special god powers is a lot of paperwork...... \nInstead I'll just destroy you. Easier for us both I'd say.,Evet.... Meğer sana özel tanrı güçleri vermek bir sürü evrak işi gerektiriyormuş...... \nOnun yerine seni yok edeceğim. İkimiz için de daha kolay.
+mission_finalboss_msg2_1,"Ha, you won't get anywhere doing that!","Ha, öyle yaparak hiçbir yere varamazsın!"
+mission_finalboss_msg2_2,"Pfft, I didn't even need that star. It was holding me back.","Peh, o yıldıza zaten ihtiyacım yoktu. Ayağıma dolanıyordu."
+mission_finalboss_msg2_3,sif,Hadi canım.
+mission_finalboss_msg2_4,"Hey, look over there! Squirrel nuggets!","Hey, şuraya bak! Sincap köfteleri!"
+mission_finalboss_msg2_5,Stop that!,Kes şunu!
+mission_finalboss_msg2_6,Uh oh.,Eyvah.
+mission_finalboss_fail,"Sorry, my office isn't open to the dead.","Üzgünüm, ofisim ölülere açık değil."
+mission_finalboss_fail2,Running away scared are we? Ha ha ha ha.,Korkup kaçıyor muyuz? Ha ha ha ha.
+mission_finalboss_abort,Lame.,Yazık.
+mission_finalboss_cheat,No cheating!,Hile yapmak yok!
+challenges_title,Challenge Missions:,Meydan Okuma Görevleri:
+challenges_secondtitle,Previous Challenge:,Önceki Meydan Okuma:
+challenges_asteroid,Asteroid Challenges,Asteroit Meydan Okumaları
+challenges_planet,Planet Challenges,Gezegen Meydan Okumaları
+challenges_star,Star Challenges,Yıldız Meydan Okumaları
+challenges_multistar,Multi-Star Challenges,Çok Yıldızlı Meydan Okumalar
+challenges_blackhole,Black Hole Challenges,Kara Delik Meydan Okumaları
+challenges_god,God Challenges,Tanrı Meydan Okumaları
+challenges_dark,???? Challenges,???? Meydan Okumaları
+challenges_asteroid_lock,You need to have played as an asteroid first.,Önce bir asteroit olarak oynamalısın.
+challenges_planet_lock,You need to have played as a planet first.,Önce bir gezegen olarak oynamalısın.
+challenges_star_lock,You need to have played as a star first.,Önce bir yıldız olarak oynamalısın.
+challenges_multistar_lock,You need to have played as a multi-star first.,Önce çok yıldızlı bir sistem olarak oynamalısın.
+challenges_blackhole_lock,You need to have played as a black hole first.,Önce bir kara delik olarak oynamalısın.
+challenges_god_lock,You need to unlock god options first.,Önce tanrı seçeneklerinin kilidini açmalısın.
+challenges_dark_lock,You need to beat the story missions without god options first.,Önce hikâye görevlerini tanrı seçenekleri olmadan bitirmelisin.
+challenges_asteroid_title,Asteroid Challenges:,Asteroit Meydan Okumaları:
+challenges_planet_title,Planet Challenges:,Gezegen Meydan Okumaları:
+challenges_star_title,Star Challenges:,Yıldız Meydan Okumaları:
+challenges_multistar_title,Multi-Star Challenges:,Çok Yıldızlı Sistem Meydan Okumaları:
+challenges_blackhole_title,Black Hole Challenges:,Kara Delik Meydan Okumaları:
+challenges_god_title,God Challenges:,Tanrı Meydan Okumaları:
+challenges_dark_title,Dark Matter Challenges:,Karanlık Madde Meydan Okumaları:
+challenges_description,Challenges are special scenarios with custom starting systems. \nYou will respawn back as your original system when done. \nGod Options will be ignored.,"Meydan okumalar, özel başlangıç sistemleri olan senaryolardır. \nBitirdiğinde ilk sisteminle yeniden doğarsın. \nTanrı Seçenekleri yok sayılır."
+challenges_easy,Easy:,Kolay:
+challenges_medium,Medium:,Orta:
+challenges_hard,Hard:,Zor:
+challenges_best,Best:,En İyi:
+challenges_incomplete,Incomplete,Tamamlanmadı
+challenges_popup,\nAre you sure you want to start this challenge?,\nBu meydan okumayı başlatmak istediğinden emin misin?
+challenges_alreadyinmission,You are already playing a mission! \nFinish or abort it first! (See 'Controls').,Zaten bir görevdesin! \nÖnce onu bitir ya da bırak! ('Kontroller' bölümüne bak.)
+challenges_denied,Cannot play challenge missions at this time.,Şu anda meydan okuma görevleri oynanamaz.
+challenges_triedtosetphysicspopup,Cannot adjust god options during a Challenge Mission.,Meydan okuma sırasında tanrı seçenekleri değiştirilemez.
+challenges_newhighscore,New High Score!,Yeni Rekor!
+challenges_latestscore,Latest Score:,Son Skor:
+challenges_latestfail,Fail,Başarısız
+challenges_abort,Challenge mission aborted. \nRespawning to original player state.,Meydan okuma bırakıldı. \nOyuncunun başlangıç durumu yeniden yükleniyor.
+challenges_respawn,Manual respawn activated. \nChallenge mission aborted.,Elle yeniden doğma etkinleştirildi. \nMeydan okuma bırakıldı.
+challenges_destroyed,Player destroyed. Mission failed.,Oyuncu yok edildi. Görev başarısız.
+challenges_controlchange,No cheating! Stay as the object you started as.,Hile yok! Başladığın nesne türünde kal.
+challenges_pass,Challenge mission passed!,Meydan okuma tamamlandı!
+challenge_units_hits,Hits,İsabetler
+challenge_units_stolen,Stolen,Çalınanlar
+challenge_units_time,Time,Süre
+challenge_units_timeleft,Time Left,Kalan Süre
+challenge_units_kills,Kills,Öldürmeler
+challenge_units_damage,Damage,Hasar
+challenge_units_collisions,Collisions,Çarpışmalar
+challenge_units_points,Points,Puan
+challenge_cantleavecircle,You can't leave the circle! Mission failed.,Dairenin dışına çıkamazsın! Görev başarısız.
+challenge_concertencore_name,Concert Encore,Konserde Bis
+challenge_concertencore_description,The fans demand an encore! Try and take as few hits as possible!,Hayranlar bir bis istiyor! Mümkün olduğunca az darbe almaya çalış!
+challenge_concertencore_unlock,Beat the story mission 'Concert' to unlock this challenge!,Bu meydan okumanın kilidini açmak için 'Konser' hikâye görevini bitir!
+challenge_planetsurvival_name,Planet Survival,Gezegenin Hayatta Kalışı
+challenge_planetsurvival_description,Get as many nomad kills as you can in 60 seconds!,60 saniyede olabildiğince çok göçebe öldür!
+challenge_stayyoung_name,Stay Young,Genç Kal
+challenge_stayyoung_description,Don't grow into a planet for as long as possible! \nDon't leave the circle!,Mümkün olduğunca uzun süre gezegene dönüşme! \nDairenin dışına çıkma!
+challenge_planetstealer_name,Planet Stealer,Gezegen Hırsızı
+challenge_planetstealer_description,"Explore and steal as many planets as you can from other stars. \nAs soon as you lose a stolen planet, challenge over. \nNo collision damage.",Keşfet ve diğer yıldızlardan olabildiğince çok gezegen çal. \nÇaldığın bir gezegeni kaybettiğin anda meydan okuma biter. \nÇarpışmalardan hasar almazsın.
+challenge_getawayagain_name,Getaway Again,Yine Kaçış
+challenge_getawayagain_description,Getaway time again! Try to take as little damage as possible!,Yine kaçış zamanı! Mümkün olduğunca az hasar almaya çalış!
+challenge_getawayagain_unlock,Beat the story mission 'Heist' to unlock this challenge!,Bu meydan okumanın kilidini açmak için 'Soygun' hikâye görevini bitir!
+challenge_darkdodger_name,Dark Dodger,Karanlık Maddeden Kaçış
+challenge_darkdodger_description,Avoid the dark matter asteroids for as long as possible. \nDon't leave the circle!,Karanlık madde asteroitlerinden mümkün olduğunca uzun süre kaç. \nDairenin dışına çıkma!
+challenge_atom_name,Atom,Atom
+challenge_atom_description,Knock the red planets out of the circle. \nKeep the blue planets in the circle. \nNo collision damage.,Kırmızı gezegenleri dairenin dışına it. \nMavi gezegenleri dairenin içinde tut. \nÇarpışmalardan hasar almazsın.
+challenge_atom_fail,Don't let the blue planet out of the circle!,Mavi gezegenin daireden çıkmasına izin verme!
+challenge_slingshot_name,Slingshot,Kütleçekim Sapanı
+challenge_slingshot_description,Travel outwards through a sea of black holes.,Kara deliklerle dolu bir denizin içinden dışa doğru ilerle.
+challenge_starduel_name,Chaos Duel,Kaos Düellosu
+challenge_starduel_description,A duel of epic proportions. \nDestroy the opposing system in the fastest possible time.,Destansı bir düello. \nRakibin sistemini olabilecek en kısa sürede yok et.
+challenge_geometry_name,Zombie Geometry,Zombi Geometrisi
+challenge_geometry_description,Survive as long as you can.,Mümkün olduğunca uzun süre hayatta kal.
+challenge_snowfight_name,Snowball Fight,Kartopu Savaşı
+challenge_snowfight_description,Gain a point by hitting the enemy star with an ice planet. \nLose a point if you get hit by an ice planet! \nFinishes when either star loses all their planets.,Rakip yıldıza bir buz gezegeniyle vurarak puan kazan. \nBir buz gezegeni sana çarparsa puan kaybedersin! \nYıldızlardan biri tüm gezegenlerini kaybedince biter.
+challenge_snowfight_run,Don't run away!,Kaçma!
+challenge_snowfight_destroy,That's just not sporting now is it.,Bu hiç de sportmence değil.
+objective_supremacy_name,Supremacy,Üstünlük
+objective_supremacy_description,As a star have an orbiting life planet with 100 kills.,Yıldızken yörüngende 100 düşmanı yok etmiş bir yaşam gezegeni bulundur.
+objective_asteroidnursery_name,Asteroid Nursery,Asteroit Yuvası
+objective_asteroidnursery_description,Have 15 asteroid moons around your planet.,Gezegeninin çevresinde 15 asteroit uydusu bulunsun.
+objective_bigcrunch_name,Big Crunch,Büyük Çöküş
+objective_bigcrunch_description,Grow so large you absorb the whole universe.,Tüm evreni yutacak kadar büyü.
+objective_betrayal_name,Betrayal,İhanet
+objective_betrayal_description,Grow to a black hole from a multi star system.,Çok yıldızlı bir sistemden kara deliğe dönüşecek kadar büyü.
+objective_entity_name,The Entity,Varlık
+objective_entity_description,What is the entity?,Varlık nedir?
+objective_superclock_name,Super Clock,Süper Saat
+objective_superclock_description,Get 10 planets in your system orbiting clockwise.,Sisteminde saat yönünde dönen 10 gezegen olsun.
+objective_overcrowding_name,Overcrowding,Aşırı Kalabalık
+objective_overcrowding_description,Get the maximum possible life in your system.,Sisteminde mümkün olan en fazla yaşamı barındır.
+objective_elite_name,Elite,Elit
+objective_elite_description,Make a 6 star system.,6 yıldızlı bir sistem oluştur.
+objective_speedcycle_name,Speed Cycle,Hızlı Döngü
+objective_speedcycle_description,Go from Big Bang to Big Crunch in under 20 minutes. No god options or respawning in a menu.,Büyük Patlama'dan Büyük Çöküş'e 20 dakikadan kısa sürede ulaş. Tanrı seçeneklerini kullanma veya menüden yeniden doğma.
+objective_flyingblind_name,Flying Blind,Kör Uçuş
+objective_flyingblind_description,Go from a brand new black hole to Big Crunch without dying or respawning. No god options.,Yeni oluşmuş bir kara delikten Büyük Çöküş'e ölmeden ya da yeniden doğmadan ulaş. Tanrı seçenekleri yasak.
+objective_gentle_name,Gentle But Firm,Nazik Ama Kararlı
+objective_gentle_description,"Complete the 2nd part of the ""Fine Art"" mission without dying and without evolved life on your planet or god options.","Gezegeninde evrimleşmiş yaşam olmadan ve Tanrı Seçeneklerini kullanmadan, ölmeden ""Güzel sanatlar"" görevinin 2. bölümünü tamamla."
+objective_ninja_name,Ninja,Ninja
+objective_ninja_description,"Complete each of the ""Assassin"" mission parts without dying and no god options.","""Suikastçı"" görevinin her bölümünü ölmeden ve tanrı seçeneklerini kullanmadan tamamla."
+objective_igotthis_name,I Got This,Ben Hallederim
+objective_igotthis_description,"Kill all the attacking ships in the first part of the ""Heist"" mission before completing it. No god options.","""Soygun"" görevinin ilk bölümünü bitirmeden önce saldıran tüm gemileri yok et. Tanrı seçenekleri yasak."
+objective_hoboStar_name,Hobo Star,Serseri Yıldız
+objective_hoboStar_description,"Start the 3rd part of the ""Duel"" mission as a single star, no planets, no god options and beat it in under 3 minutes.","""Düello"" görevinin 3. bölümüne gezegensiz tek bir yıldız olarak başla ve tanrı seçeneklerini kullanmadan 3 dakikadan kısa sürede bitir."
+objective_imlate_name,I'm Late!,Geç Kaldım!
+objective_imlate_description,"Complete the first part of the ""Concert"" mission in under 1 minute and with no god options.","""Konser"" görevinin ilk bölümünü tanrı seçeneklerini kullanmadan 1 dakikadan kısa sürede tamamla."
+objective_phantom_name,Planetary Soloist,Gezegen Solisti
+objective_phantom_description,"Complete the second part of the ""Concert"" mission with no evolved life on your planet and with no god options.","""Konser"" görevinin ikinci bölümünü gezegeninde gelişmiş yaşam olmadan ve tanrı seçeneklerini kullanmadan tamamla."
+objective_kitties_name,Why did you kill me?,Beni neden öldürdün?
+objective_kitties_description,Why?,Neden?
+objective_lost_name,Get Lost,Kaybol
+objective_lost_description,Get Lost.,Kaybol.
+objective_grindstar_name,Grind Star,Öğütücü Yıldız
+objective_grindstar_description,Make a 40 star system.,40 yıldızlı bir sistem oluştur.
+objective_idontsuck_name,"Dude, I Don't Suck!","Dostum, Ben Kötü Değilim!"
+objective_idontsuck_description,Beat all the missions without using God options.,Tüm görevleri tanrı seçeneklerini kullanmadan bitir.
+objective_darkchampion_name,Dark Champion,Karanlık Şampiyon
+objective_darkchampion_description,Beat the final boss as a dark matter star. No god options.,Karanlık madde yıldızı olarak son patronu yen. Tanrı seçenekleri yasak.
+objective_masterthief_name,Master Thief,Usta Hırsız
+objective_masterthief_description,"Steal 10 planets on the ""Planet Stealer"" challenge mission.","""Gezegen Hırsızı"" meydan okumasında 10 gezegen çal."
+objective_challengenovice_name,Challenge Novice,Meydan Okuma Çırağı
+objective_challengenovice_description,Complete every challenge mission with any score.,Tüm meydan okuma görevlerini herhangi bir skorla tamamla.
+objective_challengepro_name,Challenge Pro,Meydan Okuma Ustası
+objective_challengepro_description,Complete every challenge mission with a hard level score.,Tüm meydan okuma görevlerini zor seviyeye uygun bir skorla tamamla.
+objective_snowfight_name,Snowflake Star,Kar Tanesi Yıldızı
+objective_snowfight_description,"Get 4 points in the star challenge mission ""Snowball Fight"".","Yıldız meydan okuması ""Kartopu Savaşı""nda 4 puan al."
+stat_time_name,Play Time,Oynama Süresi
+stat_traveldistance_name,Distance Travelled,Kat Edilen Mesafe
+stat_asteroidsdestroyed_name,Asteroids Destroyed,Yok Edilen Asteroitler
+stat_planetsdestroyed_name,Planets Destroyed,Yok Edilen Gezegenler
+stat_starsdestroyed_name,Stars Destroyed,Yok Edilen Yıldızlar
+stat_shipsdestroyedbyyourlife_name,Ships Destroyed by Your Life,Canlılarının Yok Ettiği Gemiler
+stat_mostasteroidsaroundplanet_name,Most Asteroids Around your Planet,Gezegeninin Çevresindeki En Fazla Asteroit
+stat_fastestspeedcycle_name,Fastest Speed Cycle Time,En Kısa Hızlı Döngü Süresi
+stat_largestMultiStarSystem_name,Largest Multi-Star System,En Büyük Çok Yıldızlı Sistem

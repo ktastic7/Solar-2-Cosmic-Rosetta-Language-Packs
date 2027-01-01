@@ -74,6 +74,214 @@
       "build_mode": "chinese-font",
       "archive_prefix": "Solar2-Jianti-Zhongwen",
       "current_version": "v003"
+    },
+    {
+      "locale": "am",
+      "source_path": "languages/am/TRANSLATIONS.csv",
+      "game_code": "am",
+      "build_mode": "glyph-font",
+      "archive_prefix": "Solar2-Amarigna",
+      "current_version": "v001"
+    },
+    {
+      "locale": "be",
+      "source_path": "languages/be/TRANSLATIONS.csv",
+      "game_code": "be",
+      "build_mode": "direct",
+      "archive_prefix": "Solar2-Belaruskaja",
+      "current_version": "v001"
+    },
+    {
+      "locale": "cs",
+      "source_path": "languages/cs/TRANSLATIONS.csv",
+      "game_code": "cs",
+      "build_mode": "direct",
+      "archive_prefix": "Solar2-Cestina",
+      "current_version": "v001"
+    },
+    {
+      "locale": "nl",
+      "source_path": "languages/nl/TRANSLATIONS.csv",
+      "game_code": "nl",
+      "build_mode": "direct",
+      "archive_prefix": "Solar2-Nederlands",
+      "current_version": "v001"
+    },
+    {
+      "locale": "fr",
+      "source_path": "languages/fr/TRANSLATIONS.csv",
+      "game_code": "fr",
+      "build_mode": "direct",
+      "archive_prefix": "Solar2-Francais",
+      "current_version": "v001"
+    },
+    {
+      "locale": "de",
+      "source_path": "languages/de/TRANSLATIONS.csv",
+      "game_code": "de",
+      "build_mode": "direct",
+      "archive_prefix": "Solar2-Deutsch",
+      "current_version": "v001"
+    },
+    {
+      "locale": "gu",
+      "source_path": "languages/gu/TRANSLATIONS.csv",
+      "game_code": "gu",
+      "build_mode": "indic-word-atlas",
+      "archive_prefix": "Solar2-Gujarati",
+      "current_version": "v001"
+    },
+    {
+      "locale": "ha",
+      "source_path": "languages/ha/TRANSLATIONS.csv",
+      "game_code": "ha",
+      "build_mode": "direct",
+      "archive_prefix": "Solar2-Hausa",
+      "current_version": "v001"
+    },
+    {
+      "locale": "hi",
+      "source_path": "languages/hi/TRANSLATIONS.csv",
+      "game_code": "hi",
+      "build_mode": "indic-word-atlas",
+      "archive_prefix": "Solar2-Hindi",
+      "current_version": "v001"
+    },
+    {
+      "locale": "hu",
+      "source_path": "languages/hu/TRANSLATIONS.csv",
+      "game_code": "hu",
+      "build_mode": "direct",
+      "archive_prefix": "Solar2-Magyar",
+      "current_version": "v001"
+    },
+    {
+      "locale": "id",
+      "source_path": "languages/id/TRANSLATIONS.csv",
+      "game_code": "id",
+      "build_mode": "direct",
+      "archive_prefix": "Solar2-Bahasa-Indonesia",
+      "current_version": "v001"
+    },
+    {
+      "locale": "fa-IR",
+      "source_path": "languages/fa-IR/TRANSLATIONS.csv",
+      "game_code": "fa",
+      "build_mode": "arabic-visual",
+      "archive_prefix": "Solar2-Farsi-Iran",
+      "current_version": "v001"
+    },
+    {
+      "locale": "it",
+      "source_path": "languages/it/TRANSLATIONS.csv",
+      "game_code": "it",
+      "build_mode": "direct",
+      "archive_prefix": "Solar2-Italiano",
+      "current_version": "v001"
+    },
+    {
+      "locale": "ja",
+      "source_path": "languages/ja/TRANSLATIONS.csv",
+      "game_code": "ja",
+      "build_mode": "glyph-font",
+      "archive_prefix": "Solar2-Nihongo",
+      "current_version": "v001"
+    },
+    {
+      "locale": "kk",
+      "source_path": "languages/kk/TRANSLATIONS.csv",
+      "game_code": "kk",
+      "build_mode": "direct",
+      "archive_prefix": "Solar2-Qazaqsha",
+      "current_version": "v001"
+    },
+    {
+      "locale": "ko",
+      "source_path": "languages/ko/TRANSLATIONS.csv",
+      "game_code": "ko",
+      "build_mode": "glyph-font",
+      "archive_prefix": "Solar2-Hangugeo",
+      "current_version": "v001"
+    },
+    {
+      "locale": "ms",
+      "source_path": "languages/ms/TRANSLATIONS.csv",
+      "game_code": "ms",
+      "build_mode": "direct",
+      "archive_prefix": "Solar2-Bahasa-Melayu",
+      "current_version": "v001"
+    },
+    {
+      "locale": "pl",
+      "source_path": "languages/pl/TRANSLATIONS.csv",
+      "game_code": "pl",
+      "build_mode": "direct",
+      "archive_prefix": "Solar2-Polski",
+      "current_version": "v001"
+    },
+    {
+      "locale": "ro",
+      "source_path": "languages/ro/TRANSLATIONS.csv",
+      "game_code": "ro",
+      "build_mode": "direct",
+      "archive_prefix": "Solar2-Romana",
+      "current_version": "v001"
+    },
+    {
+      "locale": "sw",
+      "source_path": "languages/sw/TRANSLATIONS.csv",
+      "game_code": "sw",
+      "build_mode": "direct",
+      "archive_prefix": "Solar2-Kiswahili",
+      "current_version": "v001"
+    },
+    {
+      "locale": "zh-Hant-TW",
+      "source_path": "languages/zh-Hant-TW/TRANSLATIONS.csv",
+      "game_code": "zh",
+      "build_mode": "glyph-font",
+      "archive_prefix": "Solar2-Fanti-Zhongwen-Taiwan",
+      "current_version": "v001"
+    },
+    {
+      "locale": "tr",
+      "source_path": "languages/tr/TRANSLATIONS.csv",
+      "game_code": "tr",
+      "build_mode": "direct",
+      "archive_prefix": "Solar2-Turkce",
+      "current_version": "v001"
+    },
+    {
+      "locale": "uk",
+      "source_path": "languages/uk/TRANSLATIONS.csv",
+      "game_code": "uk",
+      "build_mode": "direct",
+      "archive_prefix": "Solar2-Ukrainska",
+      "current_version": "v001"
+    },
+    {
+      "locale": "ur",
+      "source_path": "languages/ur/TRANSLATIONS.csv",
+      "game_code": "ur",
+      "build_mode": "arabic-visual",
+      "archive_prefix": "Solar2-Urdu",
+      "current_version": "v001"
+    },
+    {
+      "locale": "uz",
+      "source_path": "languages/uz/TRANSLATIONS.csv",
+      "game_code": "uz",
+      "build_mode": "direct",
+      "archive_prefix": "Solar2-Ozbekcha",
+      "current_version": "v001"
+    },
+    {
+      "locale": "vi",
+      "source_path": "languages/vi/TRANSLATIONS.csv",
+      "game_code": "vi",
+      "build_mode": "glyph-font",
+      "archive_prefix": "Solar2-Tieng-Viet",
+      "current_version": "v001"
     }
   ]
 }

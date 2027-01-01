@@ -49,3 +49,5 @@ Esta versión actualiza la documentación en inglés y español. Los archivos de
 Si notas un error de traducción o un texto que aparece cortado, indica la versión del paquete, la pantalla o misión, el texto que aparece y lo que esperabas ver. Si puedes, incluye una captura de pantalla y la resolución que usas.
 
 [GitHub Issues](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/issues)
+
+Para instalar varios idiomas compatibles, añade sus códigos a la entrada AvailableLanguages existente, separados por comas (por ejemplo, AvailableLanguages=en, fr, de, es). Conserva en y los demás códigos que todavía utilizas; no crees una segunda entrada. Las variantes con el mismo código sustituyen el mismo archivo de traducción, por lo que no se pueden instalar simultáneamente. No combines paquetes que sustituyen las mismas fuentes Venus.

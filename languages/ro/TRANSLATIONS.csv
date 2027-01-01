@@ -1,0 +1,570 @@
+key,english,translation
+menu_back,Back,Înapoi
+menu_okay,OK,OK
+menu_confirm,Confirm,Confirmă
+menu_cancel,Cancel,Anulează
+menu_complete,Complete,Finalizat
+menu_incomplete,Incomplete,Incomplet
+menu_continue,Continue,Continuă
+menu_exit,Exit,Ieși
+menu_applyandexit,Apply Settings and Exit,Aplică setările și ieși
+menu_notdemo,Not available in demo.,Indisponibil în versiunea demo.
+menu_start,Start,Începe
+message_select,<Enter> -,<Enter> -
+message_cancel,<Esc> -,<Esc> -
+message_selectx,<A> -,<A> -
+message_cancelx,<B> -,<B> -
+message_selectt,Tap -,Atinge -
+message_cancelt,Tap -,Atinge -
+message_demosave,Progress cannot be saved in the demo version.,Progresul nu poate fi salvat în versiunea demo.
+missions_timeremaining,Time Remaining:,Timp rămas:
+missions_distancetravelled,Distance Travelled:,Distanță parcursă:
+missions_timepopup_over,Mission Time:,Timpul misiunii:
+missions_timepopup_under,{0} mins {1} secs,{0} min {1} s
+missions_speedcycle_over,Speed Cycle Time:,Timpul ciclului de viteză:
+missions_introcutscene,"If you wish to make an apple pie from scratch, \nyou must first invent the universe. \n                                                                   - Carl Sagan","Dacă vrei să faci o plăcintă cu mere de la zero, \ntrebuie mai întâi să inventezi universul. \n                                                                   - Carl Sagan"
+missions_godmodeunlocked_1_1,God Options are now fully unlocked.,Opțiunile divine sunt acum deblocate integral.
+missions_godmodeunlocked_1_2,God Options are now almost fully unlocked. \nTo unlock Dark Matter beat the game without god options!,"Opțiunile divine sunt acum aproape complet deblocate. \nPentru a debloca materia întunecată, termină jocul fără opțiunile divine!"
+missions_godmodeunlocked_2,Need something to do? Try to get all the achievements. \nSee how large you can grow a multi-star system! \nPlenty of Challenge Missions to beat!,Cauți ceva de făcut? Încearcă să deblochezi toate realizările. \nVezi cât de mult poți dezvolta un sistem cu mai multe stele! \nMai ai o mulțime de misiuni de provocare de terminat!
+missions_godmodeunlocked_2x,Need something to do? Try to get all the awards. Some are very tough. \nSee how large you can grow a multi-star system! \nPlenty of Challenge Missions to beat!,Cauți ceva de făcut? Încearcă să obții toate premiile. Unele sunt foarte greu de câștigat. \nVezi cât de mult poți dezvolta un sistem cu mai multe stele! \nMai ai o mulțime de misiuni de provocare de terminat!
+missions_godmodeunlocked_cheat,Try completing all the missions without god options! \nThen you'll unlock dark matter in the God Options menu.,Încearcă să termini toate misiunile fără opțiunile divine! \nAșa vei debloca materia întunecată în meniul Opțiuni divine.
+missions_godmodeunlocked_cheatbeaten,Dark Matter now unlocked in God Options.,Materia întunecată a fost deblocată în Opțiuni divine.
+missions_bigcrunch,"You haven't finished you know, I still have tasks for you to do. \nDo you still want to be a god like me? Prove it. Beat my missions.",Știi că încă nu ai terminat. Mai am sarcini pentru tine. \nMai vrei să fii un zeu ca mine? Dovedește-o. Termină misiunile mele.
+splash_pc,Press <ENTER> or <START>,Apasă <ENTER> sau <START>
+splash_xbox,Press <START>,Apasă <START>
+splash_tablet,Tap to START,Atinge pentru a ÎNCEPE
+splash_tabletdemo,Tap to START Demo,Atinge pentru a PORNI DEMO-ul
+safemode_message,"Safe Mode: \nIf the game crashed after the title screen, use safe mode. \nIt will reduce performance, but is otherwise is no different from normal mode.","Mod sigur: \nDacă jocul s-a blocat după ecranul de titlu, folosește modul sigur. \nAcesta reduce performanța, dar în rest funcționează la fel ca modul normal."
+safemode_activate,Activate Safe Mode,Activează modul sigur
+safemode_deactivate,Deactivate Safe Mode,Dezactivează modul sigur
+safemode_on,Safe Mode: On,Mod sigur: activat
+safemode_off,Safe Mode: Off,Mod sigur: dezactivat
+safemode_description,Game not working? Tap here,Jocul nu funcționează? Atinge aici
+pause_return,Return To Game,Revino la joc
+pause_missions,Missions - Story,Misiuni - Poveste
+pause_challenge,Missions - Challenges,Misiuni - Provocări
+pause_savedsystems,Saved Systems,Sisteme salvate
+pause_basicrespawn,Basic Respawn,Reapariție de bază
+pause_objectives,Achievements,Realizări
+pause_objectivesx,Awards,Premii
+pause_purchase,Get Full Version,Obține versiunea completă
+pause_controls,Controls,Comenzi
+pause_physics,God Options,Opțiuni divine
+pause_options,Options,Opțiuni
+pause_exit,Save and Exit,Salvează și ieși
+pause_save,Save Progress,Salvează progresul
+pause_stats,Stats:,Statistici:
+pause_statstime,{0} hours {1} mins,{0} ore {1} min
+pause_godon,God Options are Active,Opțiunile divine sunt active
+pause_darkon,Dark Matter is Active,Materia întunecată este activă
+pause_credits1,Created and Developed by:,Creat și dezvoltat de:
+pause_credits2,Music and Sounds by:,Muzică și sunete de:
+pause_cannotrespawn,Cannot respawn at this time.,Nu poți reapărea acum.
+pause_areyousure,Are you sure you want to exit? \nYour current system will be saved.,Sigur vrei să ieși? \nSistemul tău actual va fi salvat.
+pause_saveandexit,Save and Exit,Salvează și ieși
+pause_saveprogress,Progress has been saved. \nYou can now exit the game.,Progresul a fost salvat. \nAcum poți ieși din joc.
+pause_areyouxboxnoprofile,You need to sign back into your account on this controller to save. \nYou can either exit without saving or sign in.,Trebuie să te conectezi din nou la cont pe acest controler pentru a salva. \nPoți ieși fără să salvezi sau te poți conecta.
+pause_exittrial,Progress is not saved during the demo version. \nAre you sure you want to exit?,Progresul nu se salvează în versiunea demo. \nSigur vrei să ieși?
+pause_savetrial,Progress is not saved during the demo version.,Progresul nu se salvează în versiunea demo.
+pause_exitnosave,Exit without Saving,Ieși fără salvare
+pause_xboxtrialfail,You must be signed in to Xbox LIVE \nand be allowed to purchase games.,Trebuie să fii conectat la Xbox LIVE \nși să ai permisiunea de a cumpăra jocuri.
+pause_xboxsignin,Sign In,Conectează-te
+basicrespawn_title,Select an Object to respawn as:,Alege forma în care vrei să reapari:
+basicrespawn_needunlock,You must play as the object ingame to unlock it.,"Pentru a-l debloca, trebuie să joci mai întâi în forma acelui obiect."
+controls_title,Controls:,Comenzi:
+controls_movement,Movement:,Mișcare:
+controls_absorb,Absorb Smallest Object:,Absoarbe cel mai mic obiect:
+controls_asteroid,Absorb All Asteroids:,Absoarbe toți asteroizii:
+controls_planet,Absorb Selected Planet:,Absoarbe planeta selectată:
+controls_toggleinterface,Toggle Interface:,Arată/ascunde interfața:
+controls_interfaceup,Cycle Interface Up:,Treci la elementul de sus din interfață:
+controls_interfacedown,Cycle Interface Down:,Treci la elementul de jos din interfață:
+controls_abort,Abort Mission:,Abandonează misiunea:
+options_title,Options:,Opțiuni:
+options_fullscreen,Fullscreen,Ecran complet
+options_windowed,Windowed,Mod fereastră
+options_borderless,Borderless Windowed,Fereastră fără margini
+options_resolution,Resolution,Rezoluție
+options_displaymode,Display Mode,Mod de afișare
+options_musicvolume,Music Volume,Volumul muzicii
+options_soundvolume,Effects Volume,Volumul efectelor
+options_rumble,Controller Rumble,Vibrațiile controlerului
+options_language,Language,Limbă
+options_tutorials,Reset Tutorials,Resetează tutorialele
+options_clearall,Clear All Data,Șterge toate datele
+options_clearmissions,Clear All Story Mission Progress,Șterge tot progresul misiunilor de poveste
+options_god,Special Options,Opțiuni speciale
+options_relative,Virtual Gamepad,Controler virtual
+options_orientation,Orientation,Orientare
+options_scaling,Interface Scaling,Scalarea interfeței
+options_rumble1,On,Activat
+options_rumble2,Off,Dezactivat
+options_relative0,None,Niciuna
+options_relative1,Left,Stânga
+options_relative2,Right,Dreapta
+options_resolution_description,Automatic will set the resolution to your current monitor resolution. \nThis is the recommended setting unless you are having performance issues.,Modul automat setează rezoluția la cea curentă a monitorului. \nAceasta este setarea recomandată dacă nu ai probleme de performanță.
+options_displaymode_description,,
+options_musicvolume_description,,
+options_soundvolume_description,,
+options_rumble_description,,
+options_language_description,Choose from currently installed languages. \nYou may need to save and exit then restart the game.,"Alege dintre limbile instalate. \nEste posibil să fie nevoie să salvezi, să ieși și să repornești jocul."
+options_tutorials_description,Select this option if you want to replay all of the ingame tutorials.,Alege această opțiune dacă vrei să refaci toate tutorialele din joc.
+options_clearall_description,Clear all of the saved game data and restarts the game.,Șterge toate datele salvate și repornește jocul.
+options_clearmissions_description,Clears all progress on story missions. This does not clear things unlocked through missions.,Șterge tot progresul misiunilor de poveste. Elementele deblocate prin misiuni rămân deblocate.
+options_god_description,,
+options_scaling_description,,
+options_relative_description,Use a virtual gamepad instead of touch anywhere. \nSee controls for more instructions.,Folosește un controler virtual în loc să atingi oriunde pe ecran. \nConsultă comenzile pentru mai multe instrucțiuni.
+options_clearareyousure,Are you sure you want to clear all game data? \nIt will be like you just started playing.,Sigur vrei să ștergi toate datele jocului? \nVa fi ca și cum ai fi început să joci acum.
+options_clearmissionsareyousure,Are you sure you want to clear all mission progress? \nThis will not clear anything unlocked through missions.,Sigur vrei să ștergi tot progresul misiunilor? \nElementele deblocate prin misiuni vor rămâne deblocate.
+options_cleartutorialsareyousure,Are you sure you want to reset the tutorials?,Sigur vrei să resetezi tutorialele?
+options_orientation_description,Set the Landscape Orientation,Setează orientarea peisaj
+options_orientation0,Sensor,Senzor
+options_orientation1,Forced Left,Forțează orientarea spre stânga
+options_orientation2,Forced Right,Forțează orientarea spre dreapta
+god_title,Special Options:,Opțiuni speciale:
+god_physics,God Options:,Opțiuni divine:
+god_gravfactor,Gravity Factor,Factor gravitațional
+god_collisiondamage,Collision Damage Factor,Factor de daune la coliziune
+god_playerspeed,Player Speed Factor,Factor de viteză al jucătorului
+god_lifebuild,Life Build Time Factor,Factorul timpului de construcție al formelor de viață
+god_lifeships,Life Extra Ships,Nave suplimentare ale formelor de viață
+god_lifeturrets,Life Extra Turrets,Turele suplimentare ale formelor de viață
+god_shipspeed,Ships Speed Factor,Factor de viteză al navelor
+god_clearboss,Clear Boss Mission Progress,Șterge progresul misiunii cu șeful final
+god_starcolor,Star Color Mode,Mod de culoare al stelelor
+god_spawnmode,Instant Spawn Menu,Meniu de apariție instantanee
+god_actionmode,Action Mode,Mod de acțiune
+god_darkmatter,Dark Matter,Materie întunecată
+god_default,Reset to Default,Restabilește valorile implicite
+god_unlock,Unlocks when you first reach {0} % story mission completion.,Se deblochează când ajungi pentru prima dată la {0} % din progresul misiunilor de poveste.
+god_unlock2,Unlocks when you complete all story missions.,Se deblochează când termini toate misiunile de poveste.
+god_unlock3,Unlocks when you complete all story missions with no cheating.,Se deblochează când termini toate misiunile de poveste fără să trișezi.
+god_gravfactor_description,Gravity Multiplier Factor. \n1 is normal gravity. 2 is double strength gravity. Negative values will repel instead of attract.,"Multiplicator gravitațional. \n1 înseamnă gravitație normală, iar 2 gravitație de două ori mai puternică. Valorile negative resping în loc să atragă."
+god_collisiondamage_description,Collision Damage Multiplier Factor. \n1 is normal damage. 2 is double damage in collisions. 0 is no damage during collisions.,"Multiplicator al daunelor la coliziune. \n1 înseamnă daune normale, 2 daune duble, iar 0 elimină daunele la coliziune."
+god_playerspeed_description,Player Speed Multiplier Factor. \n1 is normal player speed. 2 is double player speed.,"Multiplicator al vitezei jucătorului. \n1 înseamnă viteza normală, iar 2 viteza dublă."
+god_lifebuild_description,Life Build Time Multiplier Factor. \n1 is normal build time. 0 is no build times (instant).,"Multiplicator al timpului de construcție al formelor de viață. \n1 înseamnă timp normal, iar 0 înseamnă construire instantanee."
+god_lifeships_description,Extra Ship Slots. \nAllows life to build extra ships.,Locuri suplimentare pentru nave. \nPermite formelor de viață să construiască nave suplimentare.
+god_lifeturrets_description,Extra Turret Slots. \nAllows life to build extra turrets.,Locuri suplimentare pentru turele. \nPermite formelor de viață să construiască turele suplimentare.
+god_shipspeed_description,Ship Speed Factor. \n1 is normal speed. 2 is double speed.,"Factor de viteză al navelor. \n1 înseamnă viteza normală, iar 2 viteza dublă."
+god_clearboss_description,Clear progress on the boss mission so you can replay it.,Șterge progresul misiunii cu șeful pentru a o putea rejuca.
+god_default_description,Resets all the variables to their default state.,Restabilește toate variabilele la valorile implicite.
+god_starcolor_description,Graphical options for stars.,Opțiuni grafice pentru stele.
+god_spawnmode_description,Activate the spawn buttons. Use {0} to cycle through the options. \nUse:{1} and Left Click to spawn.,Activează butoanele de apariție. Folosește {0} pentru a parcurge opțiunile. \nFolosește {1} și clic stânga pentru a crea un obiect.
+god_spawnmode_descriptiont,"Activate the spawn buttons. \nWith ""Shoot At"" and ""Place At"" use double tap. \nIf the menu overlaps with the virtual gamepad reduce interface scaling in options.","Activează butoanele de apariție. \nPentru „Trage spre” și „Plasează la”, atinge de două ori. \nDacă meniul se suprapune peste controlerul virtual, redu scalarea interfeței din opțiuni."
+god_darkmatter_description,Select to respawn as a dark matter asteroid and enter a dangerous new universe.,Alege pentru a reapărea ca asteroid de materie întunecată și a intra într-un univers nou și periculos.
+god_actionmode_description,'Absorb' is normal action. \n'Shoot Outwards' shoots orbiting things when absorb pressed.,„Absoarbe” este acțiunea normală. \n„Trage spre exterior” aruncă obiectele de pe orbită când apeși comanda de absorbție.
+god_defaultareyousure,Are you sure you want to reset all the values?,Sigur vrei să restabilești toate valorile implicite?
+god_darkmatterareyousure,Are you sure you want to spawn as a dark matter asteroid? \nYou will lose your current system.,Sigur vrei să apari ca asteroid de materie întunecată? \nVei pierde sistemul actual.
+god_clearbossareyousure,Are you sure you want to clear progress on the boss mission? \nGod mode will remain unlocked.,Sigur vrei să ștergi progresul misiunii cu șeful? \nModul divin va rămâne deblocat.
+god_starcolor0,Normal,Normal
+god_starcolor1,Cycling Slow,Ciclu lent
+god_starcolor2,Cycling Fast,Ciclu rapid
+god_starcolor3,On Speed,După viteză
+god_spawnmode0,Off,Oprit
+god_spawnmode1,Nearby,În apropiere
+god_spawnmode2,Shoot,Trage
+god_spawnmode3,Place At,Plasează la
+god_spawnmode4,Shoot At,Trage spre
+god_spawntitle0,None,Niciunul
+god_spawntitle1,Asteroid,Asteroid
+god_spawntitle2,Dark Matter,Materie întunecată
+god_spawntitle3,Planet,Planetă
+god_spawntitle4,Star,Stea
+god_spawntitle5,Black Hole,Gaură neagră
+god_actionmode0,Absorb,Absoarbe
+god_actionmode1,Shoot Outwards,Trage spre exterior
+objectivesscreen_instructions,Achievements are passive and can be completed in your own time.,Realizările nu necesită activare și pot fi obținute în ritmul tău.
+objectivesscreen_instructionsx,Awards are passive and can be completed in your own time.,Premiile nu necesită activare și pot fi obținute în ritmul tău.
+slots_title,Saved Systems:,Sisteme salvate:
+slots_description,You can save your current system and respawn later. \nYour current system is saved and loaded automatically when you quit and reload the game.,Poți salva sistemul actual și reapărea în el mai târziu. \nSistemul actual este salvat și încărcat automat când ieși din joc și îl repornești.
+slots_empty,Empty,Gol
+slots_planet,Planet,Planetă
+slots_planets,Planets,Planete
+slots_stars,Stars,Stele
+slots_asteroid,Asteroid,Asteroid
+slots_asteroids,Asteroids,Asteroizi
+slots_savecurrent,Save Current System,Salvează sistemul actual
+slots_respawn,Respawn as this System,Reapari în forma acestui sistem
+slots_nosystemtosave,You have no system to save!,Nu ai niciun sistem de salvat!
+slots_override,Are you sure you want to override this slot? \nYou can't undo this change.,Sigur vrei să suprascrii acest slot? \nNu poți anula această modificare.
+slots_loadempty,You need to save a system into this slot first!,Trebuie să salvezi mai întâi un sistem în acest slot!
+slots_challenge,You cannot save a system during a challenge mission!,Nu poți salva un sistem în timpul unei misiuni de provocare!
+missionscreen_title,Story Missions Progress:,Progresul misiunilor de poveste:
+missionscreen_description,Play missions by following mission arrows ingame (turn on the interface). \nSelect a completed mission here to replay it. \nComplete without God Options for green completion!,Îndeplinește misiunile urmând săgețile din joc (activează interfața). \nSelectează aici o misiune terminată pentru a o rejuca. \nTermină misiunea fără opțiunile divine pentru a primi marcajul verde!
+missionscreen_asteroid_title,Asteroid,Asteroid
+missionscreen_planet_title,Planet,Planetă
+missionscreen_star_title,Star,Stea
+missionscreen_asteroidtree1,Assassin,Asasin
+missionscreen_asteroidtree2,Fun and Games,Distracție și jocuri
+missionscreen_asteroidtree3,Extinction,Extincție
+missionscreen_asteroidtree4,Best Friend,Cel mai bun prieten
+missionscreen_planettree1,Nomad Love,Dragoste nomadă
+missionscreen_planettree2,Experiment,Experiment
+missionscreen_planettree3,Fine Art,Arte frumoase
+missionscreen_planettree4,Concert,Concert
+missionscreen_startree1,Duel,Duel
+missionscreen_startree2,Invaders,Invadatori
+missionscreen_startree3,Brethren,Frați
+missionscreen_startree4,Heist,Jaf
+missionscreen_areyousure,Are you sure you want to clear progress for this mission?,Sigur vrei să ștergi progresul acestei misiuni?
+missionscreen_wrongbody1,You have to be playing as an asteroid first!,Trebuie mai întâi să joci ca asteroid!
+missionscreen_wrongbody2,You have to be playing as a planet first!,Trebuie mai întâi să joci ca planetă!
+missionscreen_wrongbody3,You have to be playing as a star first!,Trebuie mai întâi să joci ca stea!
+missionscreen_notcompleted,You have to find and beat the mission first before you can replay it! \nTurn on the interface and follow the arrows!,Trebuie mai întâi să găsești și să termini misiunea pentru a o putea rejuca! \nActivează interfața și urmează săgețile!
+missionscreen_challenge,Can't start a mission while a challenge mission is active.,Nu poți începe o misiune cât timp este activă o misiune de provocare.
+missionscreen_no,Can't start a mission right now.,Nu poți începe o misiune acum.
+planet_small,Small Planet,Planetă mică
+planet_life,Life Planet,Planetă cu viață
+star_small,Small Star,Stea mică
+star_medium,Medium Star,Stea medie
+star_large,Large Star,Stea mare
+star_neutron,Neutron Star,Stea neutronică
+asteroid,Asteroid,Asteroid
+black_hole,Black Hole,Gaură neagră
+interface_mass,Mass:,Masă:
+interface_progress,Progress:,Progres:
+interface_shield,Shield:,Scut:
+interface_evolution,Evolution:,Evoluție:
+interface_xp,Exp:,Exp:
+interface_kills,Kills:,Eliminări:
+interface_planets,Planets:,Planete:
+interface_to,To,Spre
+interface_missionapi_presscontinue_pc,Press <ENTER> to continue,Apasă <ENTER> pentru a continua
+interface_missionapi_presscontinue_xbox,Press <X> to continue,Apasă <X> pentru a continua
+interface_missionapi_presscontinue_tablet,Tap text to continue,Atinge textul pentru a continua
+interface_missionapi_yesorno_pc,<Y>: OK     <N>: Cancel,<Y>: OK     <N>: Anulează
+interface_missionapi_yesorno_xbox,<X>: OK     <Y>: Cancel,<X>: OK     <Y>: Anulează
+interface_menu,Menu,Meniu
+interface_showinterface,Show Interface,Arată interfața
+interface_hideinterface,Hide Interface,Ascunde interfața
+interface_abort,Abort Mission,Întrerupe misiunea
+mission_intro_message1,Welcome to the Universe.,Bun venit în Univers.
+mission_intro_message2,"First things first, a tutorial. \nUse the <ARROW KEYS> or <WASD> to move.","Pentru început, un tutorial. \nFolosește <ARROW KEYS> sau <WASD> pentru a te deplasa."
+mission_intro_message2x,"First things first, a tutorial. \nUse the {0} to move.","Pentru început, un tutorial. \nFolosește {0} pentru a te deplasa."
+mission_intro_message2t,"First things first, a tutorial. Touch the screen and hold to move. \nA virtual gamepad is also available in the Options menu.","Pentru început, un tutorial. Atinge și ține apăsat pe ecran pentru a te deplasa. \nÎn meniul Opțiuni găsești și un gamepad virtual."
+mission_intro_message4,Press {0} to toggle the interface and monitor your progress. \nYou can also use <Middle Mouse Button>.,Apasă {0} pentru a comuta interfața și a urmări progresul. \nPoți folosi și <Middle Mouse Button>.
+mission_intro_message4x,Use {2} to toggle the interface on or off.\nOr press {0} or {1} to turn it on. \nPress both at the same time to turn it off.,Folosește {2} pentru a activa sau dezactiva interfața.\nSau apasă {0} ori {1} pentru a o activa. \nApasă-le pe amândouă simultan pentru a o dezactiva.
+mission_intro_message4t,Tap the 'Show/Hide Interface' button above to monitor your progress.,Atinge butonul „Arată/Ascunde interfața” de mai sus pentru a urmări progresul.
+mission_intro_message5,Press <ESC> to pause and bring up the menu. Some useful things there.,Apasă <ESC> pentru a pune jocul pe pauză și a deschide meniul. Sunt lucruri utile acolo.
+mission_intro_message5x,Press <START> to pause and bring up the menu. Some useful things there.,Apasă <START> pentru a pune jocul pe pauză și a deschide meniul. Sunt lucruri utile acolo.
+mission_intro_message5t,Tap the 'Menu' button above to pause the game and bring up the game menu. \nYou can respawn to a different object in the Basic Respawn menu.,Atinge butonul „Meniu” de mai sus pentru a pune jocul pe pauză și a deschide meniul. \nPoți reapărea ca alt obiect din meniul „Reapariție de bază”.
+mission_intro_message3,"Want to grow? Try smashing hard into other asteroids. \nDo it now, I'll wait.","Vrei să crești? Încearcă să te izbești cu putere de alți asteroizi. \nFă-o acum, aștept."
+mission_intro_message6,I have many missions for you to do for me. \nJust follow the arrows while the interface is visible.,Am multe misiuni pentru tine. \nUrmează săgețile cât timp interfața este vizibilă.
+mission_intro_message7,You can abort a mission with {0}.,Poți întrerupe o misiune cu {0}.
+mission_intro_message7x,You can abort a mission with {0}.,Poți întrerupe o misiune cu {0}.
+mission_intro_message7t,"To abort a mission you are currently in, tap the 'Abort Mission' button above. \nYou can also abort tutorials, but I don't recommend it!","Pentru a întrerupe misiunea curentă, atinge butonul „Întrerupe misiunea” de mai sus. \nPoți întrerupe și tutorialele, dar nu recomand!"
+mission_intro_message8,"That should be all the info you need for now! \nFeel free to explore, grow or do my missions. \nBeat all my missions and I'll have a reward for you.","Deocamdată, cam asta e tot ce trebuie să știi! \nPoți explora, crește sau îndeplini misiunile mele. \nTermină toate misiunile mele și vei primi o recompensă."
+mission_intro_demo1,If you were playing the full version I'd have missions for you. \nOh well... I'll just sit here twiddling my thumbs...,"Dacă ai juca versiunea completă, aș avea misiuni pentru tine. \nEi bine... O să stau aici și o să-mi învârt degetele..."
+mission_intro_demo2,twiddle twiddle \nFeel free to explore around and grow though.,Îmi învârt degetele... \nDar poți explora și crește după plac.
+mission_trial_message1,"The demo version is okay.... if you like that sort of thing. \nI'm sure you don't though, you're too handsome for that.","Versiunea demo e în regulă... dacă îți place așa ceva. \nDar sigur nu-ți place, ești prea arătos pentru asta."
+mission_trial_message2,New polls are in! Cool people have the full version. \nAre you cool? You could be.,Au apărut sondaje noi! Oamenii grozavi au versiunea completă. \nEști grozav? Ai putea fi.
+mission_trial_message3,"Demo demo demo demo demo demo demo demo demo demo. \nStill doesn't feel right, no matter how much I say it.","Demo demo demo demo demo demo demo demo demo. \nTot sună ciudat, oricât aș repeta."
+mission_trial_message4,The full version has 150% more awesome. \nHow can you live knowing you aren't fully awesome?,Versiunea completă e cu 150% mai grozavă. \nCum poți trăi știind că nu ești pe deplin grozav?
+mission_trial_message5,"Fine then, be that way. \nI'd love you forever if you got the full version, but no... \n... Meanie.","Bine atunci, cum vrei. \nTe-aș iubi veșnic dacă ai lua versiunea completă, dar nu... \n... Răule."
+mission_trial_message6,:(,:(
+mission_trial_triedlevelup,"Sorry, you can't grow above a blue star in the demo. \nI'd fix it for you, but I'm far too underpaid...","Scuze, în demo nu poți depăși stadiul de stea albastră. \nAș rezolva eu asta, dar sunt plătit mult prea prost..."
+mission_introplanet_message1,Planets will lose mass if they collide with things. \nPlanets need to absorb orbiting asteroids to grow.,"Planetele pierd masă dacă se ciocnesc de obiecte. \nCa să crească, trebuie să absoarbă asteroizi aflați pe orbită."
+mission_introplanet_message2,Move alongside asteroids to bring them into orbit. \nPress {0} to absorb the smallest. \nPress {1} to absorb them all.,Treci pe lângă asteroizi pentru a-i atrage pe orbită. \nApasă {0} pentru a-l absorbi pe cel mai mic. \nApasă {1} pentru a-i absorbi pe toți.
+mission_introplanet_message2x,Move alongside asteroids to bring them into orbit. \nPress {0} to absorb the smallest. \nPress {1} to absorb them all.,Treci pe lângă asteroizi pentru a-i atrage pe orbită. \nApasă {0} pentru a-l absorbi pe cel mai mic. \nApasă {1} pentru a-i absorbi pe toți.
+mission_introplanet_message2t,Move alongside asteroids to bring them into orbit. \nTap the planet to absorb all asteroids into it.,Treci pe lângă asteroizi pentru a-i atrage pe orbită. \nAtinge planeta pentru a absorbi toți asteroizii în ea.
+mission_introlife_message1,"Life grows on large enough planets. \nHowever you can't control it, it'll just do its own thing.","Viața se dezvoltă pe planete suficient de mari. \nTotuși, nu o poți controla, va face ce vrea."
+mission_introlife_message2,Nuture it and grow it and you'll find it's a helpful ally. \nSome times though it'll just be a pest.,Ai grijă de ea și ajut-o să crească și vei avea un aliat de nădejde. \nUneori însă va fi doar o pacoste.
+mission_introstar_message1,Move across a planet to pull it into orbit. Takes a bit of practice. \nPress {0} to absorb the smallest object in your system.,Treci peste o planetă pentru a o atrage pe orbită. E nevoie de puțin exercițiu. \nApasă {0} pentru a absorbi cel mai mic obiect din sistemul tău.
+mission_introstar_message1x,Move across a planet to pull it into orbit. Takes a bit of practice. \nPress {0} to absorb the smallest object in your system.,Treci peste o planetă pentru a o atrage pe orbită. E nevoie de puțin exercițiu. \nApasă {0} pentru a absorbi cel mai mic obiect din sistemul tău.
+mission_introstar_message1t,Move across a planet to pull it into orbit. Takes a bit of practice. \nYou can drag a planet into your star to absorb it. \nOr Double tap it!,Treci peste o planetă pentru a o atrage pe orbită. E nevoie de puțin exercițiu. \nPoți trage o planetă în steaua ta pentru a o absorbi. \nSau atinge-o de două ori!
+mission_introstar_message2,Press {0} to absorb all the asteroids in your system. \nThat way you won't accidentally absorb a planet.,Apasă {0} pentru a absorbi toți asteroizii din sistemul tău. \nAstfel nu vei absorbi din greșeală o planetă.
+mission_introstar_message2x,Press {0} to absorb all the asteroids in your system. \nThat way you won't accidentally absorb a planet.,Apasă {0} pentru a absorbi toți asteroizii din sistemul tău. \nAstfel nu vei absorbi din greșeală o planetă.
+mission_introstar_message2t,Tap your star to absorb all asteroids in your system. \nTap a planet to absorb all its asteroids.,Atinge steaua ta pentru a absorbi toți asteroizii din sistem. \nAtinge o planetă pentru a-i absorbi toți asteroizii.
+mission_introstar_message3,Use {0} and {1} to cycle through your system. \nPress {2} to absorb the currently selected planet.,Folosește {0} și {1} pentru a trece prin obiectele din sistem. \nApasă {2} pentru a absorbi planeta selectată.
+mission_introstar_message3x,Use {0} and {1} to cycle through your system. \nPress {2} to absorb the currently selected planet.,Folosește {0} și {1} pentru a trece prin obiectele din sistem. \nApasă {2} pentru a absorbi planeta selectată.
+mission_introstar_message3t,Tap the interface in the top left to cycle through your system. \nOr just tap an object to select it.,Atinge interfața din stânga sus pentru a trece prin obiectele din sistem. \nSau atinge pur și simplu un obiect pentru a-l selecta.
+mission_introstar_message4,You can also use <Left Mouse Click> to select an object. \n<Right Mouse Click> on an object to absorb all asteroids or a planet!,Poți folosi și <Left Mouse Click> pentru a selecta un obiect. \nFolosește <Right Mouse Click> pe un obiect pentru a absorbi toți asteroizii sau o planetă!
+mission_introrespawn_message1,If you are destroyed during a mission I'll respawn you to how you were \nwhen you started the mission. I'm nice like that.,"Dacă ești distrus în timpul unei misiuni, te voi readuce la starea în care erai \ncând ai început misiunea. Sunt eu de treabă așa."
+mission_introsaved_message1,That's a nice system you got there. \nBe a shame if anything were to happen to it...,Frumos sistem ai acolo. \nCe păcat ar fi dacă i s-ar întâmpla ceva...
+mission_introsaved_message2,"You should pause and go to ""Saved Systems"" in the menu. \nThere you can save and reload systems any time! Neat!",Ar trebui să pui jocul pe pauză și să intri în „Sisteme salvate” din meniu. \nAcolo poți salva și reîncărca sisteme oricând! Grozav!
+mission_introblackhole_message1,The only thing that can defeat a black hole is an even bigger black hole! \nBlack holes larger than you will be notified with red arrows.,Singurul lucru care poate învinge o gaură neagră este una și mai mare! \nGăurile negre mai mari decât tine vor fi marcate cu săgeți roșii.
+mission_assassin1_message1,I need you to do a bit of dirty work for me. \nSome rogue ships need to be brought down. Here's the first one.,Am nevoie să-mi faci o treabă cam murdară. \nTrebuie doborâte câteva nave rebele. Iat-o pe prima.
+mission_assassin1_success,"Good, good. I'll be in touch.","Bine, bine. Mai vorbim."
+mission_assassin1_dead,"Don't worry, I won't punish you for that. \nJust get back in there and finish the job. \nYou may not be able to kill it directly.","Nu-ți face griji, nu te voi pedepsi pentru asta. \nÎntoarce-te și termină treaba. \nPoate că nu o poți distruge direct."
+mission_assassin2_message1,You may need to get a bit more creative this time. \nDestroy this ship any way you can.,Poate că de data asta trebuie să fii ceva mai creativ. \nDistruge nava asta prin orice mijloc poți.
+mission_assassin2_success,Great work. I think you're ready for the big leagues.,Treabă excelentă. Cred că ești pregătit pentru liga mare.
+mission_assassin2_dead,You may need to lure this ship into danger such as enemy ships. \nGet back in there!,"Poate va trebui să ademenești nava spre un pericol, cum ar fi navele inamice. \nÎnapoi acolo!"
+mission_assassin3_message1,This is the hard one. Use what you have learned. \nDestroy this miserable little ship.,Asta e grea. Folosește ce ai învățat. \nDistruge biata navă mică.
+mission_assassin3_success,"Excellent, you have done well. \nBut you have outlived your usefulness here.","Excelent, te-ai descurcat bine. \nDar aici nu-mi mai ești de folos."
+mission_assassin3_dead,Very unprofessional. But I am a patient individual. \nGet back in there and kill that ship.,Foarte neprofesionist. Dar sunt un individ răbdător. \nÎntoarce-te și distruge nava aceea.
+mission_missileavoider1_message1,"I've thought up a fun little game for you to play. \nIt's called ""don't die when I spawn missiles either side of you in a few seconds"".",Am inventat un mic joc distractiv pentru tine. \nSe numește „nu muri când fac să apară rachete de ambele părți ale tale peste câteva secunde”.
+mission_missileavoider1_success,That was fun wasn't it!,"A fost distractiv, nu-i așa!"
+mission_missileavoider1_fail,"No no no, that's not how you play!","Nu, nu, nu, așa nu se joacă!"
+mission_missileavoider1_popup,Missiles Left:,Rachete rămase:
+mission_missileavoider2_message1,"So, that was fun with a few missiles to avoid. \nSo in theory, it'll be HEAPS more fun with HEAPS more missiles! \nLets try.","Ei, a fost distractiv să eviți câteva rachete. \nÎn teorie, va fi MULT mai distractiv cu MULT mai multe rachete! \nSă încercăm."
+mission_missileavoider2_success,Great! I'll think up how to make it even more fun.,Grozav! O să mă gândesc cum să fac asta și mai distractiv.
+mission_missileavoider2_fail,Well that was heaps more fun for me at least.,"Ei bine, pentru mine a fost mult mai distractiv, cel puțin."
+mission_stardodger_message1,"Bigger is better, we all know that. \nSo instead of throwing missiles at you, I'll throw stars at you! \nFlawless logic.","Cu toții știm că mai mare înseamnă mai bine. \nAșa că, în loc să arunc rachete spre tine, o să arunc stele! \nLogică impecabilă."
+mission_stardodger_success,"Well, until I figure out how to throw universes at you, \nI think we're done here.","Ei bine, până îmi dau seama cum să arunc universuri spre tine, \ncred că am terminat aici."
+mission_stardodger_fail,Most fun ever.,Cea mai distractivă chestie vreodată.
+mission_kamikaze1_msg1_1,"Oh god, the dinosaurs on that planet have discovered space travel. \nDinosaurs in space? Yeah, we're screwed.","Doamne, dinozaurii de pe planeta aia au descoperit călătoria spațială. \nDinozauri în spațiu? Da, am încurcat-o."
+mission_kamikaze1_msg1_2,"But wait, there is hope! Their shields are vulnerable to asteroids! \nCrash into that planet and save the universe! Timing is everything.","Dar stai, există speranță! Scuturile lor sunt vulnerabile la asteroizi! \nIzbește-te de planeta aia și salvează universul! Momentul ales e esențial."
+mission_kamikaze1_msg2_1,"Heh, looks like they weren't so tough after all. \nBut oh no, another dinosaur planet! Quick, crash into it!","Heh, se pare că până la urmă nu erau chiar așa de tari. \nDar nu, încă o planetă cu dinozauri! Repede, izbește-te de ea!"
+mission_kamikaze1_success,"The universe is safe once again. \nOn behalf of the 10 quadrillion life forms that live here, thank you.",Universul e din nou în siguranță. \nÎți mulțumesc în numele celor 10 biliarde de forme de viață care locuiesc aici.
+mission_kamikaze1_dead,This mission is too important to punish you for death! \nNow get in there and crash into that planet! Timing is everything.,Misiunea asta e prea importantă ca să te pedepsesc dacă mori! \nAcum du-te și izbește-te de planeta aia! Momentul ales e esențial.
+mission_kamikaze2_msg1_1,It turns out the dinosaur planet you destroyed before was just a scout. \nWe have now located the dinosaur home system.,Se pare că planeta dinozaurilor pe care ai distrus-o era doar un cercetaș. \nAcum le-am localizat sistemul natal.
+mission_kamikaze2_msg1_2,Head over to the forward command post. \nI'll have more instructions for you when you get there.,"Îndreaptă-te spre postul de comandă avansat. \nCând ajungi acolo, vei primi alte instrucțiuni."
+mission_kamikaze2_msg2_1,"I'll send in the troops to distract the enemy. \nUse our secret weapon, a dark matter asteroid, to destroy the system.","Voi trimite trupele să distragă inamicul. \nFolosește arma noastră secretă, un asteroid de materie întunecată, pentru a distruge sistemul."
+mission_kamikaze2_msg2_2,"Be careful, it will destroy anything near it when it is destroyed. \nDestroy the dinosaurs, then return to base.","Ai grijă, când va fi distrus va distruge tot ce se află în apropiere. \nDistruge dinozaurii, apoi întoarce-te la bază."
+mission_kamikaze2_msg3_1,"That's it! Now, back to the command post!",Așa! Acum înapoi la postul de comandă!
+mission_kamikaze2_success,"It's over, it's finally over. \nNever will the dinosaurs terrorize asteroid kind again.","S-a terminat, în sfârșit s-a terminat. \nDinozaurii nu vor mai teroriza niciodată asteroizii."
+mission_kamikaze2_dead,This mission is too important to tolerate death. \nCome back when you are ready.,Misiunea asta e prea importantă ca să acceptăm moartea. \nRevino când ești gata.
+mission_bestfriend_message1,Your bestest friend asteroid in the whole wide world is back in town! \nBut they need your help!,Asteroidul care îți e cel mai bun prieten din lume s-a întors! \nDar are nevoie de ajutorul tău!
+mission_bestfriend_message2,Help your friend become a planet. \nIt's the least you can do after all they've done for you in the past.,Ajută-ți prietenul să devină planetă. \nE cel mai puțin pe care îl poți face după tot ce a făcut pentru tine.
+mission_bestfriend_success,You are a true friend.,Ești un prieten adevărat.
+mission_bestfriend_dead,"You've let your bestest friend down. \nBut worse, you've let yourself down...","Ți-ai dezamăgit cel mai bun prieten. \nȘi mai rău, te-ai dezamăgit pe tine..."
+mission_bestfriend_fail2,They trusted you and that is how you repay them... \nYou sir are a monster.,"Avea încredere în tine și uite cum îi răsplătești încrederea... \nEști un monstru, domnule."
+mission_bestfriend_popup,Best Friend Mass:,Masa celui mai bun prieten:
+mission_xenosplanet1_message1,Looks like a group of those pesky white nomads are after you. \nDefend yourself!,Se pare că un grup de nomazi albi și enervanți te urmărește. \nApără-te!
+mission_xenosplanet1_success,You have such sexy beaches. \nNo wonder they want to 'settle' on you...,Ai niște plaje atât de sexy. \nNu-i de mirare că vor să se „stabilească” pe tine...
+mission_xenosplanet1_fail,Looks like they're too rough for you!,Se pare că sunt prea duri pentru tine!
+mission_xenosplanet2_message1,Looks like those ships didn't get the message before. \nWatch out!,Se pare că navele acelea n-au înțeles mesajul de data trecută. \nAi grijă!
+mission_xenosplanet2_success,"Look at you, flaunting your huge... mountains. \nThey can't help it!",Ia uite cum te lauzi cu munții tăi uriași... \nNu se pot abține!
+mission_xenosplanet2_fail,More self-defense classes for you I think!,Cred că mai ai nevoie de lecții de autoapărare!
+mission_xenosplanet3_message1,"Uh oh, those ships are making one last try! \nMake it known that you're already taken!","Vai, navele acelea încearcă încă o dată! \nFă-le să înțeleagă că ești deja luată!"
+mission_xenosplanet3_success,You're a strong independent planet in a star's world! \nNo one's gonna get you down! Well done!,Ești o planetă puternică și independentă într-o lume a stelelor! \nNimeni nu te va doborî! Bravo!
+mission_xenosplanet3_fail,"Annnnd... now you're pregnant. \n... Wait, what?","Șiii... acum ești însărcinată. \n... Stai, ce?"
+mission_duelplanet1_message1,Here is a planet full of skunks. \nI need you to exterminate it.,Iată o planetă plină de sconcși. \nTrebuie s-o exterminezi.
+mission_duelplanet1_success,"And they're dead. \nWhat if I told you that there were no skunks, just cute kitties? \nWould you have still killed them?","Și au murit. \nDacă ți-aș spune că nu erau sconcși, ci doar pisicuțe drăguțe? \nLe-ai fi ucis oricum?"
+mission_duelplanet1_fail,"Oh boy, their stench really got to you.","Vai, duhoarea lor chiar te-a afectat."
+mission_duelplanet1_run,"No need to run, they don't smell that bad.","N-ai de ce să fugi, nu miros chiar așa de rău."
+mission_duelplanet2_message1,"Here's a cute kitty star system. But are they really? \nYou have a choice, destroy the planets or run away.",Iată un sistem stelar plin de pisicuțe drăguțe. Dar chiar sunt drăguțe? \nAi de ales între a distruge planetele și a fugi.
+mission_duelplanet2_msgdestroy,"Did you hear that? What was that? \nSounded like a foul, disgusting skunk dying.",Ai auzit? Ce-a fost asta? \nSuna ca un sconcs scârbos și împuțit care moare.
+mission_duelplanet2_success,"Can you see what the life actually is? I can't. \nIt's whatever you want it to be I guess, you can never find out at this scale. \nExperiment passed.","Vezi ce fel de viață e acolo? Eu nu pot. \nE ce vrei tu să fie, cred, la scara asta nu vei afla niciodată. \nExperiment reușit."
+mission_duelplanet2_fail,Experimental Findings: Inconclusive.,Rezultatele experimentului: neconcludente.
+mission_duelplanet2_save,"You have saved them! \nWell done, you passed the test.","I-ai salvat! \nBravo, ai trecut testul."
+mission_pruning1_message1,This solar system sculpture is over 150 trillion years old. \nIt is a divine example of neo-cosmological design.,Această sculptură a sistemului solar are peste 150 de bilioane de ani. \nEste un exemplu divin de design neocosmologic.
+mission_pruning1_message2,"Clear all the dirty asteroid moons from this piece. \nBut do not touch anything else, not even slightly.","Îndepărtează din această operă toți sateliții-asteroizi murdari. \nDar nu atinge nimic altceva, nici măcar puțin."
+mission_pruning1_success,"Ahh, a priceless piece restored to perfection. \nThe eyes of many will thank you.","Ah, o operă neprețuită, restaurată perfect. \nMulte priviri îți vor mulțumi."
+mission_pruning1_fail,"Now is not the time for your ""suicide"" performance art!",Acum nu e momentul pentru arta ta performativă „sinucigașă”!
+mission_pruning1_fail_destroyed,How could you? Do you have any idea what the restoration bill will be?,Cum ai putut? Ai idee cât va costa restaurarea?
+mission_orbitfixer_message1,I accidentally set up this avant-garde piece wrong. \nAll the orbits need to be going anti-clockwise! Please fix it! \nNo punishment for destroying yourself.,"Am aranjat greșit această operă avangardistă. \nToate obiectele trebuie să orbiteze în sens invers acelor de ceasornic! Repară asta, te rog! \nNu vei fi pedepsit dacă te distrugi."
+mission_orbitfixer_success,Interactive art at its finest. \nThank you for participating.,Artă interactivă în toată splendoarea ei. \nÎți mulțumesc pentru participare.
+mission_orbitfixer_fail,The world has lost its finest beauty at the hands of an oaf.,Lumea și-a pierdut cea mai frumoasă operă din cauza unui neîndemânatic.
+mission_pruning2_message1,"Sigh, some philistine lifeforms are at it again. \nThey have taken residence in one of my finest sculptures.","Of, iar au început formele de viață lipsite de gust. \nS-au instalat într-una dintre cele mai frumoase sculpturi ale mele."
+mission_pruning2_message2,"Quickly, reduce the mass on those planets so no life can live there! \nBut don't destroy or lose anything! This art is irreplaceable!","Repede, redu masa acelor planete ca să nu mai poată exista viață pe ele! \nDar nu distruge și nu pierde nimic! Arta asta e de neînlocuit!"
+mission_pruning2_success,"Ah, simply divine, the work of the gods!","Ah, pur și simplu divin, opera zeilor!"
+mission_pruning2_fail,How droll.,Ce nostim.
+mission_pruning2_fail2,You're one of them aren't you! Fiend! \nAway with you!,"Ești unul dintre ei, nu-i așa! Monstrule! \nPleacă de aici!"
+mission_untouchableplanet_message1,"Good news dude, I've found an audition for you!","Vești bune, amice, ți-am găsit o audiție!"
+mission_untouchableplanet_message2,"But be careful, don't touch anything or your equipment will break! \nDon't worry about ships though, those scorch marks clean easy.","Dar ai grijă, nu atinge nimic sau ți se va strica echipamentul! \nNu-ți face griji pentru nave, urmele de arsuri se curăță ușor."
+mission_untouchableplanet_success,"Alright! You got the gig! You're going to be.... the stage! \nYeah, I know, not the best job, but oh well, better than nothing.","Bine! Ai primit rolul! O să fii... scena! \nDa, știu, nu e cea mai bună slujbă, dar e mai bine decât nimic."
+mission_untouchableplanet_fail,"Come on, we can't present you like that!","Hai, nu te putem prezenta așa!"
+mission_planetdodger_message1,"Right! All is ready, finish reading this message and start the show! \nWatch out for crazy fans though, they might want to get on the stage!","Gata! Totul e pregătit, termină de citit mesajul și începe spectacolul! \nAi grijă la fanii nebuni, s-ar putea să vrea să urce pe scenă!"
+mission_planetdodger_success,"Man, that was so awesome. What a great show. \nNice work.","Omule, a fost grozav. Ce spectacol minunat. \nBravo."
+mission_planetdodger_fail,"Oh come on, it was just getting good! It's ruined now...","Hai, abia începea să fie interesant! Acum e totul stricat..."
+mission_duelstar2_message1,"Okay kid, think you can be the champ? \nTake down this star system. Lets see what you can do.","Bine, puștiule, crezi că poți fi campionul? \nÎnvinge sistemul ăsta stelar. Să vedem ce poți."
+mission_duelstar2_success,"You have your first victory. But don't get cocky, long road ahead.","Ai prima victorie. Dar nu te îngâmfa, mai ai drum lung."
+mission_duelstar2_fail,That's what I thought.,Așa mă gândeam și eu.
+mission_duelstar2_run,You'll never become the champ by running kid.,"N-o să devii niciodată campion fugind, puștiule."
+mission_duelstar3_message1,"Time to go pro, here's your first professional bout. \nMake me proud kid.","E timpul să treci la profesioniști, iată prima ta luptă profesionistă. \nFă-mă să fiu mândru de tine, puștiule."
+mission_duelstar3_success,"Well, you've nearly topped the charts in your weight division. \nNearly...","Ei bine, aproape ai ajuns în fruntea clasamentului la categoria ta de greutate. \nAproape..."
+mission_duelstar3_fail,"Eh, don't worry about it kid. \nNo one can see your failure in the black.","Eh, nu-ți face griji, puștiule. \nNimeni nu-ți vede eșecul în întuneric."
+mission_duelstar3_run,"Yeah, go on, keep running... coward.","Da, hai, continuă să fugi... lașule."
+mission_duelstar4_message1,"Well kid, this is it. Fighting the champion. \nYou think you got what it takes?","Ei bine, puștiule, a venit momentul. Lupți cu campionul. \nCrezi că ai ce-ți trebuie?"
+mission_duelstar4_success,All hail the new champion!,Trăiască noul campion!
+mission_duelstar4_fail,You were never gonna win kid. Glad I put money on the other guy.,"Oricum n-aveai să câștigi, puștiule. Bine că am pariat pe celălalt."
+mission_duelstar4_run,You are a disgrace to the sport. \nWinners don't run.,Ești o rușine pentru sport. \nÎnvingătorii nu fug.
+mission_xenosstar1_message1,"Watch out, ALIENS!!!!!!!","Atenție, EXTRATEREȘTRI!!!!!!!"
+mission_xenosstar1_success,"Phew, that was close. Are they even aliens? I dunno.","Pfu, a fost cât pe ce. Sunt măcar extratereștri? Nu știu."
+mission_xenosstar1_fail,They got you.,Te-au prins.
+mission_xenosstar2_message1,More aliens! They're probably after your resources!,Mai mulți extratereștri! Probabil vor resursele tale!
+mission_xenosstar2_success,Mission Accomplished.,Misiune îndeplinită.
+mission_xenosstar2_fail,Looks like those missiles got to you.,Se pare că rachetele acelea te-au nimerit.
+mission_xenosstar3_message1,"Wait, the war isn't over! Here they come again!","Stai, războiul nu s-a terminat! Iată că vin din nou!"
+mission_xenosstar3_success,"Well, all the aliens are dead. Is that what peace is? \nOh well, whatever works.","Ei bine, toți extratereștrii sunt morți. Asta înseamnă pace? \nÎn fine, dacă merge..."
+mission_xenosstar3_fail,You give in far too easily.,Cedezi mult prea ușor.
+mission_lifeprotector1_msg1_1,You wish to join the Brethren of the Holy Hole? \nYour first task is that of the missionary.,Vrei să te alături Frăției Găurii Sfinte? \nPrima ta sarcină este cea de misionar.
+mission_lifeprotector1_msg1_2,Convert this small planet by showing you can protect it. \nGo find it now.,Convertește această mică planetă arătându-i că o poți proteja. \nGăsește-o acum.
+mission_lifeprotector1_msg2_1,"Protect that planet, brother star! \nShow it why it should trust you!","Protejează planeta aceea, frate stea! \nArată-i de ce ar trebui să aibă încredere în tine!"
+mission_lifeprotector1_success,You have shown why your way is the righteous way. \nMany a planet will flock to you!,Ai arătat de ce calea ta este cea dreaptă. \nMulte planete ți se vor alătura!
+mission_lifeprotector1_fail,"That is not how you show strength, brother...","Nu așa îți arăți puterea, frate…"
+mission_lifeprotector1_deadplanet,How can you be trusted with followers if you cannot protect just one?,Cum ți-am putea încredința discipoli dacă nu poți proteja nici măcar unul?
+mission_untouchablestar_msg1_1,You will need to have at least 4 planet followers \nbefore you can start this mission. Collect them now or abort.,Trebuie să ai cel puțin 4 planete adepte înainte de a începe această misiune. \nAdună-le acum sau renunță.
+mission_untouchablestar_msg2_1,"Your next test brother star, is that of the pilgrimage. \nYou must travel to far off places and protect your followers.","Următoarea ta încercare, frate stea, este pelerinajul. \nTrebuie să călătorești în locuri îndepărtate și să-ți protejezi adepții."
+mission_untouchablestar_msg2_2,"Don't let any asteroids, planets or stars collide with your system. \nIf you ever have less than 4 planet followers, you will fail.","Nu lăsa niciun asteroid, nicio planetă și nicio stea să se ciocnească de sistemul tău. \nDacă numărul planetelor adepte scade vreodată sub 4, vei pierde."
+mission_untouchablestar_success,You have protected your followers and made it to the destination. \nYou have done well brother.,"Ți-ai protejat adepții și ai ajuns la destinație. \nTe-ai descurcat bine, frate."
+mission_untouchablestar_success10,You managed to protect 10 followers! Remarkable! \nThe holy hole has rewarded you by blessing your followers.,Ai reușit să protejezi 10 adepți! Remarcabil! \nGaura Sfântă te-a răsplătit binecuvântându-ți adepții.
+mission_untouchablestar_fail,"You must protect your followers brother, do not let harm come to them!","Trebuie să-ți protejezi adepții, frate. Nu lăsa să li se întâmple nimic rău!"
+mission_untouchablestar_failmany,Do not attempt to protect more followers than you are able! \nYou are not strong enough to protect so many!,Nu încerca să protejezi mai mulți adepți decât ești în stare! \nNu ești destul de puternic ca să protejezi atât de mulți!
+mission_untouchablestar_lostplanet,You need at least 4 followers to complete this mission!,Ai nevoie de cel puțin 4 adepți pentru a termina misiunea!
+mission_stripperstar_message1,You have shown yourself to be worthy. You may now meet the holy hole. \nHonor it by feeding it 6 of your followers. \nYou may need to convert more.,Ai dovedit că ești vrednic. Acum poți întâlni Gaura Sfântă. \nCinstește-o dându-i 6 dintre adepții tăi drept hrană. \nPoate va trebui să mai convertești câțiva.
+mission_stripperstar_success,"Your sacrifices have been accepted. \nYou have passed all the tests, brother star. Welcome.","Sacrificiile tale au fost acceptate. \nAi trecut toate încercările, frate stea. Bun venit."
+mission_stripperstar_fail,You dare fail in front of your god? \nFor shame...,Îndrăznești să dai greș în fața zeului tău? \nCe rușine…
+mission_stripperstar_fail_hole,........................................................... \n............................................................ \n..............................................................,........................................................... \n............................................................ \n..............................................................
+mission_stripperstar_fail_suck,Do not get too close to our god! His power will consume you!,Nu te apropia prea mult de zeul nostru! Puterea lui te va mistui!
+mission_stripperstar_popup,Sacrifices:,Sacrificii:
+mission_planetstealer1_msg1_1,I'm planning a big heist and I need you to get something for me. \nA guard has a security swipe card planet that we need.,Plănuiesc o mare lovitură și am nevoie să-mi aduci ceva. \nUn paznic are o planetă pe post de cartelă de acces de care avem nevoie.
+mission_planetstealer1_msg1_2,You'll need to take the swipe card planet quickly. \nAs soon as you take it they'll send in backup.,"Va trebui să iei repede planeta care servește drept cartelă de acces. \nImediat ce o iei, vor trimite întăriri."
+mission_planetstealer1_msg2_1,Yes! Now quickly bring it to our scanning facility!,Da! Acum du-o repede la centrul nostru de scanare!
+mission_planetstealer1_msg3_1,"Well, you've destroyed all the security. \nNow hurry up!","Ei bine, ai distrus toate forțele de pază. \nAcum grăbește-te!"
+mission_planetstealer1_success,"Great work, we have what we needed. \nWe'll be in touch.","Bravo, avem ce ne trebuia. \nVom ține legătura."
+mission_planetstealer1_fail_dead,"Oh well, at least replacing you will be easy.","Ei bine, cel puțin va fi ușor să te înlocuim."
+mission_planetstealer1_fail_swipe,You see that thing that you did just there... \nDon't do it again...,Vezi ce tocmai ai făcut… \nSă nu mai faci asta…
+mission_planetstealer1_fail_lost,Be careful with it! You must have it in orbit!,Ai grijă de ea! Trebuie s-o ții pe orbită!
+mission_planetstealer1_fail_lostcom,"Where is it? You don't have it.... \nLook, just get another swipe card later...","Unde e? Nu o ai… \nBine, găsește mai târziu altă cartelă de acces…"
+mission_planetstealer2_msg1_1,That swipe card planet has given us access to the security center. \nWe will need those passwords and instructions to get any further.,Planeta care servea drept cartelă de acces ne-a permis să intrăm în centrul de securitate. \nNe trebuie parolele și instrucțiunile ca să mergem mai departe.
+mission_planetstealer2_msg1_2,Planets orbiting stars around here have some sort of security mainframe. \nGet any 3 stolen planets in orbit and we'll have all the data we need.,Planetele care orbitează stelele de aici au un fel de sistem central de securitate. \nPune pe orbită oricare 3 planete furate și vom avea toate datele necesare.
+mission_planetstealer2_success,"Excellent, that's what we needed. The team is all clear to go. \nWe'll need you again soon when we need to escape.","Excelent, asta ne trebuia. Echipa e gata de plecare. \nVom avea din nou nevoie de tine în curând, când va trebui să scăpăm."
+mission_planetstealer2_fail_dead,You've let the team down.,Ai dezamăgit echipa.
+mission_planetstealer2_popup,Stolen Planets:,Planete furate:
+mission_getaway_message1,"Target has been successfully secured, but this place is alarmed. \nThe police will get here fast, so you'll need to evade them. \nDon't get lost or destroyed!","Ținta a fost securizată, dar aici s-a declanșat alarma. \nPoliția va ajunge repede, așa că va trebui s-o eviți. \nNu te rătăci și nu te lăsa distrus!"
+mission_getaway_success,That's it! We've escaped!! \nWE DID IT DUDE!!!! WE DID IT!!!!!!,"Asta e! Am scăpat!! \nAM REUȘIT, OMULE!!!! AM REUȘIT!!!!!!"
+mission_getaway_fail,Great.... we've been caught and arrested.... \nIn a few billion years when we've served our jail time we'll try again...,"Minunat… Am fost prinși și arestați… \nPeste câteva miliarde de ani, după ce ne ispășim pedeapsa, mai încercăm…"
+mission_getaway_offroad,"You've evaded them, I guess, but now we're totally lost. \n.........","Le-ai scăpat, cred, dar acum suntem complet rătăciți. \n........."
+mission_finalbossmessage_message1,"Well bugger me, you've done all my tasks.","Ei bine, ai îndeplinit toate sarcinile mele."
+mission_finalbossmessage_message2,As a reward I can give you special god powers!,"Drept răsplată, îți pot da puteri divine speciale!"
+mission_finalbossmessage_message3,Just step on over to my office and I'll sort you out.,Treci pe la biroul meu și rezolv eu.
+mission_finalbossmessage_message4,You'll need to be a star first though. \nOnly works for stars.,Dar mai întâi trebuie să fii o stea. \nFuncționează doar pentru stele.
+mission_finalboss_msg1_1,Yeah.... Turns out giving you special god powers is a lot of paperwork...... \nInstead I'll just destroy you. Easier for us both I'd say.,Da… Se pare că pentru a-ți da puteri divine speciale trebuie completată multă hârțogăraie… \nMai bine te distrug. E mai simplu pentru amândoi.
+mission_finalboss_msg2_1,"Ha, you won't get anywhere doing that!","Ha, așa nu ajungi nicăieri!"
+mission_finalboss_msg2_2,"Pfft, I didn't even need that star. It was holding me back.","Pff, oricum nu aveam nevoie de steaua aia. Doar mă ținea pe loc."
+mission_finalboss_msg2_3,sif,De parcă!
+mission_finalboss_msg2_4,"Hey, look over there! Squirrel nuggets!","Hei, uite acolo! Nuggets de veveriță!"
+mission_finalboss_msg2_5,Stop that!,Nu mai face asta!
+mission_finalboss_msg2_6,Uh oh.,Aoleu.
+mission_finalboss_fail,"Sorry, my office isn't open to the dead.","Scuze, biroul meu nu e deschis pentru morți."
+mission_finalboss_fail2,Running away scared are we? Ha ha ha ha.,"Fugi de frică, așa-i? Ha ha ha ha."
+mission_finalboss_abort,Lame.,Penibil.
+mission_finalboss_cheat,No cheating!,Fără trișat!
+challenges_title,Challenge Missions:,Misiuni de provocare:
+challenges_secondtitle,Previous Challenge:,Provocarea precedentă:
+challenges_asteroid,Asteroid Challenges,Provocări cu asteroizi
+challenges_planet,Planet Challenges,Provocări cu planete
+challenges_star,Star Challenges,Provocări cu stele
+challenges_multistar,Multi-Star Challenges,Provocări cu sisteme cu mai multe stele
+challenges_blackhole,Black Hole Challenges,Provocări cu găuri negre
+challenges_god,God Challenges,Provocări divine
+challenges_dark,???? Challenges,Provocări ????
+challenges_asteroid_lock,You need to have played as an asteroid first.,Mai întâi trebuie să fi jucat ca asteroid.
+challenges_planet_lock,You need to have played as a planet first.,Mai întâi trebuie să fi jucat ca planetă.
+challenges_star_lock,You need to have played as a star first.,Mai întâi trebuie să fi jucat ca stea.
+challenges_multistar_lock,You need to have played as a multi-star first.,Mai întâi trebuie să fi jucat ca sistem cu mai multe stele.
+challenges_blackhole_lock,You need to have played as a black hole first.,Mai întâi trebuie să fi jucat ca gaură neagră.
+challenges_god_lock,You need to unlock god options first.,Mai întâi trebuie să deblochezi opțiunile divine.
+challenges_dark_lock,You need to beat the story missions without god options first.,Mai întâi trebuie să termini misiunile de poveste fără opțiuni divine.
+challenges_asteroid_title,Asteroid Challenges:,Provocări cu asteroizi:
+challenges_planet_title,Planet Challenges:,Provocări cu planete:
+challenges_star_title,Star Challenges:,Provocări cu stele:
+challenges_multistar_title,Multi-Star Challenges:,Provocări cu sisteme cu mai multe stele:
+challenges_blackhole_title,Black Hole Challenges:,Provocări cu găuri negre:
+challenges_god_title,God Challenges:,Provocări divine:
+challenges_dark_title,Dark Matter Challenges:,Provocări cu materie întunecată:
+challenges_description,Challenges are special scenarios with custom starting systems. \nYou will respawn back as your original system when done. \nGod Options will be ignored.,Provocările sunt scenarii speciale cu sisteme inițiale personalizate. \nLa final vei reveni la sistemul tău inițial. \nOpțiunile divine vor fi ignorate.
+challenges_easy,Easy:,Ușor:
+challenges_medium,Medium:,Mediu:
+challenges_hard,Hard:,Greu:
+challenges_best,Best:,Cel mai bun:
+challenges_incomplete,Incomplete,Incomplet
+challenges_popup,\nAre you sure you want to start this challenge?,\nSigur vrei să începi această provocare?
+challenges_alreadyinmission,You are already playing a mission! \nFinish or abort it first! (See 'Controls').,Participi deja la o misiune! \nTermin-o sau abandoneaz-o mai întâi! (Vezi „Comenzi”.)
+challenges_denied,Cannot play challenge missions at this time.,Nu poți juca misiuni de provocare acum.
+challenges_triedtosetphysicspopup,Cannot adjust god options during a Challenge Mission.,Nu poți modifica opțiunile divine în timpul unei misiuni de provocare.
+challenges_newhighscore,New High Score!,Un nou record!
+challenges_latestscore,Latest Score:,Ultimul scor:
+challenges_latestfail,Fail,Eșec
+challenges_abort,Challenge mission aborted. \nRespawning to original player state.,Misiunea de provocare a fost abandonată. \nRevii la starea inițială a jucătorului.
+challenges_respawn,Manual respawn activated. \nChallenge mission aborted.,Reapariția manuală a fost activată. \nMisiunea de provocare a fost abandonată.
+challenges_destroyed,Player destroyed. Mission failed.,Jucătorul a fost distrus. Misiune eșuată.
+challenges_controlchange,No cheating! Stay as the object you started as.,Fără trișat! Păstrează forma de la început.
+challenges_pass,Challenge mission passed!,Misiune de provocare reușită!
+challenge_units_hits,Hits,Lovituri
+challenge_units_stolen,Stolen,Furate
+challenge_units_time,Time,Timp
+challenge_units_timeleft,Time Left,Timp rămas
+challenge_units_kills,Kills,Eliminări
+challenge_units_damage,Damage,Daune
+challenge_units_collisions,Collisions,Coliziuni
+challenge_units_points,Points,Puncte
+challenge_cantleavecircle,You can't leave the circle! Mission failed.,Nu poți ieși din cerc! Misiune eșuată.
+challenge_concertencore_name,Concert Encore,Bis la concert
+challenge_concertencore_description,The fans demand an encore! Try and take as few hits as possible!,Fanii cer un bis! Încearcă să primești cât mai puține lovituri!
+challenge_concertencore_unlock,Beat the story mission 'Concert' to unlock this challenge!,Termină misiunea de poveste „Concert” pentru a debloca această provocare!
+challenge_planetsurvival_name,Planet Survival,Supraviețuire planetară
+challenge_planetsurvival_description,Get as many nomad kills as you can in 60 seconds!,Elimină cât mai mulți nomazi în 60 de secunde!
+challenge_stayyoung_name,Stay Young,Rămâi tânăr
+challenge_stayyoung_description,Don't grow into a planet for as long as possible! \nDon't leave the circle!,Rămâi cât mai mult timp fără să crești până la stadiul de planetă! \nNu ieși din cerc!
+challenge_planetstealer_name,Planet Stealer,Hoț de planete
+challenge_planetstealer_description,"Explore and steal as many planets as you can from other stars. \nAs soon as you lose a stolen planet, challenge over. \nNo collision damage.","Explorează și fură cât mai multe planete de la alte stele. \nDe îndată ce pierzi o planetă furată, provocarea se termină. \nFără daune din coliziuni."
+challenge_getawayagain_name,Getaway Again,Iar în scăpare
+challenge_getawayagain_description,Getaway time again! Try to take as little damage as possible!,Iar e vremea să scapi! Încearcă să suferi cât mai puține daune!
+challenge_getawayagain_unlock,Beat the story mission 'Heist' to unlock this challenge!,Termină misiunea de poveste „Jaf” pentru a debloca această provocare!
+challenge_darkdodger_name,Dark Dodger,Evită materia întunecată
+challenge_darkdodger_description,Avoid the dark matter asteroids for as long as possible. \nDon't leave the circle!,Evită asteroizii din materie întunecată cât mai mult timp. \nNu ieși din cerc!
+challenge_atom_name,Atom,Atom
+challenge_atom_description,Knock the red planets out of the circle. \nKeep the blue planets in the circle. \nNo collision damage.,Scoate planetele roșii din cerc. \nȚine planetele albastre în cerc. \nFără daune din coliziuni.
+challenge_atom_fail,Don't let the blue planet out of the circle!,Nu lăsa planeta albastră să iasă din cerc!
+challenge_slingshot_name,Slingshot,Praștie gravitațională
+challenge_slingshot_description,Travel outwards through a sea of black holes.,Călătorește spre exterior printr-o mare de găuri negre.
+challenge_starduel_name,Chaos Duel,Duel haotic
+challenge_starduel_description,A duel of epic proportions. \nDestroy the opposing system in the fastest possible time.,Un duel de proporții epice. \nDistruge sistemul advers cât mai repede.
+challenge_geometry_name,Zombie Geometry,Geometrie zombi
+challenge_geometry_description,Survive as long as you can.,Supraviețuiește cât mai mult.
+challenge_snowfight_name,Snowball Fight,Bătaie cu bulgări de zăpadă
+challenge_snowfight_description,Gain a point by hitting the enemy star with an ice planet. \nLose a point if you get hit by an ice planet! \nFinishes when either star loses all their planets.,Câștigă un punct lovind steaua adversă cu o planetă de gheață. \nPierzi un punct dacă ești lovit de o planetă de gheață! \nSe termină când una dintre stele își pierde toate planetele.
+challenge_snowfight_run,Don't run away!,Nu fugi!
+challenge_snowfight_destroy,That's just not sporting now is it.,"Asta nu prea e sportiv, nu-i așa?"
+objective_supremacy_name,Supremacy,Supremație
+objective_supremacy_description,As a star have an orbiting life planet with 100 kills.,"Ca stea, ai pe orbită o planetă cu viață care are 100 de eliminări."
+objective_asteroidnursery_name,Asteroid Nursery,Creșă de asteroizi
+objective_asteroidnursery_description,Have 15 asteroid moons around your planet.,Ai 15 asteroizi sateliți în jurul planetei tale.
+objective_bigcrunch_name,Big Crunch,Marea Contracție
+objective_bigcrunch_description,Grow so large you absorb the whole universe.,Crește atât de mult încât să înghiți întregul univers.
+objective_betrayal_name,Betrayal,Trădare
+objective_betrayal_description,Grow to a black hole from a multi star system.,Crește de la un sistem cu mai multe stele până la o gaură neagră.
+objective_entity_name,The Entity,Entitatea
+objective_entity_description,What is the entity?,Ce este entitatea?
+objective_superclock_name,Super Clock,Superceas
+objective_superclock_description,Get 10 planets in your system orbiting clockwise.,Adună în sistemul tău 10 planete care orbitează în sensul acelor de ceasornic.
+objective_overcrowding_name,Overcrowding,Supraaglomerare
+objective_overcrowding_description,Get the maximum possible life in your system.,Adună cantitatea maximă posibilă de viață în sistemul tău.
+objective_elite_name,Elite,Elita
+objective_elite_description,Make a 6 star system.,Creează un sistem cu 6 stele.
+objective_speedcycle_name,Speed Cycle,Ciclu rapid
+objective_speedcycle_description,Go from Big Bang to Big Crunch in under 20 minutes. No god options or respawning in a menu.,Treci de la Big Bang la Marea Contracție în mai puțin de 20 de minute. Fără opțiuni divine sau reapariție din meniu.
+objective_flyingblind_name,Flying Blind,Zbor pe nevăzute
+objective_flyingblind_description,Go from a brand new black hole to Big Crunch without dying or respawning. No god options.,Ajungi de la o gaură neagră nou formată la Marea Contracție fără să mori sau să reapari. Fără opțiuni divine.
+objective_gentle_name,Gentle But Firm,"Blând, dar ferm"
+objective_gentle_description,"Complete the 2nd part of the ""Fine Art"" mission without dying and without evolved life on your planet or god options.","Termină partea a doua a misiunii „Arte frumoase” fără să mori, fără viață evoluată pe planetă și fără opțiuni divine."
+objective_ninja_name,Ninja,Ninja
+objective_ninja_description,"Complete each of the ""Assassin"" mission parts without dying and no god options.",Termină fiecare parte a misiunii „Asasin” fără să mori și fără opțiuni divine.
+objective_igotthis_name,I Got This,Mă descurc
+objective_igotthis_description,"Kill all the attacking ships in the first part of the ""Heist"" mission before completing it. No god options.",Distruge toate navele atacatoare din prima parte a misiunii „Jaf” înainte de a o termina. Fără opțiuni divine.
+objective_hoboStar_name,Hobo Star,Stea vagabondă
+objective_hoboStar_description,"Start the 3rd part of the ""Duel"" mission as a single star, no planets, no god options and beat it in under 3 minutes.","Începe partea a treia a misiunii „Duel” ca o singură stea, fără planete și fără opțiuni divine, și termin-o în mai puțin de 3 minute."
+objective_imlate_name,I'm Late!,Am întârziat!
+objective_imlate_description,"Complete the first part of the ""Concert"" mission in under 1 minute and with no god options.",Termină prima parte a misiunii „Concert” în mai puțin de 1 minut și fără opțiuni divine.
+objective_phantom_name,Planetary Soloist,Solist planetar
+objective_phantom_description,"Complete the second part of the ""Concert"" mission with no evolved life on your planet and with no god options.",Termină partea a doua a misiunii „Concert” fără viață evoluată pe planetă și fără opțiuni divine.
+objective_kitties_name,Why did you kill me?,De ce m-ai omorât?
+objective_kitties_description,Why?,De ce?
+objective_lost_name,Get Lost,Dispari
+objective_lost_description,Get Lost.,Dispari.
+objective_grindstar_name,Grind Star,Stea perseverentă
+objective_grindstar_description,Make a 40 star system.,Creează un sistem cu 40 de stele.
+objective_idontsuck_name,"Dude, I Don't Suck!","Omule, nu sunt jalnic!"
+objective_idontsuck_description,Beat all the missions without using God options.,Termină toate misiunile fără să folosești opțiunile divine.
+objective_darkchampion_name,Dark Champion,Campionul întunericului
+objective_darkchampion_description,Beat the final boss as a dark matter star. No god options.,Învinge șeful final ca stea din materie întunecată. Fără opțiuni divine.
+objective_masterthief_name,Master Thief,Maestrul hoților
+objective_masterthief_description,"Steal 10 planets on the ""Planet Stealer"" challenge mission.",Fură 10 planete în provocarea „Hoț de planete”.
+objective_challengenovice_name,Challenge Novice,Novice în provocări
+objective_challengenovice_description,Complete every challenge mission with any score.,Termină fiecare misiune de provocare cu orice scor.
+objective_challengepro_name,Challenge Pro,Profesionist în provocări
+objective_challengepro_description,Complete every challenge mission with a hard level score.,Termină fiecare misiune de provocare cu un scor de nivel greu.
+objective_snowfight_name,Snowflake Star,Stea fulg de nea
+objective_snowfight_description,"Get 4 points in the star challenge mission ""Snowball Fight"".",Obține 4 puncte în misiunea de provocare stelară „Bătaie cu bulgări de zăpadă”.
+stat_time_name,Play Time,Timp de joc
+stat_traveldistance_name,Distance Travelled,Distanță parcursă
+stat_asteroidsdestroyed_name,Asteroids Destroyed,Asteroizi distruși
+stat_planetsdestroyed_name,Planets Destroyed,Planete distruse
+stat_starsdestroyed_name,Stars Destroyed,Stele distruse
+stat_shipsdestroyedbyyourlife_name,Ships Destroyed by Your Life,Nave distruse de formele tale de viață
+stat_mostasteroidsaroundplanet_name,Most Asteroids Around your Planet,Cei mai mulți asteroizi în jurul planetei tale
+stat_fastestspeedcycle_name,Fastest Speed Cycle Time,Cel mai scurt timp al ciclului rapid
+stat_largestMultiStarSystem_name,Largest Multi-Star System,Cel mai mare sistem cu mai multe stele

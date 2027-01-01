@@ -46,3 +46,5 @@ v003 更新了双语说明和安装指南。游戏补丁文件保持不变，上
 如发现翻译或显示问题，请注明补丁版本、Windows 构建版本、显卡型号和游戏中的具体位置。若方便，请附上截图和对应的原文。
 
 [GitHub Issues](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/issues)
+
+如果安装了多个语言包，请在现有的 AvailableLanguages 设置行中用英文逗号分隔语言代码，例如 AvailableLanguages=en, fr, de, zh（前提是法语、德语也已安装）。保留 en 和其他已安装的语言代码。简体中文与繁体中文（台湾）共用 zh 及 strung.zh.txt，因此一次只能安装一种中文版本。不同的自定义字体包会覆盖相同的四个 Venus 字体文件；请勿混用未经兼容性验证的字体包，切换前先恢复原始字体。

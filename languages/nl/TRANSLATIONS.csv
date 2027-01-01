@@ -1,0 +1,570 @@
+key,english,translation
+menu_back,Back,Terug
+menu_okay,OK,OK
+menu_confirm,Confirm,Bevestigen
+menu_cancel,Cancel,Annuleren
+menu_complete,Complete,Voltooid
+menu_incomplete,Incomplete,Onvoltooid
+menu_continue,Continue,Doorgaan
+menu_exit,Exit,Afsluiten
+menu_applyandexit,Apply Settings and Exit,Instellingen toepassen en afsluiten
+menu_notdemo,Not available in demo.,Niet beschikbaar in de demo.
+menu_start,Start,Starten
+message_select,<Enter> -,<Enter> -
+message_cancel,<Esc> -,<Esc> -
+message_selectx,<A> -,<A> -
+message_cancelx,<B> -,<B> -
+message_selectt,Tap -,Tik -
+message_cancelt,Tap -,Tik -
+message_demosave,Progress cannot be saved in the demo version.,In de demoversie kun je je voortgang niet opslaan.
+missions_timeremaining,Time Remaining:,Resterende tijd:
+missions_distancetravelled,Distance Travelled:,Afgelegde afstand:
+missions_timepopup_over,Mission Time:,Missietijd:
+missions_timepopup_under,{0} mins {1} secs,{0} min {1} sec
+missions_speedcycle_over,Speed Cycle Time:,Tijd van de snelheidscyclus:
+missions_introcutscene,"If you wish to make an apple pie from scratch, \nyou must first invent the universe. \n                                                                   - Carl Sagan","Als je helemaal zelf een appeltaart wilt maken, moet je eerst het universum uitvinden. \n \n- Carl Sagan"
+missions_godmodeunlocked_1_1,God Options are now fully unlocked.,De godopties zijn nu volledig ontgrendeld.
+missions_godmodeunlocked_1_2,God Options are now almost fully unlocked. \nTo unlock Dark Matter beat the game without god options!,De godopties zijn nu bijna volledig ontgrendeld. \nVoltooi het spel zonder godopties om donkere materie te ontgrendelen!
+missions_godmodeunlocked_2,Need something to do? Try to get all the achievements. \nSee how large you can grow a multi-star system! \nPlenty of Challenge Missions to beat!,Nog iets te doen nodig? Probeer alle prestaties te behalen. \nKijk hoe groot je een stelsel met meerdere sterren kunt maken! \nEr zijn genoeg uitdagingsmissies om te voltooien!
+missions_godmodeunlocked_2x,Need something to do? Try to get all the awards. Some are very tough. \nSee how large you can grow a multi-star system! \nPlenty of Challenge Missions to beat!,Nog iets te doen nodig? Probeer alle prijzen te behalen. Sommige zijn erg moeilijk. \nKijk hoe groot je een stelsel met meerdere sterren kunt maken! \nEr zijn genoeg uitdagingsmissies om te voltooien!
+missions_godmodeunlocked_cheat,Try completing all the missions without god options! \nThen you'll unlock dark matter in the God Options menu.,Probeer alle missies zonder godopties te voltooien! \nDan ontgrendel je donkere materie in het menu Godopties.
+missions_godmodeunlocked_cheatbeaten,Dark Matter now unlocked in God Options.,Donkere materie is nu ontgrendeld bij de godopties.
+missions_bigcrunch,"You haven't finished you know, I still have tasks for you to do. \nDo you still want to be a god like me? Prove it. Beat my missions.","Je bent nog niet klaar, weet je. Ik heb nog taken voor je. \nWil je nog steeds een god worden zoals ik? Bewijs het. Voltooi mijn missies."
+splash_pc,Press <ENTER> or <START>,Druk op <ENTER> of <START>
+splash_xbox,Press <START>,Druk op <START>
+splash_tablet,Tap to START,Tik om te starten
+splash_tabletdemo,Tap to START Demo,Tik om de demo te starten
+safemode_message,"Safe Mode: \nIf the game crashed after the title screen, use safe mode. \nIt will reduce performance, but is otherwise is no different from normal mode.","Veilige modus: \nGebruik de veilige modus als het spel na het titelscherm vastliep. \nDe prestaties zijn lager, maar verder is deze modus gelijk aan de normale modus."
+safemode_activate,Activate Safe Mode,Veilige modus activeren
+safemode_deactivate,Deactivate Safe Mode,Veilige modus deactiveren
+safemode_on,Safe Mode: On,Veilige modus: aan
+safemode_off,Safe Mode: Off,Veilige modus: uit
+safemode_description,Game not working? Tap here,Werkt het spel niet? Tik hier
+pause_return,Return To Game,Terug naar het spel
+pause_missions,Missions - Story,Missies - Verhaal
+pause_challenge,Missions - Challenges,Missies - Uitdagingen
+pause_savedsystems,Saved Systems,Opgeslagen stelsels
+pause_basicrespawn,Basic Respawn,Basisrespawn
+pause_objectives,Achievements,Prestaties
+pause_objectivesx,Awards,Prijzen
+pause_purchase,Get Full Version,Volledige versie verkrijgen
+pause_controls,Controls,Besturing
+pause_physics,God Options,Godopties
+pause_options,Options,Opties
+pause_exit,Save and Exit,Opslaan en afsluiten
+pause_save,Save Progress,Voortgang opslaan
+pause_stats,Stats:,Statistieken:
+pause_statstime,{0} hours {1} mins,{0} uur {1} min
+pause_godon,God Options are Active,Godopties zijn actief
+pause_darkon,Dark Matter is Active,Donkere materie is actief
+pause_credits1,Created and Developed by:,Gemaakt en ontwikkeld door:
+pause_credits2,Music and Sounds by:,Muziek en geluiden door:
+pause_cannotrespawn,Cannot respawn at this time.,Je kunt nu niet opnieuw verschijnen.
+pause_areyousure,Are you sure you want to exit? \nYour current system will be saved.,Weet je zeker dat je wilt afsluiten? \nJe huidige stelsel wordt opgeslagen.
+pause_saveandexit,Save and Exit,Opslaan en afsluiten
+pause_saveprogress,Progress has been saved. \nYou can now exit the game.,Je voortgang is opgeslagen. \nJe kunt het spel nu afsluiten.
+pause_areyouxboxnoprofile,You need to sign back into your account on this controller to save. \nYou can either exit without saving or sign in.,Je moet je met deze controller opnieuw bij je account aanmelden om op te slaan. \nJe kunt afsluiten zonder op te slaan of je aanmelden.
+pause_exittrial,Progress is not saved during the demo version. \nAre you sure you want to exit?,In de demoversie wordt je voortgang niet opgeslagen. \nWeet je zeker dat je wilt afsluiten?
+pause_savetrial,Progress is not saved during the demo version.,In de demoversie wordt je voortgang niet opgeslagen.
+pause_exitnosave,Exit without Saving,Afsluiten zonder op te slaan
+pause_xboxtrialfail,You must be signed in to Xbox LIVE \nand be allowed to purchase games.,Je moet zijn aangemeld bij Xbox LIVE \nen toestemming hebben om spellen te kopen.
+pause_xboxsignin,Sign In,Aanmelden
+basicrespawn_title,Select an Object to respawn as:,Kies als welk object je opnieuw wilt verschijnen:
+basicrespawn_needunlock,You must play as the object ingame to unlock it.,Je moet eerst in het spel als dit object hebben gespeeld om het te ontgrendelen.
+controls_title,Controls:,Besturing:
+controls_movement,Movement:,Bewegen:
+controls_absorb,Absorb Smallest Object:,Kleinste object absorberen:
+controls_asteroid,Absorb All Asteroids:,Alle asteroïden absorberen:
+controls_planet,Absorb Selected Planet:,Geselecteerde planeet absorberen:
+controls_toggleinterface,Toggle Interface:,Interface tonen of verbergen:
+controls_interfaceup,Cycle Interface Up:,Omhoog door de interface bladeren:
+controls_interfacedown,Cycle Interface Down:,Omlaag door de interface bladeren:
+controls_abort,Abort Mission:,Missie afbreken:
+options_title,Options:,Opties:
+options_fullscreen,Fullscreen,Volledig scherm
+options_windowed,Windowed,Venster
+options_borderless,Borderless Windowed,Randloos venster
+options_resolution,Resolution,Resolutie
+options_displaymode,Display Mode,Weergavemodus
+options_musicvolume,Music Volume,Muziekvolume
+options_soundvolume,Effects Volume,Effectvolume
+options_rumble,Controller Rumble,Controllertrillingen
+options_language,Language,Taal
+options_tutorials,Reset Tutorials,Tutorials opnieuw instellen
+options_clearall,Clear All Data,Alle gegevens wissen
+options_clearmissions,Clear All Story Mission Progress,Alle voortgang van verhaalmissies wissen
+options_god,Special Options,Speciale opties
+options_relative,Virtual Gamepad,Virtuele gamepad
+options_orientation,Orientation,Oriëntatie
+options_scaling,Interface Scaling,Interfaceschaal
+options_rumble1,On,Aan
+options_rumble2,Off,Uit
+options_relative0,None,Geen
+options_relative1,Left,Links
+options_relative2,Right,Rechts
+options_resolution_description,Automatic will set the resolution to your current monitor resolution. \nThis is the recommended setting unless you are having performance issues.,Automatisch stelt de resolutie in op die van je monitor. \nDit wordt aanbevolen tenzij je prestatieproblemen ondervindt.
+options_displaymode_description,,
+options_musicvolume_description,,
+options_soundvolume_description,,
+options_rumble_description,,
+options_language_description,Choose from currently installed languages. \nYou may need to save and exit then restart the game.,"Kies uit de momenteel geïnstalleerde talen. \nMogelijk moet je opslaan, afsluiten en het spel opnieuw starten."
+options_tutorials_description,Select this option if you want to replay all of the ingame tutorials.,Kies deze optie om alle tutorials in het spel opnieuw te doorlopen.
+options_clearall_description,Clear all of the saved game data and restarts the game.,Wist alle opgeslagen spelgegevens en start het spel opnieuw.
+options_clearmissions_description,Clears all progress on story missions. This does not clear things unlocked through missions.,"Wist alle voortgang van de verhaalmissies. Wat je via missies hebt ontgrendeld, blijft behouden."
+options_god_description,,
+options_scaling_description,,
+options_relative_description,Use a virtual gamepad instead of touch anywhere. \nSee controls for more instructions.,Gebruik een virtuele gamepad in plaats van overal op het scherm te tikken. \nZie de besturing voor meer uitleg.
+options_clearareyousure,Are you sure you want to clear all game data? \nIt will be like you just started playing.,Weet je zeker dat je alle spelgegevens wilt wissen? \nHet zal zijn alsof je net bent begonnen.
+options_clearmissionsareyousure,Are you sure you want to clear all mission progress? \nThis will not clear anything unlocked through missions.,"Weet je zeker dat je alle missievoortgang wilt wissen? \nWat je via missies hebt ontgrendeld, wordt niet gewist."
+options_cleartutorialsareyousure,Are you sure you want to reset the tutorials?,Weet je zeker dat je de tutorials opnieuw wilt instellen?
+options_orientation_description,Set the Landscape Orientation,Landschapsstand instellen
+options_orientation0,Sensor,Sensor
+options_orientation1,Forced Left,Links vastgezet
+options_orientation2,Forced Right,Rechts vastgezet
+god_title,Special Options:,Speciale opties:
+god_physics,God Options:,Godopties:
+god_gravfactor,Gravity Factor,Zwaartekrachtfactor
+god_collisiondamage,Collision Damage Factor,Schadefactor bij botsingen
+god_playerspeed,Player Speed Factor,Snelheidsfactor van de speler
+god_lifebuild,Life Build Time Factor,Bouwtijdfactor voor levensvormen
+god_lifeships,Life Extra Ships,Extra schepen voor levensvormen
+god_lifeturrets,Life Extra Turrets,Extra geschutskoepels voor levensvormen
+god_shipspeed,Ships Speed Factor,Snelheidsfactor van schepen
+god_clearboss,Clear Boss Mission Progress,Voortgang van de baasmissie wissen
+god_starcolor,Star Color Mode,Sterrenkleurmodus
+god_spawnmode,Instant Spawn Menu,Menu voor direct spawnen
+god_actionmode,Action Mode,Actiemodus
+god_darkmatter,Dark Matter,Donkere materie
+god_default,Reset to Default,Standaardwaarden herstellen
+god_unlock,Unlocks when you first reach {0} % story mission completion.,Wordt ontgrendeld zodra je {0} % van de verhaalmissies hebt voltooid.
+god_unlock2,Unlocks when you complete all story missions.,Wordt ontgrendeld als je alle verhaalmissies hebt voltooid.
+god_unlock3,Unlocks when you complete all story missions with no cheating.,Wordt ontgrendeld als je alle verhaalmissies zonder vals spelen hebt voltooid.
+god_gravfactor_description,Gravity Multiplier Factor. \n1 is normal gravity. 2 is double strength gravity. Negative values will repel instead of attract.,Zwaartekrachtvermenigvuldiger. \n1 is normale zwaartekracht. 2 is dubbele zwaartekracht. Negatieve waarden stoten af in plaats van aan te trekken.
+god_collisiondamage_description,Collision Damage Multiplier Factor. \n1 is normal damage. 2 is double damage in collisions. 0 is no damage during collisions.,Schadevermenigvuldiger bij botsingen. \n1 is normale schade. 2 is dubbele botsingsschade. 0 betekent geen schade bij botsingen.
+god_playerspeed_description,Player Speed Multiplier Factor. \n1 is normal player speed. 2 is double player speed.,Snelheidsvermenigvuldiger voor de speler. \n1 is de normale spelerssnelheid. 2 is de dubbele snelheid.
+god_lifebuild_description,Life Build Time Multiplier Factor. \n1 is normal build time. 0 is no build times (instant).,Vermenigvuldiger voor de bouwtijd van levensvormen. \n1 is de normale bouwtijd. 0 betekent dat de bouw direct klaar is.
+god_lifeships_description,Extra Ship Slots. \nAllows life to build extra ships.,Extra scheepsplaatsen. \nHierdoor kunnen levensvormen extra schepen bouwen.
+god_lifeturrets_description,Extra Turret Slots. \nAllows life to build extra turrets.,Extra plaatsen voor geschutskoepels. \nHierdoor kunnen levensvormen extra geschutskoepels bouwen.
+god_shipspeed_description,Ship Speed Factor. \n1 is normal speed. 2 is double speed.,Snelheidsfactor voor schepen. \n1 is normale snelheid. 2 is dubbele snelheid.
+god_clearboss_description,Clear progress on the boss mission so you can replay it.,Wis de voortgang van de baasmissie zodat je die opnieuw kunt spelen.
+god_default_description,Resets all the variables to their default state.,Zet alle variabelen terug op hun standaardwaarden.
+god_starcolor_description,Graphical options for stars.,Grafische opties voor sterren.
+god_spawnmode_description,Activate the spawn buttons. Use {0} to cycle through the options. \nUse:{1} and Left Click to spawn.,Activeer de knoppen voor het spawnen. Gebruik {0} om door de opties te bladeren. \nGebruik {1} en de linkermuisknop om te spawnen.
+god_spawnmode_descriptiont,"Activate the spawn buttons. \nWith ""Shoot At"" and ""Place At"" use double tap. \nIf the menu overlaps with the virtual gamepad reduce interface scaling in options.",Activeer de knoppen voor het spawnen. \nTik tweemaal bij 'Schieten naar' en 'Plaatsen bij'. \nVerklein de interfaceschaal in de opties als het menu de virtuele gamepad overlapt.
+god_darkmatter_description,Select to respawn as a dark matter asteroid and enter a dangerous new universe.,Kies deze optie om als asteroïde van donkere materie terug te keren en een gevaarlijk nieuw universum binnen te gaan.
+god_actionmode_description,'Absorb' is normal action. \n'Shoot Outwards' shoots orbiting things when absorb pressed.,'Absorberen' is de normale actie. \n'Schiet naar buiten' schiet objecten in een baan naar buiten wanneer je op absorberen drukt.
+god_defaultareyousure,Are you sure you want to reset all the values?,Weet je zeker dat je alle waarden opnieuw wilt instellen?
+god_darkmatterareyousure,Are you sure you want to spawn as a dark matter asteroid? \nYou will lose your current system.,Weet je zeker dat je als asteroïde van donkere materie wilt verschijnen? \nJe verliest je huidige stelsel.
+god_clearbossareyousure,Are you sure you want to clear progress on the boss mission? \nGod mode will remain unlocked.,Weet je zeker dat je de voortgang van de baasmissie wilt wissen? \nDe godmodus blijft ontgrendeld.
+god_starcolor0,Normal,Normaal
+god_starcolor1,Cycling Slow,Langzaam wisselen
+god_starcolor2,Cycling Fast,Snel wisselen
+god_starcolor3,On Speed,Op snelheid
+god_spawnmode0,Off,Uit
+god_spawnmode1,Nearby,In de buurt
+god_spawnmode2,Shoot,Schieten
+god_spawnmode3,Place At,Plaatsen bij
+god_spawnmode4,Shoot At,Schieten naar
+god_spawntitle0,None,Geen
+god_spawntitle1,Asteroid,Asteroïde
+god_spawntitle2,Dark Matter,Donkere materie
+god_spawntitle3,Planet,Planeet
+god_spawntitle4,Star,Ster
+god_spawntitle5,Black Hole,Zwart gat
+god_actionmode0,Absorb,Absorberen
+god_actionmode1,Shoot Outwards,Naar buiten schieten
+objectivesscreen_instructions,Achievements are passive and can be completed in your own time.,Je hoeft prestaties niet te activeren en kunt ze in je eigen tempo behalen.
+objectivesscreen_instructionsx,Awards are passive and can be completed in your own time.,Je hoeft prijzen niet te activeren en kunt ze in je eigen tempo behalen.
+slots_title,Saved Systems:,Opgeslagen stelsels:
+slots_description,You can save your current system and respawn later. \nYour current system is saved and loaded automatically when you quit and reload the game.,Je kunt je huidige stelsel opslaan en later terugkeren. \nJe huidige stelsel wordt automatisch opgeslagen en geladen als je het spel afsluit en opnieuw laadt.
+slots_empty,Empty,Leeg
+slots_planet,Planet,Planeet
+slots_planets,Planets,Planeten
+slots_stars,Stars,Sterren
+slots_asteroid,Asteroid,Asteroïde
+slots_asteroids,Asteroids,Asteroïden
+slots_savecurrent,Save Current System,Huidig stelsel opslaan
+slots_respawn,Respawn as this System,Opnieuw verschijnen als dit stelsel
+slots_nosystemtosave,You have no system to save!,Je hebt geen stelsel om op te slaan!
+slots_override,Are you sure you want to override this slot? \nYou can't undo this change.,Weet je zeker dat je dit opslagvak wilt overschrijven? \nJe kunt dit niet ongedaan maken.
+slots_loadempty,You need to save a system into this slot first!,Je moet eerst een stelsel in dit opslagvak opslaan!
+slots_challenge,You cannot save a system during a challenge mission!,Je kunt tijdens een uitdagingsmissie geen stelsel opslaan!
+missionscreen_title,Story Missions Progress:,Voortgang van verhaalmissies:
+missionscreen_description,Play missions by following mission arrows ingame (turn on the interface). \nSelect a completed mission here to replay it. \nComplete without God Options for green completion!,Volg de missiepijlen in het spel om missies te spelen (zet de interface aan). \nSelecteer hier een voltooide missie om die opnieuw te spelen. \nVoltooi de missie zonder Godopties voor een groene markering!
+missionscreen_asteroid_title,Asteroid,Asteroïde
+missionscreen_planet_title,Planet,Planeet
+missionscreen_star_title,Star,Ster
+missionscreen_asteroidtree1,Assassin,Moordenaar
+missionscreen_asteroidtree2,Fun and Games,Plezier en spelletjes
+missionscreen_asteroidtree3,Extinction,Uitsterven
+missionscreen_asteroidtree4,Best Friend,Beste vriend
+missionscreen_planettree1,Nomad Love,Nomadenliefde
+missionscreen_planettree2,Experiment,Experiment
+missionscreen_planettree3,Fine Art,Beeldende kunst
+missionscreen_planettree4,Concert,Concert
+missionscreen_startree1,Duel,Duel
+missionscreen_startree2,Invaders,Indringers
+missionscreen_startree3,Brethren,Broeders
+missionscreen_startree4,Heist,Kraak
+missionscreen_areyousure,Are you sure you want to clear progress for this mission?,Weet je zeker dat je de voortgang van deze missie wilt wissen?
+missionscreen_wrongbody1,You have to be playing as an asteroid first!,Je moet eerst als asteroïde spelen!
+missionscreen_wrongbody2,You have to be playing as a planet first!,Je moet eerst als planeet spelen!
+missionscreen_wrongbody3,You have to be playing as a star first!,Je moet eerst als ster spelen!
+missionscreen_notcompleted,You have to find and beat the mission first before you can replay it! \nTurn on the interface and follow the arrows!,Je moet de missie eerst vinden en voltooien voordat je die opnieuw kunt spelen! \nZet de interface aan en volg de pijlen!
+missionscreen_challenge,Can't start a mission while a challenge mission is active.,Je kunt geen missie starten terwijl een uitdaging actief is.
+missionscreen_no,Can't start a mission right now.,Je kunt nu geen missie starten.
+planet_small,Small Planet,Kleine planeet
+planet_life,Life Planet,Planeet met leven
+star_small,Small Star,Kleine ster
+star_medium,Medium Star,Middelgrote ster
+star_large,Large Star,Grote ster
+star_neutron,Neutron Star,Neutronenster
+asteroid,Asteroid,Asteroïde
+black_hole,Black Hole,Zwart gat
+interface_mass,Mass:,Massa:
+interface_progress,Progress:,Voortgang:
+interface_shield,Shield:,Schild:
+interface_evolution,Evolution:,Evolutie:
+interface_xp,Exp:,Erv.:
+interface_kills,Kills:,Uitschakelingen:
+interface_planets,Planets:,Planeten:
+interface_to,To,Tot
+interface_missionapi_presscontinue_pc,Press <ENTER> to continue,Druk op <ENTER> om door te gaan
+interface_missionapi_presscontinue_xbox,Press <X> to continue,Druk op <X> om door te gaan
+interface_missionapi_presscontinue_tablet,Tap text to continue,Tik op de tekst om door te gaan
+interface_missionapi_yesorno_pc,<Y>: OK     <N>: Cancel,<Y>: OK     <N>: Annuleren
+interface_missionapi_yesorno_xbox,<X>: OK     <Y>: Cancel,<X>: OK     <Y>: Annuleren
+interface_menu,Menu,Menu
+interface_showinterface,Show Interface,Interface tonen
+interface_hideinterface,Hide Interface,Interface verbergen
+interface_abort,Abort Mission,Missie afbreken
+mission_intro_message1,Welcome to the Universe.,Welkom in het heelal.
+mission_intro_message2,"First things first, a tutorial. \nUse the <ARROW KEYS> or <WASD> to move.",Eerst een korte uitleg. \nGebruik de <ARROW KEYS> of <WASD> om te bewegen.
+mission_intro_message2x,"First things first, a tutorial. \nUse the {0} to move.",Eerst een korte uitleg. \nGebruik de {0} om te bewegen.
+mission_intro_message2t,"First things first, a tutorial. Touch the screen and hold to move. \nA virtual gamepad is also available in the Options menu.",Eerst een korte uitleg. Raak het scherm aan en houd vast om te bewegen. \nIn het optiemenu is ook een virtuele gamepad beschikbaar.
+mission_intro_message4,Press {0} to toggle the interface and monitor your progress. \nYou can also use <Middle Mouse Button>.,Druk op {0} om de interface te tonen of te verbergen en je voortgang te volgen. \nJe kunt ook <Middle Mouse Button> gebruiken.
+mission_intro_message4x,Use {2} to toggle the interface on or off.\nOr press {0} or {1} to turn it on. \nPress both at the same time to turn it off.,Gebruik {2} om de interface aan of uit te zetten.\nOf druk op {0} of {1} om die aan te zetten. \nDruk beide tegelijk in om die uit te zetten.
+mission_intro_message4t,Tap the 'Show/Hide Interface' button above to monitor your progress.,Tik op de knop ‘Interface tonen/verbergen’ hierboven om je voortgang te volgen.
+mission_intro_message5,Press <ESC> to pause and bring up the menu. Some useful things there.,Druk op <ESC> om te pauzeren en het menu te openen. Daar vind je handige opties.
+mission_intro_message5x,Press <START> to pause and bring up the menu. Some useful things there.,Druk op <START> om te pauzeren en het menu te openen. Daar vind je handige opties.
+mission_intro_message5t,Tap the 'Menu' button above to pause the game and bring up the game menu. \nYou can respawn to a different object in the Basic Respawn menu.,Tik op de knop ‘Menu’ hierboven om het spel te pauzeren en het menu te openen. \nVia het menu Basisrespawn kun je als een ander object opnieuw verschijnen.
+mission_intro_message3,"Want to grow? Try smashing hard into other asteroids. \nDo it now, I'll wait.","Wil je groeien? Probeer hard tegen andere asteroïden te botsen. \nDoe het nu, ik wacht wel."
+mission_intro_message6,I have many missions for you to do for me. \nJust follow the arrows while the interface is visible.,Ik heb veel missies voor je. \nVolg gewoon de pijlen zolang de interface zichtbaar is.
+mission_intro_message7,You can abort a mission with {0}.,Je kunt een missie afbreken met {0}.
+mission_intro_message7x,You can abort a mission with {0}.,Je kunt een missie afbreken met {0}.
+mission_intro_message7t,"To abort a mission you are currently in, tap the 'Abort Mission' button above. \nYou can also abort tutorials, but I don't recommend it!","Tik op de knop ‘Missie afbreken’ hierboven om je huidige missie af te breken. \nJe kunt ook de tutorials afbreken, maar dat raad ik af!"
+mission_intro_message8,"That should be all the info you need for now! \nFeel free to explore, grow or do my missions. \nBeat all my missions and I'll have a reward for you.","Dat is voorlopig alle informatie die je nodig hebt! \nJe kunt vrij verkennen, groeien of mijn missies uitvoeren. \nVoltooi al mijn missies en je krijgt een beloning."
+mission_intro_demo1,If you were playing the full version I'd have missions for you. \nOh well... I'll just sit here twiddling my thumbs...,"Als je de volledige versie speelde, had ik missies voor je. \nAch ja... Ik zal hier wel wat zitten duimendraaien..."
+mission_intro_demo2,twiddle twiddle \nFeel free to explore around and grow though.,"Duimendraai, duimendraai... \nJe kunt natuurlijk wel vrij verkennen en groeien."
+mission_trial_message1,"The demo version is okay.... if you like that sort of thing. \nI'm sure you don't though, you're too handsome for that.","De demoversie is best oké... als je van dat soort dingen houdt. \nMaar jij vast niet, je bent er veel te knap voor."
+mission_trial_message2,New polls are in! Cool people have the full version. \nAre you cool? You could be.,De nieuwe peilingen zijn binnen! Coole mensen hebben de volledige versie. \nBen jij cool? Dat kun je worden.
+mission_trial_message3,"Demo demo demo demo demo demo demo demo demo demo. \nStill doesn't feel right, no matter how much I say it.","Demo demo demo demo demo demo demo demo demo. \nHet voelt nog steeds niet goed, hoe vaak ik het ook zeg."
+mission_trial_message4,The full version has 150% more awesome. \nHow can you live knowing you aren't fully awesome?,De volledige versie is 150% geweldiger. \nHoe kun je leven met de wetenschap dat je niet helemaal geweldig bent?
+mission_trial_message5,"Fine then, be that way. \nI'd love you forever if you got the full version, but no... \n... Meanie.","Goed dan, zoek het zelf maar uit. \nIk zou eeuwig van je houden als je de volledige versie nam, maar nee... \n... Stouterik."
+mission_trial_message6,:(,:(
+mission_trial_triedlevelup,"Sorry, you can't grow above a blue star in the demo. \nI'd fix it for you, but I'm far too underpaid...","Sorry, in de demo kun je niet verder groeien dan een blauwe ster. \nIk zou het voor je oplossen, maar ik word veel te slecht betaald..."
+mission_introplanet_message1,Planets will lose mass if they collide with things. \nPlanets need to absorb orbiting asteroids to grow.,Planeten verliezen massa als ze ergens tegenaan botsen. \nOm te groeien moeten ze asteroïden in hun baan opnemen.
+mission_introplanet_message2,Move alongside asteroids to bring them into orbit. \nPress {0} to absorb the smallest. \nPress {1} to absorb them all.,Beweeg langs asteroïden om ze in je baan te trekken. \nDruk op {0} om de kleinste op te nemen. \nDruk op {1} om ze allemaal op te nemen.
+mission_introplanet_message2x,Move alongside asteroids to bring them into orbit. \nPress {0} to absorb the smallest. \nPress {1} to absorb them all.,Beweeg langs asteroïden om ze in je baan te trekken. \nDruk op {0} om de kleinste op te nemen. \nDruk op {1} om ze allemaal op te nemen.
+mission_introplanet_message2t,Move alongside asteroids to bring them into orbit. \nTap the planet to absorb all asteroids into it.,Beweeg langs asteroïden om ze in je baan te trekken. \nTik op de planeet om alle asteroïden erin op te nemen.
+mission_introlife_message1,"Life grows on large enough planets. \nHowever you can't control it, it'll just do its own thing.","Op grote genoeg planeten ontwikkelt zich leven. \nJe kunt het echter niet beheersen, het doet gewoon zijn eigen ding."
+mission_introlife_message2,Nuture it and grow it and you'll find it's a helpful ally. \nSome times though it'll just be a pest.,Verzorg het en help het groeien en je zult merken dat het een nuttige bondgenoot is. \nSoms is het echter alleen maar lastig.
+mission_introstar_message1,Move across a planet to pull it into orbit. Takes a bit of practice. \nPress {0} to absorb the smallest object in your system.,Beweeg over een planeet om die in je baan te trekken. Dat vergt wat oefening. \nDruk op {0} om het kleinste object in je systeem op te nemen.
+mission_introstar_message1x,Move across a planet to pull it into orbit. Takes a bit of practice. \nPress {0} to absorb the smallest object in your system.,Beweeg over een planeet om die in je baan te trekken. Dat vergt wat oefening. \nDruk op {0} om het kleinste object in je systeem op te nemen.
+mission_introstar_message1t,Move across a planet to pull it into orbit. Takes a bit of practice. \nYou can drag a planet into your star to absorb it. \nOr Double tap it!,Beweeg over een planeet om die in je baan te trekken. Dat vergt wat oefening. \nJe kunt een planeet naar je ster slepen om die op te nemen. \nOf tik er tweemaal op!
+mission_introstar_message2,Press {0} to absorb all the asteroids in your system. \nThat way you won't accidentally absorb a planet.,Druk op {0} om alle asteroïden in je systeem op te nemen. \nZo neem je niet per ongeluk een planeet op.
+mission_introstar_message2x,Press {0} to absorb all the asteroids in your system. \nThat way you won't accidentally absorb a planet.,Druk op {0} om alle asteroïden in je systeem op te nemen. \nZo neem je niet per ongeluk een planeet op.
+mission_introstar_message2t,Tap your star to absorb all asteroids in your system. \nTap a planet to absorb all its asteroids.,Tik op je ster om alle asteroïden in je stelsel op te nemen. \nTik op een planeet om alle asteroïden die eromheen draaien op te nemen.
+mission_introstar_message3,Use {0} and {1} to cycle through your system. \nPress {2} to absorb the currently selected planet.,Gebruik {0} en {1} om door de objecten in je systeem te gaan. \nDruk op {2} om de geselecteerde planeet op te nemen.
+mission_introstar_message3x,Use {0} and {1} to cycle through your system. \nPress {2} to absorb the currently selected planet.,Gebruik {0} en {1} om door de objecten in je systeem te gaan. \nDruk op {2} om de geselecteerde planeet op te nemen.
+mission_introstar_message3t,Tap the interface in the top left to cycle through your system. \nOr just tap an object to select it.,Tik op de interface linksboven om door de objecten in je systeem te gaan. \nOf tik gewoon op een object om het te selecteren.
+mission_introstar_message4,You can also use <Left Mouse Click> to select an object. \n<Right Mouse Click> on an object to absorb all asteroids or a planet!,Je kunt ook <Left Mouse Click> gebruiken om een object te selecteren. \nGebruik <Right Mouse Click> op een object om alle asteroïden of een planeet op te nemen!
+mission_introrespawn_message1,If you are destroyed during a mission I'll respawn you to how you were \nwhen you started the mission. I'm nice like that.,"Als je tijdens een missie wordt vernietigd, laat ik je terugkomen zoals je was \ntoen je aan de missie begon. Zo aardig ben ik wel."
+mission_introsaved_message1,That's a nice system you got there. \nBe a shame if anything were to happen to it...,Je hebt daar een mooi systeem. \nHet zou jammer zijn als daar iets mee gebeurde...
+mission_introsaved_message2,"You should pause and go to ""Saved Systems"" in the menu. \nThere you can save and reload systems any time! Neat!",Pauzeer en ga naar ‘Opgeslagen stelsels’ in het menu. \nDaar kun je altijd stelsels opslaan en opnieuw laden! Handig!
+mission_introblackhole_message1,The only thing that can defeat a black hole is an even bigger black hole! \nBlack holes larger than you will be notified with red arrows.,Het enige dat een zwart gat kan verslaan is een nog groter zwart gat! \nZwarte gaten die groter zijn dan jij worden met rode pijlen aangegeven.
+mission_assassin1_message1,I need you to do a bit of dirty work for me. \nSome rogue ships need to be brought down. Here's the first one.,Ik wil dat je wat vuil werk voor me opknapt. \nEen paar opstandige schepen moeten worden neergehaald. Hier is het eerste.
+mission_assassin1_success,"Good, good. I'll be in touch.","Goed, goed. Ik houd contact."
+mission_assassin1_dead,"Don't worry, I won't punish you for that. \nJust get back in there and finish the job. \nYou may not be able to kill it directly.","Maak je geen zorgen, ik straf je daar niet voor. \nGa terug en maak het werk af. \nMisschien kun je het niet rechtstreeks vernietigen."
+mission_assassin2_message1,You may need to get a bit more creative this time. \nDestroy this ship any way you can.,Deze keer moet je misschien wat creatiever zijn. \nVernietig dit schip op welke manier dan ook.
+mission_assassin2_success,Great work. I think you're ready for the big leagues.,Mooi werk. Ik denk dat je klaar bent voor het grote werk.
+mission_assassin2_dead,You may need to lure this ship into danger such as enemy ships. \nGet back in there!,"Misschien moet je dit schip naar een gevaar lokken, zoals vijandelijke schepen. \nGa terug!"
+mission_assassin3_message1,This is the hard one. Use what you have learned. \nDestroy this miserable little ship.,Dit is de moeilijke. Gebruik wat je hebt geleerd. \nVernietig dit ellendige kleine schip.
+mission_assassin3_success,"Excellent, you have done well. \nBut you have outlived your usefulness here.","Uitstekend, je hebt het goed gedaan. \nMaar hier ben je niet langer nuttig."
+mission_assassin3_dead,Very unprofessional. But I am a patient individual. \nGet back in there and kill that ship.,Heel onprofessioneel. Maar ik ben een geduldig mens. \nGa terug en vernietig dat schip.
+mission_missileavoider1_message1,"I've thought up a fun little game for you to play. \nIt's called ""don't die when I spawn missiles either side of you in a few seconds"".",Ik heb een leuk spelletje voor je bedacht. \nHet heet ‘ga niet dood als ik over een paar seconden aan weerszijden van je raketten laat verschijnen’.
+mission_missileavoider1_success,That was fun wasn't it!,"Dat was leuk, toch!"
+mission_missileavoider1_fail,"No no no, that's not how you play!","Nee, nee, nee, zo speel je het niet!"
+mission_missileavoider1_popup,Missiles Left:,Resterende raketten:
+mission_missileavoider2_message1,"So, that was fun with a few missiles to avoid. \nSo in theory, it'll be HEAPS more fun with HEAPS more missiles! \nLets try.","Zo, het was leuk om een paar raketten te ontwijken. \nIn theorie wordt het VEEL leuker met VEEL meer raketten! \nLaten we het proberen."
+mission_missileavoider2_success,Great! I'll think up how to make it even more fun.,Geweldig! Ik bedenk hoe we het nog leuker maken.
+mission_missileavoider2_fail,Well that was heaps more fun for me at least.,"Nou, voor mij was het in elk geval een stuk leuker."
+mission_stardodger_message1,"Bigger is better, we all know that. \nSo instead of throwing missiles at you, I'll throw stars at you! \nFlawless logic.","Groter is beter, dat weet iedereen. \nDus in plaats van raketten gooi ik sterren naar je! \nFoutloze logica."
+mission_stardodger_success,"Well, until I figure out how to throw universes at you, \nI think we're done here.","Nou, tot ik bedenk hoe ik heelallen naar je kan gooien, \ndenk ik dat we hier klaar zijn."
+mission_stardodger_fail,Most fun ever.,Het leukste ooit.
+mission_kamikaze1_msg1_1,"Oh god, the dinosaurs on that planet have discovered space travel. \nDinosaurs in space? Yeah, we're screwed.","O god, de dinosaurussen op die planeet hebben ruimtevaart ontdekt. \nDinosaurussen in de ruimte? Ja, we zitten in de problemen."
+mission_kamikaze1_msg1_2,"But wait, there is hope! Their shields are vulnerable to asteroids! \nCrash into that planet and save the universe! Timing is everything.","Maar wacht, er is hoop! Hun schilden zijn kwetsbaar voor asteroïden! \nBots tegen die planeet en red het heelal! Timing is alles."
+mission_kamikaze1_msg2_1,"Heh, looks like they weren't so tough after all. \nBut oh no, another dinosaur planet! Quick, crash into it!","Heh, ze waren blijkbaar toch niet zo sterk. \nMaar o nee, nog een dinosaurussenplaneet! Snel, bots ertegenaan!"
+mission_kamikaze1_success,"The universe is safe once again. \nOn behalf of the 10 quadrillion life forms that live here, thank you.",Het heelal is weer veilig. \nBedankt namens de 10 biljard levensvormen die hier wonen.
+mission_kamikaze1_dead,This mission is too important to punish you for death! \nNow get in there and crash into that planet! Timing is everything.,Deze missie is te belangrijk om je voor je dood te straffen! \nGa nu tegen die planeet botsen! Timing is alles.
+mission_kamikaze2_msg1_1,It turns out the dinosaur planet you destroyed before was just a scout. \nWe have now located the dinosaur home system.,De dinosaurussenplaneet die je eerder vernietigde was slechts een verkenner. \nNu hebben we hun thuisstelsel gevonden.
+mission_kamikaze2_msg1_2,Head over to the forward command post. \nI'll have more instructions for you when you get there.,Ga naar de vooruitgeschoven commandopost. \nDaar krijg je meer instructies.
+mission_kamikaze2_msg2_1,"I'll send in the troops to distract the enemy. \nUse our secret weapon, a dark matter asteroid, to destroy the system.","Ik stuur troepen om de vijand af te leiden. \nGebruik ons geheime wapen, een asteroïde van donkere materie, om het systeem te vernietigen."
+mission_kamikaze2_msg2_2,"Be careful, it will destroy anything near it when it is destroyed. \nDestroy the dinosaurs, then return to base.","Pas op, als die wordt vernietigd, vernietigt die alles in de buurt. \nVernietig de dinosaurussen en keer dan terug naar de basis."
+mission_kamikaze2_msg3_1,"That's it! Now, back to the command post!",Dat is het! Nu terug naar de commandopost!
+mission_kamikaze2_success,"It's over, it's finally over. \nNever will the dinosaurs terrorize asteroid kind again.","Het is voorbij, eindelijk voorbij. \nDe dinosaurussen zullen het asteroïdenvolk nooit meer terroriseren."
+mission_kamikaze2_dead,This mission is too important to tolerate death. \nCome back when you are ready.,Deze missie is te belangrijk om dood te mogen gaan. \nKom terug als je er klaar voor bent.
+mission_bestfriend_message1,Your bestest friend asteroid in the whole wide world is back in town! \nBut they need your help!,"Je allerbeste vriend, de asteroïde, is weer terug in de buurt! \nMaar die heeft je hulp nodig!"
+mission_bestfriend_message2,Help your friend become a planet. \nIt's the least you can do after all they've done for you in the past.,Help je vriend een planeet te worden. \nDat is wel het minste wat je kunt doen na alles wat die vroeger voor je heeft gedaan.
+mission_bestfriend_success,You are a true friend.,Je bent een echte vriend.
+mission_bestfriend_dead,"You've let your bestest friend down. \nBut worse, you've let yourself down...","Je hebt je beste vriend in de steek gelaten. \nErger nog, je hebt jezelf in de steek gelaten..."
+mission_bestfriend_fail2,They trusted you and that is how you repay them... \nYou sir are a monster.,Die vertrouwde je en zo bedank je daarvoor... \nJe bent een monster.
+mission_bestfriend_popup,Best Friend Mass:,Massa van beste vriend:
+mission_xenosplanet1_message1,Looks like a group of those pesky white nomads are after you. \nDefend yourself!,Het lijkt erop dat een groep van die vervelende witte nomaden achter je aan zit. \nVerdedig jezelf!
+mission_xenosplanet1_success,You have such sexy beaches. \nNo wonder they want to 'settle' on you...,Je hebt zulke sexy stranden. \nGeen wonder dat ze zich op je willen ‘vestigen’...
+mission_xenosplanet1_fail,Looks like they're too rough for you!,Ze lijken wat te ruw voor je!
+mission_xenosplanet2_message1,Looks like those ships didn't get the message before. \nWatch out!,Die schepen hebben de boodschap van daarnet blijkbaar niet begrepen. \nPas op!
+mission_xenosplanet2_success,"Look at you, flaunting your huge... mountains. \nThey can't help it!",Kijk jou eens pronken met die enorme... bergen. \nZe kunnen het niet laten!
+mission_xenosplanet2_fail,More self-defense classes for you I think!,Ik denk dat je meer zelfverdedigingslessen nodig hebt!
+mission_xenosplanet3_message1,"Uh oh, those ships are making one last try! \nMake it known that you're already taken!","O jee, die schepen doen nog een laatste poging! \nLaat ze weten dat je al bezet bent!"
+mission_xenosplanet3_success,You're a strong independent planet in a star's world! \nNo one's gonna get you down! Well done!,"Je bent een sterke, onafhankelijke planeet in een wereld van sterren! \nNiemand krijgt je klein! Goed gedaan!"
+mission_xenosplanet3_fail,"Annnnd... now you're pregnant. \n... Wait, what?","Ennn... nu ben je zwanger. \n... Wacht, wat?"
+mission_duelplanet1_message1,Here is a planet full of skunks. \nI need you to exterminate it.,Hier is een planeet vol stinkdieren. \nIk wil dat je ze uitroeit.
+mission_duelplanet1_success,"And they're dead. \nWhat if I told you that there were no skunks, just cute kitties? \nWould you have still killed them?","En nu zijn ze dood. \nWat als ik zei dat het geen stinkdieren waren, maar schattige katjes? \nHad je ze dan ook gedood?"
+mission_duelplanet1_fail,"Oh boy, their stench really got to you.","O jee, die stank heeft je echt geraakt."
+mission_duelplanet1_run,"No need to run, they don't smell that bad.","Je hoeft niet weg te rennen, ze stinken niet zo erg."
+mission_duelplanet2_message1,"Here's a cute kitty star system. But are they really? \nYou have a choice, destroy the planets or run away.",Hier is een sterrenstelsel vol schattige katjes. Maar zijn ze dat echt? \nJe kunt de planeten vernietigen of wegrennen.
+mission_duelplanet2_msgdestroy,"Did you hear that? What was that? \nSounded like a foul, disgusting skunk dying.","Hoorde je dat? Wat was dat? \nHet klonk als een smerig, walgelijk stinkdier dat doodging."
+mission_duelplanet2_success,"Can you see what the life actually is? I can't. \nIt's whatever you want it to be I guess, you can never find out at this scale. \nExperiment passed.","Kun je zien wat die levensvormen echt zijn? Ik niet. \nHet is vast wat je wilt dat het is, op deze schaal kom je er nooit achter. \nExperiment geslaagd."
+mission_duelplanet2_fail,Experimental Findings: Inconclusive.,Experimentele bevindingen: onbeslist.
+mission_duelplanet2_save,"You have saved them! \nWell done, you passed the test.","Je hebt ze gered! \nGoed gedaan, je bent geslaagd voor de test."
+mission_pruning1_message1,This solar system sculpture is over 150 trillion years old. \nIt is a divine example of neo-cosmological design.,Dit beeldhouwwerk van een zonnestelsel is meer dan 150 biljoen jaar oud. \nHet is een goddelijk voorbeeld van neokosmologisch ontwerp.
+mission_pruning1_message2,"Clear all the dirty asteroid moons from this piece. \nBut do not touch anything else, not even slightly.","Verwijder alle vieze asteroïdemaantjes uit dit werk. \nMaar raak verder niets aan, zelfs niet een beetje."
+mission_pruning1_success,"Ahh, a priceless piece restored to perfection. \nThe eyes of many will thank you.","Ah, een onbetaalbaar kunstwerk dat weer helemaal is hersteld. \nVelen zullen je dankbaar zijn voor dit uitzicht."
+mission_pruning1_fail,"Now is not the time for your ""suicide"" performance art!",Nu is niet het moment voor je ‘zelfmoord’-performancekunst!
+mission_pruning1_fail_destroyed,How could you? Do you have any idea what the restoration bill will be?,Hoe kon je? Heb je enig idee wat de restauratie gaat kosten?
+mission_orbitfixer_message1,I accidentally set up this avant-garde piece wrong. \nAll the orbits need to be going anti-clockwise! Please fix it! \nNo punishment for destroying yourself.,Ik heb dit avant-gardistische werk per ongeluk verkeerd opgesteld. \nAlle banen moeten tegen de klok in lopen! Breng dat in orde! \nGeen straf als je jezelf vernietigt.
+mission_orbitfixer_success,Interactive art at its finest. \nThank you for participating.,Interactieve kunst op haar best. \nBedankt voor je deelname.
+mission_orbitfixer_fail,The world has lost its finest beauty at the hands of an oaf.,Door toedoen van een lomperik heeft de wereld haar mooiste kunstwerk verloren.
+mission_pruning2_message1,"Sigh, some philistine lifeforms are at it again. \nThey have taken residence in one of my finest sculptures.","Zucht, die kunsthatende levensvormen zijn weer bezig. \nZe hebben zich in een van mijn mooiste beelden gevestigd."
+mission_pruning2_message2,"Quickly, reduce the mass on those planets so no life can live there! \nBut don't destroy or lose anything! This art is irreplaceable!","Snel, verminder de massa van die planeten zodat er geen leven meer op kan bestaan! \nMaar vernietig of verlies niets! Deze kunst is onvervangbaar!"
+mission_pruning2_success,"Ah, simply divine, the work of the gods!","Ah, gewoonweg goddelijk, het werk van de goden!"
+mission_pruning2_fail,How droll.,Wat grappig.
+mission_pruning2_fail2,You're one of them aren't you! Fiend! \nAway with you!,"Jij bent er ook een van hen, hè! Schurk! \nWeg met je!"
+mission_untouchableplanet_message1,"Good news dude, I've found an audition for you!","Goed nieuws, vriend, ik heb een auditie voor je gevonden!"
+mission_untouchableplanet_message2,"But be careful, don't touch anything or your equipment will break! \nDon't worry about ships though, those scorch marks clean easy.","Maar pas op, raak niets aan of je apparatuur gaat stuk! \nMaak je over de schepen geen zorgen, die schroeiplekken zijn zo weg."
+mission_untouchableplanet_success,"Alright! You got the gig! You're going to be.... the stage! \nYeah, I know, not the best job, but oh well, better than nothing.","Mooi! Je hebt de rol! Je wordt... het podium! \nJa, ik weet het, niet de beste baan, maar beter dan niets."
+mission_untouchableplanet_fail,"Come on, we can't present you like that!","Kom op, zo kunnen we je niet presenteren!"
+mission_planetdodger_message1,"Right! All is ready, finish reading this message and start the show! \nWatch out for crazy fans though, they might want to get on the stage!","Goed! Alles is klaar, lees dit bericht uit en begin de show! \nPas wel op voor dolle fans, die willen misschien het podium op!"
+mission_planetdodger_success,"Man, that was so awesome. What a great show. \nNice work.","Man, dat was geweldig. Wat een show. \nMooi werk."
+mission_planetdodger_fail,"Oh come on, it was just getting good! It's ruined now...","Ach kom, het werd net leuk! Nu is alles verpest..."
+mission_duelstar2_message1,"Okay kid, think you can be the champ? \nTake down this star system. Lets see what you can do.","Zo, jochie, denk je dat je kampioen kunt worden? \nVersla dit sterrenstelsel. Eens kijken wat je kunt."
+mission_duelstar2_success,"You have your first victory. But don't get cocky, long road ahead.","Je hebt je eerste overwinning. Maar ga niet naast je schoenen lopen, de weg is nog lang."
+mission_duelstar2_fail,That's what I thought.,Dat dacht ik al.
+mission_duelstar2_run,You'll never become the champ by running kid.,"Door weg te rennen word je nooit kampioen, jochie."
+mission_duelstar3_message1,"Time to go pro, here's your first professional bout. \nMake me proud kid.","Tijd om prof te worden, hier is je eerste professionele gevecht. \nMaak me trots op je, jochie."
+mission_duelstar3_success,"Well, you've nearly topped the charts in your weight division. \nNearly...","Nou, je bent bijna de beste in je gewichtsklasse. \nBijna..."
+mission_duelstar3_fail,"Eh, don't worry about it kid. \nNo one can see your failure in the black.","Ach, maak je er niet druk om, jochie. \nIn het donker ziet niemand je mislukking."
+mission_duelstar3_run,"Yeah, go on, keep running... coward.","Ja, ga maar door met wegrennen... lafaard."
+mission_duelstar4_message1,"Well kid, this is it. Fighting the champion. \nYou think you got what it takes?","Nou jochie, dit is het dan. Je vecht tegen de kampioen. \nDenk je dat je het in je hebt?"
+mission_duelstar4_success,All hail the new champion!,Alle eer aan de nieuwe kampioen!
+mission_duelstar4_fail,You were never gonna win kid. Glad I put money on the other guy.,"Je zou toch nooit winnen, jochie. Gelukkig heb ik op de ander ingezet."
+mission_duelstar4_run,You are a disgrace to the sport. \nWinners don't run.,Je bent een schande voor de sport. \nWinnaars rennen niet weg.
+mission_xenosstar1_message1,"Watch out, ALIENS!!!!!!!","Pas op, BUITENAARDSEN!!!!!!!"
+mission_xenosstar1_success,"Phew, that was close. Are they even aliens? I dunno.","Pfoe, dat scheelde weinig. Zijn het eigenlijk wel buitenaardsen? Geen idee."
+mission_xenosstar1_fail,They got you.,Ze hebben je te pakken.
+mission_xenosstar2_message1,More aliens! They're probably after your resources!,Meer buitenaardsen! Ze zijn vast uit op je grondstoffen!
+mission_xenosstar2_success,Mission Accomplished.,Missie volbracht.
+mission_xenosstar2_fail,Looks like those missiles got to you.,Die raketten hebben je blijkbaar geraakt.
+mission_xenosstar3_message1,"Wait, the war isn't over! Here they come again!","Wacht, de oorlog is nog niet voorbij! Daar komen ze weer!"
+mission_xenosstar3_success,"Well, all the aliens are dead. Is that what peace is? \nOh well, whatever works.","Nou, alle buitenaardsen zijn dood. Is dat dan vrede? \nAch ja, als het maar werkt."
+mission_xenosstar3_fail,You give in far too easily.,Je geeft veel te makkelijk toe.
+mission_lifeprotector1_msg1_1,You wish to join the Brethren of the Holy Hole? \nYour first task is that of the missionary.,Wil je je aansluiten bij de Broederschap van het Heilige Gat? \nJe eerste taak is die van zendeling.
+mission_lifeprotector1_msg1_2,Convert this small planet by showing you can protect it. \nGo find it now.,Bekeer deze kleine planeet door te laten zien dat je haar kunt beschermen. \nGa haar nu zoeken.
+mission_lifeprotector1_msg2_1,"Protect that planet, brother star! \nShow it why it should trust you!","Bescherm die planeet, broeder ster! \nLaat zien waarom ze je moet vertrouwen!"
+mission_lifeprotector1_success,You have shown why your way is the righteous way. \nMany a planet will flock to you!,Je hebt aangetoond dat jouw weg de juiste is. \nVeel planeten zullen zich bij je aansluiten!
+mission_lifeprotector1_fail,"That is not how you show strength, brother...","Zo toon je je kracht niet, broeder…"
+mission_lifeprotector1_deadplanet,How can you be trusted with followers if you cannot protect just one?,Hoe kunnen we je volgelingen toevertrouwen als je er niet eens één kunt beschermen?
+mission_untouchablestar_msg1_1,You will need to have at least 4 planet followers \nbefore you can start this mission. Collect them now or abort.,Je moet minstens 4 planeten als volgelingen hebben voor je aan deze missie begint. \nVerzamel ze nu of breek de missie af.
+mission_untouchablestar_msg2_1,"Your next test brother star, is that of the pilgrimage. \nYou must travel to far off places and protect your followers.","Je volgende beproeving, broeder ster, is de bedevaart. \nJe moet naar verre oorden reizen en je volgelingen beschermen."
+mission_untouchablestar_msg2_2,"Don't let any asteroids, planets or stars collide with your system. \nIf you ever have less than 4 planet followers, you will fail.","Laat geen asteroïden, planeten of sterren met je stelsel botsen. \nAls je ook maar één keer minder dan 4 planeten als volgelingen hebt, faal je."
+mission_untouchablestar_success,You have protected your followers and made it to the destination. \nYou have done well brother.,"Je hebt je volgelingen beschermd en je bestemming bereikt. \nGoed gedaan, broeder."
+mission_untouchablestar_success10,You managed to protect 10 followers! Remarkable! \nThe holy hole has rewarded you by blessing your followers.,Je hebt 10 volgelingen weten te beschermen! Ongelooflijk! \nHet Heilige Gat heeft je beloond door je volgelingen te zegenen.
+mission_untouchablestar_fail,"You must protect your followers brother, do not let harm come to them!","Je moet je volgelingen beschermen, broeder. Laat ze niets overkomen!"
+mission_untouchablestar_failmany,Do not attempt to protect more followers than you are able! \nYou are not strong enough to protect so many!,Probeer niet meer volgelingen te beschermen dan je aankunt! \nJe bent niet sterk genoeg om er zoveel te beschermen!
+mission_untouchablestar_lostplanet,You need at least 4 followers to complete this mission!,Je hebt minstens 4 volgelingen nodig om deze missie te voltooien!
+mission_stripperstar_message1,You have shown yourself to be worthy. You may now meet the holy hole. \nHonor it by feeding it 6 of your followers. \nYou may need to convert more.,Je hebt bewezen dat je het waard bent. Nu mag je het Heilige Gat ontmoeten. \nEer het door het 6 van je volgelingen te voeren. \nMisschien moet je er nog meer bekeren.
+mission_stripperstar_success,"Your sacrifices have been accepted. \nYou have passed all the tests, brother star. Welcome.","Je offers zijn aanvaard. \nJe hebt alle beproevingen doorstaan, broeder ster. Welkom."
+mission_stripperstar_fail,You dare fail in front of your god? \nFor shame...,Durf je te falen in het bijzijn van je god? \nSchaam je…
+mission_stripperstar_fail_hole,........................................................... \n............................................................ \n..............................................................,........................................................... \n............................................................ \n..............................................................
+mission_stripperstar_fail_suck,Do not get too close to our god! His power will consume you!,Kom niet te dicht bij onze god! Zijn kracht zal je verzwelgen!
+mission_stripperstar_popup,Sacrifices:,Offers:
+mission_planetstealer1_msg1_1,I'm planning a big heist and I need you to get something for me. \nA guard has a security swipe card planet that we need.,Ik bereid een grote kraak voor en je moet iets voor me halen. \nEen bewaker heeft een planeet die als toegangspas dient. Die hebben we nodig.
+mission_planetstealer1_msg1_2,You'll need to take the swipe card planet quickly. \nAs soon as you take it they'll send in backup.,"Je moet de planeet die als toegangspas dient snel pakken. \nZodra je haar hebt, sturen ze versterking."
+mission_planetstealer1_msg2_1,Yes! Now quickly bring it to our scanning facility!,Ja! Breng haar nu snel naar onze scaninstallatie!
+mission_planetstealer1_msg3_1,"Well, you've destroyed all the security. \nNow hurry up!","Nou, je hebt alle bewakers vernietigd. \nSchiet nu op!"
+mission_planetstealer1_success,"Great work, we have what we needed. \nWe'll be in touch.","Mooi werk, we hebben wat we nodig hadden. \nWe nemen contact op."
+mission_planetstealer1_fail_dead,"Oh well, at least replacing you will be easy.","Tja, je bent in elk geval makkelijk te vervangen."
+mission_planetstealer1_fail_swipe,You see that thing that you did just there... \nDon't do it again...,Zie je wat je net hebt gedaan… \nDoe dat niet nog eens…
+mission_planetstealer1_fail_lost,Be careful with it! You must have it in orbit!,Voorzichtig! Je moet haar in een baan houden!
+mission_planetstealer1_fail_lostcom,"Where is it? You don't have it.... \nLook, just get another swipe card later...",Waar is ze? Je hebt haar niet… \nZoek later maar een andere toegangspas…
+mission_planetstealer2_msg1_1,That swipe card planet has given us access to the security center. \nWe will need those passwords and instructions to get any further.,"Die planeet die als toegangspas dient, heeft ons toegang tot het beveiligingscentrum gegeven. \nOm verder te komen hebben we die wachtwoorden en instructies nodig."
+mission_planetstealer2_msg1_2,Planets orbiting stars around here have some sort of security mainframe. \nGet any 3 stolen planets in orbit and we'll have all the data we need.,De planeten die hier om sterren draaien hebben een soort centraal beveiligingssysteem. \nBreng willekeurig 3 gestolen planeten in een baan en we hebben alle benodigde gegevens.
+mission_planetstealer2_success,"Excellent, that's what we needed. The team is all clear to go. \nWe'll need you again soon when we need to escape.","Uitstekend, dat hadden we nodig. Het team is klaar om te gaan. \nWe hebben je straks weer nodig om te ontsnappen."
+mission_planetstealer2_fail_dead,You've let the team down.,Je hebt het team in de steek gelaten.
+mission_planetstealer2_popup,Stolen Planets:,Gestolen planeten:
+mission_getaway_message1,"Target has been successfully secured, but this place is alarmed. \nThe police will get here fast, so you'll need to evade them. \nDon't get lost or destroyed!","Het doelwit is veiliggesteld, maar hier is alarm geslagen. \nDe politie is er snel, dus je moet haar ontwijken. \nRaak niet verdwaald en laat je niet vernietigen!"
+mission_getaway_success,That's it! We've escaped!! \nWE DID IT DUDE!!!! WE DID IT!!!!!!,"Dat is het! We zijn ontsnapt!! \nWE HEBBEN HET GEDAAN, VRIEND!!!! WE HEBBEN HET GEDAAN!!!!!!"
+mission_getaway_fail,Great.... we've been caught and arrested.... \nIn a few billion years when we've served our jail time we'll try again...,"Geweldig… we zijn gepakt en gearresteerd… \nOver een paar miljard jaar, als we onze straf hebben uitgezeten, proberen we het opnieuw…"
+mission_getaway_offroad,"You've evaded them, I guess, but now we're totally lost. \n.........","Je bent ze ontkomen, denk ik, maar nu zijn we totaal verdwaald. \n........."
+mission_finalbossmessage_message1,"Well bugger me, you've done all my tasks.","Nou zeg, je hebt al mijn opdrachten voltooid."
+mission_finalbossmessage_message2,As a reward I can give you special god powers!,Als beloning kan ik je speciale goddelijke krachten geven!
+mission_finalbossmessage_message3,Just step on over to my office and I'll sort you out.,"Kom maar naar mijn kantoor, dan regel ik het."
+mission_finalbossmessage_message4,You'll need to be a star first though. \nOnly works for stars.,Maar je moet eerst een ster zijn. \nHet werkt alleen voor sterren.
+mission_finalboss_msg1_1,Yeah.... Turns out giving you special god powers is a lot of paperwork...... \nInstead I'll just destroy you. Easier for us both I'd say.,Ja… Blijkbaar komt er heel wat papierwerk kijken bij het geven van goddelijke krachten… \nIk vernietig je wel gewoon. Dat is voor ons allebei makkelijker.
+mission_finalboss_msg2_1,"Ha, you won't get anywhere doing that!","Ha, zo kom je nergens!"
+mission_finalboss_msg2_2,"Pfft, I didn't even need that star. It was holding me back.","Pff, die ster had ik toch niet nodig. Die hield me alleen maar tegen."
+mission_finalboss_msg2_3,sif,"Ja hoor, alsof."
+mission_finalboss_msg2_4,"Hey, look over there! Squirrel nuggets!","Hé, kijk daar eens! Eekhoornhapjes!"
+mission_finalboss_msg2_5,Stop that!,Hou daarmee op!
+mission_finalboss_msg2_6,Uh oh.,O-oh.
+mission_finalboss_fail,"Sorry, my office isn't open to the dead.","Sorry, mijn kantoor is niet toegankelijk voor doden."
+mission_finalboss_fail2,Running away scared are we? Ha ha ha ha.,Ren je weg uit angst? Ha ha ha ha.
+mission_finalboss_abort,Lame.,Zielig.
+mission_finalboss_cheat,No cheating!,Niet valsspelen!
+challenges_title,Challenge Missions:,Uitdagingsmissies:
+challenges_secondtitle,Previous Challenge:,Vorige uitdaging:
+challenges_asteroid,Asteroid Challenges,Asteroïde-uitdagingen
+challenges_planet,Planet Challenges,Planeetuitdagingen
+challenges_star,Star Challenges,Sterrenuitdagingen
+challenges_multistar,Multi-Star Challenges,Uitdagingen met meerdere sterren
+challenges_blackhole,Black Hole Challenges,Zwarte-gatuitdagingen
+challenges_god,God Challenges,Goddelijke uitdagingen
+challenges_dark,???? Challenges,????-uitdagingen
+challenges_asteroid_lock,You need to have played as an asteroid first.,Je moet eerst als asteroïde hebben gespeeld.
+challenges_planet_lock,You need to have played as a planet first.,Je moet eerst als planeet hebben gespeeld.
+challenges_star_lock,You need to have played as a star first.,Je moet eerst als ster hebben gespeeld.
+challenges_multistar_lock,You need to have played as a multi-star first.,Je moet eerst als stelsel met meerdere sterren hebben gespeeld.
+challenges_blackhole_lock,You need to have played as a black hole first.,Je moet eerst als zwart gat hebben gespeeld.
+challenges_god_lock,You need to unlock god options first.,Je moet eerst de godopties ontgrendelen.
+challenges_dark_lock,You need to beat the story missions without god options first.,Je moet eerst de verhaalmissies zonder Godopties voltooien.
+challenges_asteroid_title,Asteroid Challenges:,Asteroïde-uitdagingen:
+challenges_planet_title,Planet Challenges:,Planeetuitdagingen:
+challenges_star_title,Star Challenges:,Sterrenuitdagingen:
+challenges_multistar_title,Multi-Star Challenges:,Uitdagingen met meerdere sterren:
+challenges_blackhole_title,Black Hole Challenges:,Zwarte-gatuitdagingen:
+challenges_god_title,God Challenges:,Goduitdagingen:
+challenges_dark_title,Dark Matter Challenges:,Donkere-materie-uitdagingen:
+challenges_description,Challenges are special scenarios with custom starting systems. \nYou will respawn back as your original system when done. \nGod Options will be ignored.,Uitdagingen zijn speciale scenario's met eigen beginstelsels. \nNa afloop keer je terug als je oorspronkelijke stelsel. \nGodopties worden genegeerd.
+challenges_easy,Easy:,Makkelijk:
+challenges_medium,Medium:,Gemiddeld:
+challenges_hard,Hard:,Moeilijk:
+challenges_best,Best:,Beste:
+challenges_incomplete,Incomplete,Onvoltooid
+challenges_popup,\nAre you sure you want to start this challenge?,\nWil je deze uitdaging echt beginnen?
+challenges_alreadyinmission,You are already playing a mission! \nFinish or abort it first! (See 'Controls').,Je bent al met een missie bezig! \nVoltooi die eerst of breek haar af! (Zie 'Besturing').
+challenges_denied,Cannot play challenge missions at this time.,Je kunt nu geen uitdagingsmissies spelen.
+challenges_triedtosetphysicspopup,Cannot adjust god options during a Challenge Mission.,Je kunt de Godopties niet aanpassen tijdens een uitdagingsmissie.
+challenges_newhighscore,New High Score!,Nieuw record!
+challenges_latestscore,Latest Score:,Laatste score:
+challenges_latestfail,Fail,Mislukt
+challenges_abort,Challenge mission aborted. \nRespawning to original player state.,Uitdagingsmissie afgebroken. \nJe keert terug naar je oorspronkelijke toestand.
+challenges_respawn,Manual respawn activated. \nChallenge mission aborted.,Handmatige terugkeer geactiveerd. \nUitdagingsmissie afgebroken.
+challenges_destroyed,Player destroyed. Mission failed.,Speler vernietigd. Missie mislukt.
+challenges_controlchange,No cheating! Stay as the object you started as.,Niet valsspelen! Blijf in de vorm waarmee je begon.
+challenges_pass,Challenge mission passed!,Uitdagingsmissie geslaagd!
+challenge_units_hits,Hits,Treffers
+challenge_units_stolen,Stolen,Gestolen
+challenge_units_time,Time,Tijd
+challenge_units_timeleft,Time Left,Resterende tijd
+challenge_units_kills,Kills,Uitschakelingen
+challenge_units_damage,Damage,Schade
+challenge_units_collisions,Collisions,Botsingen
+challenge_units_points,Points,Punten
+challenge_cantleavecircle,You can't leave the circle! Mission failed.,Je mag de cirkel niet verlaten! Missie mislukt.
+challenge_concertencore_name,Concert Encore,Toegift bij het concert
+challenge_concertencore_description,The fans demand an encore! Try and take as few hits as possible!,De fans eisen een toegift! Probeer zo min mogelijk geraakt te worden!
+challenge_concertencore_unlock,Beat the story mission 'Concert' to unlock this challenge!,Voltooi de verhaalopdracht 'Concert' om deze uitdaging te ontgrendelen!
+challenge_planetsurvival_name,Planet Survival,Planeetoverleving
+challenge_planetsurvival_description,Get as many nomad kills as you can in 60 seconds!,Schakel in 60 seconden zoveel mogelijk nomaden uit!
+challenge_stayyoung_name,Stay Young,Blijf jong
+challenge_stayyoung_description,Don't grow into a planet for as long as possible! \nDon't leave the circle!,Zorg dat je zo lang mogelijk geen planeet wordt! \nVerlaat de cirkel niet!
+challenge_planetstealer_name,Planet Stealer,Planeetdief
+challenge_planetstealer_description,"Explore and steal as many planets as you can from other stars. \nAs soon as you lose a stolen planet, challenge over. \nNo collision damage.","Verken en steel zoveel mogelijk planeten van andere sterren. \nZodra je een gestolen planeet verliest, is de uitdaging voorbij. \nBotsingen veroorzaken geen schade."
+challenge_getawayagain_name,Getaway Again,Opnieuw ontsnappen
+challenge_getawayagain_description,Getaway time again! Try to take as little damage as possible!,Tijd om weer te ontsnappen! Probeer zo min mogelijk schade op te lopen!
+challenge_getawayagain_unlock,Beat the story mission 'Heist' to unlock this challenge!,Voltooi de verhaalmissie 'Kraak' om deze uitdaging te ontgrendelen!
+challenge_darkdodger_name,Dark Dodger,Ontwijker van donkere materie
+challenge_darkdodger_description,Avoid the dark matter asteroids for as long as possible. \nDon't leave the circle!,Vermijd de asteroïden van donkere materie zo lang mogelijk. \nVerlaat de cirkel niet!
+challenge_atom_name,Atom,Atoom
+challenge_atom_description,Knock the red planets out of the circle. \nKeep the blue planets in the circle. \nNo collision damage.,Duw de rode planeten uit de cirkel. \nHoud de blauwe planeten in de cirkel. \nBotsingen veroorzaken geen schade.
+challenge_atom_fail,Don't let the blue planet out of the circle!,Laat de blauwe planeet niet uit de cirkel komen!
+challenge_slingshot_name,Slingshot,Katapult
+challenge_slingshot_description,Travel outwards through a sea of black holes.,Reis naar buiten door een zee van zwarte gaten.
+challenge_starduel_name,Chaos Duel,Chaotisch duel
+challenge_starduel_description,A duel of epic proportions. \nDestroy the opposing system in the fastest possible time.,Een duel van epische omvang. \nVernietig het stelsel van de tegenstander zo snel mogelijk.
+challenge_geometry_name,Zombie Geometry,Zombiegeometrie
+challenge_geometry_description,Survive as long as you can.,Overleef zo lang mogelijk.
+challenge_snowfight_name,Snowball Fight,Sneeuwballengevecht
+challenge_snowfight_description,Gain a point by hitting the enemy star with an ice planet. \nLose a point if you get hit by an ice planet! \nFinishes when either star loses all their planets.,Scoor een punt door de vijandelijke ster met een ijsplaneet te raken. \nJe verliest een punt als je door een ijsplaneet wordt geraakt! \nHet eindigt wanneer een van de sterren al haar planeten verliest.
+challenge_snowfight_run,Don't run away!,Loop niet weg!
+challenge_snowfight_destroy,That's just not sporting now is it.,"Dat is niet erg sportief, hè?"
+objective_supremacy_name,Supremacy,Overheersing
+objective_supremacy_description,As a star have an orbiting life planet with 100 kills.,Heb als ster een levensplaneet met 100 uitschakelingen in een baan om je heen.
+objective_asteroidnursery_name,Asteroid Nursery,Asteroïdencrèche
+objective_asteroidnursery_description,Have 15 asteroid moons around your planet.,Heb 15 asteroïden als manen rond je planeet.
+objective_bigcrunch_name,Big Crunch,Grote ineenstorting
+objective_bigcrunch_description,Grow so large you absorb the whole universe.,Groei zo groot dat je het hele universum verzwelgt.
+objective_betrayal_name,Betrayal,Verraad
+objective_betrayal_description,Grow to a black hole from a multi star system.,Groei van een stelsel met meerdere sterren uit tot een zwart gat.
+objective_entity_name,The Entity,De Entiteit
+objective_entity_description,What is the entity?,Wat is de Entiteit?
+objective_superclock_name,Super Clock,Superklok
+objective_superclock_description,Get 10 planets in your system orbiting clockwise.,Verzamel 10 planeten in je stelsel die met de klok mee draaien.
+objective_overcrowding_name,Overcrowding,Overbevolking
+objective_overcrowding_description,Get the maximum possible life in your system.,Verzamel zoveel mogelijk leven in je stelsel.
+objective_elite_name,Elite,Elite
+objective_elite_description,Make a 6 star system.,Maak een stelsel van 6 sterren.
+objective_speedcycle_name,Speed Cycle,Speedcyclus
+objective_speedcycle_description,Go from Big Bang to Big Crunch in under 20 minutes. No god options or respawning in a menu.,Ga in minder dan 20 minuten van de oerknal naar de grote ineenstorting. Gebruik geen Godopties en keer niet terug via een menu.
+objective_flyingblind_name,Flying Blind,Blind vliegen
+objective_flyingblind_description,Go from a brand new black hole to Big Crunch without dying or respawning. No god options.,Ga van een nieuw zwart gat naar de grote ineenstorting zonder dood te gaan of terug te keren. Geen godopties.
+objective_gentle_name,Gentle But Firm,Zacht maar vastberaden
+objective_gentle_description,"Complete the 2nd part of the ""Fine Art"" mission without dying and without evolved life on your planet or god options.","Voltooi deel 2 van de missie 'Beeldende kunst' zonder dood te gaan, zonder geëvolueerd leven op je planeet en zonder godopties."
+objective_ninja_name,Ninja,Ninja
+objective_ninja_description,"Complete each of the ""Assassin"" mission parts without dying and no god options.",Voltooi elk deel van de missie 'Moordenaar' zonder dood te gaan en zonder godopties.
+objective_igotthis_name,I Got This,Ik regel het
+objective_igotthis_description,"Kill all the attacking ships in the first part of the ""Heist"" mission before completing it. No god options.",Vernietig alle aanvallende schepen in het eerste deel van de missie 'Kraak' voordat je het voltooit. Geen godopties.
+objective_hoboStar_name,Hobo Star,Dakloze ster
+objective_hoboStar_description,"Start the 3rd part of the ""Duel"" mission as a single star, no planets, no god options and beat it in under 3 minutes.","Begin het derde deel van de missie 'Duel' als een enkele ster, zonder planeten of godopties, en voltooi het in minder dan 3 minuten."
+objective_imlate_name,I'm Late!,Ik ben te laat!
+objective_imlate_description,"Complete the first part of the ""Concert"" mission in under 1 minute and with no god options.",Voltooi het eerste deel van de missie 'Concert' in minder dan 1 minuut en zonder godopties.
+objective_phantom_name,Planetary Soloist,Planetaire solist
+objective_phantom_description,"Complete the second part of the ""Concert"" mission with no evolved life on your planet and with no god options.",Voltooi het tweede deel van de missie 'Concert' zonder geëvolueerd leven op je planeet en zonder godopties.
+objective_kitties_name,Why did you kill me?,Waarom heb je me gedood?
+objective_kitties_description,Why?,Waarom?
+objective_lost_name,Get Lost,Maak dat je wegkomt
+objective_lost_description,Get Lost.,Maak dat je wegkomt.
+objective_grindstar_name,Grind Star,Volhardende ster
+objective_grindstar_description,Make a 40 star system.,Maak een stelsel van 40 sterren.
+objective_idontsuck_name,"Dude, I Don't Suck!","Man, ik ben zo slecht nog niet!"
+objective_idontsuck_description,Beat all the missions without using God options.,Voltooi alle missies zonder godopties te gebruiken.
+objective_darkchampion_name,Dark Champion,Duistere kampioen
+objective_darkchampion_description,Beat the final boss as a dark matter star. No god options.,Versla de eindbaas als ster van donkere materie. Geen godopties.
+objective_masterthief_name,Master Thief,Meesterdief
+objective_masterthief_description,"Steal 10 planets on the ""Planet Stealer"" challenge mission.",Steel 10 planeten in de uitdaging 'Planeetdief'.
+objective_challengenovice_name,Challenge Novice,Uitdagingsbeginner
+objective_challengenovice_description,Complete every challenge mission with any score.,"Voltooi elke uitdagingsmissie, ongeacht je score."
+objective_challengepro_name,Challenge Pro,Uitdagingspro
+objective_challengepro_description,Complete every challenge mission with a hard level score.,Voltooi elke uitdagingsmissie met een score op moeilijk niveau.
+objective_snowfight_name,Snowflake Star,Sneeuwvlokster
+objective_snowfight_description,"Get 4 points in the star challenge mission ""Snowball Fight"".",Behaal 4 punten in de sterrenuitdaging 'Sneeuwballengevecht'.
+stat_time_name,Play Time,Speeltijd
+stat_traveldistance_name,Distance Travelled,Afgelegde afstand
+stat_asteroidsdestroyed_name,Asteroids Destroyed,Vernietigde asteroïden
+stat_planetsdestroyed_name,Planets Destroyed,Vernietigde planeten
+stat_starsdestroyed_name,Stars Destroyed,Vernietigde sterren
+stat_shipsdestroyedbyyourlife_name,Ships Destroyed by Your Life,Schepen vernietigd door jouw levensvormen
+stat_mostasteroidsaroundplanet_name,Most Asteroids Around your Planet,Meeste asteroïden rond je planeet
+stat_fastestspeedcycle_name,Fastest Speed Cycle Time,Snelste speedcyclus
+stat_largestMultiStarSystem_name,Largest Multi-Star System,Grootste stelsel met meerdere sterren

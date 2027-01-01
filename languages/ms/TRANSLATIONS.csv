@@ -1,0 +1,570 @@
+key,english,translation
+menu_back,Back,Kembali
+menu_okay,OK,Okey
+menu_confirm,Confirm,Sahkan
+menu_cancel,Cancel,Batal
+menu_complete,Complete,Selesai
+menu_incomplete,Incomplete,Belum selesai
+menu_continue,Continue,Teruskan
+menu_exit,Exit,Keluar
+menu_applyandexit,Apply Settings and Exit,Guna Tetapan dan Keluar
+menu_notdemo,Not available in demo.,Tidak tersedia dalam demo.
+menu_start,Start,Mula
+message_select,<Enter> -,<Enter> -
+message_cancel,<Esc> -,<Esc> -
+message_selectx,<A> -,<A> -
+message_cancelx,<B> -,<B> -
+message_selectt,Tap -,Ketik -
+message_cancelt,Tap -,Ketik -
+message_demosave,Progress cannot be saved in the demo version.,Kemajuan tidak boleh disimpan dalam versi demo.
+missions_timeremaining,Time Remaining:,Masa Berbaki:
+missions_distancetravelled,Distance Travelled:,Jarak Dilalui:
+missions_timepopup_over,Mission Time:,Masa Misi:
+missions_timepopup_under,{0} mins {1} secs,{0} minit {1} saat
+missions_speedcycle_over,Speed Cycle Time:,Masa Kitaran Kelajuan:
+missions_introcutscene,"If you wish to make an apple pie from scratch, \nyou must first invent the universe. \n                                                                   - Carl Sagan","Jika anda mahu membuat pai epal dari awal, \nanda perlu mencipta alam semesta terlebih dahulu. \n                                                                   - Carl Sagan"
+missions_godmodeunlocked_1_1,God Options are now fully unlocked.,Pilihan Dewa kini dibuka sepenuhnya.
+missions_godmodeunlocked_1_2,God Options are now almost fully unlocked. \nTo unlock Dark Matter beat the game without god options!,"Pilihan Dewa kini hampir dibuka sepenuhnya. \nUntuk membuka Jirim Gelap, tamatkan permainan tanpa Pilihan Dewa!"
+missions_godmodeunlocked_2,Need something to do? Try to get all the achievements. \nSee how large you can grow a multi-star system! \nPlenty of Challenge Missions to beat!,Tiada apa-apa untuk dibuat? Cuba dapatkan semua pencapaian. \nLihat sebesar mana anda boleh membesarkan sistem berbilang bintang! \nBanyak Misi Cabaran untuk ditamatkan!
+missions_godmodeunlocked_2x,Need something to do? Try to get all the awards. Some are very tough. \nSee how large you can grow a multi-star system! \nPlenty of Challenge Missions to beat!,Tiada apa-apa untuk dibuat? Cuba dapatkan semua anugerah. Ada yang sangat sukar. \nLihat sebesar mana anda boleh membesarkan sistem berbilang bintang! \nBanyak Misi Cabaran untuk ditamatkan!
+missions_godmodeunlocked_cheat,Try completing all the missions without god options! \nThen you'll unlock dark matter in the God Options menu.,"Cuba selesaikan semua misi tanpa Pilihan Dewa! \nSelepas itu, Jirim Gelap akan dibuka dalam menu Pilihan Dewa."
+missions_godmodeunlocked_cheatbeaten,Dark Matter now unlocked in God Options.,Jirim Gelap kini dibuka dalam Pilihan Dewa.
+missions_bigcrunch,"You haven't finished you know, I still have tasks for you to do. \nDo you still want to be a god like me? Prove it. Beat my missions.","Anda belum selesai lagi, saya masih ada tugas untuk anda. \nMasih mahu menjadi dewa seperti saya? Buktikan. Tamatkan misi saya."
+splash_pc,Press <ENTER> or <START>,Tekan <ENTER> atau <START>
+splash_xbox,Press <START>,Tekan <START>
+splash_tablet,Tap to START,Ketik untuk MULA
+splash_tabletdemo,Tap to START Demo,Ketik untuk mula Demo
+safemode_message,"Safe Mode: \nIf the game crashed after the title screen, use safe mode. \nIt will reduce performance, but is otherwise is no different from normal mode.","Mod Selamat: \nJika permainan ranap selepas skrin tajuk, gunakan mod selamat. \nPrestasi akan berkurang, tetapi selain itu mod ini sama seperti mod biasa."
+safemode_activate,Activate Safe Mode,Aktifkan Mod Selamat
+safemode_deactivate,Deactivate Safe Mode,Nyahaktifkan Mod Selamat
+safemode_on,Safe Mode: On,Mod Selamat: Aktif
+safemode_off,Safe Mode: Off,Mod Selamat: Tidak Aktif
+safemode_description,Game not working? Tap here,Permainan tidak berfungsi? Ketik di sini
+pause_return,Return To Game,Kembali ke Permainan
+pause_missions,Missions - Story,Misi - Cerita
+pause_challenge,Missions - Challenges,Misi - Cabaran
+pause_savedsystems,Saved Systems,Sistem Disimpan
+pause_basicrespawn,Basic Respawn,Kemunculan Semula Asas
+pause_objectives,Achievements,Pencapaian
+pause_objectivesx,Awards,Anugerah
+pause_purchase,Get Full Version,Dapatkan Versi Penuh
+pause_controls,Controls,Kawalan
+pause_physics,God Options,Pilihan Dewa
+pause_options,Options,Pilihan
+pause_exit,Save and Exit,Simpan dan Keluar
+pause_save,Save Progress,Simpan Kemajuan
+pause_stats,Stats:,Statistik:
+pause_statstime,{0} hours {1} mins,{0} jam {1} minit
+pause_godon,God Options are Active,Pilihan Dewa Aktif
+pause_darkon,Dark Matter is Active,Jirim Gelap Aktif
+pause_credits1,Created and Developed by:,Dicipta dan Dibangunkan oleh:
+pause_credits2,Music and Sounds by:,Muzik dan Bunyi oleh:
+pause_cannotrespawn,Cannot respawn at this time.,Tidak boleh muncul semula sekarang.
+pause_areyousure,Are you sure you want to exit? \nYour current system will be saved.,Adakah anda pasti mahu keluar? \nSistem semasa anda akan disimpan.
+pause_saveandexit,Save and Exit,Simpan dan Keluar
+pause_saveprogress,Progress has been saved. \nYou can now exit the game.,Kemajuan telah disimpan. \nAnda kini boleh keluar daripada permainan.
+pause_areyouxboxnoprofile,You need to sign back into your account on this controller to save. \nYou can either exit without saving or sign in.,Anda perlu log masuk semula ke akaun pada pengawal ini untuk menyimpan. \nAnda boleh keluar tanpa menyimpan atau log masuk.
+pause_exittrial,Progress is not saved during the demo version. \nAre you sure you want to exit?,Kemajuan tidak disimpan dalam versi demo. \nAdakah anda pasti mahu keluar?
+pause_savetrial,Progress is not saved during the demo version.,Kemajuan tidak disimpan dalam versi demo.
+pause_exitnosave,Exit without Saving,Keluar tanpa Menyimpan
+pause_xboxtrialfail,You must be signed in to Xbox LIVE \nand be allowed to purchase games.,Anda mesti log masuk ke Xbox LIVE \ndan dibenarkan membeli permainan.
+pause_xboxsignin,Sign In,Log Masuk
+basicrespawn_title,Select an Object to respawn as:,Pilih objek untuk muncul semula:
+basicrespawn_needunlock,You must play as the object ingame to unlock it.,Anda mesti bermain sebagai objek itu dalam permainan untuk membukanya.
+controls_title,Controls:,Kawalan:
+controls_movement,Movement:,Pergerakan:
+controls_absorb,Absorb Smallest Object:,Serap Objek Terkecil:
+controls_asteroid,Absorb All Asteroids:,Serap Semua Asteroid:
+controls_planet,Absorb Selected Planet:,Serap Planet Dipilih:
+controls_toggleinterface,Toggle Interface:,Tunjuk/Sembunyi Antara Muka:
+controls_interfaceup,Cycle Interface Up:,Tukar Pilihan Antara Muka ke Atas:
+controls_interfacedown,Cycle Interface Down:,Tukar Pilihan Antara Muka ke Bawah:
+controls_abort,Abort Mission:,Batalkan Misi:
+options_title,Options:,Pilihan:
+options_fullscreen,Fullscreen,Skrin Penuh
+options_windowed,Windowed,Tetingkap
+options_borderless,Borderless Windowed,Tetingkap Tanpa Bingkai
+options_resolution,Resolution,Resolusi
+options_displaymode,Display Mode,Mod Paparan
+options_musicvolume,Music Volume,Kelantangan Muzik
+options_soundvolume,Effects Volume,Kelantangan Kesan Bunyi
+options_rumble,Controller Rumble,Getaran Pengawal
+options_language,Language,Bahasa
+options_tutorials,Reset Tutorials,Tetapkan Semula Tutorial
+options_clearall,Clear All Data,Padam Semua Data
+options_clearmissions,Clear All Story Mission Progress,Padam Semua Kemajuan Misi Cerita
+options_god,Special Options,Pilihan Khas
+options_relative,Virtual Gamepad,Pad Permainan Maya
+options_orientation,Orientation,Orientasi
+options_scaling,Interface Scaling,Penskalaan Antara Muka
+options_rumble1,On,Hidup
+options_rumble2,Off,Mati
+options_relative0,None,Tiada
+options_relative1,Left,Kiri
+options_relative2,Right,Kanan
+options_resolution_description,Automatic will set the resolution to your current monitor resolution. \nThis is the recommended setting unless you are having performance issues.,Automatik akan menetapkan resolusi mengikut resolusi monitor semasa anda. \nTetapan ini disyorkan kecuali jika anda menghadapi masalah prestasi.
+options_displaymode_description,,
+options_musicvolume_description,,
+options_soundvolume_description,,
+options_rumble_description,,
+options_language_description,Choose from currently installed languages. \nYou may need to save and exit then restart the game.,"Pilih daripada bahasa yang kini dipasang. \nAnda mungkin perlu menyimpan, keluar dan memulakan semula permainan."
+options_tutorials_description,Select this option if you want to replay all of the ingame tutorials.,Pilih pilihan ini jika anda mahu mengulang semua tutorial dalam permainan.
+options_clearall_description,Clear all of the saved game data and restarts the game.,Memadam semua data permainan yang disimpan dan memulakan semula permainan.
+options_clearmissions_description,Clears all progress on story missions. This does not clear things unlocked through missions.,Memadam semua kemajuan misi cerita. Perkara yang dibuka melalui misi tidak akan dipadam.
+options_god_description,,
+options_scaling_description,,
+options_relative_description,Use a virtual gamepad instead of touch anywhere. \nSee controls for more instructions.,Gunakan pad permainan maya sebagai ganti menyentuh di mana-mana sahaja. \nLihat Kawalan untuk arahan lanjut.
+options_clearareyousure,Are you sure you want to clear all game data? \nIt will be like you just started playing.,Adakah anda pasti mahu memadam semua data permainan? \nKeadaannya akan kembali seperti ketika anda baru mula bermain.
+options_clearmissionsareyousure,Are you sure you want to clear all mission progress? \nThis will not clear anything unlocked through missions.,Adakah anda pasti mahu memadam semua kemajuan misi? \nPerkara yang dibuka melalui misi tidak akan dipadam.
+options_cleartutorialsareyousure,Are you sure you want to reset the tutorials?,Adakah anda pasti mahu menetapkan semula tutorial?
+options_orientation_description,Set the Landscape Orientation,Tetapkan Orientasi Landskap
+options_orientation0,Sensor,Penderia
+options_orientation1,Forced Left,Paksa ke Kiri
+options_orientation2,Forced Right,Paksa ke Kanan
+god_title,Special Options:,Pilihan Khas:
+god_physics,God Options:,Pilihan Dewa:
+god_gravfactor,Gravity Factor,Faktor Graviti
+god_collisiondamage,Collision Damage Factor,Faktor Kerosakan Perlanggaran
+god_playerspeed,Player Speed Factor,Faktor Kelajuan Pemain
+god_lifebuild,Life Build Time Factor,Faktor Masa Pembinaan oleh Hidupan
+god_lifeships,Life Extra Ships,Kapal Tambahan untuk Hidupan
+god_lifeturrets,Life Extra Turrets,Turet Tambahan untuk Hidupan
+god_shipspeed,Ships Speed Factor,Faktor Kelajuan Kapal
+god_clearboss,Clear Boss Mission Progress,Padam Kemajuan Misi Bos
+god_starcolor,Star Color Mode,Mod Warna Bintang
+god_spawnmode,Instant Spawn Menu,Menu Penjanaan Segera
+god_actionmode,Action Mode,Mod Tindakan
+god_darkmatter,Dark Matter,Jirim Gelap
+god_default,Reset to Default,Tetapkan Semula kepada Nilai Lalai
+god_unlock,Unlocks when you first reach {0} % story mission completion.,Dibuka apabila anda mula-mula mencapai {0} % penyiapan misi cerita.
+god_unlock2,Unlocks when you complete all story missions.,Dibuka apabila semua misi cerita selesai.
+god_unlock3,Unlocks when you complete all story missions with no cheating.,Dibuka apabila semua misi cerita selesai tanpa menipu.
+god_gravfactor_description,Gravity Multiplier Factor. \n1 is normal gravity. 2 is double strength gravity. Negative values will repel instead of attract.,Faktor Pengganda Graviti. \n1 ialah graviti biasa. 2 ialah graviti dua kali ganda. Nilai negatif menolak dan bukannya menarik.
+god_collisiondamage_description,Collision Damage Multiplier Factor. \n1 is normal damage. 2 is double damage in collisions. 0 is no damage during collisions.,Faktor Pengganda Kerosakan Perlanggaran. \n1 ialah kerosakan biasa. 2 ialah kerosakan dua kali ganda semasa perlanggaran. 0 bermakna tiada kerosakan semasa perlanggaran.
+god_playerspeed_description,Player Speed Multiplier Factor. \n1 is normal player speed. 2 is double player speed.,Faktor Pengganda Kelajuan Pemain. \n1 ialah kelajuan biasa. 2 ialah kelajuan pemain dua kali ganda.
+god_lifebuild_description,Life Build Time Multiplier Factor. \n1 is normal build time. 0 is no build times (instant).,Faktor Pengganda Masa Pembinaan oleh Hidupan. \n1 ialah masa pembinaan biasa. 0 bermakna pembinaan serta-merta.
+god_lifeships_description,Extra Ship Slots. \nAllows life to build extra ships.,Slot Kapal Tambahan. \nMembolehkan hidupan membina kapal tambahan.
+god_lifeturrets_description,Extra Turret Slots. \nAllows life to build extra turrets.,Slot Turet Tambahan. \nMembolehkan hidupan membina turet tambahan.
+god_shipspeed_description,Ship Speed Factor. \n1 is normal speed. 2 is double speed.,Faktor Kelajuan Kapal. \n1 ialah kelajuan biasa. 2 ialah kelajuan dua kali ganda.
+god_clearboss_description,Clear progress on the boss mission so you can replay it.,Padam kemajuan misi bos supaya anda boleh memainkannya semula.
+god_default_description,Resets all the variables to their default state.,Mengembalikan semua pemboleh ubah kepada keadaan lalai.
+god_starcolor_description,Graphical options for stars.,Pilihan grafik untuk bintang.
+god_spawnmode_description,Activate the spawn buttons. Use {0} to cycle through the options. \nUse:{1} and Left Click to spawn.,Aktifkan butang penjanaan. Gunakan {0} untuk beralih antara pilihan. \nGunakan {1} dan klik kiri untuk menjana objek.
+god_spawnmode_descriptiont,"Activate the spawn buttons. \nWith ""Shoot At"" and ""Place At"" use double tap. \nIf the menu overlaps with the virtual gamepad reduce interface scaling in options.","Aktifkan butang penjanaan. \nUntuk ""Tembak Ke"" dan ""Letak Di"", ketik dua kali. \nJika menu bertindih dengan pad permainan maya, kecilkan skala antara muka dalam pilihan."
+god_darkmatter_description,Select to respawn as a dark matter asteroid and enter a dangerous new universe.,Pilih untuk dijana semula sebagai asteroid jirim gelap dan memasuki alam semesta baharu yang berbahaya.
+god_actionmode_description,'Absorb' is normal action. \n'Shoot Outwards' shoots orbiting things when absorb pressed.,"""Serap"" ialah tindakan biasa. \n""Tembak ke Luar"" melontarkan objek yang mengorbit apabila butang Serap ditekan."
+god_defaultareyousure,Are you sure you want to reset all the values?,Adakah anda pasti mahu menetapkan semula semua nilai?
+god_darkmatterareyousure,Are you sure you want to spawn as a dark matter asteroid? \nYou will lose your current system.,Adakah anda pasti mahu muncul sebagai asteroid jirim gelap? \nAnda akan kehilangan sistem semasa.
+god_clearbossareyousure,Are you sure you want to clear progress on the boss mission? \nGod mode will remain unlocked.,Adakah anda pasti mahu memadam kemajuan misi bos? \nMod Dewa kekal terbuka.
+god_starcolor0,Normal,Biasa
+god_starcolor1,Cycling Slow,Berkitar Perlahan
+god_starcolor2,Cycling Fast,Berkitar Pantas
+god_starcolor3,On Speed,Mengikut Kelajuan
+god_spawnmode0,Off,Mati
+god_spawnmode1,Nearby,Berdekatan
+god_spawnmode2,Shoot,Tembak
+god_spawnmode3,Place At,Letak Di
+god_spawnmode4,Shoot At,Tembak Ke
+god_spawntitle0,None,Tiada
+god_spawntitle1,Asteroid,Asteroid
+god_spawntitle2,Dark Matter,Jirim Gelap
+god_spawntitle3,Planet,Planet
+god_spawntitle4,Star,Bintang
+god_spawntitle5,Black Hole,Lohong Hitam
+god_actionmode0,Absorb,Serap
+god_actionmode1,Shoot Outwards,Tembak ke Luar
+objectivesscreen_instructions,Achievements are passive and can be completed in your own time.,Pencapaian tidak perlu diaktifkan dan boleh diselesaikan apabila anda ada kelapangan.
+objectivesscreen_instructionsx,Awards are passive and can be completed in your own time.,Anugerah tidak perlu diaktifkan dan boleh diperoleh pada bila-bila masa.
+slots_title,Saved Systems:,Sistem Disimpan:
+slots_description,You can save your current system and respawn later. \nYour current system is saved and loaded automatically when you quit and reload the game.,Anda boleh menyimpan sistem semasa dan muncul semula sebagai sistem itu kemudian. \nSistem semasa disimpan dan dimuatkan secara automatik apabila anda keluar dan membuka semula permainan.
+slots_empty,Empty,Kosong
+slots_planet,Planet,Planet
+slots_planets,Planets,Planet
+slots_stars,Stars,Bintang
+slots_asteroid,Asteroid,Asteroid
+slots_asteroids,Asteroids,Asteroid
+slots_savecurrent,Save Current System,Simpan Sistem Semasa
+slots_respawn,Respawn as this System,Muncul Semula sebagai Sistem Ini
+slots_nosystemtosave,You have no system to save!,Tiada sistem untuk disimpan!
+slots_override,Are you sure you want to override this slot? \nYou can't undo this change.,Adakah anda pasti mahu menulis ganti slot ini? \nPerubahan ini tidak boleh dibuat asal.
+slots_loadempty,You need to save a system into this slot first!,Anda perlu menyimpan sistem dalam slot ini dahulu!
+slots_challenge,You cannot save a system during a challenge mission!,Anda tidak boleh menyimpan sistem semasa misi cabaran!
+missionscreen_title,Story Missions Progress:,Kemajuan Misi Cerita:
+missionscreen_description,Play missions by following mission arrows ingame (turn on the interface). \nSelect a completed mission here to replay it. \nComplete without God Options for green completion!,Mainkan misi dengan mengikuti anak panah misi dalam permainan (hidupkan antara muka). \nPilih misi yang telah selesai di sini untuk memainkannya semula. \nSelesaikan tanpa Pilihan Dewa untuk mendapat tanda hijau!
+missionscreen_asteroid_title,Asteroid,Asteroid
+missionscreen_planet_title,Planet,Planet
+missionscreen_star_title,Star,Bintang
+missionscreen_asteroidtree1,Assassin,Pembunuh Upahan
+missionscreen_asteroidtree2,Fun and Games,Keseronokan dan Permainan
+missionscreen_asteroidtree3,Extinction,Kepupusan
+missionscreen_asteroidtree4,Best Friend,Sahabat Terbaik
+missionscreen_planettree1,Nomad Love,Cinta Pengembara
+missionscreen_planettree2,Experiment,Eksperimen
+missionscreen_planettree3,Fine Art,Seni Halus
+missionscreen_planettree4,Concert,Konsert
+missionscreen_startree1,Duel,Pertarungan
+missionscreen_startree2,Invaders,Penceroboh
+missionscreen_startree3,Brethren,Saudara Seperjuangan
+missionscreen_startree4,Heist,Rompakan
+missionscreen_areyousure,Are you sure you want to clear progress for this mission?,Adakah anda pasti mahu memadam kemajuan misi ini?
+missionscreen_wrongbody1,You have to be playing as an asteroid first!,Anda perlu bermain sebagai asteroid dahulu!
+missionscreen_wrongbody2,You have to be playing as a planet first!,Anda perlu bermain sebagai planet dahulu!
+missionscreen_wrongbody3,You have to be playing as a star first!,Anda perlu bermain sebagai bintang dahulu!
+missionscreen_notcompleted,You have to find and beat the mission first before you can replay it! \nTurn on the interface and follow the arrows!,Anda perlu mencari dan menamatkan misi itu dahulu sebelum boleh memainkannya semula! \nHidupkan antara muka dan ikuti anak panah!
+missionscreen_challenge,Can't start a mission while a challenge mission is active.,Misi tidak boleh dimulakan semasa misi cabaran sedang aktif.
+missionscreen_no,Can't start a mission right now.,Misi tidak boleh dimulakan sekarang.
+planet_small,Small Planet,Planet Kecil
+planet_life,Life Planet,Planet Hidupan
+star_small,Small Star,Bintang Kecil
+star_medium,Medium Star,Bintang Sederhana
+star_large,Large Star,Bintang Besar
+star_neutron,Neutron Star,Bintang Neutron
+asteroid,Asteroid,Asteroid
+black_hole,Black Hole,Lohong Hitam
+interface_mass,Mass:,Jisim:
+interface_progress,Progress:,Kemajuan:
+interface_shield,Shield:,Perisai:
+interface_evolution,Evolution:,Evolusi:
+interface_xp,Exp:,Pengalaman:
+interface_kills,Kills:,Bilangan Ditumpaskan:
+interface_planets,Planets:,Planet:
+interface_to,To,Ke
+interface_missionapi_presscontinue_pc,Press <ENTER> to continue,Tekan <ENTER> untuk meneruskan
+interface_missionapi_presscontinue_xbox,Press <X> to continue,Tekan <X> untuk meneruskan
+interface_missionapi_presscontinue_tablet,Tap text to continue,Ketik teks untuk meneruskan
+interface_missionapi_yesorno_pc,<Y>: OK     <N>: Cancel,<Y>: Okey     <N>: Batal
+interface_missionapi_yesorno_xbox,<X>: OK     <Y>: Cancel,<X>: Okey     <Y>: Batal
+interface_menu,Menu,Menu
+interface_showinterface,Show Interface,Papar Antara Muka
+interface_hideinterface,Hide Interface,Sembunyikan Antara Muka
+interface_abort,Abort Mission,Batalkan Misi
+mission_intro_message1,Welcome to the Universe.,Selamat datang ke Alam Semesta.
+mission_intro_message2,"First things first, a tutorial. \nUse the <ARROW KEYS> or <WASD> to move.","Mula-mula, tutorial. \nGunakan <ARROW KEYS> atau <WASD> untuk bergerak."
+mission_intro_message2x,"First things first, a tutorial. \nUse the {0} to move.","Mula-mula, tutorial. \nGunakan {0} untuk bergerak."
+mission_intro_message2t,"First things first, a tutorial. Touch the screen and hold to move. \nA virtual gamepad is also available in the Options menu.","Mula-mula, tutorial. Sentuh dan tahan skrin untuk bergerak. \nPad permainan maya juga tersedia dalam menu Pilihan."
+mission_intro_message4,Press {0} to toggle the interface and monitor your progress. \nYou can also use <Middle Mouse Button>.,Tekan {0} untuk memaparkan atau menyembunyikan antara muka dan memantau kemajuan anda. \nAnda juga boleh menggunakan <Middle Mouse Button>.
+mission_intro_message4x,Use {2} to toggle the interface on or off.\nOr press {0} or {1} to turn it on. \nPress both at the same time to turn it off.,Gunakan {2} untuk menghidupkan atau mematikan antara muka.\nAtau tekan {0} atau {1} untuk menghidupkannya. \nTekan kedua-duanya serentak untuk mematikannya.
+mission_intro_message4t,Tap the 'Show/Hide Interface' button above to monitor your progress.,Ketik butang 'Papar/Sembunyi Antara Muka' di atas untuk memantau kemajuan anda.
+mission_intro_message5,Press <ESC> to pause and bring up the menu. Some useful things there.,Tekan <ESC> untuk menjeda dan membuka menu. Ada beberapa perkara berguna di situ.
+mission_intro_message5x,Press <START> to pause and bring up the menu. Some useful things there.,Tekan <START> untuk menjeda dan membuka menu. Ada beberapa perkara berguna di situ.
+mission_intro_message5t,Tap the 'Menu' button above to pause the game and bring up the game menu. \nYou can respawn to a different object in the Basic Respawn menu.,Ketik butang 'Menu' di atas untuk menjeda permainan dan membuka menu permainan. \nAnda boleh muncul semula sebagai objek lain dalam menu Jelmaan Semula Asas.
+mission_intro_message3,"Want to grow? Try smashing hard into other asteroids. \nDo it now, I'll wait.","Mahu membesar? Cuba langgar asteroid lain sekuat mungkin. \nBuat sekarang, saya tunggu."
+mission_intro_message6,I have many missions for you to do for me. \nJust follow the arrows while the interface is visible.,Ada banyak misi yang saya mahu anda lakukan. \nIkuti sahaja anak panah semasa antara muka dipaparkan.
+mission_intro_message7,You can abort a mission with {0}.,Anda boleh membatalkan misi dengan {0}.
+mission_intro_message7x,You can abort a mission with {0}.,Anda boleh membatalkan misi dengan {0}.
+mission_intro_message7t,"To abort a mission you are currently in, tap the 'Abort Mission' button above. \nYou can also abort tutorials, but I don't recommend it!","Untuk membatalkan misi yang sedang dimainkan, ketik butang 'Batalkan Misi' di atas. \nTutorial pun boleh dibatalkan, tetapi saya tidak mengesyorkannya!"
+mission_intro_message8,"That should be all the info you need for now! \nFeel free to explore, grow or do my missions. \nBeat all my missions and I'll have a reward for you.","Rasanya itulah semua maklumat yang anda perlukan buat masa ini! \nBebaslah meneroka, membesar atau menjalankan misi saya. \nTamatkan semua misi saya dan anda akan mendapat ganjaran."
+mission_intro_demo1,If you were playing the full version I'd have missions for you. \nOh well... I'll just sit here twiddling my thumbs...,"Kalau anda bermain versi penuh, tentu ada misi untuk anda. \nTak apalah... saya duduk di sini sambil memusing-musingkan ibu jari..."
+mission_intro_demo2,twiddle twiddle \nFeel free to explore around and grow though.,Saya pun pusing-pusingkan ibu jari... \nTapi silakan meneroka dan membesar.
+mission_trial_message1,"The demo version is okay.... if you like that sort of thing. \nI'm sure you don't though, you're too handsome for that.","Versi demo okey.... kalau anda suka yang begitu. \nTapi saya pasti anda tidak suka, anda terlalu kacak untuk itu."
+mission_trial_message2,New polls are in! Cool people have the full version. \nAre you cool? You could be.,Hasil tinjauan baharu dah keluar! Orang hebat ada versi penuh. \nAnda hebat? Anda boleh jadi hebat.
+mission_trial_message3,"Demo demo demo demo demo demo demo demo demo demo. \nStill doesn't feel right, no matter how much I say it.","Demo demo demo demo demo demo demo demo demo. \nMasih terasa pelik, walau berapa kali pun saya sebut."
+mission_trial_message4,The full version has 150% more awesome. \nHow can you live knowing you aren't fully awesome?,Versi penuh 150% lebih hebat. \nBagaimana anda boleh hidup sedangkan anda tahu anda belum cukup hebat?
+mission_trial_message5,"Fine then, be that way. \nI'd love you forever if you got the full version, but no... \n... Meanie.","Baiklah, ikut suka anda. \nKalau anda dapatkan versi penuh, saya akan sayang anda selamanya, tapi tidak... \n... Kejamnya."
+mission_trial_message6,:(,:(
+mission_trial_triedlevelup,"Sorry, you can't grow above a blue star in the demo. \nI'd fix it for you, but I'm far too underpaid...","Maaf, dalam demo anda tidak boleh membesar melebihi bintang biru. \nSaya mahu membetulkannya untuk anda, tapi gaji saya terlalu rendah..."
+mission_introplanet_message1,Planets will lose mass if they collide with things. \nPlanets need to absorb orbiting asteroids to grow.,"Planet akan kehilangan jisim jika berlanggar dengan objek lain. \nUntuk membesar, planet perlu menyerap asteroid yang mengorbitnya."
+mission_introplanet_message2,Move alongside asteroids to bring them into orbit. \nPress {0} to absorb the smallest. \nPress {1} to absorb them all.,Bergerak di sisi asteroid untuk membawanya ke dalam orbit. \nTekan {0} untuk menyerap yang paling kecil. \nTekan {1} untuk menyerap semuanya.
+mission_introplanet_message2x,Move alongside asteroids to bring them into orbit. \nPress {0} to absorb the smallest. \nPress {1} to absorb them all.,Bergerak di sisi asteroid untuk membawanya ke dalam orbit. \nTekan {0} untuk menyerap yang paling kecil. \nTekan {1} untuk menyerap semuanya.
+mission_introplanet_message2t,Move alongside asteroids to bring them into orbit. \nTap the planet to absorb all asteroids into it.,Bergerak di sisi asteroid untuk membawanya ke dalam orbit. \nKetik planet untuk menyerap semua asteroid ke dalamnya.
+mission_introlife_message1,"Life grows on large enough planets. \nHowever you can't control it, it'll just do its own thing.","Hidupan berkembang pada planet yang cukup besar. \nNamun anda tidak boleh mengawalnya, ia akan bertindak sendiri."
+mission_introlife_message2,Nuture it and grow it and you'll find it's a helpful ally. \nSome times though it'll just be a pest.,"Pelihara dan kembangkannya, anda akan dapati ia sekutu yang berguna. \nKadangkala ia cuma mengganggu pula."
+mission_introstar_message1,Move across a planet to pull it into orbit. Takes a bit of practice. \nPress {0} to absorb the smallest object in your system.,Bergerak melintasi planet untuk menariknya ke dalam orbit. Perlu sedikit latihan. \nTekan {0} untuk menyerap objek terkecil dalam sistem anda.
+mission_introstar_message1x,Move across a planet to pull it into orbit. Takes a bit of practice. \nPress {0} to absorb the smallest object in your system.,Bergerak melintasi planet untuk menariknya ke dalam orbit. Perlu sedikit latihan. \nTekan {0} untuk menyerap objek terkecil dalam sistem anda.
+mission_introstar_message1t,Move across a planet to pull it into orbit. Takes a bit of practice. \nYou can drag a planet into your star to absorb it. \nOr Double tap it!,Bergerak melintasi planet untuk menariknya ke dalam orbit. Perlu sedikit latihan. \nAnda boleh menyeret planet ke dalam bintang anda untuk menyerapnya. \nAtau ketik dua kali padanya!
+mission_introstar_message2,Press {0} to absorb all the asteroids in your system. \nThat way you won't accidentally absorb a planet.,"Tekan {0} untuk menyerap semua asteroid dalam sistem anda. \nDengan itu, anda tidak akan menyerap planet secara tidak sengaja."
+mission_introstar_message2x,Press {0} to absorb all the asteroids in your system. \nThat way you won't accidentally absorb a planet.,"Tekan {0} untuk menyerap semua asteroid dalam sistem anda. \nDengan itu, anda tidak akan menyerap planet secara tidak sengaja."
+mission_introstar_message2t,Tap your star to absorb all asteroids in your system. \nTap a planet to absorb all its asteroids.,Ketik bintang anda untuk menyerap semua asteroid dalam sistem. \nKetik planet untuk menyerap semua asteroidnya.
+mission_introstar_message3,Use {0} and {1} to cycle through your system. \nPress {2} to absorb the currently selected planet.,Gunakan {0} dan {1} untuk menukar pilihan dalam sistem anda. \nTekan {2} untuk menyerap planet yang dipilih.
+mission_introstar_message3x,Use {0} and {1} to cycle through your system. \nPress {2} to absorb the currently selected planet.,Gunakan {0} dan {1} untuk menukar pilihan dalam sistem anda. \nTekan {2} untuk menyerap planet yang dipilih.
+mission_introstar_message3t,Tap the interface in the top left to cycle through your system. \nOr just tap an object to select it.,Ketik antara muka di penjuru kiri atas untuk menukar pilihan dalam sistem anda. \nAtau ketik sahaja objek untuk memilihnya.
+mission_introstar_message4,You can also use <Left Mouse Click> to select an object. \n<Right Mouse Click> on an object to absorb all asteroids or a planet!,Anda juga boleh menggunakan <Left Mouse Click> untuk memilih objek. \nGunakan <Right Mouse Click> pada objek untuk menyerap semua asteroid atau sebuah planet!
+mission_introrespawn_message1,If you are destroyed during a mission I'll respawn you to how you were \nwhen you started the mission. I'm nice like that.,"Jika anda musnah semasa misi, saya akan mengembalikan anda ke keadaan ketika \nanda memulakan misi. Baiknya saya, kan."
+mission_introsaved_message1,That's a nice system you got there. \nBe a shame if anything were to happen to it...,Cantik sistem yang anda ada itu. \nSayang sekali kalau sesuatu berlaku padanya...
+mission_introsaved_message2,"You should pause and go to ""Saved Systems"" in the menu. \nThere you can save and reload systems any time! Neat!","Jeda permainan dan pergi ke ""Sistem Tersimpan"" dalam menu. \nDi sana anda boleh menyimpan dan memuatkan semula sistem pada bila-bila masa! Hebat!"
+mission_introblackhole_message1,The only thing that can defeat a black hole is an even bigger black hole! \nBlack holes larger than you will be notified with red arrows.,Hanya lohong hitam yang lebih besar dapat menewaskan lohong hitam! \nLohong hitam yang lebih besar daripada anda akan ditandakan dengan anak panah merah.
+mission_assassin1_message1,I need you to do a bit of dirty work for me. \nSome rogue ships need to be brought down. Here's the first one.,Saya perlukan anda buat sedikit kerja kotor untuk saya. \nAda beberapa kapal pembelot yang perlu dijatuhkan. Ini yang pertama.
+mission_assassin1_success,"Good, good. I'll be in touch.","Bagus, bagus. Nanti saya hubungi lagi."
+mission_assassin1_dead,"Don't worry, I won't punish you for that. \nJust get back in there and finish the job. \nYou may not be able to kill it directly.","Jangan risau, saya tidak akan menghukum anda kerana itu. \nKembali ke sana dan selesaikan tugas itu. \nMungkin anda tidak dapat memusnahkannya secara langsung."
+mission_assassin2_message1,You may need to get a bit more creative this time. \nDestroy this ship any way you can.,Kali ini mungkin anda perlu lebih kreatif. \nMusnahkan kapal ini dengan apa jua cara yang boleh.
+mission_assassin2_success,Great work. I think you're ready for the big leagues.,Kerja yang bagus. Saya rasa anda sudah bersedia untuk cabaran besar.
+mission_assassin2_dead,You may need to lure this ship into danger such as enemy ships. \nGet back in there!,"Mungkin anda perlu mengumpan kapal ini ke arah bahaya, seperti kapal musuh. \nKembali ke sana!"
+mission_assassin3_message1,This is the hard one. Use what you have learned. \nDestroy this miserable little ship.,Yang ini sukar. Gunakan apa yang telah anda pelajari. \nMusnahkan kapal kecil yang malang ini.
+mission_assassin3_success,"Excellent, you have done well. \nBut you have outlived your usefulness here.","Cemerlang, anda telah melakukannya dengan baik. \nTetapi anda sudah tidak berguna lagi di sini."
+mission_assassin3_dead,Very unprofessional. But I am a patient individual. \nGet back in there and kill that ship.,Sungguh tidak profesional. Tapi saya seorang yang sabar. \nKembali ke sana dan musnahkan kapal itu.
+mission_missileavoider1_message1,"I've thought up a fun little game for you to play. \nIt's called ""don't die when I spawn missiles either side of you in a few seconds"".","Saya sudah fikirkan permainan kecil yang menyeronokkan untuk anda. \nNamanya ""jangan mati apabila saya munculkan peluru berpandu di kedua-dua sisi anda beberapa saat lagi""."
+mission_missileavoider1_success,That was fun wasn't it!,"Seronok tadi, kan!"
+mission_missileavoider1_fail,"No no no, that's not how you play!","Tidak, tidak, bukan begitu caranya!"
+mission_missileavoider1_popup,Missiles Left:,Peluru Berpandu Berbaki:
+mission_missileavoider2_message1,"So, that was fun with a few missiles to avoid. \nSo in theory, it'll be HEAPS more fun with HEAPS more missiles! \nLets try.","Seronok juga mengelak beberapa peluru berpandu tadi. \nJadi secara teori, tentu JAUH lebih seronok dengan JAUH lebih banyak peluru berpandu! \nMari cuba."
+mission_missileavoider2_success,Great! I'll think up how to make it even more fun.,Bagus! Saya akan fikirkan cara untuk menjadikannya lebih seronok.
+mission_missileavoider2_fail,Well that was heaps more fun for me at least.,"Hmm, sekurang-kurangnya bagi saya tadi jauh lebih seronok."
+mission_stardodger_message1,"Bigger is better, we all know that. \nSo instead of throwing missiles at you, I'll throw stars at you! \nFlawless logic.","Lebih besar lebih baik, kita semua tahu. \nJadi daripada membaling peluru berpandu, saya akan baling bintang ke arah anda! \nLogik yang sempurna."
+mission_stardodger_success,"Well, until I figure out how to throw universes at you, \nI think we're done here.","Baiklah, sementara saya fikir cara membaling alam semesta ke arah anda, \nsaya rasa cukuplah setakat ini."
+mission_stardodger_fail,Most fun ever.,Paling seronok pernah dialami.
+mission_kamikaze1_msg1_1,"Oh god, the dinosaurs on that planet have discovered space travel. \nDinosaurs in space? Yeah, we're screwed.","Ya Tuhan, dinosaur di planet itu sudah menemui cara mengembara di angkasa. \nDinosaur di angkasa? Ya, habislah kita."
+mission_kamikaze1_msg1_2,"But wait, there is hope! Their shields are vulnerable to asteroids! \nCrash into that planet and save the universe! Timing is everything.","Tapi tunggu, masih ada harapan! Perisai mereka mudah ditembusi asteroid! \nLanggar planet itu dan selamatkan alam semesta! Masa yang tepat amat penting."
+mission_kamikaze1_msg2_1,"Heh, looks like they weren't so tough after all. \nBut oh no, another dinosaur planet! Quick, crash into it!","Heh, nampaknya mereka tidaklah sekuat itu. \nTapi oh tidak, satu lagi planet dinosaur! Cepat, langgarnya!"
+mission_kamikaze1_success,"The universe is safe once again. \nOn behalf of the 10 quadrillion life forms that live here, thank you.","Alam semesta selamat sekali lagi. \nBagi pihak 10 kuadrilion hidupan di sini, terima kasih."
+mission_kamikaze1_dead,This mission is too important to punish you for death! \nNow get in there and crash into that planet! Timing is everything.,Misi ini terlalu penting untuk menghukum anda kerana mati! \nSekarang masuk ke sana dan langgar planet itu! Masa yang tepat amat penting.
+mission_kamikaze2_msg1_1,It turns out the dinosaur planet you destroyed before was just a scout. \nWe have now located the dinosaur home system.,Rupanya planet dinosaur yang anda musnahkan dahulu cuma peninjau. \nKini kita telah menemui sistem asal dinosaur.
+mission_kamikaze2_msg1_2,Head over to the forward command post. \nI'll have more instructions for you when you get there.,Pergi ke pos pemerintahan hadapan. \nSaya akan beri arahan lanjut apabila anda sampai.
+mission_kamikaze2_msg2_1,"I'll send in the troops to distract the enemy. \nUse our secret weapon, a dark matter asteroid, to destroy the system.","Saya akan hantar tentera untuk mengalihkan perhatian musuh. \nGunakan senjata rahsia kita, asteroid jirim gelap, untuk memusnahkan sistem itu."
+mission_kamikaze2_msg2_2,"Be careful, it will destroy anything near it when it is destroyed. \nDestroy the dinosaurs, then return to base.","Hati-hati, apabila dimusnahkan ia akan memusnahkan apa sahaja yang berdekatan. \nMusnahkan dinosaur, kemudian kembali ke pangkalan."
+mission_kamikaze2_msg3_1,"That's it! Now, back to the command post!",Itulah dia! Sekarang kembali ke pos pemerintahan!
+mission_kamikaze2_success,"It's over, it's finally over. \nNever will the dinosaurs terrorize asteroid kind again.","Sudah tamat, akhirnya tamat juga. \nDinosaur tidak akan mengganas terhadap kaum asteroid lagi."
+mission_kamikaze2_dead,This mission is too important to tolerate death. \nCome back when you are ready.,Misi ini terlalu penting untuk membiarkan anda mati. \nKembali apabila anda bersedia.
+mission_bestfriend_message1,Your bestest friend asteroid in the whole wide world is back in town! \nBut they need your help!,Asteroid sahabat karib anda sudah kembali! \nTapi dia perlukan bantuan anda!
+mission_bestfriend_message2,Help your friend become a planet. \nIt's the least you can do after all they've done for you in the past.,Bantu sahabat anda menjadi planet. \nSekurang-kurangnya itulah yang boleh anda lakukan selepas segala bantuannya kepada anda dahulu.
+mission_bestfriend_success,You are a true friend.,Anda sahabat sejati.
+mission_bestfriend_dead,"You've let your bestest friend down. \nBut worse, you've let yourself down...","Anda telah mengecewakan sahabat paling baik anda. \nLebih teruk lagi, anda mengecewakan diri sendiri..."
+mission_bestfriend_fail2,They trusted you and that is how you repay them... \nYou sir are a monster.,Dia percayakan anda dan begini anda membalasnya... \nAnda benar-benar raksasa.
+mission_bestfriend_popup,Best Friend Mass:,Jisim Sahabat Terbaik:
+mission_xenosplanet1_message1,Looks like a group of those pesky white nomads are after you. \nDefend yourself!,Nampaknya sekumpulan pengembara putih yang menjengkelkan sedang mengejar anda. \nPertahankan diri!
+mission_xenosplanet1_success,You have such sexy beaches. \nNo wonder they want to 'settle' on you...,Pantai anda sungguh menggoda. \nPatutlah mereka mahu 'menetap' di anda...
+mission_xenosplanet1_fail,Looks like they're too rough for you!,Nampaknya mereka terlalu ganas untuk anda!
+mission_xenosplanet2_message1,Looks like those ships didn't get the message before. \nWatch out!,Nampaknya kapal-kapal itu tidak faham mesej tadi. \nHati-hati!
+mission_xenosplanet2_success,"Look at you, flaunting your huge... mountains. \nThey can't help it!","Lihatlah anda, menunjuk-nunjukkan gunung... yang begitu besar. \nMereka tidak dapat menahannya!"
+mission_xenosplanet2_fail,More self-defense classes for you I think!,Rasanya anda perlukan lebih banyak kelas pertahanan diri!
+mission_xenosplanet3_message1,"Uh oh, those ships are making one last try! \nMake it known that you're already taken!","Alamak, kapal-kapal itu mencuba sekali lagi! \nBeritahu mereka anda sudah berpunya!"
+mission_xenosplanet3_success,You're a strong independent planet in a star's world! \nNo one's gonna get you down! Well done!,Anda planet yang kuat dan berdikari dalam dunia bintang! \nTiada siapa boleh menjatuhkan anda! Syabas!
+mission_xenosplanet3_fail,"Annnnd... now you're pregnant. \n... Wait, what?","Daaaan... sekarang anda hamil. \n... Tunggu, apa?"
+mission_duelplanet1_message1,Here is a planet full of skunks. \nI need you to exterminate it.,Ini planet yang penuh dengan sigung. \nSaya mahu anda hapuskannya.
+mission_duelplanet1_success,"And they're dead. \nWhat if I told you that there were no skunks, just cute kitties? \nWould you have still killed them?","Dan semuanya mati. \nBagaimana kalau saya kata tiada sigung di sana, cuma anak kucing comel? \nAdakah anda masih akan membunuhnya?"
+mission_duelplanet1_fail,"Oh boy, their stench really got to you.","Aduhai, bau busuknya betul-betul membuat anda menderita."
+mission_duelplanet1_run,"No need to run, they don't smell that bad.","Tak perlu lari, baunya tidaklah seteruk itu."
+mission_duelplanet2_message1,"Here's a cute kitty star system. But are they really? \nYou have a choice, destroy the planets or run away.","Ini sistem bintang dengan anak kucing comel. Tapi betulkah begitu? \nAnda ada pilihan, musnahkan planet-planet itu atau lari."
+mission_duelplanet2_msgdestroy,"Did you hear that? What was that? \nSounded like a foul, disgusting skunk dying.",Anda dengar itu? Bunyi apa tadi? \nMacam bunyi seekor sigung yang menjijikkan sedang mati.
+mission_duelplanet2_success,"Can you see what the life actually is? I can't. \nIt's whatever you want it to be I guess, you can never find out at this scale. \nExperiment passed.","Boleh anda lihat apa sebenarnya hidupan itu? Saya tak boleh. \nAgaknya ia boleh jadi apa sahaja yang anda mahu, pada skala ini kita takkan tahu. \nEksperimen berjaya."
+mission_duelplanet2_fail,Experimental Findings: Inconclusive.,Hasil Eksperimen: Tidak Muktamad.
+mission_duelplanet2_save,"You have saved them! \nWell done, you passed the test.","Anda telah menyelamatkan mereka! \nSyabas, anda lulus ujian."
+mission_pruning1_message1,This solar system sculpture is over 150 trillion years old. \nIt is a divine example of neo-cosmological design.,Arca sistem suria ini berusia lebih 150 trilion tahun. \nIni contoh reka bentuk neo-kosmologi yang sungguh menakjubkan.
+mission_pruning1_message2,"Clear all the dirty asteroid moons from this piece. \nBut do not touch anything else, not even slightly.","Buang semua satelit asteroid yang kotor daripada karya ini. \nTapi jangan sentuh apa-apa yang lain, walau sedikit pun."
+mission_pruning1_success,"Ahh, a priceless piece restored to perfection. \nThe eyes of many will thank you.","Ah, karya yang tidak ternilai dipulihkan dengan sempurna. \nRamai yang akan berterima kasih kerana dapat melihatnya."
+mission_pruning1_fail,"Now is not the time for your ""suicide"" performance art!","Sekarang bukan masanya untuk seni persembahan ""bunuh diri"" anda!"
+mission_pruning1_fail_destroyed,How could you? Do you have any idea what the restoration bill will be?,Sanggup anda buat begitu? Tahu tak berapa kos pemulihannya nanti?
+mission_orbitfixer_message1,I accidentally set up this avant-garde piece wrong. \nAll the orbits need to be going anti-clockwise! Please fix it! \nNo punishment for destroying yourself.,Saya tersalah susun karya avant-garde ini. \nSemua orbit mesti mengikut arah lawan jam! Tolong betulkan! \nTiada hukuman jika anda memusnahkan diri sendiri.
+mission_orbitfixer_success,Interactive art at its finest. \nThank you for participating.,Seni interaktif pada tahap terbaiknya. \nTerima kasih kerana turut serta.
+mission_orbitfixer_fail,The world has lost its finest beauty at the hands of an oaf.,Dunia kehilangan keindahan terbaiknya di tangan seorang yang dungu.
+mission_pruning2_message1,"Sigh, some philistine lifeforms are at it again. \nThey have taken residence in one of my finest sculptures.","Haih, beberapa hidupan yang tidak menghargai seni buat hal lagi. \nMereka telah menetap di salah satu arca terbaik saya."
+mission_pruning2_message2,"Quickly, reduce the mass on those planets so no life can live there! \nBut don't destroy or lose anything! This art is irreplaceable!","Cepat, kurangkan jisim planet-planet itu supaya tiada hidupan boleh tinggal di sana! \nTapi jangan musnahkan atau hilangkan apa-apa! Seni ini tiada gantinya!"
+mission_pruning2_success,"Ah, simply divine, the work of the gods!","Ah, sungguh mengagumkan, hasil karya para dewa!"
+mission_pruning2_fail,How droll.,Lucunya.
+mission_pruning2_fail2,You're one of them aren't you! Fiend! \nAway with you!,"Anda salah satu daripada mereka, kan! Makhluk jahat! \nPergi dari sini!"
+mission_untouchableplanet_message1,"Good news dude, I've found an audition for you!","Berita baik, kawan, saya jumpa sesi uji bakat untuk anda!"
+mission_untouchableplanet_message2,"But be careful, don't touch anything or your equipment will break! \nDon't worry about ships though, those scorch marks clean easy.","Tapi hati-hati, jangan sentuh apa-apa atau peralatan anda akan rosak! \nJangan risau tentang kapal, kesan hangus itu mudah dibersihkan."
+mission_untouchableplanet_success,"Alright! You got the gig! You're going to be.... the stage! \nYeah, I know, not the best job, but oh well, better than nothing.","Baiklah! Anda dapat peranan itu! Anda akan jadi.... pentas! \nYa, saya tahu, bukan tugas terbaik, tapi lebih baik daripada tiada apa-apa."
+mission_untouchableplanet_fail,"Come on, we can't present you like that!","Ayuh, kami tak boleh tampilkan anda begini!"
+mission_planetdodger_message1,"Right! All is ready, finish reading this message and start the show! \nWatch out for crazy fans though, they might want to get on the stage!","Baik! Semuanya sedia, habiskan membaca mesej ini dan mulakan persembahan! \nHati-hati dengan peminat gila, mereka mungkin mahu naik ke pentas!"
+mission_planetdodger_success,"Man, that was so awesome. What a great show. \nNice work.","Wah, tadi memang hebat. Persembahan yang bagus. \nKerja yang baik."
+mission_planetdodger_fail,"Oh come on, it was just getting good! It's ruined now...","Aduh, baru nak seronok! Sekarang semuanya rosak..."
+mission_duelstar2_message1,"Okay kid, think you can be the champ? \nTake down this star system. Lets see what you can do.","Baiklah, budak, rasa boleh jadi juara? \nTewaskan sistem bintang ini. Mari lihat kebolehan anda."
+mission_duelstar2_success,"You have your first victory. But don't get cocky, long road ahead.","Anda dapat kemenangan pertama. Tapi jangan berlagak, perjalanan masih jauh."
+mission_duelstar2_fail,That's what I thought.,Dah agak dah.
+mission_duelstar2_run,You'll never become the champ by running kid.,"Asyik lari takkan menjadikan anda juara, budak."
+mission_duelstar3_message1,"Time to go pro, here's your first professional bout. \nMake me proud kid.","Masa untuk jadi profesional, ini perlawanan profesional pertama anda. \nBanggakan saya, budak!"
+mission_duelstar3_success,"Well, you've nearly topped the charts in your weight division. \nNearly...",Hampir saja anda mendahului carta dalam kelas berat anda. \nHampir...
+mission_duelstar3_fail,"Eh, don't worry about it kid. \nNo one can see your failure in the black.","Eh, jangan risau, budak. \nTiada siapa nampak kegagalan anda dalam kegelapan."
+mission_duelstar3_run,"Yeah, go on, keep running... coward.","Ya, teruskan lari... pengecut."
+mission_duelstar4_message1,"Well kid, this is it. Fighting the champion. \nYou think you got what it takes?","Nah, budak, inilah masanya. Menentang juara. \nAnda rasa anda cukup hebat?"
+mission_duelstar4_success,All hail the new champion!,Hidup juara baharu!
+mission_duelstar4_fail,You were never gonna win kid. Glad I put money on the other guy.,"Anda memang takkan menang, budak. Mujur saya bertaruh pada pihak lawan."
+mission_duelstar4_run,You are a disgrace to the sport. \nWinners don't run.,Anda memalukan sukan ini. \nPemenang tidak lari.
+mission_xenosstar1_message1,"Watch out, ALIENS!!!!!!!","Hati-hati, MAKHLUK ASING!!!!!!!"
+mission_xenosstar1_success,"Phew, that was close. Are they even aliens? I dunno.","Fuh, nyaris tadi. Betulkah mereka makhluk asing? Entahlah."
+mission_xenosstar1_fail,They got you.,Mereka dapat menangkap anda.
+mission_xenosstar2_message1,More aliens! They're probably after your resources!,Lebih banyak makhluk asing! Mungkin mereka mahukan sumber anda!
+mission_xenosstar2_success,Mission Accomplished.,Misi Selesai.
+mission_xenosstar2_fail,Looks like those missiles got to you.,Nampaknya peluru berpandu itu terkena anda.
+mission_xenosstar3_message1,"Wait, the war isn't over! Here they come again!","Tunggu, perang belum tamat! Mereka datang lagi!"
+mission_xenosstar3_success,"Well, all the aliens are dead. Is that what peace is? \nOh well, whatever works.","Hmm, semua makhluk asing sudah mati. Beginikah namanya keamanan? \nTak apalah, asalkan berhasil."
+mission_xenosstar3_fail,You give in far too easily.,Anda terlalu mudah mengalah.
+mission_lifeprotector1_msg1_1,You wish to join the Brethren of the Holy Hole? \nYour first task is that of the missionary.,Adakah kamu mahu menyertai Persaudaraan Lohong Suci? \nTugas pertamamu ialah menjadi mubaligh.
+mission_lifeprotector1_msg1_2,Convert this small planet by showing you can protect it. \nGo find it now.,Jadikan planet kecil ini pengikutmu dengan menunjukkan bahawa kamu boleh melindunginya. \nPergi cari planet itu sekarang.
+mission_lifeprotector1_msg2_1,"Protect that planet, brother star! \nShow it why it should trust you!","Lindungi planet itu, wahai saudara bintang! \nTunjukkan sebab ia patut mempercayaimu!"
+mission_lifeprotector1_success,You have shown why your way is the righteous way. \nMany a planet will flock to you!,Kamu telah menunjukkan sebab jalanmu ialah jalan yang benar. \nBanyak planet akan datang beramai-ramai kepadamu!
+mission_lifeprotector1_fail,"That is not how you show strength, brother...","Bukan begitu caranya menunjukkan kekuatan, saudara..."
+mission_lifeprotector1_deadplanet,How can you be trusted with followers if you cannot protect just one?,Bagaimana pengikut boleh diamanahkan kepadamu jika satu pun tidak dapat kamu lindungi?
+mission_untouchablestar_msg1_1,You will need to have at least 4 planet followers \nbefore you can start this mission. Collect them now or abort.,Kamu perlu mempunyai sekurang-kurangnya 4 planet pengikut \nsebelum memulakan misi ini. Kumpulkannya sekarang atau batalkan misi.
+mission_untouchablestar_msg2_1,"Your next test brother star, is that of the pilgrimage. \nYou must travel to far off places and protect your followers.","Ujianmu yang seterusnya, saudara bintang, ialah ziarah. \nKamu mesti pergi ke tempat yang jauh dan melindungi para pengikutmu."
+mission_untouchablestar_msg2_2,"Don't let any asteroids, planets or stars collide with your system. \nIf you ever have less than 4 planet followers, you will fail.","Jangan biarkan asteroid, planet atau bintang berlanggar dengan sistemmu. \nJika planet pengikutmu kurang daripada 4, kamu akan gagal."
+mission_untouchablestar_success,You have protected your followers and made it to the destination. \nYou have done well brother.,"Kamu telah melindungi para pengikutmu dan tiba di destinasi. \nSyabas, saudara."
+mission_untouchablestar_success10,You managed to protect 10 followers! Remarkable! \nThe holy hole has rewarded you by blessing your followers.,Kamu berjaya melindungi 10 pengikut! Luar biasa! \nLohong suci telah menghadiahimu dengan memberkati para pengikutmu.
+mission_untouchablestar_fail,"You must protect your followers brother, do not let harm come to them!","Kamu mesti melindungi para pengikutmu, saudara. Jangan biarkan mereka ditimpa bahaya!"
+mission_untouchablestar_failmany,Do not attempt to protect more followers than you are able! \nYou are not strong enough to protect so many!,Jangan cuba melindungi lebih ramai pengikut daripada yang kamu mampu! \nKamu belum cukup kuat untuk melindungi seramai itu!
+mission_untouchablestar_lostplanet,You need at least 4 followers to complete this mission!,Kamu memerlukan sekurang-kurangnya 4 pengikut untuk menyelesaikan misi ini!
+mission_stripperstar_message1,You have shown yourself to be worthy. You may now meet the holy hole. \nHonor it by feeding it 6 of your followers. \nYou may need to convert more.,Kamu telah membuktikan dirimu layak. Kini kamu boleh menemui lohong suci. \nHormatinya dengan memberinya 6 orang pengikutmu sebagai makanan. \nMungkin kamu perlu menjadikan lebih banyak planet sebagai pengikutmu.
+mission_stripperstar_success,"Your sacrifices have been accepted. \nYou have passed all the tests, brother star. Welcome.","Pengorbananmu telah diterima. \nKamu telah melepasi semua ujian, saudara bintang. Selamat datang."
+mission_stripperstar_fail,You dare fail in front of your god? \nFor shame...,Berani kamu gagal di hadapan dewamu? \nMemalukan...
+mission_stripperstar_fail_hole,........................................................... \n............................................................ \n..............................................................,........................................................... \n............................................................ \n..............................................................
+mission_stripperstar_fail_suck,Do not get too close to our god! His power will consume you!,Jangan terlalu dekat dengan dewa kami! Kuasanya akan menelanmu!
+mission_stripperstar_popup,Sacrifices:,Korban:
+mission_planetstealer1_msg1_1,I'm planning a big heist and I need you to get something for me. \nA guard has a security swipe card planet that we need.,Aku sedang merancang rompakan besar dan memerlukan kamu mendapatkan sesuatu. \nSeorang pengawal menjaga planet yang menjadi kad akses keselamatan yang kita perlukan.
+mission_planetstealer1_msg1_2,You'll need to take the swipe card planet quickly. \nAs soon as you take it they'll send in backup.,"Kamu perlu mengambil planet kad akses itu dengan cepat. \nSebaik sahaja kamu mengambilnya, mereka akan menghantar bantuan."
+mission_planetstealer1_msg2_1,Yes! Now quickly bring it to our scanning facility!,Ya! Sekarang cepat bawa planet itu ke kemudahan pengimbasan kita!
+mission_planetstealer1_msg3_1,"Well, you've destroyed all the security. \nNow hurry up!","Bagus, kamu telah memusnahkan semua kawalan keselamatan. \nSekarang cepat!"
+mission_planetstealer1_success,"Great work, we have what we needed. \nWe'll be in touch.","Kerja yang bagus, kita sudah mendapat apa yang diperlukan. \nKami akan menghubungimu."
+mission_planetstealer1_fail_dead,"Oh well, at least replacing you will be easy.","Tak apalah, sekurang-kurangnya mudah mencari penggantimu."
+mission_planetstealer1_fail_swipe,You see that thing that you did just there... \nDon't do it again...,Kamu nampak apa yang baru kamu lakukan tadi... \nJangan buat begitu lagi...
+mission_planetstealer1_fail_lost,Be careful with it! You must have it in orbit!,Hati-hati dengannya! Kamu mesti pastikan ia berada dalam orbit!
+mission_planetstealer1_fail_lostcom,"Where is it? You don't have it.... \nLook, just get another swipe card later...","Di mana ia? Kamu tidak membawanya.... \nBegini sajalah, dapatkan kad akses lain nanti..."
+mission_planetstealer2_msg1_1,That swipe card planet has given us access to the security center. \nWe will need those passwords and instructions to get any further.,Planet kad akses itu telah memberi kita akses ke pusat keselamatan. \nKita perlukan kata laluan dan arahan itu untuk pergi lebih jauh.
+mission_planetstealer2_msg1_2,Planets orbiting stars around here have some sort of security mainframe. \nGet any 3 stolen planets in orbit and we'll have all the data we need.,Planet yang mengorbit bintang di sekitar sini mempunyai sejenis komputer utama keselamatan. \nBawa mana-mana 3 planet yang dicuri ke dalam orbitmu dan kita akan mendapat semua data yang diperlukan.
+mission_planetstealer2_success,"Excellent, that's what we needed. The team is all clear to go. \nWe'll need you again soon when we need to escape.","Cemerlang, itulah yang kita perlukan. Pasukan sudah bersedia untuk bergerak. \nKami akan memerlukanmu lagi tidak lama lagi apabila tiba masanya untuk melarikan diri."
+mission_planetstealer2_fail_dead,You've let the team down.,Kamu telah mengecewakan pasukan.
+mission_planetstealer2_popup,Stolen Planets:,Planet yang Dicuri:
+mission_getaway_message1,"Target has been successfully secured, but this place is alarmed. \nThe police will get here fast, so you'll need to evade them. \nDon't get lost or destroyed!","Sasaran telah berjaya diamankan, tetapi penggera di tempat ini sudah berbunyi. \nPolis akan tiba dengan cepat, jadi kamu perlu mengelak mereka. \nJangan sampai sesat atau musnah!"
+mission_getaway_success,That's it! We've escaped!! \nWE DID IT DUDE!!!! WE DID IT!!!!!!,"Dah berjaya! Kita terlepas!! \nKITA BERJAYA, KAWAN!!!! KITA BERJAYA!!!!!!"
+mission_getaway_fail,Great.... we've been caught and arrested.... \nIn a few billion years when we've served our jail time we'll try again...,"Hebat.... kita telah ditangkap dan dipenjarakan.... \nDalam beberapa bilion tahun, selepas kita habis menjalani hukuman penjara, kita cuba lagi..."
+mission_getaway_offroad,"You've evaded them, I guess, but now we're totally lost. \n.........","Agaknya kamu berjaya mengelak mereka, tetapi sekarang kita benar-benar sesat. \n........."
+mission_finalbossmessage_message1,"Well bugger me, you've done all my tasks.","Wah, kamu sudah menyelesaikan semua tugasku."
+mission_finalbossmessage_message2,As a reward I can give you special god powers!,"Sebagai ganjaran, aku boleh memberimu kuasa dewa yang istimewa!"
+mission_finalbossmessage_message3,Just step on over to my office and I'll sort you out.,Datang saja ke pejabatku dan aku akan uruskan semuanya.
+mission_finalbossmessage_message4,You'll need to be a star first though. \nOnly works for stars.,Tetapi kamu perlu menjadi bintang dahulu. \nIni hanya berkesan untuk bintang.
+mission_finalboss_msg1_1,Yeah.... Turns out giving you special god powers is a lot of paperwork...... \nInstead I'll just destroy you. Easier for us both I'd say.,Ya.... rupa-rupanya pemberian kuasa dewa istimewa memerlukan banyak urusan kertas kerja...... \nLebih mudah untuk kita berdua jika aku musnahkan kamu saja.
+mission_finalboss_msg2_1,"Ha, you won't get anywhere doing that!","Ha, kamu takkan ke mana-mana dengan berbuat begitu!"
+mission_finalboss_msg2_2,"Pfft, I didn't even need that star. It was holding me back.","Pfft, aku langsung tak perlukan bintang itu. Ia cuma menghalangku."
+mission_finalboss_msg2_3,sif,Pff.
+mission_finalboss_msg2_4,"Hey, look over there! Squirrel nuggets!","Hei, lihat di sana! Nuget tupai!"
+mission_finalboss_msg2_5,Stop that!,Berhenti!
+mission_finalboss_msg2_6,Uh oh.,Alamak.
+mission_finalboss_fail,"Sorry, my office isn't open to the dead.","Maaf, pejabatku tidak dibuka untuk orang mati."
+mission_finalboss_fail2,Running away scared are we? Ha ha ha ha.,"Lari sebab takut, ya? Ha ha ha ha."
+mission_finalboss_abort,Lame.,Lemah.
+mission_finalboss_cheat,No cheating!,Jangan menipu!
+challenges_title,Challenge Missions:,Misi Cabaran:
+challenges_secondtitle,Previous Challenge:,Cabaran Sebelumnya:
+challenges_asteroid,Asteroid Challenges,Cabaran Asteroid
+challenges_planet,Planet Challenges,Cabaran Planet
+challenges_star,Star Challenges,Cabaran Bintang
+challenges_multistar,Multi-Star Challenges,Cabaran Berbilang Bintang
+challenges_blackhole,Black Hole Challenges,Cabaran Lohong Hitam
+challenges_god,God Challenges,Cabaran Dewa
+challenges_dark,???? Challenges,Cabaran ????
+challenges_asteroid_lock,You need to have played as an asteroid first.,Kamu perlu pernah bermain sebagai asteroid dahulu.
+challenges_planet_lock,You need to have played as a planet first.,Kamu perlu pernah bermain sebagai planet dahulu.
+challenges_star_lock,You need to have played as a star first.,Kamu perlu pernah bermain sebagai bintang dahulu.
+challenges_multistar_lock,You need to have played as a multi-star first.,Kamu perlu pernah bermain sebagai sistem berbilang bintang dahulu.
+challenges_blackhole_lock,You need to have played as a black hole first.,Kamu perlu pernah bermain sebagai lohong hitam dahulu.
+challenges_god_lock,You need to unlock god options first.,Kamu perlu membuka kunci pilihan dewa dahulu.
+challenges_dark_lock,You need to beat the story missions without god options first.,Kamu perlu menamatkan misi cerita tanpa pilihan dewa dahulu.
+challenges_asteroid_title,Asteroid Challenges:,Cabaran Asteroid:
+challenges_planet_title,Planet Challenges:,Cabaran Planet:
+challenges_star_title,Star Challenges:,Cabaran Bintang:
+challenges_multistar_title,Multi-Star Challenges:,Cabaran Berbilang Bintang:
+challenges_blackhole_title,Black Hole Challenges:,Cabaran Lohong Hitam:
+challenges_god_title,God Challenges:,Cabaran Dewa:
+challenges_dark_title,Dark Matter Challenges:,Cabaran Jirim Gelap:
+challenges_description,Challenges are special scenarios with custom starting systems. \nYou will respawn back as your original system when done. \nGod Options will be ignored.,"Cabaran ialah senario khas dengan sistem permulaan tersendiri. \nSelepas selesai, kamu akan muncul semula sebagai sistem asalmu. \nPilihan Dewa akan diabaikan."
+challenges_easy,Easy:,Mudah:
+challenges_medium,Medium:,Sederhana:
+challenges_hard,Hard:,Sukar:
+challenges_best,Best:,Terbaik:
+challenges_incomplete,Incomplete,Belum Selesai
+challenges_popup,\nAre you sure you want to start this challenge?,\nAdakah kamu pasti mahu memulakan cabaran ini?
+challenges_alreadyinmission,You are already playing a mission! \nFinish or abort it first! (See 'Controls').,Kamu sedang menjalankan misi! \nSelesaikan atau batalkannya dahulu! (Lihat 'Kawalan'.)
+challenges_denied,Cannot play challenge missions at this time.,Misi cabaran tidak boleh dimainkan sekarang.
+challenges_triedtosetphysicspopup,Cannot adjust god options during a Challenge Mission.,Pilihan dewa tidak boleh diubah semasa Misi Cabaran.
+challenges_newhighscore,New High Score!,Skor Tertinggi Baharu!
+challenges_latestscore,Latest Score:,Skor Terkini:
+challenges_latestfail,Fail,Gagal
+challenges_abort,Challenge mission aborted. \nRespawning to original player state.,Misi cabaran dibatalkan. \nKembali ke keadaan asal pemain.
+challenges_respawn,Manual respawn activated. \nChallenge mission aborted.,Kemunculan semula secara manual diaktifkan. \nMisi cabaran dibatalkan.
+challenges_destroyed,Player destroyed. Mission failed.,Pemain musnah. Misi gagal.
+challenges_controlchange,No cheating! Stay as the object you started as.,Jangan menipu! Kekal sebagai objek asalmu semasa bermula.
+challenges_pass,Challenge mission passed!,Misi cabaran berjaya!
+challenge_units_hits,Hits,Hentaman
+challenge_units_stolen,Stolen,Dicuri
+challenge_units_time,Time,Masa
+challenge_units_timeleft,Time Left,Baki Masa
+challenge_units_kills,Kills,Jumlah Ditumpaskan
+challenge_units_damage,Damage,Kerosakan
+challenge_units_collisions,Collisions,Perlanggaran
+challenge_units_points,Points,Mata
+challenge_cantleavecircle,You can't leave the circle! Mission failed.,Kamu tidak boleh keluar dari bulatan! Misi gagal.
+challenge_concertencore_name,Concert Encore,Encore Konsert
+challenge_concertencore_description,The fans demand an encore! Try and take as few hits as possible!,Peminat mahukan persembahan tambahan! Cuba terima hentaman sesedikit mungkin!
+challenge_concertencore_unlock,Beat the story mission 'Concert' to unlock this challenge!,Selesaikan misi cerita 'Konsert' untuk membuka cabaran ini!
+challenge_planetsurvival_name,Planet Survival,Kelangsungan Planet
+challenge_planetsurvival_description,Get as many nomad kills as you can in 60 seconds!,Tewaskan pengembara sebanyak mungkin dalam 60 saat!
+challenge_stayyoung_name,Stay Young,Kekal Muda
+challenge_stayyoung_description,Don't grow into a planet for as long as possible! \nDon't leave the circle!,Bertahan selama mungkin tanpa membesar menjadi planet! \nJangan keluar dari bulatan!
+challenge_planetstealer_name,Planet Stealer,Pencuri Planet
+challenge_planetstealer_description,"Explore and steal as many planets as you can from other stars. \nAs soon as you lose a stolen planet, challenge over. \nNo collision damage.","Terokai dan curi sebanyak mungkin planet daripada bintang lain. \nSebaik sahaja kamu kehilangan planet yang dicuri, cabaran tamat. \nTiada kerosakan perlanggaran."
+challenge_getawayagain_name,Getaway Again,Melarikan Diri Lagi
+challenge_getawayagain_description,Getaway time again! Try to take as little damage as possible!,Masa untuk melarikan diri lagi! Cuba terima kerosakan sesedikit mungkin!
+challenge_getawayagain_unlock,Beat the story mission 'Heist' to unlock this challenge!,Selesaikan misi cerita 'Rompakan' untuk membuka cabaran ini!
+challenge_darkdodger_name,Dark Dodger,Pengelak Gelap
+challenge_darkdodger_description,Avoid the dark matter asteroids for as long as possible. \nDon't leave the circle!,Elakkan asteroid jirim gelap selama yang boleh. \nJangan keluar dari bulatan!
+challenge_atom_name,Atom,Atom
+challenge_atom_description,Knock the red planets out of the circle. \nKeep the blue planets in the circle. \nNo collision damage.,Langgar planet merah hingga keluar dari bulatan. \nKekalkan planet biru di dalam bulatan. \nTiada kerosakan perlanggaran.
+challenge_atom_fail,Don't let the blue planet out of the circle!,Jangan biarkan planet biru keluar dari bulatan!
+challenge_slingshot_name,Slingshot,Lastik Graviti
+challenge_slingshot_description,Travel outwards through a sea of black holes.,Bergerak ke luar merentasi lautan lohong hitam.
+challenge_starduel_name,Chaos Duel,Duel Kacau-Bilau
+challenge_starduel_description,A duel of epic proportions. \nDestroy the opposing system in the fastest possible time.,Duel berskala epik. \nMusnahkan sistem lawan secepat mungkin.
+challenge_geometry_name,Zombie Geometry,Geometri Zombi
+challenge_geometry_description,Survive as long as you can.,Bertahan selama yang boleh.
+challenge_snowfight_name,Snowball Fight,Perang Bola Salji
+challenge_snowfight_description,Gain a point by hitting the enemy star with an ice planet. \nLose a point if you get hit by an ice planet! \nFinishes when either star loses all their planets.,Dapatkan satu mata dengan menghentam bintang musuh menggunakan planet ais. \nHilang satu mata jika kamu dihentam planet ais! \nTamat apabila salah satu bintang kehilangan semua planetnya.
+challenge_snowfight_run,Don't run away!,Jangan lari!
+challenge_snowfight_destroy,That's just not sporting now is it.,"Itu memang tidak menunjukkan semangat kesukanan, bukan?"
+objective_supremacy_name,Supremacy,Penguasaan
+objective_supremacy_description,As a star have an orbiting life planet with 100 kills.,"Sebagai bintang, miliki planet hidupan yang mengorbitmu dan telah menewaskan 100 objek."
+objective_asteroidnursery_name,Asteroid Nursery,Pusat Asuhan Asteroid
+objective_asteroidnursery_description,Have 15 asteroid moons around your planet.,Miliki 15 satelit asteroid di sekeliling planetmu.
+objective_bigcrunch_name,Big Crunch,Runtuhan Besar
+objective_bigcrunch_description,Grow so large you absorb the whole universe.,Membesarlah sehingga kamu menelan seluruh alam semesta.
+objective_betrayal_name,Betrayal,Pengkhianatan
+objective_betrayal_description,Grow to a black hole from a multi star system.,Berkembang daripada sistem berbilang bintang sehingga menjadi lohong hitam.
+objective_entity_name,The Entity,Entiti
+objective_entity_description,What is the entity?,Apakah entiti itu?
+objective_superclock_name,Super Clock,Jam Super
+objective_superclock_description,Get 10 planets in your system orbiting clockwise.,Dapatkan 10 planet dalam sistemmu yang mengorbit mengikut arah pusingan jam.
+objective_overcrowding_name,Overcrowding,Terlalu Sesak
+objective_overcrowding_description,Get the maximum possible life in your system.,Dapatkan jumlah hidupan maksimum yang mungkin dalam sistemmu.
+objective_elite_name,Elite,Elit
+objective_elite_description,Make a 6 star system.,Bina sistem 6 bintang.
+objective_speedcycle_name,Speed Cycle,Kitaran Kelajuan
+objective_speedcycle_description,Go from Big Bang to Big Crunch in under 20 minutes. No god options or respawning in a menu.,Pergi dari Letupan Besar ke Runtuhan Besar dalam masa kurang daripada 20 minit. Jangan gunakan pilihan dewa atau muncul semula melalui menu.
+objective_flyingblind_name,Flying Blind,Terbang Tanpa Panduan
+objective_flyingblind_description,Go from a brand new black hole to Big Crunch without dying or respawning. No god options.,Pergi dari lohong hitam baharu ke Runtuhan Besar tanpa mati atau muncul semula. Jangan gunakan pilihan dewa.
+objective_gentle_name,Gentle But Firm,Lembut Tetapi Tegas
+objective_gentle_description,"Complete the 2nd part of the ""Fine Art"" mission without dying and without evolved life on your planet or god options.","Selesaikan bahagian ke-2 misi ""Seni Halus"" tanpa mati, tanpa hidupan berevolusi di planetmu dan tanpa pilihan dewa."
+objective_ninja_name,Ninja,Ninja
+objective_ninja_description,"Complete each of the ""Assassin"" mission parts without dying and no god options.","Selesaikan setiap bahagian misi ""Pembunuh Upahan"" tanpa mati atau menggunakan pilihan dewa."
+objective_igotthis_name,I Got This,Biar Aku Urus
+objective_igotthis_description,"Kill all the attacking ships in the first part of the ""Heist"" mission before completing it. No god options.","Tewaskan semua kapal penyerang dalam bahagian pertama misi ""Rompakan"" sebelum menyelesaikannya. Jangan gunakan pilihan dewa."
+objective_hoboStar_name,Hobo Star,Bintang Gelandangan
+objective_hoboStar_description,"Start the 3rd part of the ""Duel"" mission as a single star, no planets, no god options and beat it in under 3 minutes.","Mulakan bahagian ketiga misi ""Pertarungan"" sebagai satu bintang, tanpa planet atau pilihan dewa, dan tamatkan dalam masa kurang daripada 3 minit."
+objective_imlate_name,I'm Late!,Aku Terlambat!
+objective_imlate_description,"Complete the first part of the ""Concert"" mission in under 1 minute and with no god options.","Selesaikan bahagian pertama misi ""Konsert"" dalam masa kurang daripada 1 minit tanpa pilihan dewa."
+objective_phantom_name,Planetary Soloist,Pemuzik Solo Planet
+objective_phantom_description,"Complete the second part of the ""Concert"" mission with no evolved life on your planet and with no god options.","Selesaikan bahagian kedua misi ""Konsert"" tanpa hidupan berevolusi di planetmu dan tanpa pilihan dewa."
+objective_kitties_name,Why did you kill me?,Mengapa kamu bunuh aku?
+objective_kitties_description,Why?,Kenapa?
+objective_lost_name,Get Lost,Sesatlah
+objective_lost_description,Get Lost.,Pergi sesat.
+objective_grindstar_name,Grind Star,Bintang Pengisar
+objective_grindstar_description,Make a 40 star system.,Bina sistem 40 bintang.
+objective_idontsuck_name,"Dude, I Don't Suck!","Kawan, Aku Tak Teruk!"
+objective_idontsuck_description,Beat all the missions without using God options.,Selesaikan semua misi tanpa menggunakan pilihan dewa.
+objective_darkchampion_name,Dark Champion,Juara Gelap
+objective_darkchampion_description,Beat the final boss as a dark matter star. No god options.,Tewaskan bos terakhir sebagai bintang jirim gelap. Jangan gunakan pilihan dewa.
+objective_masterthief_name,Master Thief,Pencuri Ulung
+objective_masterthief_description,"Steal 10 planets on the ""Planet Stealer"" challenge mission.","Curi 10 planet dalam misi cabaran ""Pencuri Planet""."
+objective_challengenovice_name,Challenge Novice,Pemula Cabaran
+objective_challengenovice_description,Complete every challenge mission with any score.,Selesaikan semua misi cabaran dengan sebarang skor.
+objective_challengepro_name,Challenge Pro,Pakar Cabaran
+objective_challengepro_description,Complete every challenge mission with a hard level score.,Selesaikan semua misi cabaran dengan skor tahap sukar.
+objective_snowfight_name,Snowflake Star,Bintang Hablur Salji
+objective_snowfight_description,"Get 4 points in the star challenge mission ""Snowball Fight"".","Dapatkan 4 mata dalam misi cabaran bintang ""Perang Bola Salji""."
+stat_time_name,Play Time,Masa Bermain
+stat_traveldistance_name,Distance Travelled,Jarak Dilalui
+stat_asteroidsdestroyed_name,Asteroids Destroyed,Asteroid Dimusnahkan
+stat_planetsdestroyed_name,Planets Destroyed,Planet Dimusnahkan
+stat_starsdestroyed_name,Stars Destroyed,Bintang Dimusnahkan
+stat_shipsdestroyedbyyourlife_name,Ships Destroyed by Your Life,Kapal Dimusnahkan oleh Hidupanmu
+stat_mostasteroidsaroundplanet_name,Most Asteroids Around your Planet,Asteroid Terbanyak di Sekeliling Planetmu
+stat_fastestspeedcycle_name,Fastest Speed Cycle Time,Masa Terpendek Kitaran Kelajuan
+stat_largestMultiStarSystem_name,Largest Multi-Star System,Sistem Berbilang Bintang Terbesar

@@ -1,0 +1,13 @@
+Solar 2: Cosmic Rosetta — Română v001
+Instrucțiuni de instalare
+
+Aceasta este o traducere neoficială pentru o copie existentă a jocului Solar 2, nu un joc separat. Proprietarul proiectului a testat unele combinații de limbi; compatibilitatea tuturor combinațiilor și afișarea completă în joc nu sunt verificate. Pachetul nu înlocuiește fonturile.
+
+1. Închideți complet Solar 2. Faceți o copie de rezervă a fișierului config.txt din Documents/My Games/Solar2 și a fișierului Content/Languages/strung.ro.txt dacă există deja. Dacă folderul Documente a fost redirecționat, căutați fișierul config.txt existent.
+2. Dezarhivați pachetul într-un folder temporar, apoi îmbinați folderul Content cu cel din directorul de instalare al jocului, lângă Solar2.exe. Păstrați Content/Languages/strung.en.txt.
+3. Deschideți config.txt existent și adăugați ro la AvailableLanguages. Separați codurile prin virgule; dacă sunt deja instalate engleza, franceza și germana, exemplu: AvailableLanguages=en, fr, de, ro. Păstrați en și celelalte coduri existente; nu adăugați limbi neinstalate, nu dublați rândul.
+4. Porniți jocul, alegeți limba în setări și aplicați modificarea. Dacă este necesar, închideți jocul, modificați rândul existent la Language=ro, salvați și porniți din nou.
+
+Dezinstalare: închideți jocul, restaurați fișierul strung.ro.txt din copie dacă exista ori eliminați doar fișierul instalat de acest pachet. Setați Language=en și eliminați ro din AvailableLanguages numai dacă limba nu mai este instalată; păstrați celelalte coduri și fișierul englezesc. Nu trebuie restaurate fonturile pentru acest pachet.
+
+https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs

@@ -1,0 +1,570 @@
+key,english,translation
+menu_back,Back,戻る
+menu_okay,OK,OK
+menu_confirm,Confirm,確認
+menu_cancel,Cancel,キャンセル
+menu_complete,Complete,完了
+menu_incomplete,Incomplete,未完了
+menu_continue,Continue,続ける
+menu_exit,Exit,終了
+menu_applyandexit,Apply Settings and Exit,設定を適用して終了
+menu_notdemo,Not available in demo.,デモ版では利用できません。
+menu_start,Start,スタート
+message_select,<Enter> -,<Enter> -
+message_cancel,<Esc> -,<Esc> -
+message_selectx,<A> -,<A> -
+message_cancelx,<B> -,<B> -
+message_selectt,Tap -,タップ -
+message_cancelt,Tap -,タップ -
+message_demosave,Progress cannot be saved in the demo version.,デモ版では進行状況を保存できません。
+missions_timeremaining,Time Remaining:,残り時間：
+missions_distancetravelled,Distance Travelled:,移動距離：
+missions_timepopup_over,Mission Time:,ミッション時間：
+missions_timepopup_under,{0} mins {1} secs,{0} 分 {1} 秒
+missions_speedcycle_over,Speed Cycle Time:,スピードサイクル時間：
+missions_introcutscene,"If you wish to make an apple pie from scratch, \nyou must first invent the universe. \n                                                                   - Carl Sagan",アップルパイを一から作りたいなら、 \nまず宇宙を創り出さなければならない。 \n                                                                   - カール・セーガン
+missions_godmodeunlocked_1_1,God Options are now fully unlocked.,神のオプションがすべて解放されました。
+missions_godmodeunlocked_1_2,God Options are now almost fully unlocked. \nTo unlock Dark Matter beat the game without god options!,神のオプションがほぼすべて解放されました。 \n暗黒物質を解放するには、神のオプションを使わずにゲームをクリアしましょう！
+missions_godmodeunlocked_2,Need something to do? Try to get all the achievements. \nSee how large you can grow a multi-star system! \nPlenty of Challenge Missions to beat!,何かやることを探していますか？ 実績をすべて解除してみましょう。 \n複数の恒星を持つ星系をどこまで大きくできるか試しましょう！ \nクリアできるチャレンジミッションもたくさんあります！
+missions_godmodeunlocked_2x,Need something to do? Try to get all the awards. Some are very tough. \nSee how large you can grow a multi-star system! \nPlenty of Challenge Missions to beat!,何かやることを探していますか？ 賞をすべて獲得してみましょう。中には非常に難しいものもあります。 \n複数の恒星を持つ星系をどこまで大きくできるか試しましょう！ \nチャレンジミッションもたくさんあります！
+missions_godmodeunlocked_cheat,Try completing all the missions without god options! \nThen you'll unlock dark matter in the God Options menu.,神のオプションを使わずにすべてのミッションをクリアしてみましょう！ \n神のオプションのメニューで暗黒物質が解放されます。
+missions_godmodeunlocked_cheatbeaten,Dark Matter now unlocked in God Options.,神のオプションで暗黒物質が解放されました。
+missions_bigcrunch,"You haven't finished you know, I still have tasks for you to do. \nDo you still want to be a god like me? Prove it. Beat my missions.",まだ終わりではありませんよ。あなたに頼みたいことがまだあります。 \n私のような神になりたいのですか？ ならば証明してください。私のミッションをクリアするのです。
+splash_pc,Press <ENTER> or <START>,<ENTER> または <START> を押してください
+splash_xbox,Press <START>,<START> を押してください
+splash_tablet,Tap to START,タップしてスタート
+splash_tabletdemo,Tap to START Demo,タップしてデモを開始
+safemode_message,"Safe Mode: \nIf the game crashed after the title screen, use safe mode. \nIt will reduce performance, but is otherwise is no different from normal mode.",セーフモード： \nタイトル画面の後でゲームがクラッシュした場合は、セーフモードを使ってください。 \n動作は遅くなりますが、それ以外は通常モードと同じです。
+safemode_activate,Activate Safe Mode,セーフモードを有効にする
+safemode_deactivate,Deactivate Safe Mode,セーフモードを無効にする
+safemode_on,Safe Mode: On,セーフモード：オン
+safemode_off,Safe Mode: Off,セーフモード：オフ
+safemode_description,Game not working? Tap here,ゲームが動きませんか？ ここをタップ
+pause_return,Return To Game,ゲームに戻る
+pause_missions,Missions - Story,ミッション - ストーリー
+pause_challenge,Missions - Challenges,ミッション - チャレンジ
+pause_savedsystems,Saved Systems,保存した星系
+pause_basicrespawn,Basic Respawn,基本リスポーン
+pause_objectives,Achievements,実績
+pause_objectivesx,Awards,賞
+pause_purchase,Get Full Version,製品版を入手
+pause_controls,Controls,操作方法
+pause_physics,God Options,神のオプション
+pause_options,Options,オプション
+pause_exit,Save and Exit,保存して終了
+pause_save,Save Progress,進行状況を保存
+pause_stats,Stats:,統計：
+pause_statstime,{0} hours {1} mins,{0} 時間 {1} 分
+pause_godon,God Options are Active,神のオプションが有効です
+pause_darkon,Dark Matter is Active,暗黒物質が有効です
+pause_credits1,Created and Developed by:,制作・開発：
+pause_credits2,Music and Sounds by:,音楽・効果音：
+pause_cannotrespawn,Cannot respawn at this time.,今は再出現できません。
+pause_areyousure,Are you sure you want to exit? \nYour current system will be saved.,終了しますか？ \n現在の星系が保存されます。
+pause_saveandexit,Save and Exit,保存して終了
+pause_saveprogress,Progress has been saved. \nYou can now exit the game.,進行状況を保存しました。 \nゲームを終了できます。
+pause_areyouxboxnoprofile,You need to sign back into your account on this controller to save. \nYou can either exit without saving or sign in.,保存するには、このコントローラーでアカウントに再ログインする必要があります。 \n保存せずに終了するか、ログインしてください。
+pause_exittrial,Progress is not saved during the demo version. \nAre you sure you want to exit?,デモ版では進行状況は保存されません。 \n終了しますか？
+pause_savetrial,Progress is not saved during the demo version.,デモ版では進行状況は保存されません。
+pause_exitnosave,Exit without Saving,保存せずに終了
+pause_xboxtrialfail,You must be signed in to Xbox LIVE \nand be allowed to purchase games.,Xbox LIVE にサインインし、 \nゲームの購入が許可されている必要があります。
+pause_xboxsignin,Sign In,サインイン
+basicrespawn_title,Select an Object to respawn as:,再出現する天体を選択：
+basicrespawn_needunlock,You must play as the object ingame to unlock it.,解放するには、まずゲーム内でその天体としてプレイする必要があります。
+controls_title,Controls:,操作方法：
+controls_movement,Movement:,移動：
+controls_absorb,Absorb Smallest Object:,最小の天体を吸収：
+controls_asteroid,Absorb All Asteroids:,すべての小惑星を吸収：
+controls_planet,Absorb Selected Planet:,選択した惑星を吸収：
+controls_toggleinterface,Toggle Interface:,インターフェースの表示切替：
+controls_interfaceup,Cycle Interface Up:,インターフェースの選択を上に切り替え：
+controls_interfacedown,Cycle Interface Down:,インターフェースの選択を下に切り替え：
+controls_abort,Abort Mission:,ミッションを中断：
+options_title,Options:,オプション：
+options_fullscreen,Fullscreen,フルスクリーン
+options_windowed,Windowed,ウィンドウ
+options_borderless,Borderless Windowed,ボーダーレスウィンドウ
+options_resolution,Resolution,解像度
+options_displaymode,Display Mode,表示モード
+options_musicvolume,Music Volume,音楽の音量
+options_soundvolume,Effects Volume,効果音の音量
+options_rumble,Controller Rumble,コントローラーの振動
+options_language,Language,言語
+options_tutorials,Reset Tutorials,チュートリアルをリセット
+options_clearall,Clear All Data,すべてのデータを消去
+options_clearmissions,Clear All Story Mission Progress,ストーリーミッションの進行状況をすべて消去
+options_god,Special Options,特殊オプション
+options_relative,Virtual Gamepad,仮想ゲームパッド
+options_orientation,Orientation,画面の向き
+options_scaling,Interface Scaling,インターフェースの拡大率
+options_rumble1,On,オン
+options_rumble2,Off,オフ
+options_relative0,None,なし
+options_relative1,Left,左
+options_relative2,Right,右
+options_resolution_description,Automatic will set the resolution to your current monitor resolution. \nThis is the recommended setting unless you are having performance issues.,自動では、モニターの現在の解像度に設定します。 \n動作に問題がなければ、この設定を推奨します。
+options_displaymode_description,,
+options_musicvolume_description,,
+options_soundvolume_description,,
+options_rumble_description,,
+options_language_description,Choose from currently installed languages. \nYou may need to save and exit then restart the game.,現在インストールされている言語から選択します。 \n保存して終了し、ゲームを再起動する必要がある場合があります。
+options_tutorials_description,Select this option if you want to replay all of the ingame tutorials.,ゲーム内のチュートリアルをすべてやり直す場合は、この項目を選択してください。
+options_clearall_description,Clear all of the saved game data and restarts the game.,保存されたゲームデータをすべて消去し、ゲームを再起動します。
+options_clearmissions_description,Clears all progress on story missions. This does not clear things unlocked through missions.,ストーリーミッションの進行状況をすべて消去します。ミッションで解放したものは再ロックされません。
+options_god_description,,
+options_scaling_description,,
+options_relative_description,Use a virtual gamepad instead of touch anywhere. \nSee controls for more instructions.,画面のどこでもタッチできる操作の代わりに、仮想ゲームパッドを使います。 \n詳しくは操作方法を参照してください。
+options_clearareyousure,Are you sure you want to clear all game data? \nIt will be like you just started playing.,ゲームのデータをすべて消去しますか？ \n初めてプレイするときと同じ状態になります。
+options_clearmissionsareyousure,Are you sure you want to clear all mission progress? \nThis will not clear anything unlocked through missions.,すべてのミッションの進行状況を消去しますか？ \nミッションで解放したものは再ロックされません。
+options_cleartutorialsareyousure,Are you sure you want to reset the tutorials?,チュートリアルをリセットしますか？
+options_orientation_description,Set the Landscape Orientation,横画面の向きを設定
+options_orientation0,Sensor,センサー
+options_orientation1,Forced Left,左に固定
+options_orientation2,Forced Right,右に固定
+god_title,Special Options:,特殊オプション：
+god_physics,God Options:,神のオプション：
+god_gravfactor,Gravity Factor,重力係数
+god_collisiondamage,Collision Damage Factor,衝突ダメージ係数
+god_playerspeed,Player Speed Factor,プレイヤー速度係数
+god_lifebuild,Life Build Time Factor,生命体の建造時間の係数
+god_lifeships,Life Extra Ships,生命体の追加宇宙船
+god_lifeturrets,Life Extra Turrets,生命体の追加砲塔
+god_shipspeed,Ships Speed Factor,宇宙船の速度係数
+god_clearboss,Clear Boss Mission Progress,ボスミッションの進行状況を消去
+god_starcolor,Star Color Mode,恒星の色モード
+god_spawnmode,Instant Spawn Menu,即時出現メニュー
+god_actionmode,Action Mode,アクションモード
+god_darkmatter,Dark Matter,暗黒物質
+god_default,Reset to Default,初期設定に戻す
+god_unlock,Unlocks when you first reach {0} % story mission completion.,ストーリーミッションの達成率が初めて {0} % に達すると解放されます。
+god_unlock2,Unlocks when you complete all story missions.,すべてのストーリーミッションをクリアすると解放されます。
+god_unlock3,Unlocks when you complete all story missions with no cheating.,不正をせずにすべてのストーリーミッションをクリアすると解放されます。
+god_gravfactor_description,Gravity Multiplier Factor. \n1 is normal gravity. 2 is double strength gravity. Negative values will repel instead of attract.,重力の倍率。 \n1 は通常の重力、2 は 2 倍の重力です。負の値では引力の代わりに斥力が働きます。
+god_collisiondamage_description,Collision Damage Multiplier Factor. \n1 is normal damage. 2 is double damage in collisions. 0 is no damage during collisions.,衝突ダメージの倍率。 \n1 は通常のダメージ、2 は衝突ダメージが 2 倍です。0 では衝突ダメージがなくなります。
+god_playerspeed_description,Player Speed Multiplier Factor. \n1 is normal player speed. 2 is double player speed.,プレイヤー速度の倍率。 \n1 は通常の速度、2 は 2 倍の速度です。
+god_lifebuild_description,Life Build Time Multiplier Factor. \n1 is normal build time. 0 is no build times (instant).,生命体の建造時間の倍率。 \n1 は通常の建造時間、0 は即時建造です。
+god_lifeships_description,Extra Ship Slots. \nAllows life to build extra ships.,追加の宇宙船枠。 \n生命体が追加の宇宙船を建造できるようにします。
+god_lifeturrets_description,Extra Turret Slots. \nAllows life to build extra turrets.,追加の砲塔枠。 \n生命体が追加の砲塔を建造できるようにします。
+god_shipspeed_description,Ship Speed Factor. \n1 is normal speed. 2 is double speed.,船の速度係数。 \n1 は通常の速度、2 は 2 倍の速度です。
+god_clearboss_description,Clear progress on the boss mission so you can replay it.,ボスミッションを再プレイできるように進行状況を消去します。
+god_default_description,Resets all the variables to their default state.,すべての変数を初期値に戻します。
+god_starcolor_description,Graphical options for stars.,恒星のグラフィック設定。
+god_spawnmode_description,Activate the spawn buttons. Use {0} to cycle through the options. \nUse:{1} and Left Click to spawn.,出現ボタンを有効にします。{0} でオプションを切り替えます。 \n{1} と左クリックで天体を出現させます。
+god_spawnmode_descriptiont,"Activate the spawn buttons. \nWith ""Shoot At"" and ""Place At"" use double tap. \nIf the menu overlaps with the virtual gamepad reduce interface scaling in options.",出現ボタンを有効にします。 \n「指定方向に発射」と「指定位置に配置」ではダブルタップを使います。 \nメニューが仮想ゲームパッドと重なる場合は、オプションでインターフェースの拡大率を下げてください。
+god_darkmatter_description,Select to respawn as a dark matter asteroid and enter a dangerous new universe.,暗黒物質の小惑星として再出現し、危険な新しい宇宙に入るには、この項目を選択してください。
+god_actionmode_description,'Absorb' is normal action. \n'Shoot Outwards' shoots orbiting things when absorb pressed.,「吸収」は通常の動作です。 \n「外側に発射」では、吸収操作を行うと軌道上の天体を外側に発射します。
+god_defaultareyousure,Are you sure you want to reset all the values?,すべての値を初期設定に戻しますか？
+god_darkmatterareyousure,Are you sure you want to spawn as a dark matter asteroid? \nYou will lose your current system.,暗黒物質の小惑星として出現しますか？ \n現在の星系は失われます。
+god_clearbossareyousure,Are you sure you want to clear progress on the boss mission? \nGod mode will remain unlocked.,ボスミッションの進行状況を消去しますか？ \n神モードの解放状態は維持されます。
+god_starcolor0,Normal,通常
+god_starcolor1,Cycling Slow,低速で循環
+god_starcolor2,Cycling Fast,高速で循環
+god_starcolor3,On Speed,速度に応じて変化
+god_spawnmode0,Off,オフ
+god_spawnmode1,Nearby,近く
+god_spawnmode2,Shoot,発射
+god_spawnmode3,Place At,指定位置に配置
+god_spawnmode4,Shoot At,指定方向に発射
+god_spawntitle0,None,なし
+god_spawntitle1,Asteroid,小惑星
+god_spawntitle2,Dark Matter,暗黒物質
+god_spawntitle3,Planet,惑星
+god_spawntitle4,Star,恒星
+god_spawntitle5,Black Hole,ブラックホール
+god_actionmode0,Absorb,吸収
+god_actionmode1,Shoot Outwards,外側に発射
+objectivesscreen_instructions,Achievements are passive and can be completed in your own time.,実績は有効化する必要がなく、自分のペースで解除できます。
+objectivesscreen_instructionsx,Awards are passive and can be completed in your own time.,賞は有効化する必要がなく、自分のペースで獲得できます。
+slots_title,Saved Systems:,保存した星系：
+slots_description,You can save your current system and respawn later. \nYour current system is saved and loaded automatically when you quit and reload the game.,現在の星系を保存し、後でその星系として再出現できます。 \nゲームを終了して再起動すると、現在の星系は自動的に保存・読み込みされます。
+slots_empty,Empty,空き
+slots_planet,Planet,惑星
+slots_planets,Planets,惑星
+slots_stars,Stars,恒星
+slots_asteroid,Asteroid,小惑星
+slots_asteroids,Asteroids,小惑星
+slots_savecurrent,Save Current System,現在の星系を保存
+slots_respawn,Respawn as this System,この星系として再出現
+slots_nosystemtosave,You have no system to save!,保存する星系がありません！
+slots_override,Are you sure you want to override this slot? \nYou can't undo this change.,このスロットを上書きしますか？ \nこの変更は元に戻せません。
+slots_loadempty,You need to save a system into this slot first!,まずこのスロットに星系を保存する必要があります！
+slots_challenge,You cannot save a system during a challenge mission!,挑戦ミッション中は星系を保存できません！
+missionscreen_title,Story Missions Progress:,ストーリーミッションの進行状況：
+missionscreen_description,Play missions by following mission arrows ingame (turn on the interface). \nSelect a completed mission here to replay it. \nComplete without God Options for green completion!,ゲーム内でインターフェースを表示し、矢印に従ってミッションを進めましょう。 \nクリア済みのミッションをここで選ぶと、再挑戦できます。 \n神のオプションを使わずにクリアすると緑色になります！
+missionscreen_asteroid_title,Asteroid,小惑星
+missionscreen_planet_title,Planet,惑星
+missionscreen_star_title,Star,恒星
+missionscreen_asteroidtree1,Assassin,暗殺者
+missionscreen_asteroidtree2,Fun and Games,お楽しみ
+missionscreen_asteroidtree3,Extinction,絶滅
+missionscreen_asteroidtree4,Best Friend,親友
+missionscreen_planettree1,Nomad Love,ノマドの恋
+missionscreen_planettree2,Experiment,実験
+missionscreen_planettree3,Fine Art,美術
+missionscreen_planettree4,Concert,コンサート
+missionscreen_startree1,Duel,決闘
+missionscreen_startree2,Invaders,侵略者
+missionscreen_startree3,Brethren,兄弟団
+missionscreen_startree4,Heist,強奪
+missionscreen_areyousure,Are you sure you want to clear progress for this mission?,このミッションの進行状況を消去しますか？
+missionscreen_wrongbody1,You have to be playing as an asteroid first!,まず小惑星としてプレイしてください！
+missionscreen_wrongbody2,You have to be playing as a planet first!,まず惑星としてプレイしてください！
+missionscreen_wrongbody3,You have to be playing as a star first!,まず恒星としてプレイしてください！
+missionscreen_notcompleted,You have to find and beat the mission first before you can replay it! \nTurn on the interface and follow the arrows!,再挑戦するには、まずミッションを見つけてクリアする必要があります！ \nインターフェースを表示して矢印に従いましょう！
+missionscreen_challenge,Can't start a mission while a challenge mission is active.,チャレンジ中はミッションを開始できません。
+missionscreen_no,Can't start a mission right now.,今はミッションを開始できません。
+planet_small,Small Planet,小さな惑星
+planet_life,Life Planet,生命惑星
+star_small,Small Star,小さな恒星
+star_medium,Medium Star,中くらいの恒星
+star_large,Large Star,大きな恒星
+star_neutron,Neutron Star,中性子星
+asteroid,Asteroid,小惑星
+black_hole,Black Hole,ブラックホール
+interface_mass,Mass:,質量：
+interface_progress,Progress:,進行状況：
+interface_shield,Shield:,シールド：
+interface_evolution,Evolution:,進化：
+interface_xp,Exp:,経験値：
+interface_kills,Kills:,撃破数：
+interface_planets,Planets:,惑星：
+interface_to,To,次の段階まで
+interface_missionapi_presscontinue_pc,Press <ENTER> to continue,<ENTER> で続ける
+interface_missionapi_presscontinue_xbox,Press <X> to continue,<X> で続ける
+interface_missionapi_presscontinue_tablet,Tap text to continue,テキストをタップして続ける
+interface_missionapi_yesorno_pc,<Y>: OK     <N>: Cancel,<Y>：OK     <N>：キャンセル
+interface_missionapi_yesorno_xbox,<X>: OK     <Y>: Cancel,<X>：OK     <Y>：キャンセル
+interface_menu,Menu,メニュー
+interface_showinterface,Show Interface,インターフェースを表示
+interface_hideinterface,Hide Interface,インターフェースを隠す
+interface_abort,Abort Mission,ミッションを中止
+mission_intro_message1,Welcome to the Universe.,宇宙へようこそ。
+mission_intro_message2,"First things first, a tutorial. \nUse the <ARROW KEYS> or <WASD> to move.",まずはチュートリアルです。 \n<ARROW KEYS> または <WASD> で移動します。
+mission_intro_message2x,"First things first, a tutorial. \nUse the {0} to move.",まずはチュートリアルです。 \n{0} で移動します。
+mission_intro_message2t,"First things first, a tutorial. Touch the screen and hold to move. \nA virtual gamepad is also available in the Options menu.",まずはチュートリアルです。画面を長押しすると移動します。 \nオプションメニューには仮想ゲームパッドもあります。
+mission_intro_message4,Press {0} to toggle the interface and monitor your progress. \nYou can also use <Middle Mouse Button>.,{0} でインターフェースを切り替え、進行状況を確認できます。 \n<Middle Mouse Button> も使えます。
+mission_intro_message4x,Use {2} to toggle the interface on or off.\nOr press {0} or {1} to turn it on. \nPress both at the same time to turn it off.,{2} でインターフェースの表示を切り替えます。\nまたは {0} か {1} を押すと表示します。 \n両方を同時に押すと非表示になります。
+mission_intro_message4t,Tap the 'Show/Hide Interface' button above to monitor your progress.,上の「インターフェース表示／非表示」ボタンをタップすると進行状況を確認できます。
+mission_intro_message5,Press <ESC> to pause and bring up the menu. Some useful things there.,<ESC> で一時停止してメニューを開きます。便利な項目があります。
+mission_intro_message5x,Press <START> to pause and bring up the menu. Some useful things there.,<START> で一時停止してメニューを開きます。便利な項目があります。
+mission_intro_message5t,Tap the 'Menu' button above to pause the game and bring up the game menu. \nYou can respawn to a different object in the Basic Respawn menu.,上の「メニュー」ボタンをタップすると、一時停止してメニューを開きます。 \n「基本リスポーン」メニューでは別の天体として復活できます。
+mission_intro_message3,"Want to grow? Try smashing hard into other asteroids. \nDo it now, I'll wait.",大きくなりたいですか？ほかの小惑星に思い切りぶつかってみましょう。 \n今やってみてください。待っています。
+mission_intro_message6,I have many missions for you to do for me. \nJust follow the arrows while the interface is visible.,お願いしたいミッションがたくさんあります。 \nインターフェースを表示して、矢印に従ってください。
+mission_intro_message7,You can abort a mission with {0}.,{0} でミッションを中止できます。
+mission_intro_message7x,You can abort a mission with {0}.,{0} でミッションを中止できます。
+mission_intro_message7t,"To abort a mission you are currently in, tap the 'Abort Mission' button above. \nYou can also abort tutorials, but I don't recommend it!",進行中のミッションを中止するには、上の「ミッションを中止」ボタンをタップします。 \nチュートリアルも中止できますが、おすすめしません！
+mission_intro_message8,"That should be all the info you need for now! \nFeel free to explore, grow or do my missions. \nBeat all my missions and I'll have a reward for you.",ひとまず必要な説明は以上です！ \n自由に探索して大きくなるか、私のミッションに挑戦してください。 \nすべてクリアしたら、ご褒美があります。
+mission_intro_demo1,If you were playing the full version I'd have missions for you. \nOh well... I'll just sit here twiddling my thumbs...,製品版なら、ミッションを用意していたのですが。 \nまあいいか...ここでのんびり待っています...
+mission_intro_demo2,twiddle twiddle \nFeel free to explore around and grow though.,暇だなあ... \nでも、自由に探索して大きくなってください。
+mission_trial_message1,"The demo version is okay.... if you like that sort of thing. \nI'm sure you don't though, you're too handsome for that.",体験版も悪くないですよ...そういうのが好きなら。 \nでも、あなたには似合いませんね。かっこよすぎますから。
+mission_trial_message2,New polls are in! Cool people have the full version. \nAre you cool? You could be.,新しい調査結果です！かっこいい人は製品版を持っています。 \nあなたもかっこいい人ですか？今からでもなれますよ。
+mission_trial_message3,"Demo demo demo demo demo demo demo demo demo demo. \nStill doesn't feel right, no matter how much I say it.",体験版 体験版 体験版 体験版 体験版 体験版 体験版 体験版 体験版。 \n何度言ってもしっくりきませんね。
+mission_trial_message4,The full version has 150% more awesome. \nHow can you live knowing you aren't fully awesome?,製品版はすごさが150%増しです。 \n最高にかっこよくない自分を知って、どう生きていくのですか？
+mission_trial_message5,"Fine then, be that way. \nI'd love you forever if you got the full version, but no... \n... Meanie.",わかりました、お好きなように。 \n製品版にしてくれたら永遠に愛したのに、そうですか... \n...いじわる。
+mission_trial_message6,:(,:(
+mission_trial_triedlevelup,"Sorry, you can't grow above a blue star in the demo. \nI'd fix it for you, but I'm far too underpaid...",残念ですが、体験版では青い恒星より先には成長できません。 \n直してあげたいのですが、給料が安すぎまして...
+mission_introplanet_message1,Planets will lose mass if they collide with things. \nPlanets need to absorb orbiting asteroids to grow.,惑星は何かに衝突すると質量を失います。 \n成長するには、軌道上の小惑星を吸収する必要があります。
+mission_introplanet_message2,Move alongside asteroids to bring them into orbit. \nPress {0} to absorb the smallest. \nPress {1} to absorb them all.,小惑星のそばを通って軌道に引き込みましょう。 \n{0} で最小のものを吸収します。 \n{1} ですべて吸収します。
+mission_introplanet_message2x,Move alongside asteroids to bring them into orbit. \nPress {0} to absorb the smallest. \nPress {1} to absorb them all.,小惑星のそばを通って軌道に引き込みましょう。 \n{0} で最小のものを吸収します。 \n{1} ですべて吸収します。
+mission_introplanet_message2t,Move alongside asteroids to bring them into orbit. \nTap the planet to absorb all asteroids into it.,小惑星のそばを通って軌道に引き込みましょう。 \n惑星をタップすると、すべての小惑星を吸収します。
+mission_introlife_message1,"Life grows on large enough planets. \nHowever you can't control it, it'll just do its own thing.",十分に大きな惑星では生命が発達します。 \nただし、生命は制御できず、勝手に行動します。
+mission_introlife_message2,Nuture it and grow it and you'll find it's a helpful ally. \nSome times though it'll just be a pest.,育ててあげれば、頼もしい味方になります。 \nでも、ときには厄介者になることもあります。
+mission_introstar_message1,Move across a planet to pull it into orbit. Takes a bit of practice. \nPress {0} to absorb the smallest object in your system.,惑星の上を通って軌道に引き込みましょう。少し練習が必要です。 \n{0} で星系内の最小の天体を吸収します。
+mission_introstar_message1x,Move across a planet to pull it into orbit. Takes a bit of practice. \nPress {0} to absorb the smallest object in your system.,惑星の上を通って軌道に引き込みましょう。少し練習が必要です。 \n{0} で星系内の最小の天体を吸収します。
+mission_introstar_message1t,Move across a planet to pull it into orbit. Takes a bit of practice. \nYou can drag a planet into your star to absorb it. \nOr Double tap it!,惑星の上を通って軌道に引き込みましょう。少し練習が必要です。 \n惑星を恒星までドラッグして吸収できます。 \nまたは、惑星をダブルタップしましょう！
+mission_introstar_message2,Press {0} to absorb all the asteroids in your system. \nThat way you won't accidentally absorb a planet.,{0} ですべての小惑星を吸収します。 \nこうすれば、誤って惑星を吸収せずに済みます。
+mission_introstar_message2x,Press {0} to absorb all the asteroids in your system. \nThat way you won't accidentally absorb a planet.,{0} ですべての小惑星を吸収します。 \nこうすれば、誤って惑星を吸収せずに済みます。
+mission_introstar_message2t,Tap your star to absorb all asteroids in your system. \nTap a planet to absorb all its asteroids.,恒星をタップすると、星系内の小惑星をすべて吸収します。 \n惑星をタップすると、その周りの小惑星をすべて吸収します。
+mission_introstar_message3,Use {0} and {1} to cycle through your system. \nPress {2} to absorb the currently selected planet.,{0} と {1} で星系内の天体を順に選びます。 \n{2} で選択中の惑星を吸収します。
+mission_introstar_message3x,Use {0} and {1} to cycle through your system. \nPress {2} to absorb the currently selected planet.,{0} と {1} で星系内の天体を順に選びます。 \n{2} で選択中の惑星を吸収します。
+mission_introstar_message3t,Tap the interface in the top left to cycle through your system. \nOr just tap an object to select it.,左上のインターフェースをタップすると、天体を順に選べます。 \n天体を直接タップして選ぶこともできます。
+mission_introstar_message4,You can also use <Left Mouse Click> to select an object. \n<Right Mouse Click> on an object to absorb all asteroids or a planet!,<Left Mouse Click> でも天体を選べます。 \n天体に <Right Mouse Click> を使うと、小惑星をすべて、または惑星を吸収できます！
+mission_introrespawn_message1,If you are destroyed during a mission I'll respawn you to how you were \nwhen you started the mission. I'm nice like that.,ミッション中に破壊された場合は、開始時の状態で復活させてあげます。 \n私は優しいですからね。
+mission_introsaved_message1,That's a nice system you got there. \nBe a shame if anything were to happen to it...,いいシステムを持っていますね。 \n何かあったら残念でしょうね...
+mission_introsaved_message2,"You should pause and go to ""Saved Systems"" in the menu. \nThere you can save and reload systems any time! Neat!",一時停止して、メニューの「保存した星系」を開きましょう。 \nいつでも星系を保存して読み込めます！便利でしょう？
+mission_introblackhole_message1,The only thing that can defeat a black hole is an even bigger black hole! \nBlack holes larger than you will be notified with red arrows.,ブラックホールを倒せるのは、もっと大きなブラックホールだけです！ \n自分より大きなブラックホールは赤い矢印で示されます。
+mission_assassin1_message1,I need you to do a bit of dirty work for me. \nSome rogue ships need to be brought down. Here's the first one.,少し汚れ仕事を頼みたいのです。 \nならず者の宇宙船を何隻か倒す必要があります。これが最初の一隻です。
+mission_assassin1_success,"Good, good. I'll be in touch.",よし、よし。また連絡します。
+mission_assassin1_dead,"Don't worry, I won't punish you for that. \nJust get back in there and finish the job. \nYou may not be able to kill it directly.",心配しないでください。その件で罰したりしません。 \n戻って仕事を終わらせてください。 \n直接倒すことはできないかもしれません。
+mission_assassin2_message1,You may need to get a bit more creative this time. \nDestroy this ship any way you can.,今回は少し工夫が必要かもしれません。 \nどんな方法でもいいので、この船を破壊してください。
+mission_assassin2_success,Great work. I think you're ready for the big leagues.,素晴らしい。もう大舞台に挑む準備はできたようですね。
+mission_assassin2_dead,You may need to lure this ship into danger such as enemy ships. \nGet back in there!,敵の宇宙船など、危険な場所へこの船を誘い込む必要があるかもしれません。 \n戻ってください！
+mission_assassin3_message1,This is the hard one. Use what you have learned. \nDestroy this miserable little ship.,これは難題です。学んだことを生かしましょう。 \nこの哀れな小さな船を破壊してください。
+mission_assassin3_success,"Excellent, you have done well. \nBut you have outlived your usefulness here.",見事です。よくやりました。 \nでも、もうここでは用済みです。
+mission_assassin3_dead,Very unprofessional. But I am a patient individual. \nGet back in there and kill that ship.,実に素人っぽいですね。でも私は辛抱強いのです。 \n戻って、あの船を倒してください。
+mission_missileavoider1_message1,"I've thought up a fun little game for you to play. \nIt's called ""don't die when I spawn missiles either side of you in a few seconds"".",楽しい小さなゲームを考えました。 \n題して「数秒後に両側からミサイルを出すので死なないでね」です。
+mission_missileavoider1_success,That was fun wasn't it!,楽しかったでしょう！
+mission_missileavoider1_fail,"No no no, that's not how you play!",違う違う、そんな遊び方ではありません！
+mission_missileavoider1_popup,Missiles Left:,残りのミサイル：
+mission_missileavoider2_message1,"So, that was fun with a few missiles to avoid. \nSo in theory, it'll be HEAPS more fun with HEAPS more missiles! \nLets try.",少しのミサイルを避けるのは楽しかったですね。 \nなら、ミサイルを大量に増やせば、もっともっと楽しいはずです！ \n試しましょう。
+mission_missileavoider2_success,Great! I'll think up how to make it even more fun.,素晴らしい！もっと楽しくする方法を考えます。
+mission_missileavoider2_fail,Well that was heaps more fun for me at least.,いやあ、少なくとも私にはずっと楽しかったです。
+mission_stardodger_message1,"Bigger is better, we all know that. \nSo instead of throwing missiles at you, I'll throw stars at you! \nFlawless logic.",大きいほうがいい、誰でも知っています。 \nだからミサイルの代わりに恒星を投げます！ \n完璧な論理です。
+mission_stardodger_success,"Well, until I figure out how to throw universes at you, \nI think we're done here.",宇宙そのものを投げる方法を思いつくまでは、 \nこれで終わりにしましょう。
+mission_stardodger_fail,Most fun ever.,最高に楽しかったです。
+mission_kamikaze1_msg1_1,"Oh god, the dinosaurs on that planet have discovered space travel. \nDinosaurs in space? Yeah, we're screwed.",大変です。あの惑星の恐竜が宇宙旅行を覚えました。 \n宇宙に恐竜？もうお手上げです。
+mission_kamikaze1_msg1_2,"But wait, there is hope! Their shields are vulnerable to asteroids! \nCrash into that planet and save the universe! Timing is everything.",でも待って、希望はあります！彼らのシールドは小惑星に弱いのです！ \nあの惑星に体当たりして宇宙を救ってください！タイミングが重要です。
+mission_kamikaze1_msg2_1,"Heh, looks like they weren't so tough after all. \nBut oh no, another dinosaur planet! Quick, crash into it!",ふん、案外大したことはありませんでしたね。 \nでもまた恐竜の惑星が！早く体当たりを！
+mission_kamikaze1_success,"The universe is safe once again. \nOn behalf of the 10 quadrillion life forms that live here, thank you.",宇宙は再び安全になりました。 \nここに住む1京の生命に代わって、お礼を言います。
+mission_kamikaze1_dead,This mission is too important to punish you for death! \nNow get in there and crash into that planet! Timing is everything.,このミッションは重要すぎるので、死んでも罰しません！ \nさあ、あの惑星に体当たりを！タイミングが重要です。
+mission_kamikaze2_msg1_1,It turns out the dinosaur planet you destroyed before was just a scout. \nWe have now located the dinosaur home system.,先ほど破壊した恐竜の惑星は、ただの偵察役だったようです。 \n彼らの母星系が見つかりました。
+mission_kamikaze2_msg1_2,Head over to the forward command post. \nI'll have more instructions for you when you get there.,前線の司令所へ向かってください。 \n到着したら、追加の指示を出します。
+mission_kamikaze2_msg2_1,"I'll send in the troops to distract the enemy. \nUse our secret weapon, a dark matter asteroid, to destroy the system.",敵の注意をそらすために部隊を送ります。 \n秘密兵器の暗黒物質小惑星を使って、星系を破壊してください。
+mission_kamikaze2_msg2_2,"Be careful, it will destroy anything near it when it is destroyed. \nDestroy the dinosaurs, then return to base.",気をつけて。これが破壊されると、周囲のものもすべて破壊されます。 \n恐竜を倒したら基地に戻ってください。
+mission_kamikaze2_msg3_1,"That's it! Now, back to the command post!",それでよし！司令所に戻りましょう！
+mission_kamikaze2_success,"It's over, it's finally over. \nNever will the dinosaurs terrorize asteroid kind again.",終わりました。やっと終わりました。 \n恐竜が小惑星たちを脅かすことは二度とありません。
+mission_kamikaze2_dead,This mission is too important to tolerate death. \nCome back when you are ready.,このミッションは重要なので、死ぬわけにはいきません。 \n準備ができたら戻ってください。
+mission_bestfriend_message1,Your bestest friend asteroid in the whole wide world is back in town! \nBut they need your help!,世界で一番の親友の小惑星が帰ってきました！ \nでも、あなたの助けが必要です！
+mission_bestfriend_message2,Help your friend become a planet. \nIt's the least you can do after all they've done for you in the past.,親友が惑星になれるよう助けてください。 \nこれまで助けてもらったのですから、それくらいはしないと。
+mission_bestfriend_success,You are a true friend.,あなたは本当の友達です。
+mission_bestfriend_dead,"You've let your bestest friend down. \nBut worse, you've let yourself down...",一番の親友をがっかりさせましたね。 \nもっと悪いことに、自分自身にも失望したでしょう…
+mission_bestfriend_fail2,They trusted you and that is how you repay them... \nYou sir are a monster.,信じてくれた相手に、この仕打ちですか… \nあなたは怪物です。
+mission_bestfriend_popup,Best Friend Mass:,親友の質量：
+mission_xenosplanet1_message1,Looks like a group of those pesky white nomads are after you. \nDefend yourself!,あの厄介な白いノマドの集団が追ってきたようです。 \n身を守ってください！
+mission_xenosplanet1_success,You have such sexy beaches. \nNo wonder they want to 'settle' on you...,なんて魅力的な海岸でしょう。 \n彼らがあなたに「定住」したがるのも納得です...
+mission_xenosplanet1_fail,Looks like they're too rough for you!,どうやら彼らは手ごわすぎたようですね！
+mission_xenosplanet2_message1,Looks like those ships didn't get the message before. \nWatch out!,あの船たちは前の警告がわからなかったようです。 \n気をつけて！
+mission_xenosplanet2_success,"Look at you, flaunting your huge... mountains. \nThey can't help it!",見てください、その巨大な...山々を見せびらかして。 \n彼らも我慢できないようです！
+mission_xenosplanet2_fail,More self-defense classes for you I think!,もう少し護身術の練習が必要ですね！
+mission_xenosplanet3_message1,"Uh oh, those ships are making one last try! \nMake it known that you're already taken!",おっと、あの船たちが最後の挑戦を仕掛けてきました！ \nもう相手がいると、はっきり伝えましょう！
+mission_xenosplanet3_success,You're a strong independent planet in a star's world! \nNo one's gonna get you down! Well done!,恒星の世界で、あなたは強く自立した惑星です！ \n誰にも負けませんね！よくやりました！
+mission_xenosplanet3_fail,"Annnnd... now you're pregnant. \n... Wait, what?",そしーて...妊娠しました。 \n...え、何ですって？
+mission_duelplanet1_message1,Here is a planet full of skunks. \nI need you to exterminate it.,スカンクでいっぱいの惑星です。 \n全滅させてください。
+mission_duelplanet1_success,"And they're dead. \nWhat if I told you that there were no skunks, just cute kitties? \nWould you have still killed them?",みんな死にました。 \nスカンクではなく、かわいい子猫だったと言ったら？ \nそれでも殺していましたか？
+mission_duelplanet1_fail,"Oh boy, their stench really got to you.",うわあ、あの悪臭には参ったようですね。
+mission_duelplanet1_run,"No need to run, they don't smell that bad.",逃げなくても大丈夫。そこまで臭くありません。
+mission_duelplanet2_message1,"Here's a cute kitty star system. But are they really? \nYou have a choice, destroy the planets or run away.",かわいい子猫のいる恒星系です。本当にそうでしょうか？ \n惑星を破壊するか、逃げるかはあなた次第です。
+mission_duelplanet2_msgdestroy,"Did you hear that? What was that? \nSounded like a foul, disgusting skunk dying.",聞こえましたか？今のは何でしょう？ \nひどく臭いスカンクが死ぬ音に聞こえました。
+mission_duelplanet2_success,"Can you see what the life actually is? I can't. \nIt's whatever you want it to be I guess, you can never find out at this scale. \nExperiment passed.",実際にどんな生き物か見えますか？私には見えません。 \nあなたの想像次第でしょう。この大きさでは確かめようがありません。 \n実験成功。
+mission_duelplanet2_fail,Experimental Findings: Inconclusive.,実験結果：判定不能。
+mission_duelplanet2_save,"You have saved them! \nWell done, you passed the test.",助けてあげたのですね！ \nおめでとう、試験合格です。
+mission_pruning1_message1,This solar system sculpture is over 150 trillion years old. \nIt is a divine example of neo-cosmological design.,この恒星系の彫刻は150兆年以上前のものです。 \n新宇宙論的な造形の神々しい逸品です。
+mission_pruning1_message2,"Clear all the dirty asteroid moons from this piece. \nBut do not touch anything else, not even slightly.",この作品から、衛星になっている汚い小惑星をすべて取り除いてください。 \nほかには少しも触れないでください。
+mission_pruning1_success,"Ahh, a priceless piece restored to perfection. \nThe eyes of many will thank you.",ああ、貴重な作品が完璧に修復されました。 \n多くの人が感謝することでしょう。
+mission_pruning1_fail,"Now is not the time for your ""suicide"" performance art!",今は「自殺」のパフォーマンスアートを披露する時ではありません！
+mission_pruning1_fail_destroyed,How could you? Do you have any idea what the restoration bill will be?,なんてことを！修復費がいくらかかると思っているのですか？
+mission_orbitfixer_message1,I accidentally set up this avant-garde piece wrong. \nAll the orbits need to be going anti-clockwise! Please fix it! \nNo punishment for destroying yourself.,この前衛作品の配置を間違えてしまいました。 \nすべての軌道を反時計回りに直してください！ \n自分を破壊しても罰はありません。
+mission_orbitfixer_success,Interactive art at its finest. \nThank you for participating.,まさにインタラクティブアートです。 \nご参加ありがとうございました。
+mission_orbitfixer_fail,The world has lost its finest beauty at the hands of an oaf.,間抜けのせいで、世界は最高の美を失いました。
+mission_pruning2_message1,"Sigh, some philistine lifeforms are at it again. \nThey have taken residence in one of my finest sculptures.",はあ、芸術のわからない生命たちがまたやっています。 \n私の傑作のひとつに住みついたのです。
+mission_pruning2_message2,"Quickly, reduce the mass on those planets so no life can live there! \nBut don't destroy or lose anything! This art is irreplaceable!",急いで惑星の質量を減らし、生命が住めないようにしてください！ \nでも何も破壊したり失ったりしないでください！この作品は替えがききません！
+mission_pruning2_success,"Ah, simply divine, the work of the gods!",ああ、まさに神々しい。神々の作品です！
+mission_pruning2_fail,How droll.,なんと愉快な。
+mission_pruning2_fail2,You're one of them aren't you! Fiend! \nAway with you!,あなたも仲間ですね！悪党め！ \n出ていきなさい！
+mission_untouchableplanet_message1,"Good news dude, I've found an audition for you!",朗報です。オーディションを見つけました！
+mission_untouchableplanet_message2,"But be careful, don't touch anything or your equipment will break! \nDon't worry about ships though, those scorch marks clean easy.",でも気をつけて。何にも触れないでください、機材が壊れます！ \n宇宙船は気にしなくて大丈夫。焦げ跡は簡単に取れます。
+mission_untouchableplanet_success,"Alright! You got the gig! You're going to be.... the stage! \nYeah, I know, not the best job, but oh well, better than nothing.",やりましたね！役が決まりました！あなたは...舞台です！ \nええ、最高の仕事ではありませんが、ないよりましでしょう。
+mission_untouchableplanet_fail,"Come on, we can't present you like that!",おいおい、その姿ではお披露目できませんよ！
+mission_planetdodger_message1,"Right! All is ready, finish reading this message and start the show! \nWatch out for crazy fans though, they might want to get on the stage!",準備完了です！このメッセージを読み終えたら、開演です！ \n熱狂的なファンに注意してください。舞台に上がりたがるかもしれません！
+mission_planetdodger_success,"Man, that was so awesome. What a great show. \nNice work.",いやあ、最高でした。素晴らしいショーです。 \nお疲れさま。
+mission_planetdodger_fail,"Oh come on, it was just getting good! It's ruined now...",ちょっと、やっと面白くなってきたのに！台無しです...
+mission_duelstar2_message1,"Okay kid, think you can be the champ? \nTake down this star system. Lets see what you can do.",さて若造、チャンピオンになれると思うか？ \nこの恒星系を倒してみろ。腕前を見せてもらおう。
+mission_duelstar2_success,"You have your first victory. But don't get cocky, long road ahead.",初勝利だな。だが調子に乗るな、先は長いぞ。
+mission_duelstar2_fail,That's what I thought.,やっぱりな。
+mission_duelstar2_run,You'll never become the champ by running kid.,逃げていてはチャンピオンになれないぞ、若造。
+mission_duelstar3_message1,"Time to go pro, here's your first professional bout. \nMake me proud kid.",いよいよプロだ。これが初のプロ試合だ。 \n俺が誇れるような試合をしてくれ、若造。
+mission_duelstar3_success,"Well, you've nearly topped the charts in your weight division. \nNearly...",お前の階級で頂点まであと少しだな。 \nあと少し...
+mission_duelstar3_fail,"Eh, don't worry about it kid. \nNo one can see your failure in the black.",まあ、気にするな、若造。 \nこの暗闇では、お前の失敗は誰にも見えない。
+mission_duelstar3_run,"Yeah, go on, keep running... coward.",そうか、どんどん逃げろ...臆病者。
+mission_duelstar4_message1,"Well kid, this is it. Fighting the champion. \nYou think you got what it takes?",さて若造、いよいよだ。チャンピオンとの対戦だ。 \n勝てる自信はあるか？
+mission_duelstar4_success,All hail the new champion!,新チャンピオン万歳！
+mission_duelstar4_fail,You were never gonna win kid. Glad I put money on the other guy.,お前に勝ち目はなかったな、若造。相手に賭けて正解だった。
+mission_duelstar4_run,You are a disgrace to the sport. \nWinners don't run.,スポーツの恥さらしだ。 \n勝者は逃げない。
+mission_xenosstar1_message1,"Watch out, ALIENS!!!!!!!",気をつけろ、宇宙人だ!!!!!!!
+mission_xenosstar1_success,"Phew, that was close. Are they even aliens? I dunno.",ふう、危なかった。あいつら本当に宇宙人か？さあね。
+mission_xenosstar1_fail,They got you.,やられたな。
+mission_xenosstar2_message1,More aliens! They're probably after your resources!,また宇宙人だ！きっと資源を狙っているぞ！
+mission_xenosstar2_success,Mission Accomplished.,ミッション達成。
+mission_xenosstar2_fail,Looks like those missiles got to you.,あのミサイルにやられたようだな。
+mission_xenosstar3_message1,"Wait, the war isn't over! Here they come again!",待て、戦争はまだ終わっていない！また来たぞ！
+mission_xenosstar3_success,"Well, all the aliens are dead. Is that what peace is? \nOh well, whatever works.",さて、宇宙人は全滅した。これが平和というものか？ \nまあ、うまくいけば何でもいいか。
+mission_xenosstar3_fail,You give in far too easily.,ずいぶん簡単に諦めるんだな。
+mission_lifeprotector1_msg1_1,You wish to join the Brethren of the Holy Hole? \nYour first task is that of the missionary.,聖なる穴の兄弟団に入りたいのか？ \n最初の任務は布教だ。
+mission_lifeprotector1_msg1_2,Convert this small planet by showing you can protect it. \nGo find it now.,守ってやれることを示して、この小さな惑星を仲間にしよう。 \n今すぐ探しに行け。
+mission_lifeprotector1_msg2_1,"Protect that planet, brother star! \nShow it why it should trust you!",恒星の兄弟よ、あの惑星を守るのだ！ \n信頼するに足る存在だと示してやれ！
+mission_lifeprotector1_success,You have shown why your way is the righteous way. \nMany a planet will flock to you!,お前の道が正しいと証明したな。 \n多くの惑星がお前のもとに集まるだろう！
+mission_lifeprotector1_fail,"That is not how you show strength, brother...",そんなやり方では強さを示せんぞ、兄弟よ…
+mission_lifeprotector1_deadplanet,How can you be trusted with followers if you cannot protect just one?,たった一つも守れない者に、信者を任せられると思うか？
+mission_untouchablestar_msg1_1,You will need to have at least 4 planet followers \nbefore you can start this mission. Collect them now or abort.,このミッションを始めるには、信者の惑星が少なくとも4つ必要だ。 \n今すぐ集めるか、ミッションを中止しろ。
+mission_untouchablestar_msg2_1,"Your next test brother star, is that of the pilgrimage. \nYou must travel to far off places and protect your followers.",恒星の兄弟よ、次の試練は巡礼だ。 \n遠くまで旅をしながら信者を守らねばならん。
+mission_untouchablestar_msg2_2,"Don't let any asteroids, planets or stars collide with your system. \nIf you ever have less than 4 planet followers, you will fail.",小惑星も惑星も恒星も、自分の系に衝突させてはならん。 \n信者の惑星が一度でも4つ未満になると失敗だ。
+mission_untouchablestar_success,You have protected your followers and made it to the destination. \nYou have done well brother.,信者を守り抜き、目的地に着いたな。 \nよくやった、兄弟よ。
+mission_untouchablestar_success10,You managed to protect 10 followers! Remarkable! \nThe holy hole has rewarded you by blessing your followers.,信者を10も守ったとは！ 見事だ！ \n聖なる穴がお前の信者を祝福し、報いてくださったぞ。
+mission_untouchablestar_fail,"You must protect your followers brother, do not let harm come to them!",信者を守るのだ、兄弟よ。危害が及ばぬように！
+mission_untouchablestar_failmany,Do not attempt to protect more followers than you are able! \nYou are not strong enough to protect so many!,守りきれないほどの信者を抱えるな！ \nそれほど多くを守る力はないぞ！
+mission_untouchablestar_lostplanet,You need at least 4 followers to complete this mission!,このミッションを完了するには、信者の惑星が4つ以上必要だ！
+mission_stripperstar_message1,You have shown yourself to be worthy. You may now meet the holy hole. \nHonor it by feeding it 6 of your followers. \nYou may need to convert more.,ふさわしい者だと証明したな。聖なる穴に会うがよい。 \n信者のうち6つを餌として捧げ、聖なる穴を敬うのだ。 \nさらに信者を仲間にする必要があるかもしれん。
+mission_stripperstar_success,"Your sacrifices have been accepted. \nYou have passed all the tests, brother star. Welcome.",お前の捧げ物は受け入れられた。 \nすべての試練を乗り越えたな、兄弟よ。ようこそ。
+mission_stripperstar_fail,You dare fail in front of your god? \nFor shame...,神の御前で失敗するとは！ \n恥を知れ…
+mission_stripperstar_fail_hole,........................................................... \n............................................................ \n..............................................................,........................................................... \n............................................................ \n..............................................................
+mission_stripperstar_fail_suck,Do not get too close to our god! His power will consume you!,我らの神に近づきすぎるな！ その力にのみ込まれるぞ！
+mission_stripperstar_popup,Sacrifices:,捧げ物：
+mission_planetstealer1_msg1_1,I'm planning a big heist and I need you to get something for me. \nA guard has a security swipe card planet that we need.,大仕事を計画している。お前に手に入れてほしい物がある。 \n警備員が持つ、アクセスキー代わりの惑星が必要だ。
+mission_planetstealer1_msg1_2,You'll need to take the swipe card planet quickly. \nAs soon as you take it they'll send in backup.,アクセスキーの惑星を素早く奪うんだ。 \n奪った途端、増援が来るぞ。
+mission_planetstealer1_msg2_1,Yes! Now quickly bring it to our scanning facility!,よし！ すぐにこちらのスキャン施設へ運んでくれ！
+mission_planetstealer1_msg3_1,"Well, you've destroyed all the security. \nNow hurry up!",ふむ、警備を全部片づけたか。 \nさあ急げ！
+mission_planetstealer1_success,"Great work, we have what we needed. \nWe'll be in touch.",よくやった。必要な物は手に入った。 \nまた連絡する。
+mission_planetstealer1_fail_dead,"Oh well, at least replacing you will be easy.",やれやれ、少なくともお前の代わりは簡単に見つかりそうだ。
+mission_planetstealer1_fail_swipe,You see that thing that you did just there... \nDon't do it again...,今、自分が何をしたか分かるか… \n二度とやるなよ…
+mission_planetstealer1_fail_lost,Be careful with it! You must have it in orbit!,気をつけろ！ 軌道上に保持するんだ！
+mission_planetstealer1_fail_lostcom,"Where is it? You don't have it.... \nLook, just get another swipe card later...",どこだ？ 持っていないじゃないか… \nまあ、あとで別のアクセスキーを取ってくればいい…
+mission_planetstealer2_msg1_1,That swipe card planet has given us access to the security center. \nWe will need those passwords and instructions to get any further.,アクセスキーの惑星のおかげで警備センターに入れた。 \n先に進むにはパスワードと指示が必要だ。
+mission_planetstealer2_msg1_2,Planets orbiting stars around here have some sort of security mainframe. \nGet any 3 stolen planets in orbit and we'll have all the data we need.,この辺りの恒星を回る惑星には、警備用のメインフレームのようなものがある。 \n盗んだ惑星をどれでも3つ軌道に入れれば、必要なデータがすべてそろう。
+mission_planetstealer2_success,"Excellent, that's what we needed. The team is all clear to go. \nWe'll need you again soon when we need to escape.",素晴らしい。これが必要だったんだ。チームは出発できる。 \n逃げるときにはまたお前の力が要る。
+mission_planetstealer2_fail_dead,You've let the team down.,チームをがっかりさせたな。
+mission_planetstealer2_popup,Stolen Planets:,盗んだ惑星：
+mission_getaway_message1,"Target has been successfully secured, but this place is alarmed. \nThe police will get here fast, so you'll need to evade them. \nDon't get lost or destroyed!",目標は確保したが、警報が鳴っている。 \n警察はすぐ来る。うまく逃げ切るんだ。 \n道に迷うなよ。破壊されるな！
+mission_getaway_success,That's it! We've escaped!! \nWE DID IT DUDE!!!! WE DID IT!!!!!!,やった！ 逃げ切ったぞ！！ \nやったぜ、相棒！！！！ やったんだ！！！！！！
+mission_getaway_fail,Great.... we've been caught and arrested.... \nIn a few billion years when we've served our jail time we'll try again...,参った…捕まって逮捕された… \n何十億年かして刑期を終えたら、また挑戦しよう…
+mission_getaway_offroad,"You've evaded them, I guess, but now we're totally lost. \n.........",一応逃げ切ったみたいだが、今度はすっかり迷子だ。 \n.........
+mission_finalbossmessage_message1,"Well bugger me, you've done all my tasks.",いやはや、私の課題を全部やり遂げたか。
+mission_finalbossmessage_message2,As a reward I can give you special god powers!,褒美に特別な神の力を授けよう！
+mission_finalbossmessage_message3,Just step on over to my office and I'll sort you out.,私の事務所に来てくれ。手続きは任せろ。
+mission_finalbossmessage_message4,You'll need to be a star first though. \nOnly works for stars.,ただし、まず恒星になる必要がある。 \n恒星にしか力を授けられないからな。
+mission_finalboss_msg1_1,Yeah.... Turns out giving you special god powers is a lot of paperwork...... \nInstead I'll just destroy you. Easier for us both I'd say.,うむ…特別な神の力を授けるには、書類仕事が山ほどあるらしい… \n代わりにお前を破壊しよう。そのほうがお互い楽だろう。
+mission_finalboss_msg2_1,"Ha, you won't get anywhere doing that!",はっ、そんなことをしても無駄だ！
+mission_finalboss_msg2_2,"Pfft, I didn't even need that star. It was holding me back.",ふん、あの恒星など要らなかったんだ。足手まといだったからな。
+mission_finalboss_msg2_3,sif,まさか。
+mission_finalboss_msg2_4,"Hey, look over there! Squirrel nuggets!",おい、あれを見ろ！ リスのナゲットだ！
+mission_finalboss_msg2_5,Stop that!,やめろ！
+mission_finalboss_msg2_6,Uh oh.,おっと。
+mission_finalboss_fail,"Sorry, my office isn't open to the dead.",悪いが、死者は事務所に入れない。
+mission_finalboss_fail2,Running away scared are we? Ha ha ha ha.,怖くて逃げるのか？ はははは。
+mission_finalboss_abort,Lame.,情けない。
+mission_finalboss_cheat,No cheating!,ズルはなしだ！
+challenges_title,Challenge Missions:,チャレンジミッション：
+challenges_secondtitle,Previous Challenge:,前回のチャレンジ：
+challenges_asteroid,Asteroid Challenges,小惑星チャレンジ
+challenges_planet,Planet Challenges,惑星チャレンジ
+challenges_star,Star Challenges,恒星チャレンジ
+challenges_multistar,Multi-Star Challenges,複数恒星系チャレンジ
+challenges_blackhole,Black Hole Challenges,ブラックホールチャレンジ
+challenges_god,God Challenges,神チャレンジ
+challenges_dark,???? Challenges,？？？？チャレンジ
+challenges_asteroid_lock,You need to have played as an asteroid first.,まず小惑星でプレイする必要がある。
+challenges_planet_lock,You need to have played as a planet first.,まず惑星でプレイする必要がある。
+challenges_star_lock,You need to have played as a star first.,まず恒星でプレイする必要がある。
+challenges_multistar_lock,You need to have played as a multi-star first.,まず複数の恒星からなる系でプレイする必要がある。
+challenges_blackhole_lock,You need to have played as a black hole first.,まずブラックホールでプレイする必要がある。
+challenges_god_lock,You need to unlock god options first.,まず神のオプションを解除する必要がある。
+challenges_dark_lock,You need to beat the story missions without god options first.,まず神のオプションを使わずにストーリーミッションをクリアする必要がある。
+challenges_asteroid_title,Asteroid Challenges:,小惑星チャレンジ：
+challenges_planet_title,Planet Challenges:,惑星チャレンジ：
+challenges_star_title,Star Challenges:,恒星チャレンジ：
+challenges_multistar_title,Multi-Star Challenges:,複数恒星系チャレンジ：
+challenges_blackhole_title,Black Hole Challenges:,ブラックホールチャレンジ：
+challenges_god_title,God Challenges:,神チャレンジ：
+challenges_dark_title,Dark Matter Challenges:,暗黒物質チャレンジ：
+challenges_description,Challenges are special scenarios with custom starting systems. \nYou will respawn back as your original system when done. \nGod Options will be ignored.,チャレンジは、専用の初期状態の星系で始まる特別なシナリオだ。 \n終了すると元の星系に戻る。 \n神のオプションは無視される。
+challenges_easy,Easy:,イージー：
+challenges_medium,Medium:,ノーマル：
+challenges_hard,Hard:,ハード：
+challenges_best,Best:,ベスト：
+challenges_incomplete,Incomplete,未完了
+challenges_popup,\nAre you sure you want to start this challenge?,\nこのチャレンジを開始しますか？
+challenges_alreadyinmission,You are already playing a mission! \nFinish or abort it first! (See 'Controls').,すでにミッション中だ！ \n先に完了するか中止しよう！（「操作」を参照）
+challenges_denied,Cannot play challenge missions at this time.,今はチャレンジミッションをプレイできない。
+challenges_triedtosetphysicspopup,Cannot adjust god options during a Challenge Mission.,チャレンジミッション中は神のオプションを変更できない。
+challenges_newhighscore,New High Score!,ハイスコア更新！
+challenges_latestscore,Latest Score:,直近のスコア：
+challenges_latestfail,Fail,失敗
+challenges_abort,Challenge mission aborted. \nRespawning to original player state.,チャレンジミッションを中止した。 \n元のプレイヤー状態に戻る。
+challenges_respawn,Manual respawn activated. \nChallenge mission aborted.,手動復活を実行した。 \nチャレンジミッションを中止した。
+challenges_destroyed,Player destroyed. Mission failed.,プレイヤーが破壊された。ミッション失敗。
+challenges_controlchange,No cheating! Stay as the object you started as.,ズルはなしだ！ 開始時の天体の種類を維持しろ。
+challenges_pass,Challenge mission passed!,チャレンジミッション成功！
+challenge_units_hits,Hits,被弾数
+challenge_units_stolen,Stolen,略奪数
+challenge_units_time,Time,時間
+challenge_units_timeleft,Time Left,残り時間
+challenge_units_kills,Kills,撃破数
+challenge_units_damage,Damage,ダメージ
+challenge_units_collisions,Collisions,衝突数
+challenge_units_points,Points,ポイント
+challenge_cantleavecircle,You can't leave the circle! Mission failed.,円から出てはいけない！ ミッション失敗。
+challenge_concertencore_name,Concert Encore,コンサートのアンコール
+challenge_concertencore_description,The fans demand an encore! Try and take as few hits as possible!,ファンがアンコールを求めている！ できるだけ被弾を抑えよう！
+challenge_concertencore_unlock,Beat the story mission 'Concert' to unlock this challenge!,ストーリーミッション「コンサート」をクリアして、このチャレンジを解除しよう！
+challenge_planetsurvival_name,Planet Survival,惑星サバイバル
+challenge_planetsurvival_description,Get as many nomad kills as you can in 60 seconds!,60秒でノマドをできるだけ多く倒そう！
+challenge_stayyoung_name,Stay Young,若さを保て
+challenge_stayyoung_description,Don't grow into a planet for as long as possible! \nDon't leave the circle!,できるだけ長く、惑星に成長せずにいよう！ \n円から出るな！
+challenge_planetstealer_name,Planet Stealer,惑星泥棒
+challenge_planetstealer_description,"Explore and steal as many planets as you can from other stars. \nAs soon as you lose a stolen planet, challenge over. \nNo collision damage.",探索して、他の恒星からできるだけ多くの惑星を盗もう。 \n盗んだ惑星を一つでも失うとチャレンジ終了。 \n衝突ダメージはない。
+challenge_getawayagain_name,Getaway Again,再び逃走
+challenge_getawayagain_description,Getaway time again! Try to take as little damage as possible!,また逃走の時間だ！ できるだけダメージを抑えよう！
+challenge_getawayagain_unlock,Beat the story mission 'Heist' to unlock this challenge!,ストーリーミッション「強奪」をクリアして、このチャレンジを解除しよう！
+challenge_darkdodger_name,Dark Dodger,暗黒を避けろ
+challenge_darkdodger_description,Avoid the dark matter asteroids for as long as possible. \nDon't leave the circle!,暗黒物質の小惑星をできるだけ長く避けよう。 \n円から出るな！
+challenge_atom_name,Atom,原子
+challenge_atom_description,Knock the red planets out of the circle. \nKeep the blue planets in the circle. \nNo collision damage.,赤い惑星を円の外に押し出そう。 \n青い惑星は円の中に保とう。 \n衝突ダメージはない。
+challenge_atom_fail,Don't let the blue planet out of the circle!,青い惑星を円の外に出すな！
+challenge_slingshot_name,Slingshot,スリングショット
+challenge_slingshot_description,Travel outwards through a sea of black holes.,ブラックホールの海を抜けて外側へ進もう。
+challenge_starduel_name,Chaos Duel,混沌の決闘
+challenge_starduel_description,A duel of epic proportions. \nDestroy the opposing system in the fastest possible time.,壮大な規模の決闘だ。 \nできるだけ早く敵の系を破壊しよう。
+challenge_geometry_name,Zombie Geometry,ゾンビ幾何学
+challenge_geometry_description,Survive as long as you can.,できるだけ長く生き残ろう。
+challenge_snowfight_name,Snowball Fight,雪玉合戦
+challenge_snowfight_description,Gain a point by hitting the enemy star with an ice planet. \nLose a point if you get hit by an ice planet! \nFinishes when either star loses all their planets.,氷の惑星を敵の恒星に当てて1点獲得。 \n自分が氷の惑星に当たると1点失う！ \nどちらかの恒星が惑星をすべて失うと終了。
+challenge_snowfight_run,Don't run away!,逃げるな！
+challenge_snowfight_destroy,That's just not sporting now is it.,それはスポーツマンらしくないぞ。
+objective_supremacy_name,Supremacy,覇権
+objective_supremacy_description,As a star have an orbiting life planet with 100 kills.,恒星として、撃破数100の生命惑星を軌道上に持とう。
+objective_asteroidnursery_name,Asteroid Nursery,小惑星の育児室
+objective_asteroidnursery_description,Have 15 asteroid moons around your planet.,自分の惑星の周りに、小惑星を衛星として15個集めよう。
+objective_bigcrunch_name,Big Crunch,ビッグクランチ
+objective_bigcrunch_description,Grow so large you absorb the whole universe.,宇宙全体をのみ込むほど大きくなろう。
+objective_betrayal_name,Betrayal,裏切り
+objective_betrayal_description,Grow to a black hole from a multi star system.,複数恒星の系からブラックホールまで成長しよう。
+objective_entity_name,The Entity,存在
+objective_entity_description,What is the entity?,存在とは何だ？
+objective_superclock_name,Super Clock,スーパー時計
+objective_superclock_description,Get 10 planets in your system orbiting clockwise.,時計回りに公転する惑星を系に10個集めよう。
+objective_overcrowding_name,Overcrowding,過密状態
+objective_overcrowding_description,Get the maximum possible life in your system.,系に可能な限り多くの生命を集めよう。
+objective_elite_name,Elite,エリート
+objective_elite_description,Make a 6 star system.,恒星6個の系を作ろう。
+objective_speedcycle_name,Speed Cycle,スピードサイクル
+objective_speedcycle_description,Go from Big Bang to Big Crunch in under 20 minutes. No god options or respawning in a menu.,20分未満でビッグバンからビッグクランチまで進もう。神のオプションとメニューからの復活は禁止。
+objective_flyingblind_name,Flying Blind,盲目飛行
+objective_flyingblind_description,Go from a brand new black hole to Big Crunch without dying or respawning. No god options.,生まれたばかりのブラックホールから、死なず復活もせずにビッグクランチまで進もう。神のオプションは禁止。
+objective_gentle_name,Gentle But Firm,優しく、しかし力強く
+objective_gentle_description,"Complete the 2nd part of the ""Fine Art"" mission without dying and without evolved life on your planet or god options.",自分の惑星で生命を進化させず、死なず、神のオプションも使わずに、ミッション「美術」の第2部をクリアしよう。
+objective_ninja_name,Ninja,忍者
+objective_ninja_description,"Complete each of the ""Assassin"" mission parts without dying and no god options.",死なず、神のオプションも使わずに、ミッション「暗殺者」の各部をクリアしよう。
+objective_igotthis_name,I Got This,任せてくれ
+objective_igotthis_description,"Kill all the attacking ships in the first part of the ""Heist"" mission before completing it. No god options.",ミッション「強奪」の第1部を完了する前に、攻撃してくる船をすべて破壊しよう。神のオプションは禁止。
+objective_hoboStar_name,Hobo Star,放浪の恒星
+objective_hoboStar_description,"Start the 3rd part of the ""Duel"" mission as a single star, no planets, no god options and beat it in under 3 minutes.",ミッション「決闘」の第3部を単独の恒星で開始し、惑星も神のオプションもなしで3分未満でクリアしよう。
+objective_imlate_name,I'm Late!,遅刻だ！
+objective_imlate_description,"Complete the first part of the ""Concert"" mission in under 1 minute and with no god options.",神のオプションを使わず、ミッション「コンサート」の第1部を1分未満でクリアしよう。
+objective_phantom_name,Planetary Soloist,惑星ソリスト
+objective_phantom_description,"Complete the second part of the ""Concert"" mission with no evolved life on your planet and with no god options.",惑星に進化した生命がない状態で、神のオプションを使わずにミッション「コンサート」の第2部をクリアしよう。
+objective_kitties_name,Why did you kill me?,なぜ私を殺した？
+objective_kitties_description,Why?,なぜ？
+objective_lost_name,Get Lost,あっちへ行け
+objective_lost_description,Get Lost.,あっちへ行け。
+objective_grindstar_name,Grind Star,やり込み恒星
+objective_grindstar_description,Make a 40 star system.,恒星40個の系を作ろう。
+objective_idontsuck_name,"Dude, I Don't Suck!",おい、下手じゃないぞ！
+objective_idontsuck_description,Beat all the missions without using God options.,神のオプションを使わずにすべてのミッションをクリアしよう。
+objective_darkchampion_name,Dark Champion,暗黒の王者
+objective_darkchampion_description,Beat the final boss as a dark matter star. No god options.,暗黒物質の恒星でラスボスを倒そう。神のオプションは禁止。
+objective_masterthief_name,Master Thief,大泥棒
+objective_masterthief_description,"Steal 10 planets on the ""Planet Stealer"" challenge mission.",チャレンジ「惑星泥棒」で惑星を10個盗もう。
+objective_challengenovice_name,Challenge Novice,チャレンジ初心者
+objective_challengenovice_description,Complete every challenge mission with any score.,スコアを問わず、すべてのチャレンジミッションを完了しよう。
+objective_challengepro_name,Challenge Pro,チャレンジの達人
+objective_challengepro_description,Complete every challenge mission with a hard level score.,すべてのチャレンジミッションでハード相当のスコアを獲得しよう。
+objective_snowfight_name,Snowflake Star,雪の結晶の恒星
+objective_snowfight_description,"Get 4 points in the star challenge mission ""Snowball Fight"".",恒星チャレンジ「雪玉合戦」で4点獲得しよう。
+stat_time_name,Play Time,プレイ時間
+stat_traveldistance_name,Distance Travelled,移動距離
+stat_asteroidsdestroyed_name,Asteroids Destroyed,破壊した小惑星
+stat_planetsdestroyed_name,Planets Destroyed,破壊した惑星
+stat_starsdestroyed_name,Stars Destroyed,破壊した恒星
+stat_shipsdestroyedbyyourlife_name,Ships Destroyed by Your Life,自分の生命惑星が破壊した船
+stat_mostasteroidsaroundplanet_name,Most Asteroids Around your Planet,惑星の周囲の小惑星最多数
+stat_fastestspeedcycle_name,Fastest Speed Cycle Time,スピードサイクル最短時間
+stat_largestMultiStarSystem_name,Largest Multi-Star System,最大の複数恒星系

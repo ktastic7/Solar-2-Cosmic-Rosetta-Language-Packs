@@ -1,0 +1,570 @@
+key,english,translation
+menu_back,Back,뒤로
+menu_okay,OK,확인
+menu_confirm,Confirm,확정
+menu_cancel,Cancel,취소
+menu_complete,Complete,완료
+menu_incomplete,Incomplete,미완료
+menu_continue,Continue,계속
+menu_exit,Exit,나가기
+menu_applyandexit,Apply Settings and Exit,설정 적용 후 나가기
+menu_notdemo,Not available in demo.,체험판에서는 사용할 수 없습니다.
+menu_start,Start,시작
+message_select,<Enter> -,<Enter> -
+message_cancel,<Esc> -,<Esc> -
+message_selectx,<A> -,<A> -
+message_cancelx,<B> -,<B> -
+message_selectt,Tap -,탭 -
+message_cancelt,Tap -,탭 -
+message_demosave,Progress cannot be saved in the demo version.,체험판에서는 진행 상황을 저장할 수 없습니다.
+missions_timeremaining,Time Remaining:,남은 시간:
+missions_distancetravelled,Distance Travelled:,이동 거리:
+missions_timepopup_over,Mission Time:,임무 시간:
+missions_timepopup_under,{0} mins {1} secs,{0}분 {1}초
+missions_speedcycle_over,Speed Cycle Time:,속도 주기 시간:
+missions_introcutscene,"If you wish to make an apple pie from scratch, \nyou must first invent the universe. \n                                                                   - Carl Sagan",사과 파이를 처음부터 만들고 싶다면 \n먼저 우주를 창조해야 한다. \n                                                                   - 칼 세이건
+missions_godmodeunlocked_1_1,God Options are now fully unlocked.,이제 신의 옵션이 모두 해제되었습니다.
+missions_godmodeunlocked_1_2,God Options are now almost fully unlocked. \nTo unlock Dark Matter beat the game without god options!,이제 신의 옵션이 거의 모두 해제되었습니다. \n암흑 물질을 해제하려면 신의 옵션 없이 게임을 완료하세요!
+missions_godmodeunlocked_2,Need something to do? Try to get all the achievements. \nSee how large you can grow a multi-star system! \nPlenty of Challenge Missions to beat!,할 일이 없나요? 모든 도전 과제를 달성해 보세요. \n다중 항성계를 얼마나 크게 키울 수 있는지 알아보세요! \n완수할 도전 임무도 많습니다!
+missions_godmodeunlocked_2x,Need something to do? Try to get all the awards. Some are very tough. \nSee how large you can grow a multi-star system! \nPlenty of Challenge Missions to beat!,할 일이 없나요? 모든 상을 받아 보세요. 아주 어려운 것도 있습니다. \n다중 항성계를 얼마나 크게 키울 수 있는지 알아보세요! \n완수할 도전 임무도 많습니다!
+missions_godmodeunlocked_cheat,Try completing all the missions without god options! \nThen you'll unlock dark matter in the God Options menu.,신의 옵션 없이 모든 임무를 완료해 보세요! \n그러면 신의 옵션 메뉴에서 암흑 물질이 해제됩니다.
+missions_godmodeunlocked_cheatbeaten,Dark Matter now unlocked in God Options.,이제 신의 옵션에서 암흑 물질이 해제되었습니다.
+missions_bigcrunch,"You haven't finished you know, I still have tasks for you to do. \nDo you still want to be a god like me? Prove it. Beat my missions.",아직 끝내지 못했어. 네가 해야 할 일이 더 남아 있지. \n아직도 나처럼 신이 되고 싶으냐? 증명해 봐. 내 임무를 완수해.
+splash_pc,Press <ENTER> or <START>,<ENTER> 또는 <START> 누르기
+splash_xbox,Press <START>,<START> 누르기
+splash_tablet,Tap to START,탭하여 시작
+splash_tabletdemo,Tap to START Demo,탭하여 체험판 시작
+safemode_message,"Safe Mode: \nIf the game crashed after the title screen, use safe mode. \nIt will reduce performance, but is otherwise is no different from normal mode.",안전 모드 \n타이틀 화면 이후 게임이 멈추거나 종료되면 안전 모드를 사용하세요. \n성능은 저하되지만 그 외에는 일반 모드와 같습니다.
+safemode_activate,Activate Safe Mode,안전 모드 켜기
+safemode_deactivate,Deactivate Safe Mode,안전 모드 끄기
+safemode_on,Safe Mode: On,안전 모드 켜짐
+safemode_off,Safe Mode: Off,안전 모드 꺼짐
+safemode_description,Game not working? Tap here,게임이 작동하지 않나요? 여기를 탭하세요
+pause_return,Return To Game,게임으로 돌아가기
+pause_missions,Missions - Story,임무 - 스토리
+pause_challenge,Missions - Challenges,임무 - 도전
+pause_savedsystems,Saved Systems,저장된 항성계
+pause_basicrespawn,Basic Respawn,기본 재생성
+pause_objectives,Achievements,도전 과제
+pause_objectivesx,Awards,상
+pause_purchase,Get Full Version,정식 버전 받기
+pause_controls,Controls,조작법
+pause_physics,God Options,신의 옵션
+pause_options,Options,옵션
+pause_exit,Save and Exit,저장 후 나가기
+pause_save,Save Progress,진행 상황 저장
+pause_stats,Stats:,통계
+pause_statstime,{0} hours {1} mins,{0}시간 {1}분
+pause_godon,God Options are Active,신의 옵션 활성화됨
+pause_darkon,Dark Matter is Active,암흑 물질 활성화됨
+pause_credits1,Created and Developed by:,제작 및 개발
+pause_credits2,Music and Sounds by:,음악 및 사운드
+pause_cannotrespawn,Cannot respawn at this time.,지금은 재생성할 수 없습니다.
+pause_areyousure,Are you sure you want to exit? \nYour current system will be saved.,정말 나가시겠습니까? \n현재 항성계가 저장됩니다.
+pause_saveandexit,Save and Exit,저장 후 나가기
+pause_saveprogress,Progress has been saved. \nYou can now exit the game.,진행 상황이 저장되었습니다. \n이제 게임에서 나가도 됩니다.
+pause_areyouxboxnoprofile,You need to sign back into your account on this controller to save. \nYou can either exit without saving or sign in.,저장하려면 이 컨트롤러에서 계정에 다시 로그인해야 합니다. \n저장하지 않고 나가거나 로그인할 수 있습니다.
+pause_exittrial,Progress is not saved during the demo version. \nAre you sure you want to exit?,체험판에서는 진행 상황이 저장되지 않습니다. \n정말 나가시겠습니까?
+pause_savetrial,Progress is not saved during the demo version.,체험판에서는 진행 상황이 저장되지 않습니다.
+pause_exitnosave,Exit without Saving,저장하지 않고 나가기
+pause_xboxtrialfail,You must be signed in to Xbox LIVE \nand be allowed to purchase games.,Xbox LIVE에 로그인하고 \n게임 구매 권한이 있어야 합니다.
+pause_xboxsignin,Sign In,로그인
+basicrespawn_title,Select an Object to respawn as:,재생성할 천체를 선택하세요.
+basicrespawn_needunlock,You must play as the object ingame to unlock it.,해제하려면 게임에서 해당 천체로 플레이해야 합니다.
+controls_title,Controls:,조작법
+controls_movement,Movement:,이동
+controls_absorb,Absorb Smallest Object:,가장 작은 천체 흡수
+controls_asteroid,Absorb All Asteroids:,모든 소행성 흡수
+controls_planet,Absorb Selected Planet:,선택한 행성 흡수
+controls_toggleinterface,Toggle Interface:,인터페이스 표시 전환
+controls_interfaceup,Cycle Interface Up:,인터페이스에서 위 항목 선택:
+controls_interfacedown,Cycle Interface Down:,인터페이스에서 아래 항목 선택:
+controls_abort,Abort Mission:,임무 중단
+options_title,Options:,옵션
+options_fullscreen,Fullscreen,전체 화면
+options_windowed,Windowed,창 모드
+options_borderless,Borderless Windowed,테두리 없는 창 모드
+options_resolution,Resolution,해상도
+options_displaymode,Display Mode,화면 모드
+options_musicvolume,Music Volume,음악 음량
+options_soundvolume,Effects Volume,효과음 음량
+options_rumble,Controller Rumble,컨트롤러 진동
+options_language,Language,언어
+options_tutorials,Reset Tutorials,튜토리얼 초기화
+options_clearall,Clear All Data,모든 데이터 지우기
+options_clearmissions,Clear All Story Mission Progress,모든 스토리 임무 진행 상황 지우기
+options_god,Special Options,특별 옵션
+options_relative,Virtual Gamepad,가상 게임패드
+options_orientation,Orientation,화면 방향
+options_scaling,Interface Scaling,인터페이스 배율
+options_rumble1,On,켜짐
+options_rumble2,Off,꺼짐
+options_relative0,None,없음
+options_relative1,Left,왼쪽
+options_relative2,Right,오른쪽
+options_resolution_description,Automatic will set the resolution to your current monitor resolution. \nThis is the recommended setting unless you are having performance issues.,자동 설정은 현재 모니터 해상도에 맞춥니다. \n성능 문제가 없다면 이 설정을 권장합니다.
+options_displaymode_description,,
+options_musicvolume_description,,
+options_soundvolume_description,,
+options_rumble_description,,
+options_language_description,Choose from currently installed languages. \nYou may need to save and exit then restart the game.,현재 설치된 언어 중에서 선택하세요. \n저장 후 나갔다가 게임을 다시 시작해야 할 수 있습니다.
+options_tutorials_description,Select this option if you want to replay all of the ingame tutorials.,게임 내 튜토리얼을 모두 다시 보려면 이 옵션을 선택하세요.
+options_clearall_description,Clear all of the saved game data and restarts the game.,저장된 게임 데이터를 모두 지우고 게임을 다시 시작합니다.
+options_clearmissions_description,Clears all progress on story missions. This does not clear things unlocked through missions.,스토리 임무 진행 상황을 모두 지웁니다. 임무로 해제한 항목은 지우지 않습니다.
+options_god_description,,
+options_scaling_description,,
+options_relative_description,Use a virtual gamepad instead of touch anywhere. \nSee controls for more instructions.,화면 어디서나 터치하는 대신 가상 게임패드를 사용합니다. \n자세한 내용은 조작법을 확인하세요.
+options_clearareyousure,Are you sure you want to clear all game data? \nIt will be like you just started playing.,정말 모든 게임 데이터를 지우시겠습니까? \n처음 플레이하는 상태가 됩니다.
+options_clearmissionsareyousure,Are you sure you want to clear all mission progress? \nThis will not clear anything unlocked through missions.,정말 모든 임무 진행 상황을 지우시겠습니까? \n임무로 해제한 항목은 지워지지 않습니다.
+options_cleartutorialsareyousure,Are you sure you want to reset the tutorials?,정말 튜토리얼을 초기화하시겠습니까?
+options_orientation_description,Set the Landscape Orientation,가로 방향 설정
+options_orientation0,Sensor,센서
+options_orientation1,Forced Left,왼쪽으로 고정
+options_orientation2,Forced Right,오른쪽으로 고정
+god_title,Special Options:,특별 옵션
+god_physics,God Options:,신의 옵션
+god_gravfactor,Gravity Factor,중력 계수
+god_collisiondamage,Collision Damage Factor,충돌 피해 계수
+god_playerspeed,Player Speed Factor,플레이어 속도 계수
+god_lifebuild,Life Build Time Factor,생명체 건설 시간 배율
+god_lifeships,Life Extra Ships,생명체 추가 함선 수
+god_lifeturrets,Life Extra Turrets,생명체 추가 포탑 수
+god_shipspeed,Ships Speed Factor,함선 속도 배율
+god_clearboss,Clear Boss Mission Progress,보스 임무 진행 상황 지우기
+god_starcolor,Star Color Mode,항성 색상 모드
+god_spawnmode,Instant Spawn Menu,즉시 생성 메뉴
+god_actionmode,Action Mode,행동 모드
+god_darkmatter,Dark Matter,암흑 물질
+god_default,Reset to Default,기본값으로 초기화
+god_unlock,Unlocks when you first reach {0} % story mission completion.,스토리 임무 완료율이 처음으로 {0} %에 도달하면 해제됩니다.
+god_unlock2,Unlocks when you complete all story missions.,모든 스토리 임무를 완료하면 해제됩니다.
+god_unlock3,Unlocks when you complete all story missions with no cheating.,부정행위 없이 모든 스토리 임무를 완료하면 해제됩니다.
+god_gravfactor_description,Gravity Multiplier Factor. \n1 is normal gravity. 2 is double strength gravity. Negative values will repel instead of attract.,"중력 배율입니다. \n1은 일반 중력, 2는 두 배 중력입니다. 음수 값은 끌어당기는 대신 밀어냅니다."
+god_collisiondamage_description,Collision Damage Multiplier Factor. \n1 is normal damage. 2 is double damage in collisions. 0 is no damage during collisions.,"충돌 피해 배율입니다. \n1은 일반 피해, 2는 두 배 피해입니다. 0이면 충돌 피해가 없습니다."
+god_playerspeed_description,Player Speed Multiplier Factor. \n1 is normal player speed. 2 is double player speed.,"플레이어 속도 배율입니다. \n1은 일반 속도, 2는 두 배 속도입니다."
+god_lifebuild_description,Life Build Time Multiplier Factor. \n1 is normal build time. 0 is no build times (instant).,"생명체 건설 시간 배율입니다. \n1은 일반 건설 시간, 0이면 즉시 건설됩니다."
+god_lifeships_description,Extra Ship Slots. \nAllows life to build extra ships.,추가 함선 슬롯입니다. \n생명체가 함선을 더 건설할 수 있게 합니다.
+god_lifeturrets_description,Extra Turret Slots. \nAllows life to build extra turrets.,추가 포탑 슬롯입니다. \n생명체가 포탑을 더 건설할 수 있게 합니다.
+god_shipspeed_description,Ship Speed Factor. \n1 is normal speed. 2 is double speed.,"함선 속도 배율입니다. \n1은 일반 속도, 2는 두 배 속도입니다."
+god_clearboss_description,Clear progress on the boss mission so you can replay it.,다시 플레이할 수 있도록 보스 임무 진행 상황을 지웁니다.
+god_default_description,Resets all the variables to their default state.,모든 변수를 기본 상태로 되돌립니다.
+god_starcolor_description,Graphical options for stars.,항성 그래픽 옵션입니다.
+god_spawnmode_description,Activate the spawn buttons. Use {0} to cycle through the options. \nUse:{1} and Left Click to spawn.,생성 버튼을 활성화합니다. {0}으로 옵션을 전환하세요. \n{1} 및 마우스 왼쪽 클릭으로 생성하세요.
+god_spawnmode_descriptiont,"Activate the spawn buttons. \nWith ""Shoot At"" and ""Place At"" use double tap. \nIf the menu overlaps with the virtual gamepad reduce interface scaling in options.","생성 버튼을 활성화합니다. \n""조준 발사""와 ""지정 위치에 배치""는 두 번 탭하세요. \n메뉴가 가상 게임패드와 겹치면 옵션에서 인터페이스 크기를 줄이세요."
+god_darkmatter_description,Select to respawn as a dark matter asteroid and enter a dangerous new universe.,암흑 물질 소행성으로 재생성하여 위험한 새 우주에 들어가려면 선택하세요.
+god_actionmode_description,'Absorb' is normal action. \n'Shoot Outwards' shoots orbiting things when absorb pressed.,'흡수'는 일반 동작입니다. \n'바깥으로 발사'는 흡수를 누르면 궤도를 도는 물체를 발사합니다.
+god_defaultareyousure,Are you sure you want to reset all the values?,정말 모든 값을 초기화하시겠습니까?
+god_darkmatterareyousure,Are you sure you want to spawn as a dark matter asteroid? \nYou will lose your current system.,정말 암흑 물질 소행성으로 생성하시겠습니까? \n현재 항성계를 잃게 됩니다.
+god_clearbossareyousure,Are you sure you want to clear progress on the boss mission? \nGod mode will remain unlocked.,정말 보스 임무 진행 상황을 지우시겠습니까? \n신 모드의 잠금 해제 상태는 유지됩니다.
+god_starcolor0,Normal,일반
+god_starcolor1,Cycling Slow,느리게 순환
+god_starcolor2,Cycling Fast,빠르게 순환
+god_starcolor3,On Speed,속도에 따라
+god_spawnmode0,Off,꺼짐
+god_spawnmode1,Nearby,근처
+god_spawnmode2,Shoot,발사
+god_spawnmode3,Place At,지정 위치에 배치
+god_spawnmode4,Shoot At,지정 위치로 발사
+god_spawntitle0,None,없음
+god_spawntitle1,Asteroid,소행성
+god_spawntitle2,Dark Matter,암흑 물질
+god_spawntitle3,Planet,행성
+god_spawntitle4,Star,항성
+god_spawntitle5,Black Hole,블랙홀
+god_actionmode0,Absorb,흡수
+god_actionmode1,Shoot Outwards,바깥으로 발사
+objectivesscreen_instructions,Achievements are passive and can be completed in your own time.,도전 과제는 별도로 활성화할 필요 없이 원하는 때에 완료할 수 있습니다.
+objectivesscreen_instructionsx,Awards are passive and can be completed in your own time.,상은 별도로 활성화할 필요 없이 원하는 때에 받을 수 있습니다.
+slots_title,Saved Systems:,저장된 항성계
+slots_description,You can save your current system and respawn later. \nYour current system is saved and loaded automatically when you quit and reload the game.,"현재 항성계를 저장하고 나중에 그 상태로 재생성할 수 있습니다. \n게임을 종료하면 현재 항성계가 자동으로 저장되고, 게임을 다시 시작하면 불러옵니다."
+slots_empty,Empty,비어 있음
+slots_planet,Planet,행성
+slots_planets,Planets,행성들
+slots_stars,Stars,항성들
+slots_asteroid,Asteroid,소행성
+slots_asteroids,Asteroids,소행성들
+slots_savecurrent,Save Current System,현재 항성계 저장
+slots_respawn,Respawn as this System,이 항성계로 다시 생성
+slots_nosystemtosave,You have no system to save!,저장할 항성계가 없습니다!
+slots_override,Are you sure you want to override this slot? \nYou can't undo this change.,정말 이 슬롯을 덮어쓰시겠습니까? \n이 변경 사항은 되돌릴 수 없습니다.
+slots_loadempty,You need to save a system into this slot first!,먼저 이 슬롯에 항성계를 저장해야 합니다!
+slots_challenge,You cannot save a system during a challenge mission!,도전 임무 중에는 항성계를 저장할 수 없습니다!
+missionscreen_title,Story Missions Progress:,스토리 임무 진행도:
+missionscreen_description,Play missions by following mission arrows ingame (turn on the interface). \nSelect a completed mission here to replay it. \nComplete without God Options for green completion!,게임에서 임무 화살표를 따라 임무를 진행하세요(인터페이스를 켜세요). \n다시 플레이하려면 여기서 완료한 임무를 선택하세요. \n신의 옵션 없이 완료하면 초록색으로 표시됩니다!
+missionscreen_asteroid_title,Asteroid,소행성
+missionscreen_planet_title,Planet,행성
+missionscreen_star_title,Star,항성
+missionscreen_asteroidtree1,Assassin,암살자
+missionscreen_asteroidtree2,Fun and Games,놀이와 게임
+missionscreen_asteroidtree3,Extinction,멸종
+missionscreen_asteroidtree4,Best Friend,가장 친한 친구
+missionscreen_planettree1,Nomad Love,방랑자의 사랑
+missionscreen_planettree2,Experiment,실험
+missionscreen_planettree3,Fine Art,순수 미술
+missionscreen_planettree4,Concert,콘서트
+missionscreen_startree1,Duel,결투
+missionscreen_startree2,Invaders,침략자
+missionscreen_startree3,Brethren,형제단
+missionscreen_startree4,Heist,강탈
+missionscreen_areyousure,Are you sure you want to clear progress for this mission?,이 임무의 진행 상황을 정말 지우시겠습니까?
+missionscreen_wrongbody1,You have to be playing as an asteroid first!,먼저 소행성으로 플레이해야 합니다!
+missionscreen_wrongbody2,You have to be playing as a planet first!,먼저 행성으로 플레이해야 합니다!
+missionscreen_wrongbody3,You have to be playing as a star first!,먼저 항성으로 플레이해야 합니다!
+missionscreen_notcompleted,You have to find and beat the mission first before you can replay it! \nTurn on the interface and follow the arrows!,다시 플레이하려면 먼저 임무를 찾아 완료해야 합니다! \n인터페이스를 켜고 화살표를 따라가세요!
+missionscreen_challenge,Can't start a mission while a challenge mission is active.,도전 임무가 진행 중일 때는 임무를 시작할 수 없습니다.
+missionscreen_no,Can't start a mission right now.,지금은 임무를 시작할 수 없습니다.
+planet_small,Small Planet,작은 행성
+planet_life,Life Planet,생명체 행성
+star_small,Small Star,소형 항성
+star_medium,Medium Star,중형 항성
+star_large,Large Star,대형 항성
+star_neutron,Neutron Star,중성자별
+asteroid,Asteroid,소행성
+black_hole,Black Hole,블랙홀
+interface_mass,Mass:,질량:
+interface_progress,Progress:,진행도:
+interface_shield,Shield:,보호막:
+interface_evolution,Evolution:,진화:
+interface_xp,Exp:,경험치:
+interface_kills,Kills:,처치 수:
+interface_planets,Planets:,행성:
+interface_to,To,목표까지
+interface_missionapi_presscontinue_pc,Press <ENTER> to continue,계속하려면 <ENTER> 키를 누르세요
+interface_missionapi_presscontinue_xbox,Press <X> to continue,계속하려면 <X> 버튼을 누르세요
+interface_missionapi_presscontinue_tablet,Tap text to continue,계속하려면 텍스트를 터치하세요
+interface_missionapi_yesorno_pc,<Y>: OK     <N>: Cancel,<Y>: 확인     <N>: 취소
+interface_missionapi_yesorno_xbox,<X>: OK     <Y>: Cancel,<X>: 확인     <Y>: 취소
+interface_menu,Menu,메뉴
+interface_showinterface,Show Interface,인터페이스 표시
+interface_hideinterface,Hide Interface,인터페이스 숨기기
+interface_abort,Abort Mission,임무 중단
+mission_intro_message1,Welcome to the Universe.,우주에 오신 것을 환영합니다.
+mission_intro_message2,"First things first, a tutorial. \nUse the <ARROW KEYS> or <WASD> to move.",먼저 간단한 튜토리얼입니다. \n<ARROW KEYS> 또는 <WASD>로 이동하세요.
+mission_intro_message2x,"First things first, a tutorial. \nUse the {0} to move.",먼저 간단한 튜토리얼입니다. \n{0} 버튼으로 이동하세요.
+mission_intro_message2t,"First things first, a tutorial. Touch the screen and hold to move. \nA virtual gamepad is also available in the Options menu.",먼저 간단한 튜토리얼입니다. 화면을 길게 터치하면 이동합니다. \n설정 메뉴에서 가상 게임패드도 사용할 수 있습니다.
+mission_intro_message4,Press {0} to toggle the interface and monitor your progress. \nYou can also use <Middle Mouse Button>.,{0} 버튼으로 인터페이스를 켜고 진행 상황을 확인하세요. \n<Middle Mouse Button>도 사용할 수 있습니다.
+mission_intro_message4x,Use {2} to toggle the interface on or off.\nOr press {0} or {1} to turn it on. \nPress both at the same time to turn it off.,{2} 버튼으로 인터페이스를 켜거나 끄세요.\n또는 {0} 또는 {1} 버튼을 눌러 켜세요. \n둘을 동시에 누르면 꺼집니다.
+mission_intro_message4t,Tap the 'Show/Hide Interface' button above to monitor your progress.,진행 상황을 확인하려면 위의 인터페이스 표시/숨기기 버튼을 터치하세요.
+mission_intro_message5,Press <ESC> to pause and bring up the menu. Some useful things there.,<ESC> 키를 눌러 일시 정지하고 메뉴를 여세요. 유용한 기능이 있습니다.
+mission_intro_message5x,Press <START> to pause and bring up the menu. Some useful things there.,<START> 버튼을 눌러 일시 정지하고 메뉴를 여세요. 유용한 기능이 있습니다.
+mission_intro_message5t,Tap the 'Menu' button above to pause the game and bring up the game menu. \nYou can respawn to a different object in the Basic Respawn menu.,위의 메뉴 버튼을 터치하면 게임이 일시 정지되고 메뉴가 열립니다. \n기본 재생성 메뉴에서 다른 물체로 다시 시작할 수 있습니다.
+mission_intro_message3,"Want to grow? Try smashing hard into other asteroids. \nDo it now, I'll wait.",더 커지고 싶나요? 다른 소행성과 세게 충돌해 보세요. \n지금 해 보세요. 기다릴게요.
+mission_intro_message6,I have many missions for you to do for me. \nJust follow the arrows while the interface is visible.,제가 부탁할 임무가 많습니다. \n인터페이스가 보일 때 화살표를 따라가기만 하면 됩니다.
+mission_intro_message7,You can abort a mission with {0}.,{0} 버튼으로 임무를 중단할 수 있습니다.
+mission_intro_message7x,You can abort a mission with {0}.,{0} 버튼으로 임무를 중단할 수 있습니다.
+mission_intro_message7t,"To abort a mission you are currently in, tap the 'Abort Mission' button above. \nYou can also abort tutorials, but I don't recommend it!",진행 중인 임무를 중단하려면 위의 임무 중단 버튼을 터치하세요. \n튜토리얼도 중단할 수 있지만 권하지는 않습니다!
+mission_intro_message8,"That should be all the info you need for now! \nFeel free to explore, grow or do my missions. \nBeat all my missions and I'll have a reward for you.",지금은 이 정도면 충분할 겁니다! \n자유롭게 탐험하거나 성장하거나 제 임무를 수행하세요. \n모든 임무를 완료하면 보상을 드리겠습니다.
+mission_intro_demo1,If you were playing the full version I'd have missions for you. \nOh well... I'll just sit here twiddling my thumbs...,정식 버전을 플레이하고 있었다면 여러분을 위한 임무가 있었을 텐데요. \n뭐... 저는 여기서 손가락이나 꼼지락거리고 있겠습니다...
+mission_intro_demo2,twiddle twiddle \nFeel free to explore around and grow though.,꼼지락 꼼지락... \n그래도 자유롭게 탐험하고 성장하세요.
+mission_trial_message1,"The demo version is okay.... if you like that sort of thing. \nI'm sure you don't though, you're too handsome for that.",체험판도 괜찮죠... 그런 걸 좋아한다면요. \n하지만 여러분은 안 좋아할 거예요. 그러기엔 너무 멋지잖아요.
+mission_trial_message2,New polls are in! Cool people have the full version. \nAre you cool? You could be.,새로운 투표 결과가 나왔습니다! 멋진 사람들은 정식 버전을 갖고 있죠. \n여러분도 멋진가요? 그럴 수 있어요.
+mission_trial_message3,"Demo demo demo demo demo demo demo demo demo demo. \nStill doesn't feel right, no matter how much I say it.",체험판 체험판 체험판 체험판 체험판 체험판 체험판 체험판 체험판. \n아무리 말해도 영 어색하네요.
+mission_trial_message4,The full version has 150% more awesome. \nHow can you live knowing you aren't fully awesome?,정식 버전은 150% 더 멋집니다. \n완전히 멋지지 않다는 걸 알면서 어떻게 살 수 있나요?
+mission_trial_message5,"Fine then, be that way. \nI'd love you forever if you got the full version, but no... \n... Meanie.","좋아요, 마음대로 하세요. \n정식 버전을 샀다면 영원히 사랑했을 텐데, 싫다니... \n... 너무해요."
+mission_trial_message6,:(,:(
+mission_trial_triedlevelup,"Sorry, you can't grow above a blue star in the demo. \nI'd fix it for you, but I'm far too underpaid...",죄송하지만 체험판에서는 청색 항성보다 크게 성장할 수 없습니다. \n고쳐 드리고 싶지만 제 월급이 너무 적어서요...
+mission_introplanet_message1,Planets will lose mass if they collide with things. \nPlanets need to absorb orbiting asteroids to grow.,행성은 다른 물체와 충돌하면 질량을 잃습니다. \n성장하려면 주위를 도는 소행성을 흡수해야 합니다.
+mission_introplanet_message2,Move alongside asteroids to bring them into orbit. \nPress {0} to absorb the smallest. \nPress {1} to absorb them all.,소행성 옆으로 이동해 궤도에 들어오게 하세요. \n가장 작은 것을 흡수하려면 {0} 버튼을 누르세요. \n모두 흡수하려면 {1} 버튼을 누르세요.
+mission_introplanet_message2x,Move alongside asteroids to bring them into orbit. \nPress {0} to absorb the smallest. \nPress {1} to absorb them all.,소행성 옆으로 이동해 궤도에 들어오게 하세요. \n가장 작은 것을 흡수하려면 {0} 버튼을 누르세요. \n모두 흡수하려면 {1} 버튼을 누르세요.
+mission_introplanet_message2t,Move alongside asteroids to bring them into orbit. \nTap the planet to absorb all asteroids into it.,소행성 옆으로 이동해 궤도에 들어오게 하세요. \n행성을 터치하면 모든 소행성이 행성에 흡수됩니다.
+mission_introlife_message1,"Life grows on large enough planets. \nHowever you can't control it, it'll just do its own thing.",충분히 큰 행성에서는 생명체가 자랍니다. \n하지만 생명체를 통제할 수는 없습니다. 스스로 행동하거든요.
+mission_introlife_message2,Nuture it and grow it and you'll find it's a helpful ally. \nSome times though it'll just be a pest.,잘 돌보고 키우면 도움이 되는 아군이 될 겁니다. \n물론 가끔은 그저 골칫거리가 되기도 하죠.
+mission_introstar_message1,Move across a planet to pull it into orbit. Takes a bit of practice. \nPress {0} to absorb the smallest object in your system.,행성을 궤도로 끌어들이려면 행성 가까이 지나가세요. 연습이 조금 필요합니다. \n항성계에서 가장 작은 물체를 흡수하려면 {0} 버튼을 누르세요.
+mission_introstar_message1x,Move across a planet to pull it into orbit. Takes a bit of practice. \nPress {0} to absorb the smallest object in your system.,행성을 궤도로 끌어들이려면 행성 가까이 지나가세요. 연습이 조금 필요합니다. \n항성계에서 가장 작은 물체를 흡수하려면 {0} 버튼을 누르세요.
+mission_introstar_message1t,Move across a planet to pull it into orbit. Takes a bit of practice. \nYou can drag a planet into your star to absorb it. \nOr Double tap it!,행성을 궤도로 끌어들이려면 행성 가까이 지나가세요. 연습이 조금 필요합니다. \n행성을 항성으로 끌어 넣어 흡수할 수도 있습니다. \n또는 두 번 터치하세요!
+mission_introstar_message2,Press {0} to absorb all the asteroids in your system. \nThat way you won't accidentally absorb a planet.,시스템의 모든 소행성을 흡수하려면 {0} 버튼을 누르세요. \n그러면 실수로 행성을 흡수하지 않습니다.
+mission_introstar_message2x,Press {0} to absorb all the asteroids in your system. \nThat way you won't accidentally absorb a planet.,시스템의 모든 소행성을 흡수하려면 {0} 버튼을 누르세요. \n그러면 실수로 행성을 흡수하지 않습니다.
+mission_introstar_message2t,Tap your star to absorb all asteroids in your system. \nTap a planet to absorb all its asteroids.,시스템의 모든 소행성을 흡수하려면 항성을 터치하세요. \n행성의 모든 소행성을 흡수하려면 그 행성을 터치하세요.
+mission_introstar_message3,Use {0} and {1} to cycle through your system. \nPress {2} to absorb the currently selected planet.,{0} 및 {1} 버튼으로 시스템의 물체를 차례로 선택하세요. \n현재 선택한 행성을 흡수하려면 {2} 버튼을 누르세요.
+mission_introstar_message3x,Use {0} and {1} to cycle through your system. \nPress {2} to absorb the currently selected planet.,{0} 및 {1} 버튼으로 시스템의 물체를 차례로 선택하세요. \n현재 선택한 행성을 흡수하려면 {2} 버튼을 누르세요.
+mission_introstar_message3t,Tap the interface in the top left to cycle through your system. \nOr just tap an object to select it.,왼쪽 위 인터페이스를 터치해 시스템의 물체를 차례로 선택하세요. \n또는 원하는 물체를 직접 터치해 선택하세요.
+mission_introstar_message4,You can also use <Left Mouse Click> to select an object. \n<Right Mouse Click> on an object to absorb all asteroids or a planet!,<Left Mouse Click>으로도 물체를 선택할 수 있습니다. \n물체에 <Right Mouse Click>을 하면 모든 소행성이나 행성 하나를 흡수할 수 있습니다!
+mission_introrespawn_message1,If you are destroyed during a mission I'll respawn you to how you were \nwhen you started the mission. I'm nice like that.,임무 중 파괴되면 임무를 시작할 때의 상태로 되돌려 드립니다. \n제가 이렇게 친절합니다.
+mission_introsaved_message1,That's a nice system you got there. \nBe a shame if anything were to happen to it...,멋진 시스템을 갖고 계시네요. \n무슨 일이라도 생기면 참 안타깝겠어요...
+mission_introsaved_message2,"You should pause and go to ""Saved Systems"" in the menu. \nThere you can save and reload systems any time! Neat!",게임을 일시 정지하고 메뉴에서 '저장된 시스템'으로 가세요. \n언제든지 시스템을 저장하고 다시 불러올 수 있습니다! 멋지죠!
+mission_introblackhole_message1,The only thing that can defeat a black hole is an even bigger black hole! \nBlack holes larger than you will be notified with red arrows.,블랙홀을 이길 수 있는 건 더 큰 블랙홀뿐입니다! \n여러분보다 큰 블랙홀은 빨간 화살표로 표시됩니다.
+mission_assassin1_message1,I need you to do a bit of dirty work for me. \nSome rogue ships need to be brought down. Here's the first one.,저를 위해 조금 궂은일을 해 줘야겠습니다. \n제멋대로인 함선 몇 척을 격추해야 합니다. 이게 첫 번째입니다.
+mission_assassin1_success,"Good, good. I'll be in touch.","좋아요, 좋아요. 다시 연락하죠."
+mission_assassin1_dead,"Don't worry, I won't punish you for that. \nJust get back in there and finish the job. \nYou may not be able to kill it directly.","걱정 마세요, 그 일로 벌을 주지는 않겠습니다. \n돌아가서 일을 마무리하세요. \n직접 파괴할 수는 없을지도 모릅니다."
+mission_assassin2_message1,You may need to get a bit more creative this time. \nDestroy this ship any way you can.,이번에는 좀 더 기발하게 생각해야 할지도 모릅니다. \n어떤 방법으로든 이 함선을 파괴하세요.
+mission_assassin2_success,Great work. I think you're ready for the big leagues.,아주 잘했어요. 이제 큰일을 맡을 준비가 된 것 같군요.
+mission_assassin2_dead,You may need to lure this ship into danger such as enemy ships. \nGet back in there!,이 함선을 적 함선 같은 위험 요소가 있는 곳으로 유인해야 할지도 모릅니다. \n다시 돌아가세요!
+mission_assassin3_message1,This is the hard one. Use what you have learned. \nDestroy this miserable little ship.,이게 어려운 겁니다. 배운 것을 활용하세요. \n이 보잘것없는 작은 선박을 파괴하세요.
+mission_assassin3_success,"Excellent, you have done well. \nBut you have outlived your usefulness here.",훌륭합니다. 잘했어요. \n하지만 이제 여기서 여러분이 할 일은 끝났습니다.
+mission_assassin3_dead,Very unprofessional. But I am a patient individual. \nGet back in there and kill that ship.,아주 비전문적이군요. 하지만 저는 참을성이 많습니다. \n돌아가서 그 함선을 파괴하세요.
+mission_missileavoider1_message1,"I've thought up a fun little game for you to play. \nIt's called ""don't die when I spawn missiles either side of you in a few seconds"".","재미있는 작은 게임을 생각해 냈습니다. \n이름은 ""잠시 후 양옆에 미사일을 생성해도 죽지 않기""입니다."
+mission_missileavoider1_success,That was fun wasn't it!,재미있었죠!
+mission_missileavoider1_fail,"No no no, that's not how you play!","아니 아니 아니, 그렇게 하는 게 아닙니다!"
+mission_missileavoider1_popup,Missiles Left:,남은 미사일:
+mission_missileavoider2_message1,"So, that was fun with a few missiles to avoid. \nSo in theory, it'll be HEAPS more fun with HEAPS more missiles! \nLets try.",미사일 몇 개를 피하는 것도 재미있었죠. \n그럼 이론상 미사일이 훨씬 더 많으면 훨씬 더 재미있겠네요! \n해 봅시다.
+mission_missileavoider2_success,Great! I'll think up how to make it even more fun.,좋아요! 더 재미있게 만들 방법을 생각해 보죠.
+mission_missileavoider2_fail,Well that was heaps more fun for me at least.,적어도 저는 훨씬 더 재미있었습니다.
+mission_stardodger_message1,"Bigger is better, we all know that. \nSo instead of throwing missiles at you, I'll throw stars at you! \nFlawless logic.",클수록 좋다는 건 모두 알죠. \n그러니 미사일 대신 항성을 던지겠습니다! \n완벽한 논리죠.
+mission_stardodger_success,"Well, until I figure out how to throw universes at you, \nI think we're done here.","뭐, 우주를 던지는 방법을 알아낼 때까지는 \n여기까지 하죠."
+mission_stardodger_fail,Most fun ever.,지금껏 가장 재미있었습니다.
+mission_kamikaze1_msg1_1,"Oh god, the dinosaurs on that planet have discovered space travel. \nDinosaurs in space? Yeah, we're screwed.","세상에, 저 행성의 공룡들이 우주여행을 알아냈습니다. \n우주에 공룡이라니요? 우린 끝장이군요."
+mission_kamikaze1_msg1_2,"But wait, there is hope! Their shields are vulnerable to asteroids! \nCrash into that planet and save the universe! Timing is everything.","하지만 잠깐, 희망이 있습니다! 보호막이 소행성에 약합니다! \n저 행성과 충돌해 우주를 구하세요! 타이밍이 전부입니다."
+mission_kamikaze1_msg2_1,"Heh, looks like they weren't so tough after all. \nBut oh no, another dinosaur planet! Quick, crash into it!","흠, 생각보다 강하지 않았군요. \n그런데 이런, 공룡 행성이 또 있어요! 어서 충돌하세요!"
+mission_kamikaze1_success,"The universe is safe once again. \nOn behalf of the 10 quadrillion life forms that live here, thank you.",우주가 다시 안전해졌습니다. \n여기 사는 1경 생명체를 대신해 감사드립니다.
+mission_kamikaze1_dead,This mission is too important to punish you for death! \nNow get in there and crash into that planet! Timing is everything.,이 임무는 너무 중요해서 죽었다고 벌을 줄 수는 없습니다! \n어서 저 행성과 충돌하세요! 타이밍이 전부입니다.
+mission_kamikaze2_msg1_1,It turns out the dinosaur planet you destroyed before was just a scout. \nWe have now located the dinosaur home system.,전에 파괴한 공룡 행성은 정찰대에 불과했군요. \n이제 공룡들의 모성계를 찾았습니다.
+mission_kamikaze2_msg1_2,Head over to the forward command post. \nI'll have more instructions for you when you get there.,전방 지휘소로 가세요. \n도착하면 지시를 더 내리겠습니다.
+mission_kamikaze2_msg2_1,"I'll send in the troops to distract the enemy. \nUse our secret weapon, a dark matter asteroid, to destroy the system.",적의 주의를 돌리도록 병력을 보내겠습니다. \n비밀 병기인 암흑 물질 소행성으로 시스템을 파괴하세요.
+mission_kamikaze2_msg2_2,"Be careful, it will destroy anything near it when it is destroyed. \nDestroy the dinosaurs, then return to base.",조심하세요. 그것이 파괴되면 주변의 모든 것을 파괴합니다. \n공룡들을 없애고 기지로 돌아오세요.
+mission_kamikaze2_msg3_1,"That's it! Now, back to the command post!",바로 그거예요! 이제 지휘소로 돌아가세요!
+mission_kamikaze2_success,"It's over, it's finally over. \nNever will the dinosaurs terrorize asteroid kind again.",끝났습니다. 드디어 끝났어요. \n공룡들이 다시는 소행성들을 괴롭히지 못할 겁니다.
+mission_kamikaze2_dead,This mission is too important to tolerate death. \nCome back when you are ready.,이 임무는 너무 중요해서 죽으면 안 됩니다. \n준비가 되면 돌아오세요.
+mission_bestfriend_message1,Your bestest friend asteroid in the whole wide world is back in town! \nBut they need your help!,세상에서 가장 친한 소행성 친구가 돌아왔습니다! \n하지만 도움이 필요해요!
+mission_bestfriend_message2,Help your friend become a planet. \nIt's the least you can do after all they've done for you in the past.,친구가 행성이 되도록 도와주세요. \n그동안 친구가 여러분을 위해 해 준 일을 생각하면 이 정도는 해 줘야죠.
+mission_bestfriend_success,You are a true friend.,진정한 친구군요.
+mission_bestfriend_dead,"You've let your bestest friend down. \nBut worse, you've let yourself down...",가장 친한 친구를 실망시켰습니다. \n더 심각한 건 자기 자신도 실망시켰다는 겁니다...
+mission_bestfriend_fail2,They trusted you and that is how you repay them... \nYou sir are a monster.,친구는 여러분을 믿었는데 이렇게 보답하다니요... \n정말 괴물이군요.
+mission_bestfriend_popup,Best Friend Mass:,절친의 질량:
+mission_xenosplanet1_message1,Looks like a group of those pesky white nomads are after you. \nDefend yourself!,성가신 하얀 방랑자 무리가 여러분을 쫓는 것 같습니다. \n스스로를 방어하세요!
+mission_xenosplanet1_success,You have such sexy beaches. \nNo wonder they want to 'settle' on you...,해변이 참 매력적이군요. \n그러니 여러분에게 '정착'하고 싶어 할 만도 하죠...
+mission_xenosplanet1_fail,Looks like they're too rough for you!,여러분에게는 너무 거친 상대인가 봅니다!
+mission_xenosplanet2_message1,Looks like those ships didn't get the message before. \nWatch out!,그 함선들이 아까 말을 못 알아들었나 봅니다. \n조심하세요!
+mission_xenosplanet2_success,"Look at you, flaunting your huge... mountains. \nThey can't help it!","이런, 그 거대한... 산들을 뽐내다니요. \n저들도 어쩔 수 없나 봅니다!"
+mission_xenosplanet2_fail,More self-defense classes for you I think!,자기방어 수업을 좀 더 받아야겠군요!
+mission_xenosplanet3_message1,"Uh oh, those ships are making one last try! \nMake it known that you're already taken!","이런, 저 선박들이 마지막으로 한 번 더 시도합니다! \n이미 짝이 있다는 걸 알려 주세요!"
+mission_xenosplanet3_success,You're a strong independent planet in a star's world! \nNo one's gonna get you down! Well done!,항성의 세계에서 강하고 독립적인 행성이군요! \n아무도 여러분을 꺾지 못할 거예요! 잘했어요!
+mission_xenosplanet3_fail,"Annnnd... now you're pregnant. \n... Wait, what?","그리이이리고... 이제 임신했군요. \n... 잠깐, 뭐라고요?"
+mission_duelplanet1_message1,Here is a planet full of skunks. \nI need you to exterminate it.,여기 스컹크로 가득한 행성이 있습니다. \n모두 없애 주세요.
+mission_duelplanet1_success,"And they're dead. \nWhat if I told you that there were no skunks, just cute kitties? \nWould you have still killed them?",이제 모두 죽었군요. \n스컹크가 아니라 귀여운 아기 고양이들이었다고 하면 어떨까요? \n그래도 죽였을 건가요?
+mission_duelplanet1_fail,"Oh boy, their stench really got to you.","이런, 그 악취가 정말 지독했나 보군요."
+mission_duelplanet1_run,"No need to run, they don't smell that bad.",도망칠 필요 없어요. 그렇게 심하게 냄새나지는 않아요.
+mission_duelplanet2_message1,"Here's a cute kitty star system. But are they really? \nYou have a choice, destroy the planets or run away.",귀여운 아기 고양이들의 항성계입니다. 정말 그럴까요? \n행성들을 파괴하거나 도망칠 수 있습니다.
+mission_duelplanet2_msgdestroy,"Did you hear that? What was that? \nSounded like a foul, disgusting skunk dying.",들었나요? 방금 뭐였죠? \n더럽고 역겨운 스컹크가 죽는 소리 같았어요.
+mission_duelplanet2_success,"Can you see what the life actually is? I can't. \nIt's whatever you want it to be I guess, you can never find out at this scale. \nExperiment passed.",이 생명체가 정확히 뭔지 보이나요? 저는 안 보여요. \n원하는 대로 생각하면 되겠죠. 이 크기에서는 도무지 알 수 없으니까요. \n실험 통과.
+mission_duelplanet2_fail,Experimental Findings: Inconclusive.,실험 결과: 결론을 내릴 수 없음.
+mission_duelplanet2_save,"You have saved them! \nWell done, you passed the test.","구해 주셨군요! \n잘했어요, 시험을 통과했습니다."
+mission_pruning1_message1,This solar system sculpture is over 150 trillion years old. \nIt is a divine example of neo-cosmological design.,이 태양계 조각상은 150조 년이 넘었습니다. \n신우주론적 설계의 신성한 예시죠.
+mission_pruning1_message2,"Clear all the dirty asteroid moons from this piece. \nBut do not touch anything else, not even slightly.",이 작품에서 더러운 소행성 위성들을 모두 치워 주세요. \n다른 것은 조금도 건드리지 마세요.
+mission_pruning1_success,"Ahh, a priceless piece restored to perfection. \nThe eyes of many will thank you.","아, 값을 매길 수 없는 작품이 완벽하게 복원됐습니다. \n많은 감상자가 감사할 겁니다."
+mission_pruning1_fail,"Now is not the time for your ""suicide"" performance art!",지금은 여러분의 '자살' 행위예술을 할 때가 아니에요!
+mission_pruning1_fail_destroyed,How could you? Do you have any idea what the restoration bill will be?,어떻게 그럴 수 있죠? 복원 비용이 얼마나 나올지 아세요?
+mission_orbitfixer_message1,I accidentally set up this avant-garde piece wrong. \nAll the orbits need to be going anti-clockwise! Please fix it! \nNo punishment for destroying yourself.,제가 실수로 이 전위 예술 작품을 잘못 배치했습니다. \n모든 궤도가 반시계 방향으로 돌아야 해요! 고쳐 주세요! \n스스로 파괴해도 벌은 없습니다.
+mission_orbitfixer_success,Interactive art at its finest. \nThank you for participating.,상호작용 예술의 진수군요. \n참여해 주셔서 감사합니다.
+mission_orbitfixer_fail,The world has lost its finest beauty at the hands of an oaf.,어느 바보 때문에 세상에서 가장 아름다운 작품을 잃었습니다.
+mission_pruning2_message1,"Sigh, some philistine lifeforms are at it again. \nThey have taken residence in one of my finest sculptures.","에휴, 예술을 모르는 생명체들이 또 시작이군요. \n제 최고의 조각 중 하나에 자리 잡았습니다."
+mission_pruning2_message2,"Quickly, reduce the mass on those planets so no life can live there! \nBut don't destroy or lose anything! This art is irreplaceable!",어서 저 행성들의 질량을 줄여 생명체가 살 수 없게 하세요! \n하지만 아무것도 파괴하거나 잃어버리면 안 돼요! 이 작품은 대체할 수 없습니다!
+mission_pruning2_success,"Ah, simply divine, the work of the gods!","아, 정말 신성하군요. 신들의 작품입니다!"
+mission_pruning2_fail,How droll.,참 우습군요.
+mission_pruning2_fail2,You're one of them aren't you! Fiend! \nAway with you!,당신도 그중 하나군요! 악당! \n저리 가세요!
+mission_untouchableplanet_message1,"Good news dude, I've found an audition for you!",좋은 소식이에요. 여러분을 위한 오디션을 찾았습니다!
+mission_untouchableplanet_message2,"But be careful, don't touch anything or your equipment will break! \nDon't worry about ships though, those scorch marks clean easy.",하지만 조심하세요. 아무것도 건드리지 마세요. 장비가 망가질 수 있어요! \n선박은 걱정 마세요. 그을린 자국은 쉽게 닦입니다.
+mission_untouchableplanet_success,"Alright! You got the gig! You're going to be.... the stage! \nYeah, I know, not the best job, but oh well, better than nothing.","좋아요! 배역을 받았습니다! 여러분은... 무대가 될 거예요! \n네, 알아요. 최고의 일은 아니지만 없는 것보다는 낫죠."
+mission_untouchableplanet_fail,"Come on, we can't present you like that!","이런, 그런 모습으로는 소개할 수 없어요!"
+mission_planetdodger_message1,"Right! All is ready, finish reading this message and start the show! \nWatch out for crazy fans though, they might want to get on the stage!",좋아요! 모두 준비됐습니다. 메시지를 다 읽고 공연을 시작하세요! \n하지만 미친 팬들을 조심하세요. 무대에 올라오고 싶어 할지도 몰라요!
+mission_planetdodger_success,"Man, that was so awesome. What a great show. \nNice work.","와, 정말 멋졌습니다. 훌륭한 공연이었어요. \n잘했어요."
+mission_planetdodger_fail,"Oh come on, it was just getting good! It's ruined now...","아니, 이제 막 재미있어지려던 참이었는데! 다 망쳤네요..."
+mission_duelstar2_message1,"Okay kid, think you can be the champ? \nTake down this star system. Lets see what you can do.","좋아, 꼬마야. 챔피언이 될 수 있을 것 같아? \n이 항성계를 쓰러뜨려 봐. 실력을 보자."
+mission_duelstar2_success,"You have your first victory. But don't get cocky, long road ahead.",첫 승을 거뒀구나. 하지만 우쭐대지 마. 아직 갈 길이 멀어.
+mission_duelstar2_fail,That's what I thought.,그럴 줄 알았어.
+mission_duelstar2_run,You'll never become the champ by running kid.,"도망쳐서는 절대 챔피언이 될 수 없어, 꼬마야."
+mission_duelstar3_message1,"Time to go pro, here's your first professional bout. \nMake me proud kid.","프로가 될 시간이야. 첫 프로 경기가 여기 있어. \n날 자랑스럽게 해 줘, 꼬마야."
+mission_duelstar3_success,"Well, you've nearly topped the charts in your weight division. \nNearly...",네 체급에서 거의 정상에 올랐구나. \n거의...
+mission_duelstar3_fail,"Eh, don't worry about it kid. \nNo one can see your failure in the black.","뭐, 걱정 마, 꼬마야. \n이 어둠 속에선 네 실패를 아무도 못 봐."
+mission_duelstar3_run,"Yeah, go on, keep running... coward.","그래, 계속 도망쳐 봐... 겁쟁이."
+mission_duelstar4_message1,"Well kid, this is it. Fighting the champion. \nYou think you got what it takes?","자, 꼬마야. 때가 왔어. 챔피언과 싸우는 거야. \n해낼 자신이 있니?"
+mission_duelstar4_success,All hail the new champion!,새 챔피언 만세!
+mission_duelstar4_fail,You were never gonna win kid. Glad I put money on the other guy.,"넌 애초에 이길 가망이 없었어, 꼬마야. 상대에게 돈을 걸길 잘했군."
+mission_duelstar4_run,You are a disgrace to the sport. \nWinners don't run.,이 스포츠의 수치야. \n승자는 도망치지 않아.
+mission_xenosstar1_message1,"Watch out, ALIENS!!!!!!!","조심해, 외계인이다!!!!!!!"
+mission_xenosstar1_success,"Phew, that was close. Are they even aliens? I dunno.","휴, 아슬아슬했어. 저게 외계인이긴 한가? 모르겠네."
+mission_xenosstar1_fail,They got you.,놈들이 널 잡았어.
+mission_xenosstar2_message1,More aliens! They're probably after your resources!,외계인이 더 왔어! 아마 네 자원을 노리는 거야!
+mission_xenosstar2_success,Mission Accomplished.,임무 완수.
+mission_xenosstar2_fail,Looks like those missiles got to you.,그 미사일들이 널 맞힌 모양이군.
+mission_xenosstar3_message1,"Wait, the war isn't over! Here they come again!","잠깐, 전쟁은 아직 안 끝났어! 또 온다!"
+mission_xenosstar3_success,"Well, all the aliens are dead. Is that what peace is? \nOh well, whatever works.","뭐, 외계인들은 다 죽었군. 그게 평화라는 건가? \n뭐, 효과만 있으면 됐지."
+mission_xenosstar3_fail,You give in far too easily.,너무 쉽게 포기하는군요.
+mission_lifeprotector1_msg1_1,You wish to join the Brethren of the Holy Hole? \nYour first task is that of the missionary.,신성한 블랙홀의 형제단에 가입하고 싶은가? \n첫 임무는 선교사가 되는 것일세.
+mission_lifeprotector1_msg1_2,Convert this small planet by showing you can protect it. \nGo find it now.,이 작은 행성을 지킬 수 있음을 보여 주어 신도로 삼게. \n지금 가서 찾아보게.
+mission_lifeprotector1_msg2_1,"Protect that planet, brother star! \nShow it why it should trust you!","저 행성을 지키게, 형제여! \n왜 자네를 믿어야 하는지 보여 주게!"
+mission_lifeprotector1_success,You have shown why your way is the righteous way. \nMany a planet will flock to you!,자네의 길이 옳다는 것을 보여 주었군. \n많은 행성이 자네에게 모여들 걸세!
+mission_lifeprotector1_fail,"That is not how you show strength, brother...","힘을 보여 주는 방법은 그게 아닐세, 형제여..."
+mission_lifeprotector1_deadplanet,How can you be trusted with followers if you cannot protect just one?,하나도 지키지 못하면서 어떻게 신도들을 맡길 수 있겠나?
+mission_untouchablestar_msg1_1,You will need to have at least 4 planet followers \nbefore you can start this mission. Collect them now or abort.,이 임무를 시작하려면 신도 행성이 적어도 4개 필요하네. \n지금 모으거나 임무를 포기하게.
+mission_untouchablestar_msg2_1,"Your next test brother star, is that of the pilgrimage. \nYou must travel to far off places and protect your followers.","다음 시험은 순례일세, 형제여. \n먼 곳으로 여행하며 신도들을 지켜야 하네."
+mission_untouchablestar_msg2_2,"Don't let any asteroids, planets or stars collide with your system. \nIf you ever have less than 4 planet followers, you will fail.","소행성이나 행성, 별이 자네의 계와 충돌하지 않게 하게. \n신도 행성이 4개 미만이 되는 순간 실패하네."
+mission_untouchablestar_success,You have protected your followers and made it to the destination. \nYou have done well brother.,"신도들을 지키고 목적지에 도착했군. \n잘했네, 형제여."
+mission_untouchablestar_success10,You managed to protect 10 followers! Remarkable! \nThe holy hole has rewarded you by blessing your followers.,신도 행성 10개를 지켜 냈군! 놀랍군! \n신성한 블랙홀이 신도들을 축복해 자네에게 보답했네.
+mission_untouchablestar_fail,"You must protect your followers brother, do not let harm come to them!","신도들을 지켜야 하네, 형제여. 다치지 않게 하게!"
+mission_untouchablestar_failmany,Do not attempt to protect more followers than you are able! \nYou are not strong enough to protect so many!,감당할 수 있는 것보다 많은 신도를 지키려 하지 말게! \n그렇게 많이 지키기에는 자네의 힘이 부족하네!
+mission_untouchablestar_lostplanet,You need at least 4 followers to complete this mission!,이 임무를 완수하려면 신도가 적어도 4명 필요하네!
+mission_stripperstar_message1,You have shown yourself to be worthy. You may now meet the holy hole. \nHonor it by feeding it 6 of your followers. \nYou may need to convert more.,자격을 증명했군. 이제 신성한 블랙홀을 만날 수 있네. \n신도 6명을 먹여 경의를 표하게. \n신도를 더 모아야 할 수도 있네.
+mission_stripperstar_success,"Your sacrifices have been accepted. \nYou have passed all the tests, brother star. Welcome.","자네의 제물이 받아들여졌네. \n모든 시험을 통과했군, 형제여. 환영하네."
+mission_stripperstar_fail,You dare fail in front of your god? \nFor shame...,감히 신 앞에서 실패하다니! \n부끄러운 줄 알게...
+mission_stripperstar_fail_hole,........................................................... \n............................................................ \n..............................................................,........................................................... \n............................................................ \n..............................................................
+mission_stripperstar_fail_suck,Do not get too close to our god! His power will consume you!,우리 신에게 너무 가까이 가지 말게! 그 힘에 삼켜질 걸세!
+mission_stripperstar_popup,Sacrifices:,제물:
+mission_planetstealer1_msg1_1,I'm planning a big heist and I need you to get something for me. \nA guard has a security swipe card planet that we need.,큰 도둑질을 계획 중인데 자네가 뭔가 구해 와야겠어. \n경비병이 우리에게 필요한 보안 카드 행성을 갖고 있네.
+mission_planetstealer1_msg1_2,You'll need to take the swipe card planet quickly. \nAs soon as you take it they'll send in backup.,카드 행성을 빨리 가져와야 하네. \n가져오는 즉시 지원 병력이 올 걸세.
+mission_planetstealer1_msg2_1,Yes! Now quickly bring it to our scanning facility!,좋아! 이제 어서 우리 스캔 시설로 가져오게!
+mission_planetstealer1_msg3_1,"Well, you've destroyed all the security. \nNow hurry up!",경비는 모두 없앴군. \n이제 서두르게!
+mission_planetstealer1_success,"Great work, we have what we needed. \nWe'll be in touch.",잘했네. 필요한 건 얻었어. \n다시 연락하겠네.
+mission_planetstealer1_fail_dead,"Oh well, at least replacing you will be easy.","뭐, 적어도 자네를 대신할 사람은 쉽게 구하겠군."
+mission_planetstealer1_fail_swipe,You see that thing that you did just there... \nDon't do it again...,방금 자네가 한 일 말이야... \n다시는 그러지 말게...
+mission_planetstealer1_fail_lost,Be careful with it! You must have it in orbit!,조심하게! 궤도에 붙잡아 둬야 하네!
+mission_planetstealer1_fail_lostcom,"Where is it? You don't have it.... \nLook, just get another swipe card later...","어디 있나? 가지고 있지 않군... \n됐네, 나중에 카드 행성을 하나 더 구해 오게..."
+mission_planetstealer2_msg1_1,That swipe card planet has given us access to the security center. \nWe will need those passwords and instructions to get any further.,그 카드 행성 덕분에 보안 센터에 접근할 수 있게 됐네. \n더 진행하려면 비밀번호와 지침이 필요하네.
+mission_planetstealer2_msg1_2,Planets orbiting stars around here have some sort of security mainframe. \nGet any 3 stolen planets in orbit and we'll have all the data we need.,이 근처 별의 궤도를 도는 행성에는 보안 메인프레임 같은 것이 있네. \n훔친 행성 아무거나 3개를 궤도에 넣으면 필요한 데이터를 모두 얻을 수 있네.
+mission_planetstealer2_success,"Excellent, that's what we needed. The team is all clear to go. \nWe'll need you again soon when we need to escape.",훌륭해. 그게 필요했네. 팀은 모두 출발 준비를 마쳤어. \n탈출할 때 곧 자네가 다시 필요할 걸세.
+mission_planetstealer2_fail_dead,You've let the team down.,팀을 실망시켰군.
+mission_planetstealer2_popup,Stolen Planets:,훔친 행성:
+mission_getaway_message1,"Target has been successfully secured, but this place is alarmed. \nThe police will get here fast, so you'll need to evade them. \nDon't get lost or destroyed!",목표는 확보했지만 이곳에 경보가 울렸네. \n경찰이 금방 올 테니 따돌려야 하네. \n길을 잃거나 파괴되지 말게!
+mission_getaway_success,That's it! We've escaped!! \nWE DID IT DUDE!!!! WE DID IT!!!!!!,"됐어! 탈출했네!! \n해냈어, 친구! 우리가 해냈다고!!!!!!"
+mission_getaway_fail,Great.... we've been caught and arrested.... \nIn a few billion years when we've served our jail time we'll try again...,좋군.... 붙잡혀서 체포됐어.... \n수십억 년 뒤 형기를 마치면 다시 시도하세...
+mission_getaway_offroad,"You've evaded them, I guess, but now we're totally lost. \n.........",따돌리긴 한 모양인데 이제 완전히 길을 잃었군. \n.........
+mission_finalbossmessage_message1,"Well bugger me, you've done all my tasks.","이런, 내 임무를 전부 해냈군."
+mission_finalbossmessage_message2,As a reward I can give you special god powers!,보상으로 특별한 신의 힘을 줄 수 있네.
+mission_finalbossmessage_message3,Just step on over to my office and I'll sort you out.,그냥 내 사무실로 오게. 내가 처리해 주지.
+mission_finalbossmessage_message4,You'll need to be a star first though. \nOnly works for stars.,다만 먼저 별이 되어야 하네. \n별에게만 통하거든.
+mission_finalboss_msg1_1,Yeah.... Turns out giving you special god powers is a lot of paperwork...... \nInstead I'll just destroy you. Easier for us both I'd say.,그래.... 특별한 신의 힘을 주려니 서류 작업이 너무 많군...... \n그냥 자네를 없애겠네. 둘 다 편하겠어.
+mission_finalboss_msg2_1,"Ha, you won't get anywhere doing that!","하, 그래 봤자 소용없네!"
+mission_finalboss_msg2_2,"Pfft, I didn't even need that star. It was holding me back.","쳇, 그 별은 필요하지도 않았어. 방해만 됐지."
+mission_finalboss_msg2_3,sif,쯧
+mission_finalboss_msg2_4,"Hey, look over there! Squirrel nuggets!","어이, 저기 봐! 다람쥐 너깃이다!"
+mission_finalboss_msg2_5,Stop that!,그만해!
+mission_finalboss_msg2_6,Uh oh.,어어.
+mission_finalboss_fail,"Sorry, my office isn't open to the dead.",미안하지만 내 사무실은 죽은 손님을 받지 않네.
+mission_finalboss_fail2,Running away scared are we? Ha ha ha ha.,겁먹고 도망치는 건가? 하하하하.
+mission_finalboss_abort,Lame.,한심하군.
+mission_finalboss_cheat,No cheating!,속임수 금지!
+challenges_title,Challenge Missions:,도전 임무:
+challenges_secondtitle,Previous Challenge:,이전 도전:
+challenges_asteroid,Asteroid Challenges,소행성 도전
+challenges_planet,Planet Challenges,행성 도전
+challenges_star,Star Challenges,별 도전
+challenges_multistar,Multi-Star Challenges,다중 별 도전
+challenges_blackhole,Black Hole Challenges,블랙홀 도전
+challenges_god,God Challenges,신 도전
+challenges_dark,???? Challenges,???? 도전
+challenges_asteroid_lock,You need to have played as an asteroid first.,먼저 소행성으로 플레이해야 합니다.
+challenges_planet_lock,You need to have played as a planet first.,먼저 행성으로 플레이해야 합니다.
+challenges_star_lock,You need to have played as a star first.,먼저 별로 플레이해야 합니다.
+challenges_multistar_lock,You need to have played as a multi-star first.,먼저 다중 별로 플레이해야 합니다.
+challenges_blackhole_lock,You need to have played as a black hole first.,먼저 블랙홀로 플레이해야 합니다.
+challenges_god_lock,You need to unlock god options first.,먼저 신의 옵션을 잠금 해제해야 합니다.
+challenges_dark_lock,You need to beat the story missions without god options first.,먼저 신의 옵션 없이 스토리 임무를 완료해야 합니다.
+challenges_asteroid_title,Asteroid Challenges:,소행성 도전:
+challenges_planet_title,Planet Challenges:,행성 도전:
+challenges_star_title,Star Challenges:,별 도전:
+challenges_multistar_title,Multi-Star Challenges:,다중 별 도전:
+challenges_blackhole_title,Black Hole Challenges:,블랙홀 도전:
+challenges_god_title,God Challenges:,신 도전:
+challenges_dark_title,Dark Matter Challenges:,암흑 물질 도전:
+challenges_description,Challenges are special scenarios with custom starting systems. \nYou will respawn back as your original system when done. \nGod Options will be ignored.,도전은 전용 시작 계가 있는 특별한 시나리오입니다. \n완료하면 원래 계로 다시 생성됩니다. \n신의 옵션은 적용되지 않습니다.
+challenges_easy,Easy:,쉬움:
+challenges_medium,Medium:,보통:
+challenges_hard,Hard:,어려움:
+challenges_best,Best:,최고:
+challenges_incomplete,Incomplete,미완료
+challenges_popup,\nAre you sure you want to start this challenge?,\n이 도전을 시작하시겠습니까?
+challenges_alreadyinmission,You are already playing a mission! \nFinish or abort it first! (See 'Controls').,이미 임무를 플레이 중입니다! \n먼저 완료하거나 포기하세요! ('조작법' 참조)
+challenges_denied,Cannot play challenge missions at this time.,지금은 도전 임무를 플레이할 수 없습니다.
+challenges_triedtosetphysicspopup,Cannot adjust god options during a Challenge Mission.,도전 임무 중에는 신의 옵션을 조정할 수 없습니다.
+challenges_newhighscore,New High Score!,새로운 최고 점수!
+challenges_latestscore,Latest Score:,최근 점수:
+challenges_latestfail,Fail,실패
+challenges_abort,Challenge mission aborted. \nRespawning to original player state.,도전 임무를 포기했습니다. \n원래 플레이어 상태로 다시 생성됩니다.
+challenges_respawn,Manual respawn activated. \nChallenge mission aborted.,수동 재생성이 활성화되었습니다. \n도전 임무를 포기했습니다.
+challenges_destroyed,Player destroyed. Mission failed.,플레이어가 파괴되었습니다. 임무 실패.
+challenges_controlchange,No cheating! Stay as the object you started as.,속임수 금지! 시작할 때의 천체로 남으세요.
+challenges_pass,Challenge mission passed!,도전 임무 통과!
+challenge_units_hits,Hits,명중
+challenge_units_stolen,Stolen,훔침
+challenge_units_time,Time,시간
+challenge_units_timeleft,Time Left,남은 시간
+challenge_units_kills,Kills,처치
+challenge_units_damage,Damage,피해
+challenge_units_collisions,Collisions,충돌
+challenge_units_points,Points,점수
+challenge_cantleavecircle,You can't leave the circle! Mission failed.,원을 벗어날 수 없습니다! 임무 실패.
+challenge_concertencore_name,Concert Encore,앙코르 공연
+challenge_concertencore_description,The fans demand an encore! Try and take as few hits as possible!,팬들이 앙코르를 원합니다! 최대한 적게 맞으세요!
+challenge_concertencore_unlock,Beat the story mission 'Concert' to unlock this challenge!,스토리 임무 '콘서트'를 완료하여 이 도전을 잠금 해제하세요!
+challenge_planetsurvival_name,Planet Survival,행성 생존
+challenge_planetsurvival_description,Get as many nomad kills as you can in 60 seconds!,60초 동안 유목민을 최대한 많이 처치하세요!
+challenge_stayyoung_name,Stay Young,젊음을 유지하라
+challenge_stayyoung_description,Don't grow into a planet for as long as possible! \nDon't leave the circle!,최대한 오래 행성으로 자라지 마세요! \n원을 벗어나지 마세요!
+challenge_planetstealer_name,Planet Stealer,행성 도둑
+challenge_planetstealer_description,"Explore and steal as many planets as you can from other stars. \nAs soon as you lose a stolen planet, challenge over. \nNo collision damage.",탐험하며 다른 별에서 행성을 최대한 많이 훔치세요. \n훔친 행성을 잃는 즉시 도전이 끝납니다. \n충돌 피해는 없습니다.
+challenge_getawayagain_name,Getaway Again,또 탈출
+challenge_getawayagain_description,Getaway time again! Try to take as little damage as possible!,다시 탈출할 시간입니다! 피해를 최대한 적게 받으세요!
+challenge_getawayagain_unlock,Beat the story mission 'Heist' to unlock this challenge!,스토리 임무 '강탈'을 완료하여 이 도전을 잠금 해제하세요!
+challenge_darkdodger_name,Dark Dodger,암흑 피하기
+challenge_darkdodger_description,Avoid the dark matter asteroids for as long as possible. \nDon't leave the circle!,암흑 물질 소행성을 최대한 오래 피하세요. \n원을 벗어나지 마세요!
+challenge_atom_name,Atom,원자
+challenge_atom_description,Knock the red planets out of the circle. \nKeep the blue planets in the circle. \nNo collision damage.,빨간 행성을 원 밖으로 밀어내세요. \n파란 행성은 원 안에 두세요. \n충돌 피해는 없습니다.
+challenge_atom_fail,Don't let the blue planet out of the circle!,파란 행성을 원 밖으로 내보내지 마세요!
+challenge_slingshot_name,Slingshot,새총
+challenge_slingshot_description,Travel outwards through a sea of black holes.,블랙홀의 바다를 지나 바깥으로 이동하세요.
+challenge_starduel_name,Chaos Duel,혼돈의 결투
+challenge_starduel_description,A duel of epic proportions. \nDestroy the opposing system in the fastest possible time.,장대한 결투입니다. \n최대한 빨리 상대의 계를 파괴하세요.
+challenge_geometry_name,Zombie Geometry,좀비 기하학
+challenge_geometry_description,Survive as long as you can.,최대한 오래 살아남으세요.
+challenge_snowfight_name,Snowball Fight,눈덩이 싸움
+challenge_snowfight_description,Gain a point by hitting the enemy star with an ice planet. \nLose a point if you get hit by an ice planet! \nFinishes when either star loses all their planets.,얼음 행성으로 적의 별을 맞혀 1점을 얻으세요. \n얼음 행성에 맞으면 1점을 잃습니다! \n어느 한 별이 모든 행성을 잃으면 끝납니다.
+challenge_snowfight_run,Don't run away!,도망치지 마세요!
+challenge_snowfight_destroy,That's just not sporting now is it.,그건 정정당당하지 않잖아요.
+objective_supremacy_name,Supremacy,최고의 지배
+objective_supremacy_description,As a star have an orbiting life planet with 100 kills.,항성이 되어 100킬을 달성한 생명체 행성을 궤도에 두세요.
+objective_asteroidnursery_name,Asteroid Nursery,소행성 보육원
+objective_asteroidnursery_description,Have 15 asteroid moons around your planet.,행성 주위에 소행성 위성 15개를 두세요.
+objective_bigcrunch_name,Big Crunch,대수축
+objective_bigcrunch_description,Grow so large you absorb the whole universe.,온 우주를 흡수할 만큼 커지세요.
+objective_betrayal_name,Betrayal,배신
+objective_betrayal_description,Grow to a black hole from a multi star system.,다중 별 계에서 블랙홀로 성장하세요.
+objective_entity_name,The Entity,그 존재
+objective_entity_description,What is the entity?,그 존재는 무엇일까요?
+objective_superclock_name,Super Clock,슈퍼 시계
+objective_superclock_description,Get 10 planets in your system orbiting clockwise.,계 안의 행성 10개가 시계 방향으로 공전하게 하세요.
+objective_overcrowding_name,Overcrowding,과밀
+objective_overcrowding_description,Get the maximum possible life in your system.,계에 가능한 최대한 많은 생명을 모으세요.
+objective_elite_name,Elite,정예
+objective_elite_description,Make a 6 star system.,별 6개로 이루어진 계를 만드세요.
+objective_speedcycle_name,Speed Cycle,고속 주기
+objective_speedcycle_description,Go from Big Bang to Big Crunch in under 20 minutes. No god options or respawning in a menu.,20분이 되기 전에 빅뱅에서 대수축까지 진행하세요. 신의 옵션이나 메뉴를 통한 재생성은 금지됩니다.
+objective_flyingblind_name,Flying Blind,맹목 비행
+objective_flyingblind_description,Go from a brand new black hole to Big Crunch without dying or respawning. No god options.,새 블랙홀에서 죽거나 다시 생성되지 않고 대수축에 도달하세요. 신의 옵션은 금지됩니다.
+objective_gentle_name,Gentle But Firm,부드럽지만 단호하게
+objective_gentle_description,"Complete the 2nd part of the ""Fine Art"" mission without dying and without evolved life on your planet or god options.",죽지 않고 행성에 진화한 생명체도 없이 신의 옵션을 쓰지 않은 채 '순수 미술' 임무의 두 번째 부분을 완료하세요.
+objective_ninja_name,Ninja,닌자
+objective_ninja_description,"Complete each of the ""Assassin"" mission parts without dying and no god options.",죽거나 신의 옵션을 쓰지 않고 '암살자' 임무의 각 부분을 완료하세요.
+objective_igotthis_name,I Got This,내게 맡겨
+objective_igotthis_description,"Kill all the attacking ships in the first part of the ""Heist"" mission before completing it. No god options.",'강탈' 임무의 첫 부분을 완료하기 전에 공격하는 함선을 모두 파괴하세요. 신의 옵션은 금지됩니다.
+objective_hoboStar_name,Hobo Star,떠돌이 별
+objective_hoboStar_description,"Start the 3rd part of the ""Duel"" mission as a single star, no planets, no god options and beat it in under 3 minutes.","항성 하나로, 행성과 신의 옵션 없이 '결투' 임무의 세 번째 부분을 시작하고 3분이 되기 전에 완료하세요."
+objective_imlate_name,I'm Late!,늦었어!
+objective_imlate_description,"Complete the first part of the ""Concert"" mission in under 1 minute and with no god options.",신의 옵션 없이 1분이 되기 전에 '콘서트' 임무의 첫 부분을 완료하세요.
+objective_phantom_name,Planetary Soloist,행성 독주자
+objective_phantom_description,"Complete the second part of the ""Concert"" mission with no evolved life on your planet and with no god options.",행성에 진화한 생명체 없이 신의 옵션을 쓰지 않고 '콘서트' 임무의 두 번째 부분을 완료하세요.
+objective_kitties_name,Why did you kill me?,왜 날 죽였어?
+objective_kitties_description,Why?,왜?
+objective_lost_name,Get Lost,저리 가
+objective_lost_description,Get Lost.,저리 가.
+objective_grindstar_name,Grind Star,노가다 별
+objective_grindstar_description,Make a 40 star system.,별 40개로 이루어진 계를 만드세요.
+objective_idontsuck_name,"Dude, I Don't Suck!",나도 잘한다고!
+objective_idontsuck_description,Beat all the missions without using God options.,신의 옵션 없이 모든 임무를 완료하세요.
+objective_darkchampion_name,Dark Champion,암흑 챔피언
+objective_darkchampion_description,Beat the final boss as a dark matter star. No god options.,암흑 물질 별로 최종 보스를 이기세요. 신의 옵션은 금지됩니다.
+objective_masterthief_name,Master Thief,대도둑
+objective_masterthief_description,"Steal 10 planets on the ""Planet Stealer"" challenge mission.",'행성 도둑' 도전 임무에서 행성 10개를 훔치세요.
+objective_challengenovice_name,Challenge Novice,도전 초보
+objective_challengenovice_description,Complete every challenge mission with any score.,점수에 관계없이 모든 도전 임무를 완료하세요.
+objective_challengepro_name,Challenge Pro,도전 전문가
+objective_challengepro_description,Complete every challenge mission with a hard level score.,모든 도전 임무에서 어려움 등급 점수를 달성하세요.
+objective_snowfight_name,Snowflake Star,눈송이 별
+objective_snowfight_description,"Get 4 points in the star challenge mission ""Snowball Fight"".",별 도전 임무 '눈덩이 싸움'에서 4점을 얻으세요.
+stat_time_name,Play Time,플레이 시간
+stat_traveldistance_name,Distance Travelled,이동 거리
+stat_asteroidsdestroyed_name,Asteroids Destroyed,파괴한 소행성
+stat_planetsdestroyed_name,Planets Destroyed,파괴한 행성
+stat_starsdestroyed_name,Stars Destroyed,파괴한 별
+stat_shipsdestroyedbyyourlife_name,Ships Destroyed by Your Life,내 생명체가 파괴한 함선
+stat_mostasteroidsaroundplanet_name,Most Asteroids Around your Planet,행성 주위 최대 소행성 수
+stat_fastestspeedcycle_name,Fastest Speed Cycle Time,최단 고속 순환 시간
+stat_largestMultiStarSystem_name,Largest Multi-Star System,최대 다중 별 계

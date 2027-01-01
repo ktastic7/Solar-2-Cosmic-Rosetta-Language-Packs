@@ -43,3 +43,5 @@ Sa v002, mga paglalarawan at gabay lamang na may dalawang wika ang na-update. Hi
 Kung may mali sa salin o sa pagpapakita ng teksto, ilagay ang bersiyon ng patch, Windows build, GPU, at bahagi ng laro. Kung maaari, magdagdag ng screenshot at ng orihinal na teksto.
 
 [GitHub Issues](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/issues)
+
+Kung maraming language pack ang naka-install, idagdag ang mga code sa kasalukuyang linya ng AvailableLanguages, na pinaghihiwalay ng kuwit, halimbawa AvailableLanguages=en, fr, de, tl (kung naka-install na rin ang French at German). Panatilihin ang en at iba pang naka-install na code. Ang mga pack na may parehong code ay gumagamit ng iisang language file; maaari ring mapalitan ng iba't ibang custom-font pack ang parehong apat na Venus font file. Huwag pagsamahin ang mga custom-font pack na hindi pa nasusuri ang compatibility; ibalik muna ang orihinal na mga font bago magpalit.

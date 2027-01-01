@@ -1,0 +1,17 @@
+Solar 2: Cosmic Rosetta — Hungarian v001
+Installation instructions (English)
+
+Community preview for an existing copy of Solar 2, not a standalone game. The supplied Windows patch has passed structural checks; the owner reports successful testing of some installed languages. Full native-speaker review, all in-game screens, other platforms and all multi-pack combinations have not been verified.
+
+Install
+1. Close Solar 2. Back up the existing config.txt (normally Documents\My Games\Solar2; use the redirected Documents location if applicable) and any existing Content/Languages/strung.hu.txt. This is a text-only pack; it does not replace the original fonts. Use the original fonts for the expected coverage; a custom font pack may affect display.
+2. Extract this ZIP to a temporary folder. Merge Content into the game installation beside Solar2.exe. Keep the original Content/Languages/strung.en.txt.
+3. Open the existing config.txt. Add hu to the existing AvailableLanguages value, separating the codes with commas and optional spaces. Example: AvailableLanguages=en, fr, de, hu. Retain en and all other installed compatible codes. Do not add duplicate codes or a duplicate setting.
+4. Start Solar 2 and select the language in Settings; apply. If needed, close the game and edit the existing setting to Language=hu, save, and restart.
+5. Check menus, mission text and dialogue. Keep backups and report missing glyphs, clipping or mistranslation.
+
+Uninstall or switch
+Close Solar 2. Set Language=en (or another installed compatible code). Remove hu from AvailableLanguages only if you no longer use that code; keep other codes and en. Remove only the installed Content/Languages/strung.hu.txt file or restore its same-code backup. No font restoration is required for this text-only pack. Never delete the English language file. Save and restart.
+
+Native and bilingual speakers are invited to review translations and submit corrections on GitHub. Include the pack version, game version, OS, screen/mission and a screenshot when reporting a problem.
+Project: https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs

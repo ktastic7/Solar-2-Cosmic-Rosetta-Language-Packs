@@ -4,7 +4,7 @@
   "release_url": "https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/releases/tag/v0.2.0",
   "packages": [
     {
-      "archive": "Solar2-Arabic-Latin-v003.zip",
+      "archive": "Solar2-Arabizi-v003.zip",
       "version": "v003",
       "language": "Arabic (phonetic Latin)",
       "native_name": "العربية بالحروف اللاتينية",
@@ -12,15 +12,15 @@
       "game_code": "ar",
       "documentation_path": "languages/ar-Latn/README.md",
       "section_anchor": "language-ar-latn",
-      "download_url": "https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/releases/download/v0.2.0/Solar2-Arabic-Latin-v003.zip",
+      "download_url": "https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/releases/download/v0.2.0/Solar2-Arabizi-v003.zip",
       "sha256": "19db8a2e5b34b4905bc53d62db837c0d590ec33546569b63c1767ec82ea60c69",
       "bytes": 19690,
       "replaces_fonts": false,
       "status": "preview",
-      "supersedes": "Solar2-Arabic-Latin-v002.zip"
+      "supersedes": "Solar2-Arabizi-v002.zip"
     },
     {
-      "archive": "Solar2-Arabic-Script-v003.zip",
+      "archive": "Solar2-Al-Arabiyya-v003.zip",
       "version": "v003",
       "language": "Arabic (Arabic script)",
       "native_name": "العربية",
@@ -28,15 +28,15 @@
       "game_code": "ar",
       "documentation_path": "languages/ar/README.md",
       "section_anchor": "language-ar",
-      "download_url": "https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/releases/download/v0.2.0/Solar2-Arabic-Script-v003.zip",
+      "download_url": "https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/releases/download/v0.2.0/Solar2-Al-Arabiyya-v003.zip",
       "sha256": "26c4c4a04eb9d464707514ad77a05a37614b0e7de8fbc8149d6b5384fe1034b9",
       "bytes": 333940,
       "replaces_fonts": true,
       "status": "experimental",
-      "supersedes": "Solar2-Arabic-Script-v002.zip"
+      "supersedes": "Solar2-Al-Arabiyya-v002.zip"
     },
     {
-      "archive": "Solar2-Bengali-Bangladesh-v002.zip",
+      "archive": "Solar2-Bangla-Bangladesh-v002.zip",
       "version": "v002",
       "language": "Bengali (Bangladesh)",
       "native_name": "বাংলা (বাংলাদেশ)",
@@ -44,15 +44,15 @@
       "game_code": "bn",
       "documentation_path": "languages/bn-BD/README.md",
       "section_anchor": "language-bn-bd",
-      "download_url": "https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/releases/download/v0.2.0/Solar2-Bengali-Bangladesh-v002.zip",
+      "download_url": "https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/releases/download/v0.2.0/Solar2-Bangla-Bangladesh-v002.zip",
       "sha256": "bead0686ebc6cadfb8dbb08cd77d6940353ae1ee0a7dc54c62360daccf066d57",
       "bytes": 1714789,
       "replaces_fonts": true,
       "status": "experimental",
-      "supersedes": "Solar2-Bengali-Bangladesh-v001.zip"
+      "supersedes": "Solar2-Bangla-Bangladesh-v001.zip"
     },
     {
-      "archive": "Solar2-Portuguese-Brazil-v002.zip",
+      "archive": "Solar2-Portugues-Brasil-v002.zip",
       "version": "v002",
       "language": "Portuguese (Brazil)",
       "native_name": "Português do Brasil",
@@ -60,15 +60,15 @@
       "game_code": "pt",
       "documentation_path": "languages/pt-BR/README.md",
       "section_anchor": "language-pt-br",
-      "download_url": "https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/releases/download/v0.2.0/Solar2-Portuguese-Brazil-v002.zip",
+      "download_url": "https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/releases/download/v0.2.0/Solar2-Portugues-Brasil-v002.zip",
       "sha256": "49ce1ab729396d9d69418b2949517ffbf983b87ce74492f18a0e27d40a3a6910",
       "bytes": 18670,
       "replaces_fonts": false,
       "status": "preview",
-      "supersedes": "Solar2-Portuguese-Brazil-v001.zip"
+      "supersedes": "Solar2-Portugues-Brasil-v001.zip"
     },
     {
-      "archive": "Solar2-Russian-v002.zip",
+      "archive": "Solar2-Russkiy-v002.zip",
       "version": "v002",
       "language": "Russian",
       "native_name": "Русский",
@@ -76,15 +76,15 @@
       "game_code": "ru",
       "documentation_path": "languages/ru/README.md",
       "section_anchor": "language-ru",
-      "download_url": "https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/releases/download/v0.2.0/Solar2-Russian-v002.zip",
+      "download_url": "https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/releases/download/v0.2.0/Solar2-Russkiy-v002.zip",
       "sha256": "8f4e0562fecb511fe25e93282f30ca8863a0d1685ec3673fd4d9a95dbde9790c",
       "bytes": 21983,
       "replaces_fonts": false,
       "status": "preview",
-      "supersedes": "Solar2-Russian-v001.zip"
+      "supersedes": "Solar2-Russkiy-v001.zip"
     },
     {
-      "archive": "Solar2-Spanish-Mexico-v002.zip",
+      "archive": "Solar2-Espanol-Mexico-v002.zip",
       "version": "v002",
       "language": "Spanish (Mexico)",
       "native_name": "Español de México",
@@ -92,15 +92,15 @@
       "game_code": "es",
       "documentation_path": "languages/es-MX/README.md",
       "section_anchor": "language-es-mx",
-      "download_url": "https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/releases/download/v0.2.0/Solar2-Spanish-Mexico-v002.zip",
+      "download_url": "https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/releases/download/v0.2.0/Solar2-Espanol-Mexico-v002.zip",
       "sha256": "0c36a125e7c842472be35e6ee9b621a2ce361e054031ee17b7ad781de5934935",
       "bytes": 19050,
       "replaces_fonts": false,
       "status": "preview",
-      "supersedes": "Solar2-Spanish-Mexico-v001.zip"
+      "supersedes": "Solar2-Espanol-Mexico-v001.zip"
     },
     {
-      "archive": "Solar2-Spanish-PuertoRico-v002.zip",
+      "archive": "Solar2-Espanol-Puerto-Rico-v002.zip",
       "version": "v002",
       "language": "Spanish (Puerto Rico)",
       "native_name": "Español de Puerto Rico",
@@ -108,12 +108,12 @@
       "game_code": "es",
       "documentation_path": "languages/es-PR/README.md",
       "section_anchor": "language-es-pr",
-      "download_url": "https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/releases/download/v0.2.0/Solar2-Spanish-PuertoRico-v002.zip",
+      "download_url": "https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/releases/download/v0.2.0/Solar2-Espanol-Puerto-Rico-v002.zip",
       "sha256": "0410698b7bbd5def13ae8ae75312e7178308188cc29d10cf5d165a739d2fc5ed",
       "bytes": 19126,
       "replaces_fonts": false,
       "status": "preview",
-      "supersedes": "Solar2-Spanish-PuertoRico-v001.zip"
+      "supersedes": "Solar2-Espanol-Puerto-Rico-v001.zip"
     },
     {
       "archive": "Solar2-Tagalog-v002.zip",
@@ -132,7 +132,7 @@
       "supersedes": "Solar2-Tagalog-v001.zip"
     },
     {
-      "archive": "Solar2-Simplified-Chinese-v003.zip",
+      "archive": "Solar2-Jianti-Zhongwen-v003.zip",
       "version": "v003",
       "language": "Simplified Chinese",
       "native_name": "简体中文",
@@ -140,12 +140,12 @@
       "game_code": "zh",
       "documentation_path": "languages/zh-Hans/README.md",
       "section_anchor": "language-zh-hans",
-      "download_url": "https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/releases/download/v0.2.0/Solar2-Simplified-Chinese-v003.zip",
+      "download_url": "https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/releases/download/v0.2.0/Solar2-Jianti-Zhongwen-v003.zip",
       "sha256": "7c65436bfb9ad92a964d43432444db5687755f9c78bd61f9536795277041ab59",
       "bytes": 980327,
       "replaces_fonts": true,
       "status": "experimental",
-      "supersedes": "Solar2-Simplified-Chinese-v002.zip"
+      "supersedes": "Solar2-Jianti-Zhongwen-v002.zip"
     }
   ]
 }

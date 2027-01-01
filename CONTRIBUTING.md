@@ -72,6 +72,8 @@ The three font-replacing packs share the same original Venus font files. Never s
 
 Each locale contains `INSTALL.txt` and `INSTALL.en.txt` matching the current published pack. Package builds use those instructions alongside the generated translation and any required fonts. If an installation instruction needs a change, propose a separate documentation update. Old v0.1.0 and v0.2.0 collections, ZIPs, archive paths and checksums remain available for existing link compatibility; new installable ZIPs will be distributed as versioned [GitHub Release assets](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/releases), rather than committed as additional duplicate ZIP files.
 
+The [release naming map](RELEASE-NAMES.md) lists current asset names and historical repository ZIP paths. Old direct release URLs may no longer resolve after the rename.
+
 ## Local source validation (optional for contributors)
 
 Maintainers and contributors with Python available can run `python tools/rosetta.py validate` from the repository root to check all current editable sources. See [the build and validation instructions](tools/README.md) for preparing new language packs and the offline font-related build procedure. Regular translation reviewers do not need to build a pack locally to make a useful suggestion.

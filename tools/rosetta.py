@@ -419,6 +419,13 @@ def zip_info(name: str) -> zipfile.ZipInfo:
     return info
 
 
+def archive_filename(prefix: str, version: str) -> str:
+    """Return the ASCII release filename used by the source registry."""
+    if not PREFIX.fullmatch(prefix) or not VERSION.fullmatch(version):
+        fail("Invalid ASCII archive prefix or version")
+    return f"{prefix}-{version}.zip"
+
+
 def create_zip(root: Path, entry: Locale, reference: dict[str, str], values: dict[str, str],
                version: str, output: Path, prepared: Path | None) -> Path:
     if not VERSION.fullmatch(version) or int(version[1:]) <= int(entry.current_version[1:]):
@@ -435,7 +442,7 @@ def create_zip(root: Path, entry: Locale, reference: dict[str, str], values: dic
         assets = checked_prepared(prepared, entry, reference, values)
     assets.update(read_instructions(root, entry, version))
     output.mkdir(parents=True, exist_ok=True)
-    target = output / f"{entry.archive_prefix}-{version}.zip"
+    target = output / archive_filename(entry.archive_prefix, version)
     expected = {name: sha256(val) if isinstance(val, Path) else hashlib.sha256(val).hexdigest()
                 for name, val in assets.items()}
     # Exclusive creation prevents replacing a previously built or published package.

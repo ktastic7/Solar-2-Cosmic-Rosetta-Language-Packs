@@ -6,7 +6,7 @@ Solar 2-এর বাংলা (বাংলাদেশ) অনুবাদ প
 
 **পরীক্ষামূলক প্রিভিউ · v002 · `bn`**
 
-- [প্যাক ডাউনলোড করুন](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/releases/download/v0.2.0/Solar2-Bengali-Bangladesh-v002.zip)
+- [প্যাক ডাউনলোড করুন](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/releases/download/v0.2.0/Solar2-Bangla-Bangladesh-v002.zip)
 - [রিলিজ তালিকায় ফিরুন](../../README.md#language-bn-bd)
 
 ## বাংলা অনুবাদ উন্নত করতে সাহায্য করুন

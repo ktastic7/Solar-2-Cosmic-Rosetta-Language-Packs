@@ -6,7 +6,7 @@ Para instalar no Windows, extraia o arquivo e mescle a pasta Content com a da in
 
 **Versão de teste — Verificação no jogo pendente · v002 · `pt`**
 
-- [Baixar tradução](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/releases/download/v0.2.0/Solar2-Portuguese-Brazil-v002.zip)
+- [Baixar tradução](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/releases/download/v0.2.0/Solar2-Portugues-Brasil-v002.zip)
 - [Voltar às traduções](../../README.md#language-pt-br)
 
 ## Ajude a melhorar a tradução

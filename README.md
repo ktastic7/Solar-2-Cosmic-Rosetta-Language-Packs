@@ -45,7 +45,7 @@ The [source registry](source-registry.json) describes editable locales and build
 
 **نسخة معاينة · v003 · `ar`**
 
-- [تنزيل الحزمة](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/releases/download/v0.2.0/Solar2-Arabic-Latin-v003.zip)
+- [تنزيل الحزمة](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/releases/download/v0.2.0/Solar2-Arabizi-v003.zip)
 - [دليل التثبيت](languages/ar-Latn/README.md)
 
 هل تتقن العربية والإنجليزية، أو ترغب في تجربة الحزمة؟ ساعدنا في تحسين العربيزي من خلال [اقتراح تصحيح](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/issues/new?template=translation-correction.md) · [مراجعة الترجمات](languages/ar-Latn/TRANSLATIONS.csv).
@@ -61,7 +61,7 @@ The [source registry](source-registry.json) describes editable locales and build
 
 **نسخة تجريبية · v003 · `ar`**
 
-- [تنزيل الحزمة](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/releases/download/v0.2.0/Solar2-Arabic-Script-v003.zip)
+- [تنزيل الحزمة](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/releases/download/v0.2.0/Solar2-Al-Arabiyya-v003.zip)
 - [دليل التثبيت](languages/ar/README.md)
 
 هل تتقن العربية والإنجليزية، أو تستطيع تجربة الحزمة في اللعبة؟ ساعدنا في تحسين التعريب من خلال [اقتراح تصحيح](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/issues/new?template=translation-correction.md) · [مراجعة الترجمات](languages/ar/TRANSLATIONS.csv).
@@ -77,7 +77,7 @@ Solar 2-এর বাংলা (বাংলাদেশ) অনুবাদ প
 
 **পরীক্ষামূলক প্রিভিউ · v002 · `bn`**
 
-- [প্যাক ডাউনলোড করুন](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/releases/download/v0.2.0/Solar2-Bengali-Bangladesh-v002.zip)
+- [প্যাক ডাউনলোড করুন](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/releases/download/v0.2.0/Solar2-Bangla-Bangladesh-v002.zip)
 - [ইনস্টল নির্দেশিকা](languages/bn-BD/README.md)
 
 বাংলা ও ইংরেজিতে দক্ষ, অথবা গেমে বাংলা প্যাকটি পরীক্ষা করতে চান? অনুবাদ উন্নত করতে সাহায্য করুন: [সংশোধনের প্রস্তাব দিন](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/issues/new?template=translation-correction.md) · [অনুবাদ পর্যালোচনা করুন](languages/bn-BD/TRANSLATIONS.csv).
@@ -93,7 +93,7 @@ Para instalar no Windows, extraia o arquivo e mescle a pasta Content com a da in
 
 **Versão de teste — Verificação no jogo pendente · v002 · `pt`**
 
-- [Baixar tradução](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/releases/download/v0.2.0/Solar2-Portuguese-Brazil-v002.zip)
+- [Baixar tradução](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/releases/download/v0.2.0/Solar2-Portugues-Brasil-v002.zip)
 - [Guia de instalação](languages/pt-BR/README.md)
 
 Fala português do Brasil e inglês ou pode testar a tradução no jogo? Ajude a melhorar o pacote: [sugira uma correção](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/issues/new?template=translation-correction.md) · [revise as traduções](languages/pt-BR/TRANSLATIONS.csv).
@@ -109,7 +109,7 @@ Fala português do Brasil e inglês ou pode testar a tradução no jogo? Ajude a
 
 **Предварительная версия — проверка в игре ещё предстоит · v002 · `ru`**
 
-- [Скачать русский патч](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/releases/download/v0.2.0/Solar2-Russian-v002.zip)
+- [Скачать русский патч](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/releases/download/v0.2.0/Solar2-Russkiy-v002.zip)
 - [Инструкция по установке](languages/ru/README.md)
 
 Хорошо владеете русским и английским или хотите проверить пакет в игре? Помогите улучшить перевод: [предложите исправление](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/issues/new?template=translation-correction.md) · [проверьте перевод](languages/ru/TRANSLATIONS.csv).
@@ -125,7 +125,7 @@ En Windows, extrae el paquete y combina su carpeta Content con la de Solar 2. Ag
 
 **Versión preliminar — Verificación en el juego pendiente · v002 · `es`**
 
-- [Descargar traducción](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/releases/download/v0.2.0/Solar2-Spanish-Mexico-v002.zip)
+- [Descargar traducción](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/releases/download/v0.2.0/Solar2-Espanol-Mexico-v002.zip)
 - [Guía de instalación](languages/es-MX/README.md)
 
 ¿Hablas español de México e inglés, o puedes probar el paquete en el juego? Ayúdanos a mejorar la traducción: [sugiere una corrección](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/issues/new?template=translation-correction.md) · [revisa las traducciones](languages/es-MX/TRANSLATIONS.csv).
@@ -141,7 +141,7 @@ Para instalarla en Windows, extrae el paquete y combina la carpeta Content con l
 
 **Versión preliminar — Verificación en el juego pendiente · v002 · `es`**
 
-- [Descargar traducción](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/releases/download/v0.2.0/Solar2-Spanish-PuertoRico-v002.zip)
+- [Descargar traducción](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/releases/download/v0.2.0/Solar2-Espanol-Puerto-Rico-v002.zip)
 - [Guía de instalación](languages/es-PR/README.md)
 
 ¿Hablas español de Puerto Rico e inglés, o puedes probar el paquete en el juego? Ayúdanos a mejorar la traducción: [sugiere una corrección](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/issues/new?template=translation-correction.md) · [revisa las traducciones](languages/es-PR/TRANSLATIONS.csv).
@@ -173,7 +173,7 @@ Solar 2 简体中文补丁为游戏菜单、任务说明、对话和界面文字
 
 **实验性预览版，等待游戏内验证 · v003 · `zh`**
 
-- [下载简体中文补丁](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/releases/download/v0.2.0/Solar2-Simplified-Chinese-v003.zip)
+- [下载简体中文补丁](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/releases/download/v0.2.0/Solar2-Jianti-Zhongwen-v003.zip)
 - [安装指南](languages/zh-Hans/README.md)
 
 熟悉中文和英语，或愿意在游戏中测试语言包？欢迎帮助我们改进译文： [提出修正建议](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/issues/new?template=translation-correction.md) · [审校译文](languages/zh-Hans/TRANSLATIONS.csv).

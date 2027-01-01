@@ -9,6 +9,14 @@ import zipfile
 import rosetta as r
 
 
+class NamingTests(unittest.TestCase):
+    def test_ascii_release_filename(self):
+        self.assertEqual(r.archive_filename("Solar2-Russkiy", "v002"), "Solar2-Russkiy-v002.zip")
+        for prefix, version in [("Solar2-Русский", "v002"), ("Solar2-Russkiy", "../v002")]:
+            with self.assertRaises(r.ValidationError):
+                r.archive_filename(prefix, version)
+
+
 class ValueTests(unittest.TestCase):
     def test_tokens_reordering_and_blank_reference(self):
         r.check_value("key", r"{0} <A> \n", r"<A> {0} \n", "test")

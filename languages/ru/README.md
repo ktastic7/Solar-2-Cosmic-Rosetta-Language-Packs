@@ -6,7 +6,7 @@
 
 **Предварительная версия — проверка в игре ещё предстоит · v002 · `ru`**
 
-- [Скачать русский патч](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/releases/download/v0.2.0/Solar2-Russian-v002.zip)
+- [Скачать русский патч](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/releases/download/v0.2.0/Solar2-Russkiy-v002.zip)
 - [Все языки](../../README.md#language-ru)
 
 ## Помогите улучшить русский перевод

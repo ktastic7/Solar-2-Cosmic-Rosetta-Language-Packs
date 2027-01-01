@@ -8,7 +8,7 @@
       "source_path": "languages/ar-Latn/TRANSLATIONS.csv",
       "game_code": "ar",
       "build_mode": "direct",
-      "archive_prefix": "Solar2-Arabic-Latin",
+      "archive_prefix": "Solar2-Arabizi",
       "current_version": "v003"
     },
     {
@@ -16,7 +16,7 @@
       "source_path": "languages/ar/TRANSLATIONS.csv",
       "game_code": "ar",
       "build_mode": "arabic-visual",
-      "archive_prefix": "Solar2-Arabic-Script",
+      "archive_prefix": "Solar2-Al-Arabiyya",
       "current_version": "v003"
     },
     {
@@ -24,7 +24,7 @@
       "source_path": "languages/bn-BD/TRANSLATIONS.csv",
       "game_code": "bn",
       "build_mode": "bengali-word-atlas",
-      "archive_prefix": "Solar2-Bengali-Bangladesh",
+      "archive_prefix": "Solar2-Bangla-Bangladesh",
       "current_version": "v002"
     },
     {
@@ -32,7 +32,7 @@
       "source_path": "languages/pt-BR/TRANSLATIONS.csv",
       "game_code": "pt",
       "build_mode": "direct",
-      "archive_prefix": "Solar2-Portuguese-Brazil",
+      "archive_prefix": "Solar2-Portugues-Brasil",
       "current_version": "v002"
     },
     {
@@ -40,7 +40,7 @@
       "source_path": "languages/ru/TRANSLATIONS.csv",
       "game_code": "ru",
       "build_mode": "direct",
-      "archive_prefix": "Solar2-Russian",
+      "archive_prefix": "Solar2-Russkiy",
       "current_version": "v002"
     },
     {
@@ -48,7 +48,7 @@
       "source_path": "languages/es-MX/TRANSLATIONS.csv",
       "game_code": "es",
       "build_mode": "direct",
-      "archive_prefix": "Solar2-Spanish-Mexico",
+      "archive_prefix": "Solar2-Espanol-Mexico",
       "current_version": "v002"
     },
     {
@@ -56,7 +56,7 @@
       "source_path": "languages/es-PR/TRANSLATIONS.csv",
       "game_code": "es",
       "build_mode": "direct",
-      "archive_prefix": "Solar2-Spanish-PuertoRico",
+      "archive_prefix": "Solar2-Espanol-Puerto-Rico",
       "current_version": "v002"
     },
     {
@@ -72,7 +72,7 @@
       "source_path": "languages/zh-Hans/TRANSLATIONS.csv",
       "game_code": "zh",
       "build_mode": "chinese-font",
-      "archive_prefix": "Solar2-Simplified-Chinese",
+      "archive_prefix": "Solar2-Jianti-Zhongwen",
       "current_version": "v003"
     }
   ]

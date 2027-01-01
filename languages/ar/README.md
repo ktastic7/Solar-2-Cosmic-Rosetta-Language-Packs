@@ -6,7 +6,7 @@
 
 **نسخة تجريبية · v003 · `ar`**
 
-- [تنزيل الحزمة](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/releases/download/v0.2.0/Solar2-Arabic-Script-v003.zip)
+- [تنزيل الحزمة](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/releases/download/v0.2.0/Solar2-Al-Arabiyya-v003.zip)
 - [العودة إلى الإصدارات](../../README.md#language-ar)
 
 ## ساهم في تحسين التعريب

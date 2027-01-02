@@ -6,7 +6,7 @@ Hanapin ang Tagalog pack sa listahan ng mga release at i-download ang ZIP. Bago 
 
 **Preview — hinihintay ang pagsusuri sa laro · v002 · `tl`**
 
-- [I-download ang Tagalog patch](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/releases/download/v0.2.0/Solar2-Tagalog-v002.zip)
+- [![I-download ang Tagalog patch — downloads](https://img.shields.io/github/downloads/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/v0.2.0/Solar2-Tagalog-v002.zip?label=Downloads&logo=github)](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/releases/download/v0.2.0/Solar2-Tagalog-v002.zip)
 - [Lahat ng wika](../../README.md#language-tl)
 
 ## Tumulong sa pagpapahusay ng salin

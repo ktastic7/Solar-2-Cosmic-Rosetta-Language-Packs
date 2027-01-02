@@ -6,7 +6,7 @@ En Windows, extrae el paquete y combina su carpeta Content con la de Solar 2. Ag
 
 **Versión preliminar — Verificación en el juego pendiente · v002 · `es`**
 
-- [Descargar traducción](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/releases/download/v0.2.0/Solar2-Espanol-Mexico-v002.zip)
+- [![Descargar traducción — downloads](https://img.shields.io/github/downloads/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/v0.2.0/Solar2-Espanol-Mexico-v002.zip?label=Downloads&logo=github)](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/releases/download/v0.2.0/Solar2-Espanol-Mexico-v002.zip)
 - [Volver a las traducciones](../../README.md#language-es-mx)
 
 ## Ayuda a mejorar la traducción

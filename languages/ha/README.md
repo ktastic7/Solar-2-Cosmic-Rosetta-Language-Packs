@@ -4,7 +4,7 @@ Fassarar Solar 2 zuwa Hausa tana kawo rubutun menu, saituna, umarnin wasa da na 
 
 **Hausa · v001 · `ha`**
 
-- [Solar2-Hausa-v001.zip](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/releases/download/v0.3.0/Solar2-Hausa-v001.zip)
+- [![Solar2-Hausa-v001.zip — downloads](https://img.shields.io/github/downloads/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/v0.3.0/Solar2-Hausa-v001.zip?label=Downloads&logo=github)](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/releases/download/v0.3.0/Solar2-Hausa-v001.zip)
 - [INSTALL.txt](INSTALL.txt) · [Installation (English)](INSTALL.en.txt)
 - [TRANSLATIONS.csv](TRANSLATIONS.csv)
 

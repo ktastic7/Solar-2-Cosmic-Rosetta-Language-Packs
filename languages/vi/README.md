@@ -4,7 +4,7 @@ Bản Việt hóa Solar 2 của Cosmic Rosetta cung cấp bản dịch tiếng V
 
 **Tiếng Việt · v001 · `vi`**
 
-- [Solar2-Tieng-Viet-v001.zip](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/releases/download/v0.3.0/Solar2-Tieng-Viet-v001.zip)
+- [![Solar2-Tieng-Viet-v001.zip — downloads](https://img.shields.io/github/downloads/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/v0.3.0/Solar2-Tieng-Viet-v001.zip?label=Downloads&logo=github)](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/releases/download/v0.3.0/Solar2-Tieng-Viet-v001.zip)
 - [INSTALL.txt](INSTALL.txt) · [Installation (English)](INSTALL.en.txt)
 - [TRANSLATIONS.csv](TRANSLATIONS.csv)
 

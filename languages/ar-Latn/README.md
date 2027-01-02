@@ -6,7 +6,7 @@
 
 **نسخة معاينة · v003 · `ar`**
 
-- [تنزيل الحزمة](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/releases/download/v0.2.0/Solar2-Arabizi-v003.zip)
+- [![تنزيل الحزمة — downloads](https://img.shields.io/github/downloads/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/v0.2.0/Solar2-Arabizi-v003.zip?label=Downloads&logo=github)](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/releases/download/v0.2.0/Solar2-Arabizi-v003.zip)
 - [العودة إلى الإصدارات](../../README.md#language-ar-latn)
 
 ## ساعدنا في تحسين العربيزي

@@ -1,0 +1,22 @@
+Solar 2: Cosmic Rosetta — Portuguese (Portugal) v001
+Installation instructions (English)
+
+Unofficial community preview for an existing Solar 2 installation, not a standalone game. These translated strings passed structural checks. The selector's exact byte changes have been checked using copies of game files. The regional selector modifies two game DLLs locally and is experimental; conventional two-letter packs do not require it. Comprehensive native-speaker, visual in-game, all-platform and all multi-pack combination testing remain outstanding.
+
+Install
+1. Close Solar 2. Back up Documents/My Games/Solar2/config.txt (the Documents folder may be redirected) and any existing Content/Languages/strung.pt-PT.txt.
+2. The exact pt-PT selector requires the separate experimental regional-selector component; it is not included in this ZIP. Read https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/tree/main/regional-selector for accepted game hashes, requirements, backup, installation and restoration. Install the component only on matching game files as instructed; stop if it rejects your game version.
+3. Extract the ZIP to a temporary folder. Merge its Content folder with the game folder's existing Content next to Solar2.exe. Keep Content/Languages/strung.en.txt and the exact filename strung.pt-PT.txt.
+4. Add pt-PT to the existing AvailableLanguages line in config.txt. Retain en and other compatible codes; separate them with commas. Example: AvailableLanguages=en, fr, pt-PT. Do not add a second setting or duplicate codes.
+5. Start Solar 2, select Portuguese (Portugal) in the settings and apply. If necessary, close the game, set Language=pt-PT in config.txt, save and restart.
+6. Optional: if you previously installed the existing Brazilian Portuguese pack, keep Content/Languages/strung.pt.txt and copy it to Content/Languages/strung.pt-BR.txt (back up any existing destination first). With the regional selector installed, add pt-BR, e.g. AvailableLanguages=en, pt-PT, pt-BR. Omit the legacy pt code from the list if you want to avoid a duplicate option, without deleting its file. The Brazilian translation is not included in this ZIP.
+
+Compatibility
+This text-only pack does not replace the Venus fonts; original fonts are recommended. Do not stack other font-replacing packs, and restore the original font files before switching between those packs.
+
+Uninstall or switch
+Close the game, set Language=en (or another installed compatible language), and remove pt-PT from AvailableLanguages only if you no longer use it. Remove only Content/Languages/strung.pt-PT.txt or restore its backup. Keep en, other compatible codes and the English language file. To remove the optional regional Brazilian copy as well, remove pt-BR from AvailableLanguages and remove only strung.pt-BR.txt or restore its backup. Do not delete the conventional Brazilian Portuguese file. To remove the selector component when no other regional languages need it, remove all selector-dependent codes, choose an installed conventional two-letter language, save config.txt and then follow the component's restoration procedure. Restoring the DLLs affects every regional code, so leave the selector installed if you still need any regional language. Save the configuration and restart.
+
+Report mistranslations, missing glyphs and clipping on GitHub with package version, game version, OS and a screenshot if available. Native speakers and bilingual volunteers are welcome to contribute; no programming experience is required.
+
+Project: https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs

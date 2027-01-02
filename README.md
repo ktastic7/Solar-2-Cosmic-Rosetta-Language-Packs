@@ -2,7 +2,7 @@
 
 Cosmic Rosetta collects community translations and language patches for Solar 2 in one place. Each pack adds a language to an existing copy of the game, including localized menus, interface text, missions and dialogue. No game executable or complete game is included. Visit the [Solar 2 Strategy Guide](https://solar2.standardof.net/).
 
-**Collection v0.3.0 — preview.** Adds 26 new language packs, for 35 packs in total. The nine earlier packs remain available from their original v0.2.0 downloads. Pick your language below for localized instructions and downloads.
+**Collection v0.4.0 — preview.** Adds nine new language variants, for 44 packs in total. All 35 earlier packs remain available from their original v0.2.0 and v0.3.0 downloads. Pick your language below for localized instructions and downloads.
 
 ## Help Translate Solar 2
 
@@ -56,9 +56,18 @@ The [source registry](source-registry.json) describes editable locales and build
 | Urdu | [اردو](#language-ur) | `ur` | v001 |
 | Uzbek | [Oʻzbekcha](#language-uz) | `uz` | v001 |
 | Vietnamese | [Tiếng Việt](#language-vi) | `vi` | v001 |
+| Bulgarian | [Български](#language-bg) | `bg` | v001 |
+| Danish | [Dansk](#language-da) | `da` | v001 |
+| Finnish | [Suomi](#language-fi) | `fi` | v001 |
+| Greek | [Ελληνικά](#language-el) | `el` | v001 |
+| Norwegian Bokmål | [Norsk bokmål](#language-nb) | `nb` | v001 |
+| Portuguese (Portugal) | [Português europeu](#language-pt-pt) | `pt-PT` | v001 |
+| Spanish (Spain) | [Español de España](#language-es-es) | `es-ES` | v001 |
+| Swedish | [Svenska](#language-sv) | `sv` | v001 |
+| Thai | [ภาษาไทย](#language-th) | `th` | v001 |
 
 
-[Latest collection release](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/releases/tag/v0.3.0) · [New-pack checksums](releases/v0.3.0/SHA256SUMS.txt) · [Previous collection v0.2.0](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/releases/tag/v0.2.0) · [Language registry](language-registry.json) · [Previous collection v0.1.0](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/releases/tag/v0.1.0)
+[Latest collection release](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/releases/tag/v0.4.0) · [New-pack checksums](releases/v0.4.0/SHA256SUMS.txt) · [Previous collection v0.3.0](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/releases/tag/v0.3.0) · [Previous collection v0.2.0](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/releases/tag/v0.2.0) · [Language registry](language-registry.json) · [Previous collection v0.1.0](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/releases/tag/v0.1.0)
 
 
 <a name="language-ar-latn"></a>
@@ -560,17 +569,136 @@ Bản Việt hóa Solar 2 của Cosmic Rosetta cung cấp bản dịch tiếng V
 
 Chúng tôi mời người bản ngữ tiếng Việt và các tình nguyện viên biết cả tiếng Anh lẫn tiếng Việt đóng góp qua GitHub: góp ý bản dịch, đối chiếu nguyên văn và báo lỗi thiếu ký tự, văn bản bị cắt hoặc hiển thị sai. [GitHub Issues](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/issues/new?template=translation-correction.md) · [TRANSLATIONS.csv](languages/vi/TRANSLATIONS.csv).
 
+<a name="language-bg"></a>
+
+## Solar 2 — Български
+
+Българският езиков пакет за Solar 2 превежда менютата, настройките, инструкциите и текстовете на мисиите на български. Това е неофициална предварителна версия на общността за вече инсталирана игра; не заменя шрифтовете.
+
+**Български · v001 · `bg`**
+
+- [Solar2-Balgarski-v001.zip](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/releases/download/v0.4.0/Solar2-Balgarski-v001.zip)
+- [Български — README](languages/bg/README.md) · [INSTALL.txt](languages/bg/INSTALL.txt) · [TRANSLATIONS.csv](languages/bg/TRANSLATIONS.csv)
+
+Ако откриете грешка в превода, липсващ знак или отрязан текст, съобщете в GitHub версията на пакета, играта, операционната система и по възможност екранна снимка. Носителите на български и доброволците, които говорят английски и български, са добре дошли да помогнат; не са нужни умения за програмиране. [GitHub Issues](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/issues/new?template=translation-correction.md)
+
+<a name="language-da"></a>
+
+## Solar 2 — Dansk
+
+Den danske sprogpakke til Solar 2 oversætter menuer, indstillinger, instruktioner og missionstekster til dansk. Det er en uofficiel fællesskabsforhåndsversion til en eksisterende installation af spillet; de oprindelige skrifttyper udskiftes ikke.
+
+**Dansk · v001 · `da`**
+
+- [Solar2-Dansk-v001.zip](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/releases/download/v0.4.0/Solar2-Dansk-v001.zip)
+- [Dansk — README](languages/da/README.md) · [INSTALL.txt](languages/da/INSTALL.txt) · [TRANSLATIONS.csv](languages/da/TRANSLATIONS.csv)
+
+Rapportér oversættelsesfejl, manglende tegn og afskåret tekst på GitHub med pakkeversion, spilversion, operativsystem og gerne et skærmbillede. Personer med dansk som modersmål og frivillige, der kan både dansk og engelsk, er velkomne til at bidrage; programmeringserfaring er ikke nødvendig. [GitHub Issues](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/issues/new?template=translation-correction.md)
+
+<a name="language-fi"></a>
+
+## Solar 2 — Suomi
+
+Solar 2:n suomenkielinen kielipaketti kääntää pelin valikot, asetukset, ohjeet ja tehtävätekstit suomeksi. Kyseessä on epävirallinen yhteisön esiversio olemassa olevaan peliasennukseen; alkuperäiset fontit säilyvät.
+
+**Suomi · v001 · `fi`**
+
+- [Solar2-Suomi-v001.zip](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/releases/download/v0.4.0/Solar2-Suomi-v001.zip)
+- [Suomi — README](languages/fi/README.md) · [INSTALL.txt](languages/fi/INSTALL.txt) · [TRANSLATIONS.csv](languages/fi/TRANSLATIONS.csv)
+
+Ilmoita käännösvirheistä, puuttuvista merkeistä tai katkenneesta tekstistä GitHubissa. Kerro paketin versio, pelin versio ja käyttöjärjestelmä sekä liitä mahdollisuuksien mukaan kuvakaappaus. Suomea äidinkielenään puhuvat sekä suomea ja englantia osaavat vapaaehtoiset ovat tervetulleita mukaan; ohjelmointitaitoja ei tarvita. [GitHub Issues](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/issues/new?template=translation-correction.md)
+
+<a name="language-el"></a>
+
+## Solar 2 — Ελληνικά
+
+Το ελληνικό γλωσσικό πακέτο του Solar 2 μεταφράζει τα μενού, τις ρυθμίσεις, τις οδηγίες και τα κείμενα αποστολών στα ελληνικά. Πρόκειται για ανεπίσημη δοκιμαστική έκδοση της κοινότητας για ήδη εγκατεστημένο παιχνίδι· δεν αντικαθιστά τις αρχικές γραμματοσειρές.
+
+**Ελληνικά · v001 · `el`**
+
+- [Solar2-Ellinika-v001.zip](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/releases/download/v0.4.0/Solar2-Ellinika-v001.zip)
+- [Ελληνικά — README](languages/el/README.md) · [INSTALL.txt](languages/el/INSTALL.txt) · [TRANSLATIONS.csv](languages/el/TRANSLATIONS.csv)
+
+Αναφέρετε σφάλματα μετάφρασης, χαρακτήρες που λείπουν ή κείμενο που κόβεται στο GitHub, μαζί με την έκδοση του πακέτου, την έκδοση του παιχνιδιού, το λειτουργικό σύστημα και, αν είναι δυνατό, ένα στιγμιότυπο οθόνης. Φυσικοί ομιλητές των ελληνικών και εθελοντές που γνωρίζουν ελληνικά και αγγλικά μπορούν να συνεισφέρουν χωρίς γνώσεις προγραμματισμού. [GitHub Issues](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/issues/new?template=translation-correction.md)
+
+<a name="language-nb"></a>
+
+## Solar 2 — Norsk bokmål
+
+Språkpakken på norsk bokmål for Solar 2 oversetter menyer, innstillinger, instruksjoner og oppdragstekster til norsk. Dette er en uoffisiell forhåndsversjon fra fellesskapet for et allerede installert spill; pakken erstatter ikke de opprinnelige skrifttypene.
+
+**Norsk bokmål · v001 · `nb`**
+
+- [Solar2-Norsk-Bokmal-v001.zip](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/releases/download/v0.4.0/Solar2-Norsk-Bokmal-v001.zip)
+- [Norsk bokmål — README](languages/nb/README.md) · [INSTALL.txt](languages/nb/INSTALL.txt) · [TRANSLATIONS.csv](languages/nb/TRANSLATIONS.csv)
+
+Meld fra på GitHub om oversettelsesfeil, manglende tegn og avkortet tekst. Oppgi pakkeversjon, spillversjon og operativsystem, og legg gjerne ved et skjermbilde. Personer som har norsk som morsmål, og frivillige som behersker norsk og engelsk, er velkomne til å bidra; programmeringskunnskap er ikke nødvendig. [GitHub Issues](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/issues/new?template=translation-correction.md)
+
+<a name="language-pt-pt"></a>
+
+## Solar 2 — Português europeu
+
+O pacote de português europeu para Solar 2 traduz os menus, as definições, as instruções e os textos das missões para português de Portugal. Esta versão de pré-visualização não oficial da comunidade destina-se a uma instalação existente do jogo. Não substitui os tipos de letra originais e utiliza o código regional pt-PT, que requer o seletor regional experimental separado.
+
+**Português europeu · v001 · `pt-PT`**
+
+- [Solar2-Portugues-Portugal-v001.zip](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/releases/download/v0.4.0/Solar2-Portugues-Portugal-v001.zip)
+- [Português europeu — README](languages/pt-PT/README.md) · [INSTALL.txt](languages/pt-PT/INSTALL.txt) · [TRANSLATIONS.csv](languages/pt-PT/TRANSLATIONS.csv)
+- [Regional selector (required)](regional-selector/README.md)
+
+Comunique no GitHub erros de tradução, caracteres em falta ou texto cortado, incluindo a versão do pacote, a versão do jogo, o sistema operativo e, se possível, uma captura de ecrã. Falantes nativos de português de Portugal e voluntários que dominem português e inglês são bem-vindos; não são necessários conhecimentos de programação. [GitHub Issues](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/issues/new?template=translation-correction.md)
+
+<a name="language-es-es"></a>
+
+## Solar 2 — Español de España
+
+El paquete de español de España para Solar 2 traduce los menús, los ajustes, las instrucciones y los textos de las misiones al castellano. Esta versión preliminar no oficial de la comunidad requiere una instalación existente del juego. Conserva las fuentes originales y utiliza el código regional es-ES, que depende del selector regional experimental independiente.
+
+**Español de España · v001 · `es-ES`**
+
+- [Solar2-Espanol-Espana-v001.zip](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/releases/download/v0.4.0/Solar2-Espanol-Espana-v001.zip)
+- [Español de España — README](languages/es-ES/README.md) · [INSTALL.txt](languages/es-ES/INSTALL.txt) · [TRANSLATIONS.csv](languages/es-ES/TRANSLATIONS.csv)
+- [Regional selector (required)](regional-selector/README.md)
+
+Comunica en GitHub los errores de traducción, los caracteres que falten o el texto cortado. Indica la versión del paquete, la versión del juego, el sistema operativo y, si puedes, incluye una captura de pantalla. Se invita a hablantes nativos de español de España y a voluntarios bilingües en español e inglés a colaborar; no hace falta saber programar. [GitHub Issues](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/issues/new?template=translation-correction.md)
+
+<a name="language-sv"></a>
+
+## Solar 2 — Svenska
+
+Det svenska språkpaketet för Solar 2 översätter spelmenyer, inställningar, instruktioner och uppdragstexter till svenska. Detta är en inofficiell förhandsversion från spelgemenskapen för en befintlig spelinstallation; de ursprungliga typsnitten ersätts inte.
+
+**Svenska · v001 · `sv`**
+
+- [Solar2-Svenska-v001.zip](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/releases/download/v0.4.0/Solar2-Svenska-v001.zip)
+- [Svenska — README](languages/sv/README.md) · [INSTALL.txt](languages/sv/INSTALL.txt) · [TRANSLATIONS.csv](languages/sv/TRANSLATIONS.csv)
+
+Anmäl översättningsfel, saknade tecken eller avklippt text på GitHub med paketversion, spelversion, operativsystem och gärna en skärmbild. Svensktalande modersmålstalare och frivilliga som behärskar svenska och engelska är välkomna att bidra; programmeringskunskaper behövs inte. [GitHub Issues](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/issues/new?template=translation-correction.md)
+
+<a name="language-th"></a>
+
+## Solar 2 — ภาษาไทย
+
+แพ็กภาษาไทยสำหรับ Solar 2 แปลเมนู การตั้งค่า คำแนะนำ และข้อความภารกิจเป็นภาษาไทย เป็นรุ่นทดลองของชุมชนที่ไม่เป็นทางการสำหรับผู้ที่ติดตั้งเกม Solar 2 อยู่แล้ว แพ็กนี้ต้องเปลี่ยนไฟล์ฟอนต์ทั้งสี่ไฟล์เพื่อรองรับการแสดงผลภาษาไทย
+
+**ภาษาไทย · v001 · `th`**
+
+- [Solar2-Thai-v001.zip](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/releases/download/v0.4.0/Solar2-Thai-v001.zip)
+- [ภาษาไทย — README](languages/th/README.md) · [INSTALL.txt](languages/th/INSTALL.txt) · [TRANSLATIONS.csv](languages/th/TRANSLATIONS.csv)
+
+หากพบคำแปลผิด ตัวอักษรหาย หรือข้อความถูกตัด โปรดแจ้งบน GitHub โดยระบุรุ่นของแพ็ก รุ่นเกม ระบบปฏิบัติการ และแนบภาพหน้าจอถ้าทำได้ ยินดีต้อนรับผู้ใช้ภาษาไทยเป็นภาษาแม่และอาสาสมัครที่ใช้ภาษาไทยและภาษาอังกฤษได้มาช่วยแก้ไขคำแปล ไม่จำเป็นต้องมีความรู้ด้านการเขียนโปรแกรม. [GitHub Issues](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/issues/new?template=translation-correction.md)
+
 ## Installation and compatibility (English)
 
 Every ZIP includes `INSTALL.txt` in the language of the pack and `INSTALL.en.txt` in English. The localized guides above contain the complete installation, uninstall and troubleshooting instructions. Close the game and back up your configuration, any existing same-code language file, and all four original Venus fonts before installing any font-replacing pack. An existing Windows installation is required; other platforms and builds are unverified.
 
-All 26 new packs retain the worker-supplied game payload bytes, and passed archive integrity and 569-key structural checks. The owner has tested some installed languages successfully. Comprehensive in-game rendering, every language combination and native-speaker sign-off remain pending. The original nine packs retain their previous ZIPs and URLs.
+The v0.3.0 packs retain their verified payloads. The nine v0.4.0 packs contain all 569 reference keys; eight preserve their language payloads and Norwegian fills one previously blank string. Portuguese and Spanish regional ZIPs contain translation text only; the experimental [regional selector](regional-selector/README.md) is maintained separately as repository source, not a ZIP asset. The owner has tested some installed languages successfully. Comprehensive in-game rendering, every language combination and native-speaker sign-off remain pending. The original nine packs retain their previous ZIPs and URLs.
 
 - Separate compatible installed language codes with commas, for example `AvailableLanguages=en, fr, de`. Keep `en` and all other installed compatible codes; set `Language=en` (or the desired code) while the game is closed.
-- Both Arabic variants use `ar`; both Spanish variants use `es`; both Chinese variants use `zh`. Install only one variant of each at a time.
+- Both Arabic variants use `ar`; Mexican and Puerto Rican Spanish use `es`; both Chinese variants use `zh`. Install only one variant per shared code. Spain (`es-ES`) and European Portuguese (`pt-PT`) require the separate experimental selector for supported Windows builds. Existing Brazilian Portuguese (`pt`) remains unchanged; see the selector documentation for optional regional configuration. Restoring original assemblies disables full regional selectors.
 - Arabic Latin is an informal phonetic transliteration. Arabic script is experimental and may have wrapping or mixed-direction text problems.
 - Bengali uses pre-rendered shaped word glyphs; dynamic text outside the prepared vocabulary is not verified. Allow approximately 152 MB for extraction.
-- Twelve font-replacing packs share the same four Venus font paths: Arabic script, Bengali, Simplified Chinese, Amharic, Gujarati, Hindi, Persian, Japanese, Korean, Traditional Chinese, Urdu and Vietnamese. Do not stack them. Restore the original fonts before switching; text-only packs may be affected by modified fonts.
+- Thirteen font-replacing packs share the same four Venus font paths: Arabic script, Bengali, Simplified Chinese, Amharic, Gujarati, Hindi, Persian, Japanese, Korean, Traditional Chinese, Urdu, Vietnamese and Thai. Do not stack them. Restore the original fonts before switching; text-only packs may be affected by modified fonts.
 - Simplified Chinese builds on the community Chinese translation supplied to the project. Attribution is preserved.
 
 ## Previous releases and feedback

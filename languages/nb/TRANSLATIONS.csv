@@ -1,0 +1,570 @@
+key,english,translation
+menu_back,Back,Tilbake
+menu_okay,OK,OK
+menu_confirm,Confirm,Bekreft
+menu_cancel,Cancel,Avbryt
+menu_complete,Complete,Fullført
+menu_incomplete,Incomplete,Ufullstendig
+menu_continue,Continue,Fortsett
+menu_exit,Exit,Avslutt
+menu_applyandexit,Apply Settings and Exit,Bruk innstillingene og avslutt
+menu_notdemo,Not available in demo.,Ikke tilgjengelig i demoen.
+menu_start,Start,Start
+message_select,<Enter> -,<Enter> -
+message_cancel,<Esc> -,<Esc> -
+message_selectx,<A> -,<A> -
+message_cancelx,<B> -,<B> -
+message_selectt,Tap -,Trykk -
+message_cancelt,Tap -,Trykk -
+message_demosave,Progress cannot be saved in the demo version.,Fremdrift kan ikke lagres i demoversjonen.
+missions_timeremaining,Time Remaining:,Tid igjen:
+missions_distancetravelled,Distance Travelled:,Tilbakelagt avstand:
+missions_timepopup_over,Mission Time:,Oppdragstid:
+missions_timepopup_under,{0} mins {1} secs,{0} min {1} sek
+missions_speedcycle_over,Speed Cycle Time:,Tid for hastighetssyklus:
+missions_introcutscene,"If you wish to make an apple pie from scratch, \nyou must first invent the universe. \n                                                                   - Carl Sagan","Hvis du vil lage en eplepai fra bunnen av, \nmå du først finne opp universet. \n- Carl Sagan"
+missions_godmodeunlocked_1_1,God Options are now fully unlocked.,Gudeinnstillingene er nå helt låst opp.
+missions_godmodeunlocked_1_2,God Options are now almost fully unlocked. \nTo unlock Dark Matter beat the game without god options!,Gudeinnstillingene er nå nesten helt låst opp. \nFor å låse opp mørk materie må du fullføre spillet uten gudeinnstillinger!
+missions_godmodeunlocked_2,Need something to do? Try to get all the achievements. \nSee how large you can grow a multi-star system! \nPlenty of Challenge Missions to beat!,Har du ingenting å gjøre? Prøv å få alle prestasjonene. \nSe hvor stort et system med flere stjerner du kan lage! \nDet er mange utfordringsoppdrag å fullføre!
+missions_godmodeunlocked_2x,Need something to do? Try to get all the awards. Some are very tough. \nSee how large you can grow a multi-star system! \nPlenty of Challenge Missions to beat!,Har du ingenting å gjøre? Prøv å få alle prisene. Noen er svært vanskelige. \nSe hvor stort et system med flere stjerner du kan lage! \nDet er mange utfordringsoppdrag å fullføre!
+missions_godmodeunlocked_cheat,Try completing all the missions without god options! \nThen you'll unlock dark matter in the God Options menu.,Prøv å fullføre alle oppdragene uten gudeinnstillinger! \nDa låser du opp mørk materie i menyen for gudeinnstillinger.
+missions_godmodeunlocked_cheatbeaten,Dark Matter now unlocked in God Options.,Mørk materie er nå låst opp i gudeinnstillingene.
+missions_bigcrunch,"You haven't finished you know, I still have tasks for you to do. \nDo you still want to be a god like me? Prove it. Beat my missions.","Du er ikke ferdig ennå, jeg har flere oppgaver til deg. \nVil du fortsatt være en gud som meg? Bevis det. Fullfør oppdragene mine."
+splash_pc,Press <ENTER> or <START>,Trykk <ENTER> eller <START>
+splash_xbox,Press <START>,Trykk <START>
+splash_tablet,Tap to START,Trykk for å starte
+splash_tabletdemo,Tap to START Demo,Trykk for å starte demoen
+safemode_message,"Safe Mode: \nIf the game crashed after the title screen, use safe mode. \nIt will reduce performance, but is otherwise is no different from normal mode.","Sikker modus: \nHvis spillet krasjet etter tittelskjermen, bruk sikker modus. \nDen reduserer ytelsen, men er ellers som normal modus."
+safemode_activate,Activate Safe Mode,Aktiver sikker modus
+safemode_deactivate,Deactivate Safe Mode,Deaktiver sikker modus
+safemode_on,Safe Mode: On,Sikker modus: på
+safemode_off,Safe Mode: Off,Sikker modus: av
+safemode_description,Game not working? Tap here,Virker ikke spillet? Trykk her
+pause_return,Return To Game,Tilbake til spillet
+pause_missions,Missions - Story,Oppdrag - Historie
+pause_challenge,Missions - Challenges,Oppdrag - Utfordringer
+pause_savedsystems,Saved Systems,Lagrede systemer
+pause_basicrespawn,Basic Respawn,Grunnleggende gjenoppstandelse
+pause_objectives,Achievements,Prestasjoner
+pause_objectivesx,Awards,Priser
+pause_purchase,Get Full Version,Få fullversjonen
+pause_controls,Controls,Kontroller
+pause_physics,God Options,Gudeinnstillinger
+pause_options,Options,Innstillinger
+pause_exit,Save and Exit,Lagre og avslutt
+pause_save,Save Progress,Lagre fremdrift
+pause_stats,Stats:,Statistikk:
+pause_statstime,{0} hours {1} mins,{0} timer {1} min
+pause_godon,God Options are Active,Gudeinnstillingene er aktive
+pause_darkon,Dark Matter is Active,Mørk materie er aktiv
+pause_credits1,Created and Developed by:,Skapt og utviklet av:
+pause_credits2,Music and Sounds by:,Musikk og lyder av:
+pause_cannotrespawn,Cannot respawn at this time.,Du kan ikke gjenoppstå akkurat nå.
+pause_areyousure,Are you sure you want to exit? \nYour current system will be saved.,Er du sikker på at du vil avslutte? \nDet nåværende systemet ditt blir lagret.
+pause_saveandexit,Save and Exit,Lagre og avslutt
+pause_saveprogress,Progress has been saved. \nYou can now exit the game.,Fremdriften er lagret. \nDu kan nå avslutte spillet.
+pause_areyouxboxnoprofile,You need to sign back into your account on this controller to save. \nYou can either exit without saving or sign in.,Du må logge inn på kontoen din igjen med denne kontrolleren for å lagre. \nDu kan avslutte uten å lagre eller logge inn.
+pause_exittrial,Progress is not saved during the demo version. \nAre you sure you want to exit?,Fremdrift lagres ikke i demoversjonen. \nEr du sikker på at du vil avslutte?
+pause_savetrial,Progress is not saved during the demo version.,Fremdrift lagres ikke i demoversjonen.
+pause_exitnosave,Exit without Saving,Avslutt uten å lagre
+pause_xboxtrialfail,You must be signed in to Xbox LIVE \nand be allowed to purchase games.,Du må være logget inn på Xbox LIVE \nog ha tillatelse til å kjøpe spill.
+pause_xboxsignin,Sign In,Logg inn
+basicrespawn_title,Select an Object to respawn as:,Velg et objekt å gjenoppstå som:
+basicrespawn_needunlock,You must play as the object ingame to unlock it.,Du må spille som objektet i spillet for å låse det opp.
+controls_title,Controls:,Kontroller:
+controls_movement,Movement:,Bevegelse:
+controls_absorb,Absorb Smallest Object:,Sluk det minste objektet:
+controls_asteroid,Absorb All Asteroids:,Sluk alle asteroider:
+controls_planet,Absorb Selected Planet:,Sluk valgt planet:
+controls_toggleinterface,Toggle Interface:,Vis eller skjul grensesnittet:
+controls_interfaceup,Cycle Interface Up:,Bla opp i grensesnittet:
+controls_interfacedown,Cycle Interface Down:,Bla ned i grensesnittet:
+controls_abort,Abort Mission:,Avbryt oppdrag:
+options_title,Options:,Innstillinger:
+options_fullscreen,Fullscreen,Fullskjerm
+options_windowed,Windowed,Vindu
+options_borderless,Borderless Windowed,Rammeløst vindu
+options_resolution,Resolution,Oppløsning
+options_displaymode,Display Mode,Visningsmodus
+options_musicvolume,Music Volume,Musikkvolum
+options_soundvolume,Effects Volume,Effektvolum
+options_rumble,Controller Rumble,Kontrollervibrasjon
+options_language,Language,Språk
+options_tutorials,Reset Tutorials,Tilbakestill opplæringen
+options_clearall,Clear All Data,Slett alle data
+options_clearmissions,Clear All Story Mission Progress,Slett all fremdrift i historieoppdrag
+options_god,Special Options,Spesialinnstillinger
+options_relative,Virtual Gamepad,Virtuell spillkontroller
+options_orientation,Orientation,Retning
+options_scaling,Interface Scaling,Grensesnittskalering
+options_rumble1,On,På
+options_rumble2,Off,Av
+options_relative0,None,Ingen
+options_relative1,Left,Venk
+options_relative2,Right,"- Ja, det er sant"
+options_resolution_description,Automatic will set the resolution to your current monitor resolution. \nThis is the recommended setting unless you are having performance issues.,Automatisk setter oppløsningen til skjermens nåværende oppløsning. \nDette anbefales med mindre du har ytelsesproblemer.
+options_displaymode_description,,
+options_musicvolume_description,,
+options_soundvolume_description,,
+options_rumble_description,,
+options_language_description,Choose from currently installed languages. \nYou may need to save and exit then restart the game.,"Velg blant de installerte språkene. \nDu må kanskje lagre, avslutte og starte spillet på nytt."
+options_tutorials_description,Select this option if you want to replay all of the ingame tutorials.,Velg dette alternativet hvis du vil spille alle de innspillende instruksjonene.
+options_clearall_description,Clear all of the saved game data and restarts the game.,Rengjør alle spilte spilldata og start spillet på nytt.
+options_clearmissions_description,Clears all progress on story missions. This does not clear things unlocked through missions.,Dette renser ikke ting som er låst ut gjennom misjoner.
+options_god_description,,
+options_scaling_description,,
+options_relative_description,Use a virtual gamepad instead of touch anywhere. \nSee controls for more instructions.,Bruk en virtuell spillkontroller i stedet for å berøre skjermen overalt. \nSe kontrollene for flere instruksjoner.
+options_clearareyousure,Are you sure you want to clear all game data? \nIt will be like you just started playing.,Er du sikker på at du vil rydde alle spilldata? \nDet vil bli som om du nettopp begynte å spille.
+options_clearmissionsareyousure,Are you sure you want to clear all mission progress? \nThis will not clear anything unlocked through missions.,Er du sikker på at du vil rydde opp opp oppdraget? \nDette vil ikke rydde opp noe låst gjennom oppdrag.
+options_cleartutorialsareyousure,Are you sure you want to reset the tutorials?,Er du sikker på at du vil tilbakestille opplæringene?
+options_orientation_description,Set the Landscape Orientation,Sett landskapet orientering
+options_orientation0,Sensor,Sensor
+options_orientation1,Forced Left,Tvinget til venstre
+options_orientation2,Forced Right,Tvingt rett
+god_title,Special Options:,Spesielle alternativer:
+god_physics,God Options:,Gudeinnstillinger:
+god_gravfactor,Gravity Factor,Tyngdekraftsfaktor
+god_collisiondamage,Collision Damage Factor,Kollisjonsskadefaktor
+god_playerspeed,Player Speed Factor,Spillerens hastighetsfaktor
+god_lifebuild,Life Build Time Factor,Byggetidsfaktor for liv
+god_lifeships,Life Extra Ships,Ekstra skip for liv
+god_lifeturrets,Life Extra Turrets,Ekstra tårn for liv
+god_shipspeed,Ships Speed Factor,Hastighetsfaktor for skip
+god_clearboss,Clear Boss Mission Progress,Slett fremdrift i sjefoppdraget
+god_starcolor,Star Color Mode,Fargemodus for stjerner
+god_spawnmode,Instant Spawn Menu,Meny for øyeblikkelig oppretting
+god_actionmode,Action Mode,Handlingsmodus
+god_darkmatter,Dark Matter,Mørk materie
+god_default,Reset to Default,Gjenopprett standard
+god_unlock,Unlocks when you first reach {0} % story mission completion.,Låses opp første gang du når {0} % fremdrift i historieoppdragene.
+god_unlock2,Unlocks when you complete all story missions.,Låses opp når du fullfører alle historieoppdragene.
+god_unlock3,Unlocks when you complete all story missions with no cheating.,Låses opp når du fullfører alle historieoppdragene uten å jukse.
+god_gravfactor_description,Gravity Multiplier Factor. \n1 is normal gravity. 2 is double strength gravity. Negative values will repel instead of attract.,"Tyngdekraftmultiplikator. \n1 er normal tyngdekraft, 2 er dobbelt så sterk. Negative verdier frastøter i stedet for å tiltrekke."
+god_collisiondamage_description,Collision Damage Multiplier Factor. \n1 is normal damage. 2 is double damage in collisions. 0 is no damage during collisions.,"Multiplikator for kollisjonsskade. \n1 er normal skade, 2 er dobbel skade ved kollisjon, 0 gir ingen skade."
+god_playerspeed_description,Player Speed Multiplier Factor. \n1 is normal player speed. 2 is double player speed.,"Multiplikator for spillerens hastighet. \n1 er normal hastighet, 2 er dobbel hastighet."
+god_lifebuild_description,Life Build Time Multiplier Factor. \n1 is normal build time. 0 is no build times (instant).,"Multiplikator for byggetiden til liv. \n1 er normal byggetid, 0 gir øyeblikkelig bygging."
+god_lifeships_description,Extra Ship Slots. \nAllows life to build extra ships.,Ekstra skipsplasser. \nLar liv bygge ekstra skip.
+god_lifeturrets_description,Extra Turret Slots. \nAllows life to build extra turrets.,Ekstra tårnplasser. \nLar liv bygge ekstra tårn.
+god_shipspeed_description,Ship Speed Factor. \n1 is normal speed. 2 is double speed.,"Hastighetsfaktor for skip. \n1 er normal hastighet, 2 er dobbel hastighet."
+god_clearboss_description,Clear progress on the boss mission so you can replay it.,Slett fremdriften i sjefoppdraget slik at du kan spille det igjen.
+god_default_description,Resets all the variables to their default state.,Tilbakestiller alle verdiene til standard.
+god_starcolor_description,Graphical options for stars.,Grafiske innstillinger for stjerner.
+god_spawnmode_description,Activate the spawn buttons. Use {0} to cycle through the options. \nUse:{1} and Left Click to spawn.,Aktiver opprettingsknappene. Bruk {0} til å bla gjennom valgene. \nBruk {1} og venstre museknapp til å opprette objekter.
+god_spawnmode_descriptiont,"Activate the spawn buttons. \nWith ""Shoot At"" and ""Place At"" use double tap. \nIf the menu overlaps with the virtual gamepad reduce interface scaling in options.","Aktiver opprettingsknappene. \nMed «Skyt på» og «Plasser ved» trykker du to ganger. \nHvis menyen overlapper den virtuelle spillkontrolleren, reduser grensesnittskaleringen i innstillingene."
+god_darkmatter_description,Select to respawn as a dark matter asteroid and enter a dangerous new universe.,Velg å gjenoppstå som en mørk materie-asteroide og gå inn i et farlig nytt univers.
+god_actionmode_description,'Absorb' is normal action. \n'Shoot Outwards' shoots orbiting things when absorb pressed.,«Sluk» er normal handling. \n«Skyt utover» skyter objekter i bane utover når du trykker på sluk.
+god_defaultareyousure,Are you sure you want to reset all the values?,Er du sikker på at du vil tilbakestille alle verdiene?
+god_darkmatterareyousure,Are you sure you want to spawn as a dark matter asteroid? \nYou will lose your current system.,Er du sikker på at du vil gjenoppstå som en mørk materie-asteroide? \nDu vil miste det nåværende systemet ditt.
+god_clearbossareyousure,Are you sure you want to clear progress on the boss mission? \nGod mode will remain unlocked.,Er du sikker på at du vil slette fremdriften i sjefoppdraget? \nGudmodus forblir låst opp.
+god_starcolor0,Normal,Normal
+god_starcolor1,Cycling Slow,Langsom syklus
+god_starcolor2,Cycling Fast,Rask syklus
+god_starcolor3,On Speed,Etter hastighet
+god_spawnmode0,Off,Av
+god_spawnmode1,Nearby,I nærheten
+god_spawnmode2,Shoot,Skyt
+god_spawnmode3,Place At,Plasser ved
+god_spawnmode4,Shoot At,Skyt på
+god_spawntitle0,None,Ingen
+god_spawntitle1,Asteroid,Asteroide
+god_spawntitle2,Dark Matter,Mørk materie
+god_spawntitle3,Planet,Planet
+god_spawntitle4,Star,Stjerne
+god_spawntitle5,Black Hole,Svart hull
+god_actionmode0,Absorb,Sluk
+god_actionmode1,Shoot Outwards,Skyt utover
+objectivesscreen_instructions,Achievements are passive and can be completed in your own time.,Prestasjoner er passive og kan fullføres på egen tid.
+objectivesscreen_instructionsx,Awards are passive and can be completed in your own time.,Prisene er passive og kan fullføres på egen tid.
+slots_title,Saved Systems:,Lagrede systemer:
+slots_description,You can save your current system and respawn later. \nYour current system is saved and loaded automatically when you quit and reload the game.,Du kan lagre det nåværende systemet og gjenoppstå med det senere. \nSystemet lagres og lastes automatisk når du avslutter og starter spillet igjen.
+slots_empty,Empty,Tomt
+slots_planet,Planet,Planet
+slots_planets,Planets,Planeter
+slots_stars,Stars,Stjerner
+slots_asteroid,Asteroid,Asteroid
+slots_asteroids,Asteroids,Asteroider
+slots_savecurrent,Save Current System,Lagre nåværende system
+slots_respawn,Respawn as this System,Gjenoppstå med dette systemet
+slots_nosystemtosave,You have no system to save!,Du har ikke noe system å lagre!
+slots_override,Are you sure you want to override this slot? \nYou can't undo this change.,Er du sikker på at du vil overskrive denne plassen? \nDu kan ikke angre denne endringen.
+slots_loadempty,You need to save a system into this slot first!,Du må lagre et system på denne plassen først!
+slots_challenge,You cannot save a system during a challenge mission!,Du kan ikke lagre et system under et utfordringsoppdrag!
+missionscreen_title,Story Missions Progress:,Fremdrift i historieoppdrag:
+missionscreen_description,Play missions by following mission arrows ingame (turn on the interface). \nSelect a completed mission here to replay it. \nComplete without God Options for green completion!,Spill oppdragene ved å følge pilene i spillet (slå på grensesnittet). \nVelg et fullført oppdrag her for å spille det på nytt. \nFullfør uten gudeinnstillinger for grønn markering!
+missionscreen_asteroid_title,Asteroid,Asteroid
+missionscreen_planet_title,Planet,Planeten
+missionscreen_star_title,Star,Stjerne
+missionscreen_asteroidtree1,Assassin,- Det er en morder
+missionscreen_asteroidtree2,Fun and Games,Spille og ha det gøy
+missionscreen_asteroidtree3,Extinction,Utdødelse
+missionscreen_asteroidtree4,Best Friend,Den beste venn
+missionscreen_planettree1,Nomad Love,Nomad kjærlighet
+missionscreen_planettree2,Experiment,Eksperiment
+missionscreen_planettree3,Fine Art,Fine kunst
+missionscreen_planettree4,Concert,Koncert
+missionscreen_startree1,Duel,Duell
+missionscreen_startree2,Invaders,Invasorer
+missionscreen_startree3,Brethren,Brødre
+missionscreen_startree4,Heist,Røft
+missionscreen_areyousure,Are you sure you want to clear progress for this mission?,Er du sikker på at du vil klare fremskritt for denne oppgaven?
+missionscreen_wrongbody1,You have to be playing as an asteroid first!,Du må spille som en asteroid først!
+missionscreen_wrongbody2,You have to be playing as a planet first!,Du må spille som en planet først!
+missionscreen_wrongbody3,You have to be playing as a star first!,Du må spille som en stjerne først!
+missionscreen_notcompleted,You have to find and beat the mission first before you can replay it! \nTurn on the interface and follow the arrows!,Du må finne og slå oppdraget først før du kan spille det igjen! \nSlå på grensesnittet og følg pilen!
+missionscreen_challenge,Can't start a mission while a challenge mission is active.,Kan ikke starte en oppgave mens en utfordringsoppgave er aktiv.
+missionscreen_no,Can't start a mission right now.,Jeg kan ikke starte en oppgave nå.
+planet_small,Small Planet,Liten planet
+planet_life,Life Planet,Planet med liv
+star_small,Small Star,Liten stjerne
+star_medium,Medium Star,Middels stor stjerne
+star_large,Large Star,Stor stjerne
+star_neutron,Neutron Star,Nøytronstjerne
+asteroid,Asteroid,Asteroide
+black_hole,Black Hole,Svart hull
+interface_mass,Mass:,Masse:
+interface_progress,Progress:,Fremdrift:
+interface_shield,Shield:,Skjold:
+interface_evolution,Evolution:,Evolusjon:
+interface_xp,Exp:,Erf.:
+interface_kills,Kills:,Drap:
+interface_planets,Planets:,Planeter:
+interface_to,To,Til
+interface_missionapi_presscontinue_pc,Press <ENTER> to continue,Press <ENTER> å fortsette
+interface_missionapi_presscontinue_xbox,Press <X> to continue,Press <X> å fortsette
+interface_missionapi_presscontinue_tablet,Tap text to continue,Trykk på tekst for å fortsette
+interface_missionapi_yesorno_pc,<Y>: OK     <N>: Cancel,<Y>OK:     <N>Avbestilling
+interface_missionapi_yesorno_xbox,<X>: OK     <Y>: Cancel,<X>OK:     <Y>Avbestilling
+interface_menu,Menu,Meny
+interface_showinterface,Show Interface,Vis grensesnitt
+interface_hideinterface,Hide Interface,Skjul grensesnitt
+interface_abort,Abort Mission,Avbryt oppdrag
+mission_intro_message1,Welcome to the Universe.,Velkommen til universet.
+mission_intro_message2,"First things first, a tutorial. \nUse the <ARROW KEYS> or <WASD> to move.",Først en veiledning. \nBruk <ARROW KEYS> eller <WASD> for å bevege deg.
+mission_intro_message2x,"First things first, a tutorial. \nUse the {0} to move.",Først en opplæring. \nBruk {0} å flytte.
+mission_intro_message2t,"First things first, a tutorial. Touch the screen and hold to move. \nA virtual gamepad is also available in the Options menu.","Først en tutorial, berør skjermen og hold på å bevege deg. \nEt virtuelt gamepad er også tilgjengelig i Options-menyen."
+mission_intro_message4,Press {0} to toggle the interface and monitor your progress. \nYou can also use <Middle Mouse Button>.,Press {0} for å slå på grensesnittet og overvåke din fremgang. \nDu kan også bruke <Middle Mouse Button>.
+mission_intro_message4x,Use {2} to toggle the interface on or off.\nOr press {0} or {1} to turn it on. \nPress both at the same time to turn it off.,Bruk {2} for å slå inn eller av grensesnittet.\nEller press {0} eller {1} å slå den på. \nTrykk på begge på samme tid for å slå av.
+mission_intro_message4t,Tap the 'Show/Hide Interface' button above to monitor your progress.,"Trykk på knappen ""Show/Hide Interface"" ovenfor for å overvåke utviklingen din."
+mission_intro_message5,Press <ESC> to pause and bring up the menu. Some useful things there.,Press <ESC> Jeg har en pause og noen nyttige ting.
+mission_intro_message5x,Press <START> to pause and bring up the menu. Some useful things there.,Press <START> Jeg har en pause og noen nyttige ting.
+mission_intro_message5t,Tap the 'Menu' button above to pause the game and bring up the game menu. \nYou can respawn to a different object in the Basic Respawn menu.,"Trykk på knappen ""Menu"" ovenfor for å pause spillet og bringe opp spillmenyen. \nDu kan gjenoppføre til et annet objekt i den grunnleggende gjenoppgave meny."
+mission_intro_message3,"Want to grow? Try smashing hard into other asteroids. \nDo it now, I'll wait.","Prøv å slå hardt inn i andre asteroider. \nGjør det nå, jeg venter."
+mission_intro_message6,I have many missions for you to do for me. \nJust follow the arrows while the interface is visible.,Jeg har mange oppdrag for deg å gjøre for meg. \nBare følg pilene mens grensesnittet er synlig.
+mission_intro_message7,You can abort a mission with {0}.,Du kan avbryte en oppgave med {0}.
+mission_intro_message7x,You can abort a mission with {0}.,Du kan avbryte en oppgave med {0}.
+mission_intro_message7t,"To abort a mission you are currently in, tap the 'Abort Mission' button above. \nYou can also abort tutorials, but I don't recommend it!","For å avbryte en oppgave du er i nå, trykk på knappen ""Abort Mission"" ovenfor. \nDu kan også avbryte opplæringer, men jeg anbefaler det ikke!"
+mission_intro_message8,"That should be all the info you need for now! \nFeel free to explore, grow or do my missions. \nBeat all my missions and I'll have a reward for you.","Det burde være all informasjonen du trenger for nå! \nDu kan utforske, vokse eller gjøre mine oppdrag. \nSlå alle mine oppdrag og jeg vil få en belønning for deg."
+mission_intro_demo1,If you were playing the full version I'd have missions for you. \nOh well... I'll just sit here twiddling my thumbs...,"Hvis du spilte den fullstendige versjonen, hadde jeg oppdrag for deg. \nNå, jeg sitter her og roper tommelen."
+mission_intro_demo2,twiddle twiddle \nFeel free to explore around and grow though.,Twylltwyllt \nMen du kan utforske og vokse.
+mission_trial_message1,"The demo version is okay.... if you like that sort of thing. \nI'm sure you don't though, you're too handsome for that.",Den demo-versjonen er greit... hvis du liker den typen ting. \nMen du er for vakker til det.
+mission_trial_message2,New polls are in! Cool people have the full version. \nAre you cool? You could be.,Kjønne mennesker har fullversjonen. \n- Er du cool?
+mission_trial_message3,"Demo demo demo demo demo demo demo demo demo demo. \nStill doesn't feel right, no matter how much I say it.","Demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo. \nDet føles fortsatt ikke riktig, uansett hvor mye jeg sier det."
+mission_trial_message4,The full version has 150% more awesome. \nHow can you live knowing you aren't fully awesome?,Den fullversionen er 150% mer fantastisk. \nHvordan kan du leve ved at du ikke er helt fantastisk?
+mission_trial_message5,"Fine then, be that way. \nI'd love you forever if you got the full version, but no... \n... Meanie.","Vel, så vær sånn. \nJeg ville elsket deg for alltid hvis du fikk den fulde versjonen, men nei... \n... Meanie."
+mission_trial_message6,:(,:(
+mission_trial_triedlevelup,"Sorry, you can't grow above a blue star in the demo. \nI'd fix it for you, but I'm far too underpaid...","Beklager, du kan ikke vokse over en blå stjerne i demoen. \nJeg ville reparert det for deg, men jeg er altfor underbetalt..."
+mission_introplanet_message1,Planets will lose mass if they collide with things. \nPlanets need to absorb orbiting asteroids to grow.,Planeter mister masse når de kolliderer med objekter. \nFor å vokse må de sluke asteroider i bane.
+mission_introplanet_message2,Move alongside asteroids to bring them into orbit. \nPress {0} to absorb the smallest. \nPress {1} to absorb them all.,Flyt sammen med asteroider for å bringe dem i bane. \nPress {0} for å absorbere den minste. \nPress {1} for å absorbere dem alle.
+mission_introplanet_message2x,Move alongside asteroids to bring them into orbit. \nPress {0} to absorb the smallest. \nPress {1} to absorb them all.,Flyt sammen med asteroider for å bringe dem i bane. \nPress {0} for å absorbere den minste. \nPress {1} for å absorbere dem alle.
+mission_introplanet_message2t,Move alongside asteroids to bring them into orbit. \nTap the planet to absorb all asteroids into it.,Flyt sammen med asteroider for å bringe dem i bane. \nTa på planeten for å absorbere alle asteroider inn i den.
+mission_introlife_message1,"Life grows on large enough planets. \nHowever you can't control it, it'll just do its own thing.","Liv oppstår på store nok planeter. \nDu kan ikke kontrollere det, og det gjør som det vil."
+mission_introlife_message2,Nuture it and grow it and you'll find it's a helpful ally. \nSome times though it'll just be a pest.,"Gi den mat og dyrke den, og du vil finne den en nyttig alliert. \nNoen ganger vil det bare være en plage."
+mission_introstar_message1,Move across a planet to pull it into orbit. Takes a bit of practice. \nPress {0} to absorb the smallest object in your system.,Å flytte over en planet for å trekke den inn i bane. \nPress {0} for å absorbere det minste objektet i systemet ditt.
+mission_introstar_message1x,Move across a planet to pull it into orbit. Takes a bit of practice. \nPress {0} to absorb the smallest object in your system.,Å flytte over en planet for å trekke den inn i bane. \nPress {0} for å absorbere det minste objektet i systemet ditt.
+mission_introstar_message1t,Move across a planet to pull it into orbit. Takes a bit of practice. \nYou can drag a planet into your star to absorb it. \nOr Double tap it!,Å flytte over en planet for å trekke den inn i bane. \nDu kan dra en planet inn i stjernen din for å absorbere den. \nEller dobbelt trykk på den!
+mission_introstar_message2,Press {0} to absorb all the asteroids in your system. \nThat way you won't accidentally absorb a planet.,Press {0} for å absorbere alle asteroider i systemet. \nPå den måten vil du ikke tilfeldigvis absorbere en planet.
+mission_introstar_message2x,Press {0} to absorb all the asteroids in your system. \nThat way you won't accidentally absorb a planet.,Press {0} for å absorbere alle asteroider i systemet. \nPå den måten vil du ikke tilfeldigvis absorbere en planet.
+mission_introstar_message2t,Tap your star to absorb all asteroids in your system. \nTap a planet to absorb all its asteroids.,Trykk på stjernen din for å absorbere alle asteroider i systemet ditt. \nTa på en planet for å absorbere alle asteroider.
+mission_introstar_message3,Use {0} and {1} to cycle through your system. \nPress {2} to absorb the currently selected planet.,Bruk {0} og {1} å sykle gjennom systemet ditt. \nPress {2} for å absorbere den nå utvalgte planeten.
+mission_introstar_message3x,Use {0} and {1} to cycle through your system. \nPress {2} to absorb the currently selected planet.,Bruk {0} og {1} å sykle gjennom systemet ditt. \nPress {2} for å absorbere den nå utvalgte planeten.
+mission_introstar_message3t,Tap the interface in the top left to cycle through your system. \nOr just tap an object to select it.,Trykk på grensesnittet øverst til venstre for å sykle gjennom systemet. \nEller bare trykk på et objekt for å velge det.
+mission_introstar_message4,You can also use <Left Mouse Click> to select an object. \n<Right Mouse Click> on an object to absorb all asteroids or a planet!,Du kan også bruke <Left Mouse Click> å velge et objekt. \n<Right Mouse Click> på et objekt som absorberer alle asteroider eller en planet!
+mission_introrespawn_message1,If you are destroyed during a mission I'll respawn you to how you were \nwhen you started the mission. I'm nice like that.,"Hvis du blir ødelagt under en oppgave, vil jeg gjenopprette deg til hvordan du var \nJeg er så snill."
+mission_introsaved_message1,That's a nice system you got there. \nBe a shame if anything were to happen to it...,Det er et fint system du har der. \nDet ville være en skam hvis noe skjedde med det...
+mission_introsaved_message2,"You should pause and go to ""Saved Systems"" in the menu. \nThere you can save and reload systems any time! Neat!","Du bør ta en pause og gå til ""Sparet systemer"" i menyen. \nDer kan du lagre og laste systemene opp når som helst!"
+mission_introblackhole_message1,The only thing that can defeat a black hole is an even bigger black hole! \nBlack holes larger than you will be notified with red arrows.,"Det eneste som kan beseire et svart hull, er et enda større svart hull! \nSvarte hull større enn deg markeres med røde piler."
+mission_assassin1_message1,I need you to do a bit of dirty work for me. \nSome rogue ships need to be brought down. Here's the first one.,Jeg trenger at du gjør litt skitent arbeid for meg. \nNoen skurkskep må bli slått ned.
+mission_assassin1_success,"Good, good. I'll be in touch.",Jeg ringer deg.
+mission_assassin1_dead,"Don't worry, I won't punish you for that. \nJust get back in there and finish the job. \nYou may not be able to kill it directly.","Ikke bekymre deg, jeg vil ikke straffe deg for det. \nBare gå tilbake der og fullfør jobben. \nDu kan ikke slå den ihjel direkte."
+mission_assassin2_message1,You may need to get a bit more creative this time. \nDestroy this ship any way you can.,Du må kanskje bli litt mer kreativ denne gangen. \nØdeløv dette skipet på hvilken måte du kan.
+mission_assassin2_success,Great work. I think you're ready for the big leagues.,Jeg tror du er klar for de store leger.
+mission_assassin2_dead,You may need to lure this ship into danger such as enemy ships. \nGet back in there!,Du må kanskje lokke dette skipet i fare som fiendens skip. \nKom tilbake der!
+mission_assassin3_message1,This is the hard one. Use what you have learned. \nDestroy this miserable little ship.,Bruk det du har lært. \nØdeløp dette elendige lille skipet.
+mission_assassin3_success,"Excellent, you have done well. \nBut you have outlived your usefulness here.","Utmerket, du har gjort det bra. \nMen du har overlevd din nytte her."
+mission_assassin3_dead,Very unprofessional. But I am a patient individual. \nGet back in there and kill that ship.,Men jeg er en tålmodig person. \nGå tilbake der og drep skipet.
+mission_missileavoider1_message1,"I've thought up a fun little game for you to play. \nIt's called ""don't die when I spawn missiles either side of you in a few seconds"".","Jeg har tenkt opp et morsomt lite spill for deg å spille. \nDet heter ""ikke dø når jeg frambringer raketter på begge sider av deg om noen sekunder""."
+mission_missileavoider1_success,That was fun wasn't it!,"Det var gøy, var det ikke!"
+mission_missileavoider1_fail,"No no no, that's not how you play!","Nei, nei, det er ikke slik du spiller!"
+mission_missileavoider1_popup,Missiles Left:,Raketter til venstre:
+mission_missileavoider2_message1,"So, that was fun with a few missiles to avoid. \nSo in theory, it'll be HEAPS more fun with HEAPS more missiles! \nLets try.","Så det var morsomt med noen raketter å unngå. \nSå i teorien, vil det være HEAPS morsommere med HEAPS flere raketter! \nLa oss prøve."
+mission_missileavoider2_success,Great! I'll think up how to make it even more fun.,Jeg vil finne ut hvordan jeg kan gjøre det enda morsommere.
+mission_missileavoider2_fail,Well that was heaps more fun for me at least.,Det var mye morsommere for meg i det minste.
+mission_stardodger_message1,"Bigger is better, we all know that. \nSo instead of throwing missiles at you, I'll throw stars at you! \nFlawless logic.","Større er bedre, vi vet det alle. \nSå i stedet for å kaste raketter mot deg, vil jeg kaste stjerner mot deg! \nFellefritt logikk."
+mission_stardodger_success,"Well, until I figure out how to throw universes at you, \nI think we're done here.","Så lenge jeg ikke finner ut hvordan jeg kan kaste universer på deg, \nJeg tror vi er ferdig her."
+mission_stardodger_fail,Most fun ever.,Det er morsomste noensinne.
+mission_kamikaze1_msg1_1,"Oh god, the dinosaurs on that planet have discovered space travel. \nDinosaurs in space? Yeah, we're screwed.",Dinosaurene på den planeten har oppdaget romreise. \nDinosaurer i rommet?
+mission_kamikaze1_msg1_2,"But wait, there is hope! Their shields are vulnerable to asteroids! \nCrash into that planet and save the universe! Timing is everything.","Men vent, det er håp! \nKast inn på den planeten og redde universet!"
+mission_kamikaze1_msg2_1,"Heh, looks like they weren't so tough after all. \nBut oh no, another dinosaur planet! Quick, crash into it!","Det ser ut til at de ikke var så harde etter alt. \nMen nei, en annen dinosaurplanet!"
+mission_kamikaze1_success,"The universe is safe once again. \nOn behalf of the 10 quadrillion life forms that live here, thank you.",Universet er trygt igjen. \nTakk på vegne av de 10 billiardene livsformer som bor her.
+mission_kamikaze1_dead,This mission is too important to punish you for death! \nNow get in there and crash into that planet! Timing is everything.,Denne oppdraget er for viktig for å straffe deg for døden! \nNå skal du gå inn og krasje inn på den planeten!
+mission_kamikaze2_msg1_1,It turns out the dinosaur planet you destroyed before was just a scout. \nWe have now located the dinosaur home system.,Det viser seg at dinosaurplaneten du ødelegger før var bare en utforsker. \nVi har nå lokalisert dinosaurenes hjemsystem.
+mission_kamikaze2_msg1_2,Head over to the forward command post. \nI'll have more instructions for you when you get there.,Gå over til det fremre kommando-postet. \nJeg vil ha flere instruksjoner til deg når du kommer der.
+mission_kamikaze2_msg2_1,"I'll send in the troops to distract the enemy. \nUse our secret weapon, a dark matter asteroid, to destroy the system.","Jeg sender tropper inn for å distrake fienden. \nBruk vårt hemmelige våpen, en mørk materie asteroide, for å ødelegge systemet."
+mission_kamikaze2_msg2_2,"Be careful, it will destroy anything near it when it is destroyed. \nDestroy the dinosaurs, then return to base.","Vær forsiktig, det vil ødelegge alt i nærheten når det blir ødelagt. \nDestroy dinosaurene, og deretter tilbake til basen."
+mission_kamikaze2_msg3_1,"That's it! Now, back to the command post!","Nå, tilbake til kommandoposten!"
+mission_kamikaze2_success,"It's over, it's finally over. \nNever will the dinosaurs terrorize asteroid kind again.","Det er over, det er endelig over. \nDinosaurene vil aldri terrorisere asteroidene igjen."
+mission_kamikaze2_dead,This mission is too important to tolerate death. \nCome back when you are ready.,Denne oppdraget er for viktig for å tolerere døden. \nKom tilbake når du er klar.
+mission_bestfriend_message1,Your bestest friend asteroid in the whole wide world is back in town! \nBut they need your help!,Din beste venn asteroide i hele verden er tilbake i byen! \nMen de trenger din hjelp!
+mission_bestfriend_message2,Help your friend become a planet. \nIt's the least you can do after all they've done for you in the past.,Hjelp din venn bli en planet. \nDet er det minste du kan gjøre etter alt de har gjort for deg i fortiden.
+mission_bestfriend_success,You are a true friend.,Du er en ekte venn.
+mission_bestfriend_dead,"You've let your bestest friend down. \nBut worse, you've let yourself down...","Du har sviktet din beste venn. \nMen verre, du har sviktet deg selv..."
+mission_bestfriend_fail2,They trusted you and that is how you repay them... \nYou sir are a monster.,"De stolte på deg, og det er slik du betaler dem... \nDu er et monster."
+mission_bestfriend_popup,Best Friend Mass:,Beste venn masse:
+mission_xenosplanet1_message1,Looks like a group of those pesky white nomads are after you. \nDefend yourself!,Det ser ut til at en gruppe av de irriterende hvite nomadene er etter deg. \nForsvar deg selv!
+mission_xenosplanet1_success,You have such sexy beaches. \nNo wonder they want to 'settle' on you...,"Du har så sexy strender. \nIkke rart de vil ""settle"" på deg..."
+mission_xenosplanet1_fail,Looks like they're too rough for you!,Det ser ut til at de er for grove for deg!
+mission_xenosplanet2_message1,Looks like those ships didn't get the message before. \nWatch out!,Det ser ut til at de skipene ikke fikk meldingen før. \nPas på!
+mission_xenosplanet2_success,"Look at you, flaunting your huge... mountains. \nThey can't help it!","Se deg selv, skryte av dine enorme fjell. \nDe kan ikke hjelpe det!"
+mission_xenosplanet2_fail,More self-defense classes for you I think!,Mer selvforsvarskurser for deg tror jeg!
+mission_xenosplanet3_message1,"Uh oh, those ships are making one last try! \nMake it known that you're already taken!",De skipene prøver en siste gang! \nGi det til å bli kjent at du er allerede tatt!
+mission_xenosplanet3_success,You're a strong independent planet in a star's world! \nNo one's gonna get you down! Well done!,Du er en sterk uavhengig planet i en stjerneverden! \nIngen vil få deg ned!
+mission_xenosplanet3_fail,"Annnnd... now you're pregnant. \n... Wait, what?","Nå er du gravid. \nVent, hva?"
+mission_duelplanet1_message1,Here is a planet full of skunks. \nI need you to exterminate it.,Her er en planet full av skunker. \nJeg trenger deg til å utrydde det.
+mission_duelplanet1_success,"And they're dead. \nWhat if I told you that there were no skunks, just cute kitties? \nWould you have still killed them?","Og de er døde. \nHva om jeg fortalte deg at det ikke var skunker, bare søte katter? \nVille du fortsatt ha drept dem?"
+mission_duelplanet1_fail,"Oh boy, their stench really got to you.","Åh, deres stank fikk deg virkelig til."
+mission_duelplanet1_run,"No need to run, they don't smell that bad.","Ikke trenger å løpe, de lukter ikke så dårlig."
+mission_duelplanet2_message1,"Here's a cute kitty star system. But are they really? \nYou have a choice, destroy the planets or run away.","Her er et søt katte stjernesystem. \nDu har et valg, ødelegge planetene eller flykte."
+mission_duelplanet2_msgdestroy,"Did you hear that? What was that? \nSounded like a foul, disgusting skunk dying.","- Hørte du det? \nHørte som en skum, forferdelig skunk døende."
+mission_duelplanet2_success,"Can you see what the life actually is? I can't. \nIt's whatever you want it to be I guess, you can never find out at this scale. \nExperiment passed.","Kan du se hva livet egentlig er? \nDet er hva du vil at det skal være, jeg antar, du kan aldri finne ut på denne skala. \nEksperimentet gikk."
+mission_duelplanet2_fail,Experimental Findings: Inconclusive.,Eksperimentelle funn: Utilstrekkelig.
+mission_duelplanet2_save,"You have saved them! \nWell done, you passed the test.","Du har reddet dem! \nVel gjort, du bestod testen."
+mission_pruning1_message1,This solar system sculpture is over 150 trillion years old. \nIt is a divine example of neo-cosmological design.,Denne skulpturen av solsystemet er over 150 billioner år gammel. \nDen er et guddommelig eksempel på neokosmologisk design.
+mission_pruning1_message2,"Clear all the dirty asteroid moons from this piece. \nBut do not touch anything else, not even slightly.","Rengjør alle de skitne asteroidmånene fra dette stykket. \nMen rør ikke noe annet, ikke engang en liten bit."
+mission_pruning1_success,"Ahh, a priceless piece restored to perfection. \nThe eyes of many will thank you.",Et uvurderlig stykke gjenopprettet til perfeksjon. \nMange øyne vil takke deg.
+mission_pruning1_fail,"Now is not the time for your ""suicide"" performance art!","Nå er ikke tiden for din ""selvmord"" performance kunst!"
+mission_pruning1_fail_destroyed,How could you? Do you have any idea what the restoration bill will be?,Har du noen anelse om restaureringsavgiften?
+mission_orbitfixer_message1,I accidentally set up this avant-garde piece wrong. \nAll the orbits need to be going anti-clockwise! Please fix it! \nNo punishment for destroying yourself.,Jeg satt opp dette avantgarde-stykket feil. \nAlle bane må gå mot klokkeslettet! \nIngen straff for å ødelegge deg selv.
+mission_orbitfixer_success,Interactive art at its finest. \nThank you for participating.,Interaktivt kunst i sin fineste. \nTakk for at du deltok.
+mission_orbitfixer_fail,The world has lost its finest beauty at the hands of an oaf.,Verden har mistet sin fineste skjønnhet i hendene til en oaf.
+mission_pruning2_message1,"Sigh, some philistine lifeforms are at it again. \nThey have taken residence in one of my finest sculptures.","Syg, noen filistinske livsformer er på det igjen. \nDe har bosatt seg i en av mine fineste skulpturer."
+mission_pruning2_message2,"Quickly, reduce the mass on those planets so no life can live there! \nBut don't destroy or lose anything! This art is irreplaceable!","Snabber, redusere massen på disse planetene slik at det ikke kan leve der! \nMen ikke ødelegg eller tape noe!"
+mission_pruning2_success,"Ah, simply divine, the work of the gods!","Åh, helt enkelt guddommelig, gudenes verk!"
+mission_pruning2_fail,How droll.,Hvor morsomt.
+mission_pruning2_fail2,You're one of them aren't you! Fiend! \nAway with you!,"Du er en av dem, er du ikke! \n- Farvel med deg!"
+mission_untouchableplanet_message1,"Good news dude, I've found an audition for you!","Gode nyheter, jeg har funnet en prøvesøking for deg!"
+mission_untouchableplanet_message2,"But be careful, don't touch anything or your equipment will break! \nDon't worry about ships though, those scorch marks clean easy.","Men vær forsiktig, ikke røre noe eller utstyret ditt vil bryte! \nIkke bekymre deg for skipene, de brannskinnene renser lett."
+mission_untouchableplanet_success,"Alright! You got the gig! You're going to be.... the stage! \nYeah, I know, not the best job, but oh well, better than nothing.","Du får oppgaven, du blir scenen! \nJa, jeg vet, ikke den beste jobben, men oh vel, bedre enn ingenting."
+mission_untouchableplanet_fail,"Come on, we can't present you like that!","Kom så, vi kan ikke presentere deg slik!"
+mission_planetdodger_message1,"Right! All is ready, finish reading this message and start the show! \nWatch out for crazy fans though, they might want to get on the stage!","Bare les denne meldingen og begynn showet! \nPas på galne fans, de vil kanskje komme på scenen!"
+mission_planetdodger_success,"Man, that was so awesome. What a great show. \nNice work.",Det var så fantastisk. \n- Godt arbeid.
+mission_planetdodger_fail,"Oh come on, it was just getting good! It's ruined now...","Det ble bare bra, det er ødelagt nå."
+mission_duelstar2_message1,"Okay kid, think you can be the champ? \nTake down this star system. Lets see what you can do.",Tror du du kan bli mester? \nTa ned dette stjernesystemet.
+mission_duelstar2_success,"You have your first victory. But don't get cocky, long road ahead.","Du har din første seier, men bli ikke stolt."
+mission_duelstar2_fail,That's what I thought.,Det var det jeg trodde.
+mission_duelstar2_run,You'll never become the champ by running kid.,Du blir aldri mester ved å løpe barn.
+mission_duelstar3_message1,"Time to go pro, here's your first professional bout. \nMake me proud kid.","Det er på tide å bli profesjonell, her er din første profesjonelle kamp. \nGjør meg stolt barn."
+mission_duelstar3_success,"Well, you've nearly topped the charts in your weight division. \nNearly...",Du har nesten toppet listen i vektdelingen din. \n- Jeg har nesten...
+mission_duelstar3_fail,"Eh, don't worry about it kid. \nNo one can see your failure in the black.",- Ikke bekymre deg for det. \nIngen kan se din fiasko i mørket.
+mission_duelstar3_run,"Yeah, go on, keep running... coward.","Ja, fort, fortsette å løpe... feige."
+mission_duelstar4_message1,"Well kid, this is it. Fighting the champion. \nYou think you got what it takes?","Nå, gutten, det er det, kampen mot mesteren. \nTror du du har det som trengs?"
+mission_duelstar4_success,All hail the new champion!,Alle hilse på den nye mesteren!
+mission_duelstar4_fail,You were never gonna win kid. Glad I put money on the other guy.,Jeg er glad for at jeg satset på den andre fyren.
+mission_duelstar4_run,You are a disgrace to the sport. \nWinners don't run.,Du er en skam for sporten. \nVinnere løper ikke.
+mission_xenosstar1_message1,"Watch out, ALIENS!!!!!!!","Pas på, ALIENS!!!!!!!"
+mission_xenosstar1_success,"Phew, that was close. Are they even aliens? I dunno.",- Er de noen av de fremmede?
+mission_xenosstar1_fail,They got you.,De tok deg.
+mission_xenosstar2_message1,More aliens! They're probably after your resources!,De er sikkert etter dine ressurser!
+mission_xenosstar2_success,Mission Accomplished.,Oppdrag fullført.
+mission_xenosstar2_fail,Looks like those missiles got to you.,Det ser ut som de rakettene traff deg.
+mission_xenosstar3_message1,"Wait, the war isn't over! Here they come again!","Vent, krigen er ikke over!"
+mission_xenosstar3_success,"Well, all the aliens are dead. Is that what peace is? \nOh well, whatever works.","Alle rumvlingene er døde. \nÅh, hva som helst som fungerer."
+mission_xenosstar3_fail,You give in far too easily.,Du gir opp altfor lett.
+mission_lifeprotector1_msg1_1,You wish to join the Brethren of the Holy Hole? \nYour first task is that of the missionary.,Ønsker du å bli med i Brødrene i det hellige hul? \nDin første oppgave er at du skal være missionær.
+mission_lifeprotector1_msg1_2,Convert this small planet by showing you can protect it. \nGo find it now.,Omvend denne lille planeten ved å vise at du kan beskytte den. \nGå og finn den nå.
+mission_lifeprotector1_msg2_1,"Protect that planet, brother star! \nShow it why it should trust you!","Beskytten av planeten, bror stjerne! \nVis det hvorfor det bør stole på deg!"
+mission_lifeprotector1_success,You have shown why your way is the righteous way. \nMany a planet will flock to you!,Du har vist hvorfor din vei er den rettferdige veien. \nMange planeter vil strømme til deg!
+mission_lifeprotector1_fail,"That is not how you show strength, brother...","Det er ikke slik du viser styrke, bror..."
+mission_lifeprotector1_deadplanet,How can you be trusted with followers if you cannot protect just one?,Hvordan kan du stole på en etterfølger hvis du ikke kan beskytte bare en?
+mission_untouchablestar_msg1_1,You will need to have at least 4 planet followers \nbefore you can start this mission. Collect them now or abort.,Du må ha minst 4 planeter som følger deg. \nSamle dem nå eller avbryt.
+mission_untouchablestar_msg2_1,"Your next test brother star, is that of the pilgrimage. \nYou must travel to far off places and protect your followers.","Din neste prøve bror stjerne, er pilgrimsreisen. \nDu må reise til fjerne steder og beskytte dine tilhengere."
+mission_untouchablestar_msg2_2,"Don't let any asteroids, planets or stars collide with your system. \nIf you ever have less than 4 planet followers, you will fail.","Ikke la noen asteroider, planeter eller stjerner kolliderer med systemet. \nHvis du noen gang har mindre enn 4 planeter tilhengere, vil du mislykkes."
+mission_untouchablestar_success,You have protected your followers and made it to the destination. \nYou have done well brother.,Du har beskyttet dine etterfølgere og nådd målet. \nDu har gjort det bra bror.
+mission_untouchablestar_success10,You managed to protect 10 followers! Remarkable! \nThe holy hole has rewarded you by blessing your followers.,Du klarte å beskytte ti følgere! \nDet hellige hul har belønnet deg med å velsigne dine tilhengere.
+mission_untouchablestar_fail,"You must protect your followers brother, do not let harm come to them!","Du må beskytte dine etterfølgere bror, ikke la skade komme til dem!"
+mission_untouchablestar_failmany,Do not attempt to protect more followers than you are able! \nYou are not strong enough to protect so many!,Ikke prøv å beskytte flere etterfølgere enn du kan! \nDu er ikke sterk nok til å beskytte så mange!
+mission_untouchablestar_lostplanet,You need at least 4 followers to complete this mission!,Du trenger minst 4 følgere for å fullføre denne oppgaven!
+mission_stripperstar_message1,You have shown yourself to be worthy. You may now meet the holy hole. \nHonor it by feeding it 6 of your followers. \nYou may need to convert more.,"Du har vist deg verdig, og nå kan du møte det hellige hullet. \nHør det ved å mate det 6 av dine tilhengere. \nDu må kanskje konvertere mer."
+mission_stripperstar_success,"Your sacrifices have been accepted. \nYou have passed all the tests, brother star. Welcome.","Dine ofre er akseptert. \nDu har bestått alle testene, bror stjerne."
+mission_stripperstar_fail,You dare fail in front of your god? \nFor shame...,Du våger å mislykkes foran din gud? \nFor skam...
+mission_stripperstar_fail_hole,........................................................... \n............................................................ \n..............................................................,........................................................... \n............................................................ \n..............................................................
+mission_stripperstar_fail_suck,Do not get too close to our god! His power will consume you!,Ikke bli for nær til vår gud!
+mission_stripperstar_popup,Sacrifices:,Offer:
+mission_planetstealer1_msg1_1,I'm planning a big heist and I need you to get something for me. \nA guard has a security swipe card planet that we need.,Jeg planlegger et stort røveri og jeg trenger deg til å hente noe for meg. \nEn vakter har et sikkerhetskortplanet vi trenger.
+mission_planetstealer1_msg1_2,You'll need to take the swipe card planet quickly. \nAs soon as you take it they'll send in backup.,"Du må ta swipe-kortplaneten raskt. \nSå snart du tar den, sender de inn styrket."
+mission_planetstealer1_msg2_1,Yes! Now quickly bring it to our scanning facility!,- Ta den med til skanningsanlegget vårt!
+mission_planetstealer1_msg3_1,"Well, you've destroyed all the security. \nNow hurry up!",Du har ødelagt all sikkerhet. \nNå skynd deg!
+mission_planetstealer1_success,"Great work, we have what we needed. \nWe'll be in touch.","Flott arbeid, vi har det vi trengte. \nVi blir i kontakt."
+mission_planetstealer1_fail_dead,"Oh well, at least replacing you will be easy.","Å, ja, det blir lett å erstatte deg."
+mission_planetstealer1_fail_swipe,You see that thing that you did just there... \nDon't do it again...,Se det du gjorde akkurat der... \nIkke gjør det igjen...
+mission_planetstealer1_fail_lost,Be careful with it! You must have it in orbit!,"Vær forsiktig med den, du må ha den i bane!"
+mission_planetstealer1_fail_lostcom,"Where is it? You don't have it.... \nLook, just get another swipe card later...","- Hvor er den? \nSe, bare få et annet swipe kort senere..."
+mission_planetstealer2_msg1_1,That swipe card planet has given us access to the security center. \nWe will need those passwords and instructions to get any further.,Den swipe-kortplaneten har gitt oss tilgang til sikkerhetsenteret. \nVi trenger passordene og instruksjonene for å komme videre.
+mission_planetstealer2_msg1_2,Planets orbiting stars around here have some sort of security mainframe. \nGet any 3 stolen planets in orbit and we'll have all the data we need.,Planeter som sirriterer rundt stjerner her har en slags sikkerhetshjelp. \nFå noen 3 stjålne planeter i bane og vi vil ha alle dataene vi trenger.
+mission_planetstealer2_success,"Excellent, that's what we needed. The team is all clear to go. \nWe'll need you again soon when we need to escape.","Det var det vi trengte, og laget er klar. \nVi trenger deg snart igjen når vi trenger å flykte."
+mission_planetstealer2_fail_dead,You've let the team down.,Du har skuffet laget.
+mission_planetstealer2_popup,Stolen Planets:,Stjalte planeter:
+mission_getaway_message1,"Target has been successfully secured, but this place is alarmed. \nThe police will get here fast, so you'll need to evade them. \nDon't get lost or destroyed!","Målet er sikret, men dette stedet er alarmerte. \nPolitiet kommer hit fort, så du må unngå dem. \nIkke gå vild eller ødelegges!"
+mission_getaway_success,That's it! We've escaped!! \nWE DID IT DUDE!!!! WE DID IT!!!!!!,Det er det! Vi har rømmet!! \nVi gjorde det!!!! Vi gjorde det!!!!!!
+mission_getaway_fail,Great.... we've been caught and arrested.... \nIn a few billion years when we've served our jail time we'll try again...,Fantastisk... vi har blitt tatt og arrestert... \nOm noen milliarder år når vi har avtalt fengselsstraffen vår vil vi prøve igjen...
+mission_getaway_offroad,"You've evaded them, I guess, but now we're totally lost. \n.........","Du har unngått dem, tror jeg, men nå er vi helt tapt. \n........."
+mission_finalbossmessage_message1,"Well bugger me, you've done all my tasks.","Vel, du har gjort alle mine oppgaver."
+mission_finalbossmessage_message2,As a reward I can give you special god powers!,Som belønning kan jeg gi deg spesielle gudstjenester!
+mission_finalbossmessage_message3,Just step on over to my office and I'll sort you out.,"Bare gå over til mitt kontor, og jeg vil ordne deg."
+mission_finalbossmessage_message4,You'll need to be a star first though. \nOnly works for stars.,Du må være en stjerne først. \nDet fungerer bare for stjerner.
+mission_finalboss_msg1_1,Yeah.... Turns out giving you special god powers is a lot of paperwork...... \nInstead I'll just destroy you. Easier for us both I'd say.,Det viser seg at det er mye papirarbeid å gi deg spesielle gudmakter. \nI stedet vil jeg bare ødelegge deg.
+mission_finalboss_msg2_1,"Ha, you won't get anywhere doing that!","Ha, du kommer ingen steder med det!"
+mission_finalboss_msg2_2,"Pfft, I didn't even need that star. It was holding me back.","Jeg trengte ikke engang stjernen, den holdt meg tilbake."
+mission_finalboss_msg2_3,sif,SIF
+mission_finalboss_msg2_4,"Hey, look over there! Squirrel nuggets!","Se derover, ekorrelsnuggetter!"
+mission_finalboss_msg2_5,Stop that!,- Hold på med det!
+mission_finalboss_msg2_6,Uh oh.,"Åh, åh."
+mission_finalboss_fail,"Sorry, my office isn't open to the dead.","Beklager, kontoret mitt er ikke åpent for de døde."
+mission_finalboss_fail2,Running away scared are we? Ha ha ha ha.,- Er vi redd for å rømme?
+mission_finalboss_abort,Lame.,- Lamm.
+mission_finalboss_cheat,No cheating!,Ingen bedrager!
+challenges_title,Challenge Missions:,Utfordringstjenester:
+challenges_secondtitle,Previous Challenge:,Tidligere utfordring:
+challenges_asteroid,Asteroid Challenges,Asteroidutfordringer
+challenges_planet,Planet Challenges,Planeternes utfordringer
+challenges_star,Star Challenges,Stjerner utfordringer
+challenges_multistar,Multi-Star Challenges,Mange stjerner har utfordringer
+challenges_blackhole,Black Hole Challenges,Svarthulles utfordringer
+challenges_god,God Challenges,Gud utfordrer
+challenges_dark,???? Challenges,???? Utfordringer
+challenges_asteroid_lock,You need to have played as an asteroid first.,Du må ha spilt som en asteroid først.
+challenges_planet_lock,You need to have played as a planet first.,Du må ha spilt som en planet først.
+challenges_star_lock,You need to have played as a star first.,Du må ha spilt som en stjerne først.
+challenges_multistar_lock,You need to have played as a multi-star first.,Du må ha spilt som en multi-stjerne først.
+challenges_blackhole_lock,You need to have played as a black hole first.,Du må ha spilt som et svart hull først.
+challenges_god_lock,You need to unlock god options first.,Du må låse opp gud-alternativer først.
+challenges_dark_lock,You need to beat the story missions without god options first.,Du må slå historiemisijonene uten gudalternativer først.
+challenges_asteroid_title,Asteroid Challenges:,Asteroidutfordringer:
+challenges_planet_title,Planet Challenges:,Planeter utfordringer:
+challenges_star_title,Star Challenges:,Stjerneutfordringer:
+challenges_multistar_title,Multi-Star Challenges:,Multi-Star utfordringer:
+challenges_blackhole_title,Black Hole Challenges:,Svart hull utfordringer:
+challenges_god_title,God Challenges:,Gud utfordrer:
+challenges_dark_title,Dark Matter Challenges:,Dunkle Matter-utfordringer:
+challenges_description,Challenges are special scenarios with custom starting systems. \nYou will respawn back as your original system when done. \nGod Options will be ignored.,"Utfordringer er spesielle scenarioer med egne startsystemer. \nNår du er ferdig, vender du tilbake til det opprinnelige systemet. \nGudeinnstillinger ignoreres."
+challenges_easy,Easy:,Lettelig:
+challenges_medium,Medium:,Middel:
+challenges_hard,Hard:,Hård:
+challenges_best,Best:,Det beste:
+challenges_incomplete,Incomplete,Ufullført
+challenges_popup,\nAre you sure you want to start this challenge?,\nEr du sikker på at du vil starte denne utfordringen?
+challenges_alreadyinmission,You are already playing a mission! \nFinish or abort it first! (See 'Controls').,"Du spiller allerede en oppgave! \nfullfør eller avbryt først! (se ""Kontroller"")."
+challenges_denied,Cannot play challenge missions at this time.,Jeg kan ikke spille utfordringsoppdrag nå.
+challenges_triedtosetphysicspopup,Cannot adjust god options during a Challenge Mission.,Kan ikke justere gud valg under en utfordring Mission.
+challenges_newhighscore,New High Score!,Ny høy score!
+challenges_latestscore,Latest Score:,Nyeste score:
+challenges_latestfail,Fail,Mislykkes
+challenges_abort,Challenge mission aborted. \nRespawning to original player state.,Utfordringsoppdraget avbrutt. \nTilbake til den opprinnelige spillerstaten.
+challenges_respawn,Manual respawn activated. \nChallenge mission aborted.,Manuell gjenoppstart aktiveret. \nUtfordringsoppdraget avbrutt.
+challenges_destroyed,Player destroyed. Mission failed.,"Spilleren er ødelagt, misjonen mislyktes."
+challenges_controlchange,No cheating! Stay as the object you started as.,Fortsett å være det du begynte med.
+challenges_pass,Challenge mission passed!,Utfordringsoppdraget er overstått!
+challenge_units_hits,Hits,Hits
+challenge_units_stolen,Stolen,Stjalt
+challenge_units_time,Time,Tiden
+challenge_units_timeleft,Time Left,Tiden er igjen
+challenge_units_kills,Kills,Døder
+challenge_units_damage,Damage,Skader
+challenge_units_collisions,Collisions,Kollisjoner
+challenge_units_points,Points,Poeng
+challenge_cantleavecircle,You can't leave the circle! Mission failed.,Du kan ikke forlate sirkelen.
+challenge_concertencore_name,Concert Encore,Koncert Enmore
+challenge_concertencore_description,The fans demand an encore! Try and take as few hits as possible!,"Fanene krever et bis, prøv å ta så få hits som mulig!"
+challenge_concertencore_unlock,Beat the story mission 'Concert' to unlock this challenge!,Slå opp historie oppgave 'Concert' for å låse opp denne utfordringen!
+challenge_planetsurvival_name,Planet Survival,Planetenes overlevelse
+challenge_planetsurvival_description,Get as many nomad kills as you can in 60 seconds!,Få så mange nomader du kan drepe på 60 sekunder!
+challenge_stayyoung_name,Stay Young,Fortsett å være ung
+challenge_stayyoung_description,Don't grow into a planet for as long as possible! \nDon't leave the circle!,Ikke bli en planet så lenge som mulig! \nIkke forlate sirkelen!
+challenge_planetstealer_name,Planet Stealer,Planet Stealer
+challenge_planetstealer_description,"Explore and steal as many planets as you can from other stars. \nAs soon as you lose a stolen planet, challenge over. \nNo collision damage.","Utforsk og stjål så mange planeter som mulig fra andre stjerner. \nSå snart du mister en stjålet planet, utfordr over. \nIngen kollisjonsskader."
+challenge_getawayagain_name,Getaway Again,Gjev igjen
+challenge_getawayagain_description,Getaway time again! Try to take as little damage as possible!,Forsøk å ta så lite skade som mulig!
+challenge_getawayagain_unlock,Beat the story mission 'Heist' to unlock this challenge!,Slå opp historie oppdraget 'Heist' for å låse opp denne utfordringen!
+challenge_darkdodger_name,Dark Dodger,Dark Dodger
+challenge_darkdodger_description,Avoid the dark matter asteroids for as long as possible. \nDon't leave the circle!,Unngå mørk materie asteroider så lenge som mulig. \nIkke forlate sirkelen!
+challenge_atom_name,Atom,Atom
+challenge_atom_description,Knock the red planets out of the circle. \nKeep the blue planets in the circle. \nNo collision damage.,Slå de røde planetene ut av sirkelen. \nHold de blå planetene i sirkelen. \nIngen kollisjonsskader.
+challenge_atom_fail,Don't let the blue planet out of the circle!,Ikke la den blå planeten ut av sirkelen!
+challenge_slingshot_name,Slingshot,Slingshot
+challenge_slingshot_description,Travel outwards through a sea of black holes.,Reise utover gjennom et hav av svarte hull.
+challenge_starduel_name,Chaos Duel,Kaos Duell
+challenge_starduel_description,A duel of epic proportions. \nDestroy the opposing system in the fastest possible time.,En duel av episke proportioner. \nØdelsk motstanderens system så raskt som mulig.
+challenge_geometry_name,Zombie Geometry,Zombie geometri
+challenge_geometry_description,Survive as long as you can.,Overlev så lenge du kan.
+challenge_snowfight_name,Snowball Fight,Snekkballkamp
+challenge_snowfight_description,Gain a point by hitting the enemy star with an ice planet. \nLose a point if you get hit by an ice planet! \nFinishes when either star loses all their planets.,Få et poeng ved å treffe fiendens stjerne med en isplanet. \nMist et poeng hvis du blir truffet av en isplanet! \nDet slutter når en av stjernene mister alle planetene sine.
+challenge_snowfight_run,Don't run away!,Ikke løp unna!
+challenge_snowfight_destroy,That's just not sporting now is it.,Det er bare ikke sportig nå er det.
+objective_supremacy_name,Supremacy,Overherlighet
+objective_supremacy_description,As a star have an orbiting life planet with 100 kills.,Som en stjerne har en liv planet som går rundt med 100 drap.
+objective_asteroidnursery_name,Asteroid Nursery,Asteroid barnehage
+objective_asteroidnursery_description,Have 15 asteroid moons around your planet.,Ha 15 asteroid måner rundt planeten din.
+objective_bigcrunch_name,Big Crunch,Big Crunch
+objective_bigcrunch_description,Grow so large you absorb the whole universe.,Vekster så stor at du absorberer hele universet.
+objective_betrayal_name,Betrayal,Forræderi
+objective_betrayal_description,Grow to a black hole from a multi star system.,Vekst til et svart hull fra et multi-stjernesystem.
+objective_entity_name,The Entity,Den enhet
+objective_entity_description,What is the entity?,Hva er enheten?
+objective_superclock_name,Super Clock,Superklok
+objective_superclock_description,Get 10 planets in your system orbiting clockwise.,Få 10 planeter i systemet ditt som går i kretsveien i klokkeslett.
+objective_overcrowding_name,Overcrowding,Overbefolkning
+objective_overcrowding_description,Get the maximum possible life in your system.,Få maksimalt mulig liv i systemet ditt.
+objective_elite_name,Elite,Elite
+objective_elite_description,Make a 6 star system.,Gjør et seksstjernersystem.
+objective_speedcycle_name,Speed Cycle,Hastecyklus
+objective_speedcycle_description,Go from Big Bang to Big Crunch in under 20 minutes. No god options or respawning in a menu.,Gå fra Big Bang til Big Crunch på under 20 minutter.
+objective_flyingblind_name,Flying Blind,Flyende blind
+objective_flyingblind_description,Go from a brand new black hole to Big Crunch without dying or respawning. No god options.,Gå fra et helt nytt svart hull til Big Crunch uten å dø eller reappear.
+objective_gentle_name,Gentle But Firm,Mildt men fast
+objective_gentle_description,"Complete the 2nd part of the ""Fine Art"" mission without dying and without evolved life on your planet or god options.","Fullfør den andre delen av ""Fine Art"" -misjonen uten å dø og uten evolusjonert liv på planeten din eller guder."
+objective_ninja_name,Ninja,Ninja
+objective_ninja_description,"Complete each of the ""Assassin"" mission parts without dying and no god options.","Fullfør hver av ""Assassin"" misjonsdelene uten å dø og ingen gudalternativer."
+objective_igotthis_name,I Got This,Jeg klarer det
+objective_igotthis_description,"Kill all the attacking ships in the first part of the ""Heist"" mission before completing it. No god options.","Dø alle de angriperne i første del av ""Heist"" før du fullfører det."
+objective_hoboStar_name,Hobo Star,Hobo Star
+objective_hoboStar_description,"Start the 3rd part of the ""Duel"" mission as a single star, no planets, no god options and beat it in under 3 minutes.","Start den tredje delen av ""Duel"" -oppdraget som en enkelt stjerne, ingen planeter, ingen guder alternativer og slå den på under 3 minutter."
+objective_imlate_name,I'm Late!,Jeg er sent!
+objective_imlate_description,"Complete the first part of the ""Concert"" mission in under 1 minute and with no god options.","Fullfør første del av ""Concert"" oppdraget på under 1 minutt og uten gudvalg."
+objective_phantom_name,Planetary Soloist,Planetary Soloist
+objective_phantom_description,"Complete the second part of the ""Concert"" mission with no evolved life on your planet and with no god options.","Fullfør den andre delen av ""Concert""-misjonen uten evolusjonert liv på planeten din og uten gudalternativer."
+objective_kitties_name,Why did you kill me?,Hvorfor drepte du meg?
+objective_kitties_description,Why?,- Hvorfor?
+objective_lost_name,Get Lost,Gå bort
+objective_lost_description,Get Lost.,Gå bort.
+objective_grindstar_name,Grind Star,Grind Star
+objective_grindstar_description,Make a 40 star system.,Gjør et 40-stjernersystem.
+objective_idontsuck_name,"Dude, I Don't Suck!",- Jeg er ikke slit!
+objective_idontsuck_description,Beat all the missions without using God options.,Slå alle oppdragene uten å bruke Gud alternativer.
+objective_darkchampion_name,Dark Champion,Mørkkampanjen
+objective_darkchampion_description,Beat the final boss as a dark matter star. No god options.,Slå den siste sjefen som en mørk materie stjerne.
+objective_masterthief_name,Master Thief,Statsstyv
+objective_masterthief_description,"Steal 10 planets on the ""Planet Stealer"" challenge mission.","Stjele 10 planeter på ""Planet Stealer"" utfordringsoppgaven."
+objective_challengenovice_name,Challenge Novice,Utfordring nybegynnere
+objective_challengenovice_description,Complete every challenge mission with any score.,Fullfør hver utfordringsoppgave med noe poeng.
+objective_challengepro_name,Challenge Pro,Utfordring Pro
+objective_challengepro_description,Complete every challenge mission with a hard level score.,Fullfør hver utfordringsoppgave med et hard level score.
+objective_snowfight_name,Snowflake Star,Snøfnuggstjerne
+objective_snowfight_description,"Get 4 points in the star challenge mission ""Snowball Fight"".","Få 4 poeng i stjernedrevningen ""Snowball Fight""."
+stat_time_name,Play Time,Spilletid
+stat_traveldistance_name,Distance Travelled,Avstandene som er reist
+stat_asteroidsdestroyed_name,Asteroids Destroyed,Asteroider ødelegges
+stat_planetsdestroyed_name,Planets Destroyed,Planeter som ble ødelagt
+stat_starsdestroyed_name,Stars Destroyed,Stjerner som er ødelagt
+stat_shipsdestroyedbyyourlife_name,Ships Destroyed by Your Life,Skiper som blir ødelagt av livet ditt
+stat_mostasteroidsaroundplanet_name,Most Asteroids Around your Planet,De fleste asteroider rundt planeten din
+stat_fastestspeedcycle_name,Fastest Speed Cycle Time,Den raskeste syklustiden
+stat_largestMultiStarSystem_name,Largest Multi-Star System,Det største flerstjernene

@@ -1,0 +1,34 @@
+[
+  {
+    "File": "Power.dll",
+    "OriginalSHA256": "EA7FECCA8E8A1274040E113504D134623825A858227A25AEC84B5CCEF664A8F8",
+    "PatchedSHA256": "7FAF9CE6B8410CBA791E98EAC13C9617D0D50265CE0210AE804556B89259EDFB",
+    "Changes": [
+      {
+        "Offset": 110499,
+        "Before": "6F6C03000A",
+        "After": "6F4600000A",
+        "Method": "TrySetLanguageFromTwoLetterName"
+      }
+    ]
+  },
+  {
+    "File": "Solar2.Core.dll",
+    "OriginalSHA256": "A20108EEEC43E20A4018CF5A6AAFFBBAF02A941946BDD75F536B651F4A6FC396",
+    "PatchedSHA256": "2A60193B29EF9AFA4A8F6BC58DCEA1198591E2727A020D2EDED43D16BF046A2B",
+    "Changes": [
+      {
+        "Offset": 259963,
+        "Before": "6FC804000A",
+        "After": "6FB201000A",
+        "Method": "LoadContent"
+      },
+      {
+        "Offset": 261498,
+        "Before": "6FC804000A",
+        "After": "6FB201000A",
+        "Method": "ApplySettingsAndDuck"
+      }
+    ]
+  }
+]

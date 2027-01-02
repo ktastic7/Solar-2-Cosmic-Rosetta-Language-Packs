@@ -17,7 +17,7 @@ GitHub's read-only **Validate translations** workflow runs the same commands on 
 
 ## Build direct text packs
 
-Direct modes: all text-only packs listed as `direct` in the source registry (23 packs). Example, assuming Portuguese is currently v002:
+Direct modes: all text-only packs listed as `direct` in the source registry (31 packs). Example, assuming Portuguese is currently v002:
 
 ```sh
 python tools/rosetta.py build --locale pt-BR --version v003 --output dist
@@ -27,7 +27,7 @@ Use the version in `source-registry.json` to choose a strictly newer explicit v#
 
 ## Offline builds for font packs
 
-All twelve font-replacing packs need specialized preparation. See the source registry for each build mode. Do **not** copy logical Arabic, Persian, Urdu, Bengali, Hindi or Gujarati directly into the installed language file. Their prepared payloads require four generated Venus XNB files:
+All thirteen font-replacing packs need specialized preparation. See the source registry for each build mode. Do **not** copy logical Arabic, Persian, Urdu, Bengali, Hindi or Gujarati directly into the installed language file. Their prepared payloads require four generated Venus XNB files:
 
 - Arabic: logical text is transformed to shaped visual-order text with Windows ICU; original glyphs remain and required Arabic forms are added.
 - Bengali: whole shaped words are assigned private-use codepoints using a generated word atlas; the word map must decode back to the current logical source.
@@ -110,7 +110,7 @@ Do not distribute the local game archive, baseline raw file, worker temporary DL
 5. Create a new **draft** GitHub Release under a new collection version tag (for example `v0.3.0`), attach the verified ZIPs and checksum manifest as release assets, then publish manually after review. Use the ASCII archive prefixes in source-registry.json and the native labels in language-registry.json when attaching ZIP assets. Set each GitHub asset label with the release asset API. Keep prior published release assets and history unchanged after this naming migration. Do not put generated ZIPs back into the source tree.
 6. Verify the public download links, ZIP manifests and checksums; confirm the published metadata and source match the new release. Never automate publication from pull requests.
 
-The [release naming map](../RELEASE-NAMES.md) records the v0.1.0 and v0.2.0 renames and historical repository paths. Release manifests and checksums refer to the current release asset names. For an archived repository ZIP, use the manifest’s repository_archive field to locate the unchanged file.
+The [release naming map](../RELEASE-NAMES.md) records the v0.1.0 and v0.2.0 renames and historical repository paths. Release manifests and checksums refer to the current release asset names. For an archived repository ZIP, use the manifest’s repository_archive field to locate the unchanged file. For release-only packages, download or build the exact release assets into a clean directory and run `python tools/verify-release-archive.py v0.4.0 --assets-dir dist` to verify the manifest, SHA-256 list, asset names, ZIP integrity, and exact members. This also rejects a selector script or auxiliary selector ZIP in the pack release.
 
 These tools do not create tags, push commits, publish releases, or upload files. Keep `dist/`, `local-worker/` and Python caches untracked.
 
@@ -121,3 +121,28 @@ These tools do not create tags, push commits, publish releases, or upload files.
 - `indic-word-atlas`: Hindi and Gujarati use the same word-atlas workflow as Bengali with the language-specific script range (Hindi `[\u0900-\u097F\u200C\u200D]+`; Gujarati `[\u0964\u0965\u0A80-\u0AFF\u200C\u200D]+`). The Python validator checks that all PUA glyphs decode exactly to the logical source, and rejects unused or missing map entries. Verify font coverage, rendering and licensing before attesting.
 
 Existing v0.3.0 ZIPs are rewrapped worker payloads with bilingual instructions, not regenerated Windows fonts. Game members are byte-identical to the intake. New releases are release assets only; historical repository ZIP paths are retained.
+
+
+## Additional v0.4.0 modes
+
+**Regional languages:** `pt-PT` and `es-ES` use their exact mixed-case regional game codes and direct text-mode packaging. The legacy `pt` and `es` packs retain their existing files and compatibility. The separate [regional selector component](../regional-selector/) is repository source only; it is **never included** in a language ZIP or a standalone release asset. It is experimental, game-version-dependent, and requires separate review and backup/restore testing on a trusted local installation. The regional ZIPs contain only one text file and the two installation documents; the selector cannot be installed automatically by the pack builder.
+
+**Thai:** `thai-word-atlas` uses the same logical/decode verification contract as other word-atlas modes, with the Thai script range. Keep the current 569-row logical source and a locally prepared output directory containing:
+
+- `Content/Languages/strung.th.txt` encoded with private-use glyphs, not raw Thai script;
+- four matching `Content/Fonts/Venus_{10,12,14,30}.xnb` files;
+- `word-map.json` mapping unique PUA codepoints to Thai spans;
+- four matching `Venus_{10,12,14,30}.glyphs.txt` glyph inventories exported by the local worker.
+
+The Python gate verifies the entire decoded translation, absence of missing/unused or duplicate map entries, all four XNB headers/file lengths, and that each glyph inventory covers every encoded character. The evidence hashes are included in the maintainer attestation and checked again at build time. The glyph lists are worker-supplied evidence, not independent proof of internal rendering or atlas correctness. The worker's atlas generation and game-loader/display/restore tests remain separate; use a trusted, locally supplied preparation workflow, never download or redistribute game binaries. The current v0.4.0 candidate reuses the verified incoming Thai font assets, not regenerated Windows output.
+
+Example:
+
+```powershell
+python tools/rosetta.py export-worker --locale th --output local-worker/th-source
+# Local Thai worker creates the fully verified payload and map/inventories under local-worker/th-package.
+python tools/rosetta.py attest-prepared --locale th --prepared local-worker/th-package --confirm-worker-verification
+python tools/rosetta.py build --locale th --version v002 --output dist --prepared local-worker/th-package
+```
+
+All Thai evidence stays outside the ZIP; only the four XNBs, encoded language text, and two installation documents are packaged.

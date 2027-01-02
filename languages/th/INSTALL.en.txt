@@ -1,0 +1,20 @@
+Solar 2: Cosmic Rosetta — Thai v001
+Installation instructions (English)
+
+Unofficial community preview for an existing Solar 2 installation, not a standalone game. These translated strings passed structural checks. The matching Thai glyph map and fonts were checked. Comprehensive native-speaker, visual in-game, all-platform and all multi-pack combination testing remain outstanding.
+
+Install
+1. Close Solar 2. Back up Documents/My Games/Solar2/config.txt (the Documents folder may be redirected) and any existing Content/Languages/strung.th.txt. Back up all four original Venus font files before copying the pack.
+2. Extract the ZIP to a temporary folder. Merge its Content folder with the game folder's existing Content next to Solar2.exe. Keep Content/Languages/strung.en.txt and the exact filename strung.th.txt.
+3. Add th to the existing AvailableLanguages line in config.txt. Retain en and other compatible codes; separate them with commas. Example: AvailableLanguages=en, fr, th. Do not add a second setting or duplicate codes.
+4. Start Solar 2, select Thai in the settings and apply. If necessary, close the game, set Language=th in config.txt, save and restart.
+
+Compatibility
+This pack replaces all four shared Content/Fonts/Venus_10.xnb, Venus_12.xnb, Venus_14.xnb and Venus_30.xnb. Back up the originals before merging Content. Install the matching text and all four fonts together. Never stack font-replacing packs; restore the original four files before switching to another font pack. Custom fonts can also affect text-only packs.
+
+Uninstall or switch
+Close the game, set Language=en (or another installed compatible language), and remove th from AvailableLanguages only if you no longer use it. Remove only Content/Languages/strung.th.txt or restore its backup. Keep en, other compatible codes and the English language file. Restore all four original Venus font files together before switching. Save the configuration and restart.
+
+Report mistranslations, missing glyphs and clipping on GitHub with package version, game version, OS and a screenshot if available. Native speakers and bilingual volunteers are welcome to contribute; no programming experience is required.
+
+Project: https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs

@@ -1,0 +1,570 @@
+key,english,translation
+menu_back,Back,Πίσω
+menu_okay,OK,ΟΚ
+menu_confirm,Confirm,Επιβεβαίωση
+menu_cancel,Cancel,Ακύρωση
+menu_complete,Complete,Ολοκληρώθηκε
+menu_incomplete,Incomplete,Ημιτελές
+menu_continue,Continue,Συνέχεια
+menu_exit,Exit,Έξοδος
+menu_applyandexit,Apply Settings and Exit,Εφαρμογή ρυθμίσεων και έξοδος
+menu_notdemo,Not available in demo.,Δεν είναι διαθέσιμο στη δοκιμαστική έκδοση.
+menu_start,Start,Έναρξη
+message_select,<Enter> -,<Enter> -
+message_cancel,<Esc> -,<Esc> -
+message_selectx,<A> -,<A> -
+message_cancelx,<B> -,<B> -
+message_selectt,Tap -,Πατήστε -
+message_cancelt,Tap -,Πατήστε -
+message_demosave,Progress cannot be saved in the demo version.,Η πρόοδος δεν αποθηκεύεται στη δοκιμαστική έκδοση.
+missions_timeremaining,Time Remaining:,Χρόνος που απομένει:
+missions_distancetravelled,Distance Travelled:,Διανυθείσα απόσταση:
+missions_timepopup_over,Mission Time:,Χρόνος αποστολής:
+missions_timepopup_under,{0} mins {1} secs,{0} λεπ {1} δευτ
+missions_speedcycle_over,Speed Cycle Time:,Χρόνος κύκλου ταχύτητας:
+missions_introcutscene,"If you wish to make an apple pie from scratch, \nyou must first invent the universe. \n                                                                   - Carl Sagan","Αν θέλετε να φτιάξετε μηλόπιτα από το μηδέν, \nπρέπει πρώτα να επινοήσετε το σύμπαν. \n- Καρλ Σαγκάν"
+missions_godmodeunlocked_1_1,God Options are now fully unlocked.,Οι θεϊκές επιλογές έχουν πλέον ξεκλειδωθεί πλήρως.
+missions_godmodeunlocked_1_2,God Options are now almost fully unlocked. \nTo unlock Dark Matter beat the game without god options!,"Οι θεϊκές επιλογές έχουν σχεδόν ξεκλειδωθεί πλήρως. \nΓια να ξεκλειδώσετε τη σκοτεινή ύλη, ολοκληρώστε το παιχνίδι χωρίς θεϊκές επιλογές!"
+missions_godmodeunlocked_2,Need something to do? Try to get all the achievements. \nSee how large you can grow a multi-star system! \nPlenty of Challenge Missions to beat!,Δεν έχετε κάτι να κάνετε; Προσπαθήστε να αποκτήσετε όλα τα επιτεύγματα. \nΔείτε πόσο μεγάλο μπορείτε να κάνετε ένα σύστημα πολλών άστρων! \nΥπάρχουν πολλές αποστολές πρόκλησης!
+missions_godmodeunlocked_2x,Need something to do? Try to get all the awards. Some are very tough. \nSee how large you can grow a multi-star system! \nPlenty of Challenge Missions to beat!,Δεν έχετε κάτι να κάνετε; Προσπαθήστε να αποκτήσετε όλα τα βραβεία. Μερικά είναι πολύ δύσκολα. \nΔείτε πόσο μεγάλο μπορείτε να κάνετε ένα σύστημα πολλών άστρων! \nΥπάρχουν πολλές αποστολές πρόκλησης!
+missions_godmodeunlocked_cheat,Try completing all the missions without god options! \nThen you'll unlock dark matter in the God Options menu.,Δοκιμάστε να ολοκληρώσετε όλες τις αποστολές χωρίς θεϊκές επιλογές! \nΈτσι θα ξεκλειδώσετε τη σκοτεινή ύλη στο μενού θεϊκών επιλογών.
+missions_godmodeunlocked_cheatbeaten,Dark Matter now unlocked in God Options.,Η σκοτεινή ύλη ξεκλειδώθηκε στις θεϊκές επιλογές.
+missions_bigcrunch,"You haven't finished you know, I still have tasks for you to do. \nDo you still want to be a god like me? Prove it. Beat my missions.","Δεν έχετε τελειώσει ακόμη, έχω κι άλλες αποστολές για εσάς. \nΘέλετε ακόμη να γίνετε θεός σαν εμένα; Αποδείξτε το. Νικήστε στις αποστολές μου."
+splash_pc,Press <ENTER> or <START>,Πατήστε <ENTER> ή <START>
+splash_xbox,Press <START>,Πατήστε <START>
+splash_tablet,Tap to START,Πατήστε για έναρξη
+splash_tabletdemo,Tap to START Demo,Πατήστε για έναρξη της δοκιμής
+safemode_message,"Safe Mode: \nIf the game crashed after the title screen, use safe mode. \nIt will reduce performance, but is otherwise is no different from normal mode.","Ασφαλής λειτουργία: \nΑν το παιχνίδι κατέρρευσε μετά την οθόνη τίτλου, χρησιμοποιήστε την ασφαλή λειτουργία. \nΜειώνει την απόδοση, αλλά κατά τα άλλα λειτουργεί όπως η κανονική."
+safemode_activate,Activate Safe Mode,Ενεργοποίηση ασφαλούς λειτουργίας
+safemode_deactivate,Deactivate Safe Mode,Απενεργοποίηση ασφαλούς λειτουργίας
+safemode_on,Safe Mode: On,Ασφαλής λειτουργία: ενεργή
+safemode_off,Safe Mode: Off,Ασφαλής λειτουργία: ανενεργή
+safemode_description,Game not working? Tap here,Δεν λειτουργεί το παιχνίδι; Πατήστε εδώ
+pause_return,Return To Game,Επιστροφή στο παιχνίδι
+pause_missions,Missions - Story,Αποστολές - Ιστορία
+pause_challenge,Missions - Challenges,Αποστολές - Προκλήσεις
+pause_savedsystems,Saved Systems,Αποθηκευμένα συστήματα
+pause_basicrespawn,Basic Respawn,Βασική επανεμφάνιση
+pause_objectives,Achievements,Επιτεύγματα
+pause_objectivesx,Awards,Βραβεία
+pause_purchase,Get Full Version,Απόκτηση πλήρους έκδοσης
+pause_controls,Controls,Χειριστήρια
+pause_physics,God Options,Θεϊκές επιλογές
+pause_options,Options,Επιλογές
+pause_exit,Save and Exit,Αποθήκευση και έξοδος
+pause_save,Save Progress,Αποθήκευση προόδου
+pause_stats,Stats:,Στατιστικά:
+pause_statstime,{0} hours {1} mins,{0} ώρες {1} λεπ
+pause_godon,God Options are Active,Οι θεϊκές επιλογές είναι ενεργές
+pause_darkon,Dark Matter is Active,Η σκοτεινή ύλη είναι ενεργή
+pause_credits1,Created and Developed by:,Δημιουργία και ανάπτυξη:
+pause_credits2,Music and Sounds by:,Μουσική και ήχοι:
+pause_cannotrespawn,Cannot respawn at this time.,Δεν μπορείτε να επανεμφανιστείτε τώρα.
+pause_areyousure,Are you sure you want to exit? \nYour current system will be saved.,Θέλετε σίγουρα να βγείτε; \nΤο τρέχον σύστημά σας θα αποθηκευτεί.
+pause_saveandexit,Save and Exit,Αποθήκευση και έξοδος
+pause_saveprogress,Progress has been saved. \nYou can now exit the game.,Η πρόοδος αποθηκεύτηκε. \nΜπορείτε να βγείτε από το παιχνίδι.
+pause_areyouxboxnoprofile,You need to sign back into your account on this controller to save. \nYou can either exit without saving or sign in.,Πρέπει να συνδεθείτε ξανά στον λογαριασμό σας με αυτό το χειριστήριο για αποθήκευση. \nΜπορείτε να βγείτε χωρίς αποθήκευση ή να συνδεθείτε.
+pause_exittrial,Progress is not saved during the demo version. \nAre you sure you want to exit?,Η πρόοδος δεν αποθηκεύεται στη δοκιμαστική έκδοση. \nΘέλετε σίγουρα να βγείτε;
+pause_savetrial,Progress is not saved during the demo version.,Η πρόοδος δεν αποθηκεύεται στη δοκιμαστική έκδοση.
+pause_exitnosave,Exit without Saving,Έξοδος χωρίς αποθήκευση
+pause_xboxtrialfail,You must be signed in to Xbox LIVE \nand be allowed to purchase games.,Πρέπει να είστε συνδεδεμένοι στο Xbox LIVE \nκαι να έχετε άδεια αγοράς παιχνιδιών.
+pause_xboxsignin,Sign In,Σύνδεση
+basicrespawn_title,Select an Object to respawn as:,Επιλέξτε αντικείμενο επανεμφάνισης:
+basicrespawn_needunlock,You must play as the object ingame to unlock it.,Πρέπει να παίξετε ως το αντικείμενο για να το ξεκλειδώσετε.
+controls_title,Controls:,Χειριστήρια:
+controls_movement,Movement:,Κίνηση:
+controls_absorb,Absorb Smallest Object:,Απορρόφηση μικρότερου αντικειμένου:
+controls_asteroid,Absorb All Asteroids:,Απορρόφηση όλων των αστεροειδών:
+controls_planet,Absorb Selected Planet:,Απορρόφηση επιλεγμένου πλανήτη:
+controls_toggleinterface,Toggle Interface:,Εμφάνιση ή απόκρυψη διεπαφής:
+controls_interfaceup,Cycle Interface Up:,Μετάβαση πάνω στη διεπαφή:
+controls_interfacedown,Cycle Interface Down:,Μετάβαση κάτω στη διεπαφή:
+controls_abort,Abort Mission:,Εγκατάλειψη αποστολής:
+options_title,Options:,Επιλογές:
+options_fullscreen,Fullscreen,Πλήρης οθόνη
+options_windowed,Windowed,Παράθυρο
+options_borderless,Borderless Windowed,Παράθυρο χωρίς περίγραμμα
+options_resolution,Resolution,Ανάλυση
+options_displaymode,Display Mode,Λειτουργία προβολής
+options_musicvolume,Music Volume,Ένταση μουσικής
+options_soundvolume,Effects Volume,Ένταση εφέ
+options_rumble,Controller Rumble,Δόνηση χειριστηρίου
+options_language,Language,Γλώσσα
+options_tutorials,Reset Tutorials,Επαναφορά εκμάθησης
+options_clearall,Clear All Data,Διαγραφή όλων των δεδομένων
+options_clearmissions,Clear All Story Mission Progress,Διαγραφή προόδου όλων των αποστολών ιστορίας
+options_god,Special Options,Ειδικές επιλογές
+options_relative,Virtual Gamepad,Εικονικό χειριστήριο
+options_orientation,Orientation,Προσανατολισμός
+options_scaling,Interface Scaling,Κλίμακα διεπαφής
+options_rumble1,On,Ενεργό
+options_rumble2,Off,Ανενεργό
+options_relative0,None,Κανένα
+options_relative1,Left,Αριστερά
+options_relative2,Right,Δεξιά
+options_resolution_description,Automatic will set the resolution to your current monitor resolution. \nThis is the recommended setting unless you are having performance issues.,"Η αυτόματη ρύθμιση ορίζει την ανάλυση στην τρέχουσα ανάλυση της οθόνης. \nΣυνιστάται, εκτός αν υπάρχουν προβλήματα απόδοσης."
+options_displaymode_description,,
+options_musicvolume_description,,
+options_soundvolume_description,,
+options_rumble_description,,
+options_language_description,Choose from currently installed languages. \nYou may need to save and exit then restart the game.,"Επιλέξτε από τις εγκατεστημένες γλώσσες. \nΊσως χρειαστεί να αποθηκεύσετε, να βγείτε και να επανεκκινήσετε το παιχνίδι."
+options_tutorials_description,Select this option if you want to replay all of the ingame tutorials.,Επιλέξτε αυτή την επιλογή αν θέλετε να επαναλάβετε όλα τα εγχειρίδια του παιχνιδιού.
+options_clearall_description,Clear all of the saved game data and restarts the game.,Διαγράψτε όλα τα αποθηκευμένα δεδομένα παιχνιδιού και ξεκινήστε ξανά το παιχνίδι.
+options_clearmissions_description,Clears all progress on story missions. This does not clear things unlocked through missions.,Αυτό δεν ξεκαθαρίζει τα πράγματα που ξεκλειδώνονται μέσω αποστολών.
+options_god_description,,
+options_scaling_description,,
+options_relative_description,Use a virtual gamepad instead of touch anywhere. \nSee controls for more instructions.,Χρησιμοποιήστε εικονικό χειριστήριο αντί να αγγίζετε την οθόνη. \nΔείτε τα χειριστήρια για περισσότερες οδηγίες.
+options_clearareyousure,Are you sure you want to clear all game data? \nIt will be like you just started playing.,Είσαι σίγουρος ότι θέλεις να καθαρίσεις όλα τα δεδομένα του παιχνιδιού; \nΘα είναι σαν να έχεις αρχίσει να παίζεις.
+options_clearmissionsareyousure,Are you sure you want to clear all mission progress? \nThis will not clear anything unlocked through missions.,Είσαι σίγουρος ότι θέλεις να καθαρίσεις όλες τις προόδους της αποστολής; \nΑυτό δεν θα καθαρίσει τίποτα ανοιχτό μέσω αποστολών.
+options_cleartutorialsareyousure,Are you sure you want to reset the tutorials?,Είσαι σίγουρος ότι θέλεις να επαναφέρουμε τα μαθήματα;
+options_orientation_description,Set the Landscape Orientation,Καθορίστε το Τόπο Επικεφαλής
+options_orientation0,Sensor,Αισθητήρας
+options_orientation1,Forced Left,Αναγκάζεται να αριστεράσει
+options_orientation2,Forced Right,Δωρεάν Δυναμία
+god_title,Special Options:,Ειδικές επιλογές:
+god_physics,God Options:,Θεϊκές επιλογές:
+god_gravfactor,Gravity Factor,Συντελεστής βαρύτητας
+god_collisiondamage,Collision Damage Factor,Συντελεστής ζημιάς σύγκρουσης
+god_playerspeed,Player Speed Factor,Συντελεστής ταχύτητας παίκτη
+god_lifebuild,Life Build Time Factor,Συντελεστής χρόνου κατασκευής ζωής
+god_lifeships,Life Extra Ships,Επιπλέον σκάφη ζωής
+god_lifeturrets,Life Extra Turrets,Επιπλέον πυργίσκοι ζωής
+god_shipspeed,Ships Speed Factor,Συντελεστής ταχύτητας σκαφών
+god_clearboss,Clear Boss Mission Progress,Διαγραφή προόδου αποστολής αρχηγού
+god_starcolor,Star Color Mode,Λειτουργία χρώματος άστρων
+god_spawnmode,Instant Spawn Menu,Μενού άμεσης δημιουργίας
+god_actionmode,Action Mode,Λειτουργία δράσης
+god_darkmatter,Dark Matter,Σκοτεινή ύλη
+god_default,Reset to Default,Επαναφορά προεπιλογών
+god_unlock,Unlocks when you first reach {0} % story mission completion.,Ανοίγει όταν φτάσεις για πρώτη φορά {0} % ολοκλήρωση αποστολής ιστορίας.
+god_unlock2,Unlocks when you complete all story missions.,Ανοίγει όταν ολοκληρώσεις όλες τις αποστολές.
+god_unlock3,Unlocks when you complete all story missions with no cheating.,Ανοίγει όταν ολοκληρώσεις όλες τις αποστολές χωρίς απάτη.
+god_gravfactor_description,Gravity Multiplier Factor. \n1 is normal gravity. 2 is double strength gravity. Negative values will repel instead of attract.,"Πολλαπλασιαστής βαρύτητας. \nΤο 1 είναι η κανονική βαρύτητα, το 2 η διπλάσια. Οι αρνητικές τιμές απωθούν αντί να έλκουν."
+god_collisiondamage_description,Collision Damage Multiplier Factor. \n1 is normal damage. 2 is double damage in collisions. 0 is no damage during collisions.,- Γενικό παράγοντα βλάβης από σύγκρουση. \n1 είναι κανονική ζημιά. 2 είναι διπλή ζημιά σε σύγκρουση. 0 είναι καμία ζημιά κατά τη διάρκεια σύγκρουσης.
+god_playerspeed_description,Player Speed Multiplier Factor. \n1 is normal player speed. 2 is double player speed.,Παίκτης Γρήγορος Πολλαπλασιαστής. \n1 είναι κανονική ταχύτητα του παίκτη. 2 είναι ταχύτητα διπλού παίκτη.
+god_lifebuild_description,Life Build Time Multiplier Factor. \n1 is normal build time. 0 is no build times (instant).,"Πολλαπλασιαστής χρόνου κατασκευής ζωής. \nΤο 1 είναι ο κανονικός χρόνος, το 0 σημαίνει άμεση κατασκευή."
+god_lifeships_description,Extra Ship Slots. \nAllows life to build extra ships.,Επιπλέον θέσεις σκαφών. \nΕπιτρέπει στη ζωή να κατασκευάζει επιπλέον σκάφη.
+god_lifeturrets_description,Extra Turret Slots. \nAllows life to build extra turrets.,Επιπλέον θέσεις πυργίσκων. \nΕπιτρέπει στη ζωή να κατασκευάζει επιπλέον πυργίσκους.
+god_shipspeed_description,Ship Speed Factor. \n1 is normal speed. 2 is double speed.,Γρήγορος παράγοντας πλοίου. \n1 είναι κανονική ταχύτητα. 2 είναι διπλή ταχύτητα.
+god_clearboss_description,Clear progress on the boss mission so you can replay it.,"Καθαρή πρόοδος στην αποστολή του αφεντικού, ώστε να μπορείτε να την επαναλάβετε."
+god_default_description,Resets all the variables to their default state.,Αναπροσαρμόζει όλες τις μεταβλητές στην προεπιλεγμένη κατάσταση.
+god_starcolor_description,Graphical options for stars.,Επικοινωνίες για αστέρια.
+god_spawnmode_description,Activate the spawn buttons. Use {0} to cycle through the options. \nUse:{1} and Left Click to spawn.,Ενεργοποιήστε τα κουμπιά δημιουργίας. Χρησιμοποιήστε το {0} για εναλλαγή επιλογών. \nΧρησιμοποιήστε το {1} και αριστερό κλικ για δημιουργία αντικειμένων.
+god_spawnmode_descriptiont,"Activate the spawn buttons. \nWith ""Shoot At"" and ""Place At"" use double tap. \nIf the menu overlaps with the virtual gamepad reduce interface scaling in options.","Ενεργοποιήστε τα κουμπιά δημιουργίας. \nΜε «Πυροβολισμός προς» και «Τοποθέτηση σε» πατήστε δύο φορές. \nΑν το μενού επικαλύπτει το εικονικό χειριστήριο, μειώστε την κλίμακα της διεπαφής στις επιλογές."
+god_darkmatter_description,Select to respawn as a dark matter asteroid and enter a dangerous new universe.,Επιλέξτε να αναπαραγείστε ως αστεροειδής σκοτεινής ύλης και να εισέλθετε σε ένα επικίνδυνο νέο σύμπαν.
+god_actionmode_description,'Absorb' is normal action. \n'Shoot Outwards' shoots orbiting things when absorb pressed.,Η «Απορρόφηση» είναι η κανονική ενέργεια. \nΗ «Βολή προς τα έξω» εκτοξεύει τα αντικείμενα σε τροχιά όταν πατάτε απορρόφηση.
+god_defaultareyousure,Are you sure you want to reset all the values?,Είσαι σίγουρος ότι θέλεις να επαναφέρετε όλες τις τιμές;
+god_darkmatterareyousure,Are you sure you want to spawn as a dark matter asteroid? \nYou will lose your current system.,Είσαι σίγουρος ότι θέλεις να γεννηθείς ως αστεροειδής σκοτεινής ύλης; \nΘα χάσετε το σημερινό σας σύστημα.
+god_clearbossareyousure,Are you sure you want to clear progress on the boss mission? \nGod mode will remain unlocked.,Θέλετε σίγουρα να διαγράψετε την πρόοδο της αποστολής αρχηγού; \nΗ λειτουργία θεού θα παραμείνει ξεκλειδωμένη.
+god_starcolor0,Normal,- Κανονικά
+god_starcolor1,Cycling Slow,Το ποδήλατο αργά
+god_starcolor2,Cycling Fast,Γρήγορα Καδηλασία
+god_starcolor3,On Speed,Με την ταχύτητα
+god_spawnmode0,Off,- Ασχολείστε
+god_spawnmode1,Nearby,Πλησιάζει
+god_spawnmode2,Shoot,Πυροβολήστε
+god_spawnmode3,Place At,Τοποθεσία
+god_spawnmode4,Shoot At,Πυροβολήστε
+god_spawntitle0,None,Κανένας
+god_spawntitle1,Asteroid,Αστεροειδής
+god_spawntitle2,Dark Matter,Σκοτεινή ύλη
+god_spawntitle3,Planet,Πλανήτης
+god_spawntitle4,Star,Άστρο
+god_spawntitle5,Black Hole,Μαύρη τρύπα
+god_actionmode0,Absorb,Απορρόφηση
+god_actionmode1,Shoot Outwards,Πυροβολήστε προς τα έξω
+objectivesscreen_instructions,Achievements are passive and can be completed in your own time.,Τα επιτεύγματα είναι παθητικά και μπορούν να ολοκληρωθούν με τον δικό σας χρόνο.
+objectivesscreen_instructionsx,Awards are passive and can be completed in your own time.,Τα βραβεία είναι παθητικά και μπορούν να ολοκληρωθούν με τον δικό σας χρόνο.
+slots_title,Saved Systems:,Στήρες:
+slots_description,You can save your current system and respawn later. \nYour current system is saved and loaded automatically when you quit and reload the game.,Μπορείτε να αποθηκεύσετε το τρέχον σύστημα και να επανεμφανιστείτε με αυτό αργότερα. \nΤο σύστημα αποθηκεύεται και φορτώνεται αυτόματα όταν βγαίνετε και ανοίγετε ξανά το παιχνίδι.
+slots_empty,Empty,Χωρίς
+slots_planet,Planet,Πλανήτης
+slots_planets,Planets,Πλανήτες
+slots_stars,Stars,Αστέρια
+slots_asteroid,Asteroid,Αστεροειδές
+slots_asteroids,Asteroids,Αστεροειδείς
+slots_savecurrent,Save Current System,Κράτησε το Σύστημα Σήμερα
+slots_respawn,Respawn as this System,Αναπαραγωγή ως αυτό το σύστημα
+slots_nosystemtosave,You have no system to save!,Δεν έχεις σύστημα να σώσεις!
+slots_override,Are you sure you want to override this slot? \nYou can't undo this change.,Θέλετε σίγουρα να αντικαταστήσετε αυτή τη θέση αποθήκευσης; \nΗ αλλαγή δεν αναιρείται.
+slots_loadempty,You need to save a system into this slot first!,Πρέπει να βάλεις ένα σύστημα σε αυτό το κενό πρώτα!
+slots_challenge,You cannot save a system during a challenge mission!,Δεν μπορείς να σώσεις ένα σύστημα κατά τη διάρκεια μιας αποστολής πρόκλησης!
+missionscreen_title,Story Missions Progress:,Η εξέλιξη των αποστολών:
+missionscreen_description,Play missions by following mission arrows ingame (turn on the interface). \nSelect a completed mission here to replay it. \nComplete without God Options for green completion!,Παίξτε τις αποστολές ακολουθώντας τα βέλη στο παιχνίδι (ενεργοποιήστε τη διεπαφή). \nΕπιλέξτε μια ολοκληρωμένη αποστολή για να την ξαναπαίξετε. \nΟλοκληρώστε την χωρίς θεϊκές επιλογές για πράσινη ένδειξη!
+missionscreen_asteroid_title,Asteroid,Αστεροειδές
+missionscreen_planet_title,Planet,Πλανήτης
+missionscreen_star_title,Star,Αστέρι
+missionscreen_asteroidtree1,Assassin,Ασφαλέας
+missionscreen_asteroidtree2,Fun and Games,Διασκέδαση και παιχνίδια
+missionscreen_asteroidtree3,Extinction,Η εξαφάνιση
+missionscreen_asteroidtree4,Best Friend,Ο καλύτερος φίλος
+missionscreen_planettree1,Nomad Love,Ο Nomad Love
+missionscreen_planettree2,Experiment,Εξετάσεις
+missionscreen_planettree3,Fine Art,Καλλιτεχνική τέχνη
+missionscreen_planettree4,Concert,Κόρκερ
+missionscreen_startree1,Duel,Δύναμη
+missionscreen_startree2,Invaders,Επιδρομείς
+missionscreen_startree3,Brethren,Αδελφοί
+missionscreen_startree4,Heist,Κλέφτη
+missionscreen_areyousure,Are you sure you want to clear progress for this mission?,Είσαι σίγουρος ότι θέλεις να καθαρίσεις την πρόοδο για αυτή την αποστολή;
+missionscreen_wrongbody1,You have to be playing as an asteroid first!,Πρέπει να παίξεις ως αστεροειδής πρώτα!
+missionscreen_wrongbody2,You have to be playing as a planet first!,Πρέπει να παίξεις σαν πλανήτης πρώτα!
+missionscreen_wrongbody3,You have to be playing as a star first!,Πρέπει να παίξεις πρωταγωνιστής πρώτα!
+missionscreen_notcompleted,You have to find and beat the mission first before you can replay it! \nTurn on the interface and follow the arrows!,Πρέπει να βρεις και να νικήσεις την αποστολή πρώτα πριν την ξαναπαίξεις! \nΑνοίξτε την διεπαφή και ακολουθήστε τα βέλη!
+missionscreen_challenge,Can't start a mission while a challenge mission is active.,Δεν μπορώ να ξεκινήσω μια αποστολή όσο μια αποστολή προκλήσεις είναι ενεργή.
+missionscreen_no,Can't start a mission right now.,Δεν μπορώ να ξεκινήσω αποστολή τώρα.
+planet_small,Small Planet,Μικρός πλανήτης
+planet_life,Life Planet,Πλανήτης με ζωή
+star_small,Small Star,Μικρό άστρο
+star_medium,Medium Star,Μεσαίο άστρο
+star_large,Large Star,Μεγάλο άστρο
+star_neutron,Neutron Star,Άστρο νετρονίων
+asteroid,Asteroid,Αστεροειδής
+black_hole,Black Hole,Μαύρη τρύπα
+interface_mass,Mass:,Μάζα:
+interface_progress,Progress:,Πρόοδος:
+interface_shield,Shield:,Ασπίδα:
+interface_evolution,Evolution:,Εξέλιξη:
+interface_xp,Exp:,Εμπ.:
+interface_kills,Kills:,Εξοντώσεις:
+interface_planets,Planets:,Πλανήτες:
+interface_to,To,Προς
+interface_missionapi_presscontinue_pc,Press <ENTER> to continue,Τραμπήστε <ENTER> να συνεχίσει
+interface_missionapi_presscontinue_xbox,Press <X> to continue,Τραμπήστε <X> να συνεχίσει
+interface_missionapi_presscontinue_tablet,Tap text to continue,Τεμπήστε το κείμενο για να συνεχίσετε
+interface_missionapi_yesorno_pc,<Y>: OK     <N>: Cancel,<Y>Εντάξει .     <N>: Ακύρωση
+interface_missionapi_yesorno_xbox,<X>: OK     <Y>: Cancel,<X>Εντάξει .     <Y>: Ακύρωση
+interface_menu,Menu,Μενού
+interface_showinterface,Show Interface,Εμφάνιση διεπαφής
+interface_hideinterface,Hide Interface,Απόκρυψη διεπαφής
+interface_abort,Abort Mission,Εγκατάλειψη αποστολής
+mission_intro_message1,Welcome to the Universe.,Καλώς ήρθατε στο Σύμπαν.
+mission_intro_message2,"First things first, a tutorial. \nUse the <ARROW KEYS> or <WASD> to move.",Πρώτα ένα μάθημα. \nΧρησιμοποιήστε τα <ARROW KEYS> ή <WASD> για να κινηθείτε.
+mission_intro_message2x,"First things first, a tutorial. \nUse the {0} to move.","Πρώτα, ένα διδακτικό. \nΧρησιμοποιήστε το {0} Να κινηθούμε."
+mission_intro_message2t,"First things first, a tutorial. Touch the screen and hold to move. \nA virtual gamepad is also available in the Options menu.","Πρώτα, ένα μάθημα, αγγίξε την οθόνη και κρατήστε την κίνηση. \nΈνα εικονικό gamepad είναι επίσης διαθέσιμο στο μενού Επιλογές."
+mission_intro_message4,Press {0} to toggle the interface and monitor your progress. \nYou can also use <Middle Mouse Button>.,Τραμπήστε {0} να αλλάξετε τη διεπαφή και να παρακολουθήσετε την πρόοδο σας. \nΜπορείτε επίσης να χρησιμοποιήσετε <Middle Mouse Button>.
+mission_intro_message4x,Use {2} to toggle the interface on or off.\nOr press {0} or {1} to turn it on. \nPress both at the same time to turn it off.,Χρήση {2} να ενεργοποιήσει ή να απενεργοποιήσει την διεπαφή.\nΉ πιέστε {0} ή {1} Να το ανάψω. \nΚλείστε τα δύο ταυτόχρονα.
+mission_intro_message4t,Tap the 'Show/Hide Interface' button above to monitor your progress.,"Τραμπήστε το κουμπί ""Δείξτε/ Κρύψτε τη διασύνδεση"" παραπάνω για να παρακολουθήσετε την πρόοδο σας."
+mission_intro_message5,Press <ESC> to pause and bring up the menu. Some useful things there.,Τραμπήστε <ESC> Να κάνω μια παύση και να αναφέρω το μενού.
+mission_intro_message5x,Press <START> to pause and bring up the menu. Some useful things there.,Τραμπήστε <START> Να κάνω μια παύση και να αναφέρω το μενού.
+mission_intro_message5t,Tap the 'Menu' button above to pause the game and bring up the game menu. \nYou can respawn to a different object in the Basic Respawn menu.,"Τεμπήστε το κουμπί ""Μενού"" επάνω για να σταματήσετε το παιχνίδι και να εμφανιστεί το μενού παιχνιδιού. \nΜπορείτε να επαναφέρετε σε ένα διαφορετικό αντικείμενο στο μενού Basic Respawn."
+mission_intro_message3,"Want to grow? Try smashing hard into other asteroids. \nDo it now, I'll wait.","Προσπαθήστε να σπάσετε σκληρά σε άλλους αστεροειδείς. \nΚάντο τώρα, θα περιμένω."
+mission_intro_message6,I have many missions for you to do for me. \nJust follow the arrows while the interface is visible.,Έχω πολλές αποστολές για σένα να κάνεις για μένα. \nΑκολουθήστε τα βέλη όσο ο διεπαφής είναι ορατός.
+mission_intro_message7,You can abort a mission with {0}.,Μπορείς να ακυρώσεις μια αποστολή με {0}.
+mission_intro_message7x,You can abort a mission with {0}.,Μπορείς να ακυρώσεις μια αποστολή με {0}.
+mission_intro_message7t,"To abort a mission you are currently in, tap the 'Abort Mission' button above. \nYou can also abort tutorials, but I don't recommend it!","Για να διακόψετε την τρέχουσα αποστολή, πατήστε το κουμπί «Διακοπή αποστολής» παραπάνω. \nΜπορείτε επίσης να διακόψετε τα μαθήματα, αλλά δεν το συνιστώ!"
+mission_intro_message8,"That should be all the info you need for now! \nFeel free to explore, grow or do my missions. \nBeat all my missions and I'll have a reward for you.","Αυτά θα είναι όλα τα στοιχεία που χρειάζεσαι για τώρα! \nΝα εξερευνήσεις, να μεγαλώσεις ή να κάνεις τις αποστολές μου. \nΑν νικήσεις όλες τις αποστολές μου, θα σου δώσω μια ανταμοιβή."
+mission_intro_demo1,If you were playing the full version I'd have missions for you. \nOh well... I'll just sit here twiddling my thumbs...,"Αν έπαιζες την πλήρη έκδοση, θα είχα αποστολές για σένα. \nΘα κάτσω εδώ και θα σφίξω τα αντίχειρά μου."
+mission_intro_demo2,twiddle twiddle \nFeel free to explore around and grow though.,"Τυγδάλια Τυγδάλια \nΑσφαλώς, μπορείς να εξερευνήσεις και να μεγαλώσεις."
+mission_trial_message1,"The demo version is okay.... if you like that sort of thing. \nI'm sure you don't though, you're too handsome for that.","Η εκστρατεία είναι εντάξει... αν σου αρέσει αυτό το είδος των πραγμάτων. \nΕίμαι σίγουρος ότι δεν το κάνεις, είσαι πολύ όμορφος γι' αυτό."
+mission_trial_message2,New polls are in! Cool people have the full version. \nAre you cool? You could be.,Οι κολ άνθρωποι έχουν την πλήρη έκδοση. \n- Μπορείς να είσαι.
+mission_trial_message3,"Demo demo demo demo demo demo demo demo demo demo. \nStill doesn't feel right, no matter how much I say it.","Δείγμα demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo \nΑκόμα δεν νιώθω καλά, όσο πολύ κι αν το πω."
+mission_trial_message4,The full version has 150% more awesome. \nHow can you live knowing you aren't fully awesome?,Η πλήρης έκδοση είναι 150% πιο φοβερή. \nΠώς μπορείς να ζήσεις γνωρίζοντας ότι δεν είσαι εντελώς καταπληκτική;
+mission_trial_message5,"Fine then, be that way. \nI'd love you forever if you got the full version, but no... \n... Meanie.","Εντάξει, τότε, έτσι. \nΘα σε αγαπούσα για πάντα αν είχες την πλήρη έκδοση, αλλά όχι... \n- Μίνι."
+mission_trial_message6,:(,:(
+mission_trial_triedlevelup,"Sorry, you can't grow above a blue star in the demo. \nI'd fix it for you, but I'm far too underpaid...","Συγγνώμη, δεν μπορείς να μεγαλώσεις πάνω από ένα μπλε αστέρι στο ντεμ. \nΘα το έφτιαχνα για σένα, αλλά είμαι πολύ υποπληρωμένος..."
+mission_introplanet_message1,Planets will lose mass if they collide with things. \nPlanets need to absorb orbiting asteroids to grow.,"Οι πλανήτες χάνουν μάζα όταν συγκρούονται με αντικείμενα. \nΓια να μεγαλώσουν, πρέπει να απορροφήσουν τους αστεροειδείς σε τροχιά."
+mission_introplanet_message2,Move alongside asteroids to bring them into orbit. \nPress {0} to absorb the smallest. \nPress {1} to absorb them all.,Κουνήσου μαζί με τους αστεροειδείς για να τους φέρεις σε τροχιά. \nΤραμπήστε {0} να απορροφήσει το μικρότερο. \nΤραμπήστε {1} να τα απορροφήσει όλα.
+mission_introplanet_message2x,Move alongside asteroids to bring them into orbit. \nPress {0} to absorb the smallest. \nPress {1} to absorb them all.,Κουνήσου μαζί με τους αστεροειδείς για να τους φέρεις σε τροχιά. \nΤραμπήστε {0} να απορροφήσει το μικρότερο. \nΤραμπήστε {1} να τα απορροφήσει όλα.
+mission_introplanet_message2t,Move alongside asteroids to bring them into orbit. \nTap the planet to absorb all asteroids into it.,Κουνήσου μαζί με τους αστεροειδείς για να τους φέρεις σε τροχιά. \nΧτυπάτε τον πλανήτη για να απορροφήσει όλα τα αστεροειδή μέσα του.
+mission_introlife_message1,"Life grows on large enough planets. \nHowever you can't control it, it'll just do its own thing.",Η ζωή αναπτύσσεται σε αρκετά μεγάλους πλανήτες. \nΔεν μπορείτε όμως να την ελέγξετε και δρα μόνη της.
+mission_introlife_message2,Nuture it and grow it and you'll find it's a helpful ally. \nSome times though it'll just be a pest.,Φάε το και μεγαλώσε και θα βρεις ότι είναι χρήσιμο σύμμαχο. \nΜερικές φορές όμως θα είναι απλά ένα παράσιτο.
+mission_introstar_message1,Move across a planet to pull it into orbit. Takes a bit of practice. \nPress {0} to absorb the smallest object in your system.,Να περάσεις έναν πλανήτη για να τον τραβήξεις σε τροχιά. \nΤραμπήστε {0} να απορροφήσει το μικρότερο αντικείμενο στο σώμα σας.
+mission_introstar_message1x,Move across a planet to pull it into orbit. Takes a bit of practice. \nPress {0} to absorb the smallest object in your system.,Να περάσεις έναν πλανήτη για να τον τραβήξεις σε τροχιά. \nΤραμπήστε {0} να απορροφήσει το μικρότερο αντικείμενο στο σώμα σας.
+mission_introstar_message1t,Move across a planet to pull it into orbit. Takes a bit of practice. \nYou can drag a planet into your star to absorb it. \nOr Double tap it!,Να περάσεις έναν πλανήτη για να τον τραβήξεις σε τροχιά. \nΜπορείς να τραβήξεις έναν πλανήτη στο αστέρι σου για να τον απορροφήσεις. \nΉ διπλά χτύπα το!
+mission_introstar_message2,Press {0} to absorb all the asteroids in your system. \nThat way you won't accidentally absorb a planet.,Τραμπήστε {0} να απορροφήσει όλα τα αστεροειδή στο σύστημά σας. \nΈτσι δεν θα απορροφήσεις τυχαία έναν πλανήτη.
+mission_introstar_message2x,Press {0} to absorb all the asteroids in your system. \nThat way you won't accidentally absorb a planet.,Τραμπήστε {0} να απορροφήσει όλα τα αστεροειδή στο σύστημά σας. \nΈτσι δεν θα απορροφήσεις τυχαία έναν πλανήτη.
+mission_introstar_message2t,Tap your star to absorb all asteroids in your system. \nTap a planet to absorb all its asteroids.,Χτύπησε το αστέρι σου για να απορροφήσεις όλα τα αστεροειδή στο σύστημά σου. \nΧτύπησε έναν πλανήτη για να απορροφήσεις όλους τους αστεροειδείς του.
+mission_introstar_message3,Use {0} and {1} to cycle through your system. \nPress {2} to absorb the currently selected planet.,Χρήση {0} και {1} να κυκλίζει μέσα στο σύστημά σου. \nΤραμπήστε {2} Για να απορροφήσει τον επιλεγμένο πλανήτη.
+mission_introstar_message3x,Use {0} and {1} to cycle through your system. \nPress {2} to absorb the currently selected planet.,Χρήση {0} και {1} να κυκλίζει μέσα στο σύστημά σου. \nΤραμπήστε {2} Για να απορροφήσει τον επιλεγμένο πλανήτη.
+mission_introstar_message3t,Tap the interface in the top left to cycle through your system. \nOr just tap an object to select it.,Τραμπήστε την διεπαφή στο πάνω αριστερό για να περιηγηθείτε στο σύστημά σας. \nΉ απλά πατήστε ένα αντικείμενο για να το επιλέξετε.
+mission_introstar_message4,You can also use <Left Mouse Click> to select an object. \n<Right Mouse Click> on an object to absorb all asteroids or a planet!,Μπορείτε επίσης να χρησιμοποιήσετε <Left Mouse Click> να επιλέξετε ένα αντικείμενο. \n<Right Mouse Click> Σε ένα αντικείμενο που θα απορροφήσει όλα τα αστεροειδή ή έναν πλανήτη!
+mission_introrespawn_message1,If you are destroyed during a mission I'll respawn you to how you were \nwhen you started the mission. I'm nice like that.,Αν καταστραφείς κατά τη διάρκεια μιας αποστολής θα σε ξαναβρώ στο παλιό σου. \n- Όταν ξεκίνησες την αποστολή.
+mission_introsaved_message1,That's a nice system you got there. \nBe a shame if anything were to happen to it...,Ωραίο σύστημα έχεις εκεί. \nΘα ήταν κρίμα αν κάτι συνέβαινε...
+mission_introsaved_message2,"You should pause and go to ""Saved Systems"" in the menu. \nThere you can save and reload systems any time! Neat!","Πρέπει να σταματήσεις και να πας στο ""Συγχωρημένα Συστήματα"" στο μενού. \nΕκεί μπορείς να σώσεις και να ξαναφορτώσεις τα συστήματα οποιαδήποτε στιγμή!"
+mission_introblackhole_message1,The only thing that can defeat a black hole is an even bigger black hole! \nBlack holes larger than you will be notified with red arrows.,Το μόνο που μπορεί να νικήσει μια μαύρη τρύπα είναι μια ακόμη μεγαλύτερη μαύρη τρύπα! \nΟι μαύρες τρύπες που είναι μεγαλύτερες από εσάς σημειώνονται με κόκκινα βέλη.
+mission_assassin1_message1,I need you to do a bit of dirty work for me. \nSome rogue ships need to be brought down. Here's the first one.,Θέλω να κάνεις μια μικρή βρώμικη δουλειά για μένα. \nΠρέπει να κατεδαφίσουν κάποια αχρεία πλοία.
+mission_assassin1_success,"Good, good. I'll be in touch.","Εντάξει, θα επικοινωνήσω."
+mission_assassin1_dead,"Don't worry, I won't punish you for that. \nJust get back in there and finish the job. \nYou may not be able to kill it directly.","Μην ανησυχείς, δεν θα σε τιμωρήσω γι' αυτό. \nΑπλά πήγαινε πίσω και τελειώσε τη δουλειά. \nΜπορεί να μην μπορείς να το σκοτώσεις απευθείας."
+mission_assassin2_message1,You may need to get a bit more creative this time. \nDestroy this ship any way you can.,Ίσως χρειαστεί να γίνεις λίγο πιο δημιουργικός αυτή τη φορά. \nΚαταστρέψτε το σκάφος με τον οποιοδήποτε τρόπο μπορείτε.
+mission_assassin2_success,Great work. I think you're ready for the big leagues.,Νομίζω ότι είσαι έτοιμος για τα μεγάλα πρωταθλήματα.
+mission_assassin2_dead,You may need to lure this ship into danger such as enemy ships. \nGet back in there!,Μπορεί να χρειαστεί να παρασύρετε το πλοίο σε κίνδυνο όπως τα εχθρικά πλοία. \nΓύρνα πίσω!
+mission_assassin3_message1,This is the hard one. Use what you have learned. \nDestroy this miserable little ship.,Αυτή είναι η δύσκολη. \nΚαταστρέψτε αυτό το δυστυχισμένο μικρό πλοίο.
+mission_assassin3_success,"Excellent, you have done well. \nBut you have outlived your usefulness here.","Εξαιρετικά, τα πήγες καλά. \nΑλλά έχεις ξεπεράσει την χρησιμότητά σου εδώ."
+mission_assassin3_dead,Very unprofessional. But I am a patient individual. \nGet back in there and kill that ship.,"Πολύ μη επαγγελματική, αλλά είμαι υπομονετικός άνθρωπος. \nΠήγαινε πίσω και σκότωσε το σκάφος."
+mission_missileavoider1_message1,"I've thought up a fun little game for you to play. \nIt's called ""don't die when I spawn missiles either side of you in a few seconds"".","Έχω σκεφτεί ένα διασκεδαστικό παιχνίδι για σένα. \nΛέγεται ""μη θα πεθάνεις όταν σου ρίξω πυραύλους σε δυο πλευρές σε λίγα δευτερόλεπτα""."
+mission_missileavoider1_success,That was fun wasn't it!,"Ήταν διασκεδαστικό, έτσι δεν είναι;"
+mission_missileavoider1_fail,"No no no, that's not how you play!","Όχι, όχι, δεν παίζεις έτσι!"
+mission_missileavoider1_popup,Missiles Left:,Ρισίτες Αριστερά:
+mission_missileavoider2_message1,"So, that was fun with a few missiles to avoid. \nSo in theory, it'll be HEAPS more fun with HEAPS more missiles! \nLets try.","Ήταν διασκεδαστικό να μην έχεις πυραύλους. \nΈτσι, θεωρητικά, θα είναι πιο διασκεδαστικό με περισσότερα πυραύλα! \nΑς το δοκιμάσουμε."
+mission_missileavoider2_success,Great! I'll think up how to make it even more fun.,Θα σκεφτώ πώς να το κάνω ακόμα πιο διασκεδαστικό.
+mission_missileavoider2_fail,Well that was heaps more fun for me at least.,Αυτό ήταν πολύ πιο διασκεδαστικό για μένα.
+mission_stardodger_message1,"Bigger is better, we all know that. \nSo instead of throwing missiles at you, I'll throw stars at you! \nFlawless logic.","Το μεγαλύτερο είναι καλύτερο, το ξέρουμε όλοι. \nΑντί να ρίξω πυραύλους σε σένα, θα ρίξω αστέρια σε σένα! \nΑτελή λογική."
+mission_stardodger_success,"Well, until I figure out how to throw universes at you, \nI think we're done here.","Μέχρι να καταλάβω πώς να σου ρίξω σύμπαντα, \nΝομίζω ότι τελειώσαμε εδώ."
+mission_stardodger_fail,Most fun ever.,Πιο διασκεδαστικό από ποτέ.
+mission_kamikaze1_msg1_1,"Oh god, the dinosaurs on that planet have discovered space travel. \nDinosaurs in space? Yeah, we're screwed.","Θεέ μου, οι δεινόσαυροι σε αυτόν τον πλανήτη ανακάλυψαν το διαστημικό ταξίδι. \nΔϊνοσαύροι στο διάστημα;"
+mission_kamikaze1_msg1_2,"But wait, there is hope! Their shields are vulnerable to asteroids! \nCrash into that planet and save the universe! Timing is everything.",Οι ασπίδες τους είναι ευάλωτες σε αστεροειδή! \nΝα συντριβείς σε αυτόν τον πλανήτη και να σώσεις το σύμπαν!
+mission_kamikaze1_msg2_1,"Heh, looks like they weren't so tough after all. \nBut oh no, another dinosaur planet! Quick, crash into it!","Φαίνεται ότι δεν ήταν τόσο σκληροί τελικά. \nΑλλά όχι, ένας άλλος πλανήτης δεινόσαυρος!"
+mission_kamikaze1_success,"The universe is safe once again. \nOn behalf of the 10 quadrillion life forms that live here, thank you.",Το σύμπαν είναι και πάλι ασφαλές. \nΕυχαριστώ εκ μέρους των 10.000.000.000.000.000 μορφών ζωής που ζουν εδώ.
+mission_kamikaze1_dead,This mission is too important to punish you for death! \nNow get in there and crash into that planet! Timing is everything.,Αυτή η αποστολή είναι πολύ σημαντική για να σε τιμωρήσει για θάνατο! \nΤώρα μπες εκεί και χτυπάς τον πλανήτη!
+mission_kamikaze2_msg1_1,It turns out the dinosaur planet you destroyed before was just a scout. \nWe have now located the dinosaur home system.,Αποδεικνύεται ότι ο πλανήτης δεινόσαυρος που κατέστρεψες πριν ήταν απλά ένας ανιχνευτής. \nΤώρα έχουμε εντοπίσει το σύστημα κατοικίας των δεινόσαυρων.
+mission_kamikaze2_msg1_2,Head over to the forward command post. \nI'll have more instructions for you when you get there.,Πηγαίνετε στο προαύλιο διοικητικό τμήμα. \nΘα έχω περισσότερες οδηγίες για σένα όταν φτάσεις εκεί.
+mission_kamikaze2_msg2_1,"I'll send in the troops to distract the enemy. \nUse our secret weapon, a dark matter asteroid, to destroy the system.","Θα στείλω τα στρατεύματα να αποσπάσουν την προσοχή του εχθρού. \nΧρησιμοποιήστε το μυστικό μας όπλο, έναν αστεροειδή σκοτεινής ύλης, για να καταστρέψετε το σύστημα."
+mission_kamikaze2_msg2_2,"Be careful, it will destroy anything near it when it is destroyed. \nDestroy the dinosaurs, then return to base.","Πρόσεχε, θα καταστρέψει οτιδήποτε κοντά του όταν καταστραφεί. \nΚαταστρέψτε τους δεινόσαυρους, και μετά επιστρέψτε στη βάση."
+mission_kamikaze2_msg3_1,"That's it! Now, back to the command post!","Τώρα, πίσω στο διοικητικό τμήμα!"
+mission_kamikaze2_success,"It's over, it's finally over. \nNever will the dinosaurs terrorize asteroid kind again.","Τελείωσε, τελικά τελείωσε. \nΠοτέ δεν θα τρομοκρατήσουν ξανά τους δεινόσαυρους τους."
+mission_kamikaze2_dead,This mission is too important to tolerate death. \nCome back when you are ready.,Αυτή η αποστολή είναι πολύ σημαντική για να ανεχτούμε το θάνατο. \nΕπιστρέψτε όταν είστε έτοιμοι.
+mission_bestfriend_message1,Your bestest friend asteroid in the whole wide world is back in town! \nBut they need your help!,Ο καλύτερος φίλος σου αστεροειδής στον κόσμο είναι πίσω στην πόλη! \nΑλλά χρειάζονται τη βοήθειά σου!
+mission_bestfriend_message2,Help your friend become a planet. \nIt's the least you can do after all they've done for you in the past.,Βοήθησέ τον φίλο σου να γίνει ένας πλανήτης. \nΕίναι το λιγότερο που μπορείς να κάνεις μετά από όλα όσα έχουν κάνει για σένα στο παρελθόν.
+mission_bestfriend_success,You are a true friend.,Είσαι αληθινός φίλος.
+mission_bestfriend_dead,"You've let your bestest friend down. \nBut worse, you've let yourself down...","Απογοήτευσες τον καλύτερο φίλο σου. \nΑλλά χειρότερα, απογοητεύτηκες..."
+mission_bestfriend_fail2,They trusted you and that is how you repay them... \nYou sir are a monster.,Σε εμπιστεύτηκαν και έτσι τους ξεπληρώνεις... \nΕίστε ένα τέρας.
+mission_bestfriend_popup,Best Friend Mass:,Μία Μάζα Καλύτερου Φίλου:
+mission_xenosplanet1_message1,Looks like a group of those pesky white nomads are after you. \nDefend yourself!,Φαίνεται ότι μια ομάδα από αυτούς τους ενοχλητικούς λευκούς νομάδες σε κυνηγούν. \n- Να υπερασπιστείς τον εαυτό σου!
+mission_xenosplanet1_success,You have such sexy beaches. \nNo wonder they want to 'settle' on you...,"Έχεις τόσο σέξι παραλίες. \nΔεν είναι περίεργο που θέλουν να σε ""κατακανονίσουν""..."
+mission_xenosplanet1_fail,Looks like they're too rough for you!,Φαίνεται ότι είναι πολύ σκληροί για σένα!
+mission_xenosplanet2_message1,Looks like those ships didn't get the message before. \nWatch out!,Φαίνεται ότι τα πλοία δεν είχαν πάρει το μήνυμα πριν. \nΠροσέξτε!
+mission_xenosplanet2_success,"Look at you, flaunting your huge... mountains. \nThey can't help it!","Κοίτα τον εαυτό σου, να επιδεικνύει τα τεράστια... βουνά σου. \nΔεν μπορούν να το κάνουν!"
+mission_xenosplanet2_fail,More self-defense classes for you I think!,Περισσότερες μαθήματα αυτοάμυνας για σένα νομίζω!
+mission_xenosplanet3_message1,"Uh oh, those ships are making one last try! \nMake it known that you're already taken!",Αυτά τα πλοία κάνουν μια τελευταία προσπάθεια! \nΝα το γνωρίσεις ότι έχεις ήδη πιάσει!
+mission_xenosplanet3_success,You're a strong independent planet in a star's world! \nNo one's gonna get you down! Well done!,Είσαι ένας ισχυρός ανεξάρτητος πλανήτης σε έναν κόσμο αστέρων! \nΚανείς δεν θα σε κάνει να πέσεις κάτω!
+mission_xenosplanet3_fail,"Annnnd... now you're pregnant. \n... Wait, what?","Καιεεε... τώρα είσαι έγκυος. \n... Μισό λεπτό, τι;"
+mission_duelplanet1_message1,Here is a planet full of skunks. \nI need you to exterminate it.,Εδώ είναι ένας πλανήτης γεμάτος σκουπίδια. \nΘέλω να το εξοντώσεις.
+mission_duelplanet1_success,"And they're dead. \nWhat if I told you that there were no skunks, just cute kitties? \nWould you have still killed them?","Και είναι νεκροί. \nΚι αν σου έλεγα ότι δεν υπάρχουν κακομοίρηδες, μόνο χαριτωμένα γατάκια; \nΘα τους είχες σκοτώσει;"
+mission_duelplanet1_fail,"Oh boy, their stench really got to you.","Ω, φίλε, η βρωμιά τους σε έπιασε."
+mission_duelplanet1_run,"No need to run, they don't smell that bad.","Δεν χρειάζεται να τρέξεις, δεν μυρίζουν τόσο άσχημα."
+mission_duelplanet2_message1,"Here's a cute kitty star system. But are they really? \nYou have a choice, destroy the planets or run away.","Εδώ είναι ένα γλυκό σύστημα αστέρων γατάκια. \nΈχεις επιλογή, να καταστρέψεις τους πλανήτες ή να φύγεις."
+mission_duelplanet2_msgdestroy,"Did you hear that? What was that? \nSounded like a foul, disgusting skunk dying.","- Τι ήταν αυτό; \nΑκούστηκε σαν να πεθαίνει ένας αηδιαστικός, αηδιαστικός σκουπίδι."
+mission_duelplanet2_success,"Can you see what the life actually is? I can't. \nIt's whatever you want it to be I guess, you can never find out at this scale. \nExperiment passed.","- Βλέπεις τι είναι η ζωή; \nΌ,τι κι αν θέλεις να γίνει, δεν θα το μάθεις ποτέ σε τέτοια κλίμακα. \nΤο πείραμα πέρασε."
+mission_duelplanet2_fail,Experimental Findings: Inconclusive.,Τα πειραματικά ευρήματα: ασύμφατα.
+mission_duelplanet2_save,"You have saved them! \nWell done, you passed the test.","Τους έσωσες! \nΚαλώς, πέρασες την δοκιμασία."
+mission_pruning1_message1,This solar system sculpture is over 150 trillion years old. \nIt is a divine example of neo-cosmological design.,Αυτό το γλυπτό του ηλιακού συστήματος είναι άνω των 150 τρισεκατομμυρίων ετών. \nΕίναι ένα θεϊκό παράδειγμα νεοκοσμολογικού σχεδιασμού.
+mission_pruning1_message2,"Clear all the dirty asteroid moons from this piece. \nBut do not touch anything else, not even slightly.","Καθαρίστε όλα τα βρώμικα δορυφόρα αστεροειδών από αυτό το κομμάτι. \nΑλλά μην αγγίξεις τίποτα άλλο, ούτε καν το ελαφρύ."
+mission_pruning1_success,"Ahh, a priceless piece restored to perfection. \nThe eyes of many will thank you.","Αχ, ένα ανεκτίμητο κομμάτι αποκατασταμένο στην τελειότητα. \nΤα μάτια πολλών θα σε ευχαριστήσουν."
+mission_pruning1_fail,"Now is not the time for your ""suicide"" performance art!","Δεν είναι ώρα για την ""αυτοκτονία"" σου!"
+mission_pruning1_fail_destroyed,How could you? Do you have any idea what the restoration bill will be?,Έχεις ιδέα τι θα είναι το νομοσχέδιο αποκατάστασης;
+mission_orbitfixer_message1,I accidentally set up this avant-garde piece wrong. \nAll the orbits need to be going anti-clockwise! Please fix it! \nNo punishment for destroying yourself.,Έκανα λάθος να φτιάξω αυτό το αβάνγκαρντ κομμάτι. \nΌλες οι τροχιές πρέπει να πηγαίνουν αντι-ορολογιακά! \nΔεν υπάρχει τιμωρία για την καταστροφή του εαυτού σου.
+mission_orbitfixer_success,Interactive art at its finest. \nThank you for participating.,Διαδραστική τέχνη στην καλύτερη της. \nΕυχαριστώ που συμμετείχες.
+mission_orbitfixer_fail,The world has lost its finest beauty at the hands of an oaf.,Ο κόσμος έχασε την καλύτερη ομορφιά του στα χέρια ενός αημού.
+mission_pruning2_message1,"Sigh, some philistine lifeforms are at it again. \nThey have taken residence in one of my finest sculptures.","Αναγνύεις, κάποιες φιλιστίνιες μορφές ζωής είναι πάλι στο στόχο. \nΈχουν εγκατασταθεί σε ένα από τα καλύτερα γλυπτά μου."
+mission_pruning2_message2,"Quickly, reduce the mass on those planets so no life can live there! \nBut don't destroy or lose anything! This art is irreplaceable!","Γρήγορα, μειώστε τη μάζα σε αυτούς τους πλανήτες ώστε να μην μπορεί να ζήσει ζωή εκεί! \nΑλλά μην καταστρέψεις τίποτα, η τέχνη είναι ακατάστατη!"
+mission_pruning2_success,"Ah, simply divine, the work of the gods!","Α, απλά θεϊκό, το έργο των θεών!"
+mission_pruning2_fail,How droll.,Τι αστείο.
+mission_pruning2_fail2,You're one of them aren't you! Fiend! \nAway with you!,"Είσαι ένας από αυτούς, δεν είσαι; \n- Φύγε από δω!"
+mission_untouchableplanet_message1,"Good news dude, I've found an audition for you!","Τα καλά νέα, φίλε, βρήκα μια ακρόαση για σένα!"
+mission_untouchableplanet_message2,"But be careful, don't touch anything or your equipment will break! \nDon't worry about ships though, those scorch marks clean easy.","Αλλά να προσέχεις, μην αγγίζεις τίποτα αλλιώς το εξοπλισμό σου θα σπάσει! \nΜην ανησυχείς για τα πλοία, όμως, τα σημάδια καψίματος καθαρίζουν εύκολα."
+mission_untouchableplanet_success,"Alright! You got the gig! You're going to be.... the stage! \nYeah, I know, not the best job, but oh well, better than nothing.","Εντάξει, έχεις την παράσταση, θα είσαι... η σκηνή! \nΝαι, ξέρω, όχι η καλύτερη δουλειά, αλλά καλύτερα από τίποτα."
+mission_untouchableplanet_fail,"Come on, we can't present you like that!","Έλα, δεν μπορούμε να σε παρουσιάσουμε έτσι!"
+mission_planetdodger_message1,"Right! All is ready, finish reading this message and start the show! \nWatch out for crazy fans though, they might want to get on the stage!","Εντάξει, όλα είναι έτοιμα, τελειώστε το μήνυμα και ξεκινήστε την παράσταση! \nΠροσέξτε τους τρελούς οπαδούς, ίσως θέλουν να ανέβουν στη σκηνή!"
+mission_planetdodger_success,"Man, that was so awesome. What a great show. \nNice work.","Ήταν υπέροχο, τι υπέροχη παράσταση. \n- Ωραία δουλειά."
+mission_planetdodger_fail,"Oh come on, it was just getting good! It's ruined now...","Έλα τώρα, μόλις άρχισε να είναι καλό!"
+mission_duelstar2_message1,"Okay kid, think you can be the champ? \nTake down this star system. Lets see what you can do.","Εντάξει παιδί, νομίζεις ότι μπορείς να είσαι πρωταθλητής; \nΚατεβάστε το αστρικό σύστημα και ας δούμε τι μπορείτε να κάνετε."
+mission_duelstar2_success,"You have your first victory. But don't get cocky, long road ahead.","Έχεις την πρώτη σου νίκη, αλλά μην είσαι περήφανος."
+mission_duelstar2_fail,That's what I thought.,- Αυτό νόμιζα κι εγώ.
+mission_duelstar2_run,You'll never become the champ by running kid.,Δεν θα γίνεις ποτέ πρωταθλητής τρέχοντας παιδί.
+mission_duelstar3_message1,"Time to go pro, here's your first professional bout. \nMake me proud kid.","Ώρα να γίνεις επαγγελματίας, εδώ είναι η πρώτη σου επαγγελματική μάχη. \nΜε κάνεις περήφανο παιδί."
+mission_duelstar3_success,"Well, you've nearly topped the charts in your weight division. \nNearly...",Σχεδόν ανέβηκες στην κορυφή των πίνακες στο βάρος σου. \n- Σχεδόν...
+mission_duelstar3_fail,"Eh, don't worry about it kid. \nNo one can see your failure in the black.","Μην ανησυχείς γι' αυτό, μικρέ. \nΚανείς δεν μπορεί να δει την αποτυχία σου στο μαύρο."
+mission_duelstar3_run,"Yeah, go on, keep running... coward.","Ναι, συνέχισε να τρέχεις... δειλός."
+mission_duelstar4_message1,"Well kid, this is it. Fighting the champion. \nYou think you got what it takes?","Λοιπόν, μικρέ, αυτό είναι, πολεμάμε τον πρωταθλητή. \nΝομίζεις ότι έχεις αυτό που χρειάζεται;"
+mission_duelstar4_success,All hail the new champion!,Όλοι χαιρετίστε τον νέο πρωταθλητή!
+mission_duelstar4_fail,You were never gonna win kid. Glad I put money on the other guy.,Χαίρομαι που έβαλα λεφτά στον άλλο.
+mission_duelstar4_run,You are a disgrace to the sport. \nWinners don't run.,Είσαι ντροπή για το άθλημα. \nΟι νικητές δεν τρέχουν.
+mission_xenosstar1_message1,"Watch out, ALIENS!!!!!!!","Πρόσεχε, εξωγήινοι!!!!!!!"
+mission_xenosstar1_success,"Phew, that was close. Are they even aliens? I dunno.",- Είναι εξωγήινοι;
+mission_xenosstar1_fail,They got you.,Σας έπιασαν.
+mission_xenosstar2_message1,More aliens! They're probably after your resources!,"Πιο πολλοί εξωγήινοι, πιθανότατα κυνηγούν τους πόρους σου!"
+mission_xenosstar2_success,Mission Accomplished.,Αποστολή ολοκληρωμένη.
+mission_xenosstar2_fail,Looks like those missiles got to you.,Φαίνεται πως εκείνοι οι πύραυλοι σας πέτυχαν.
+mission_xenosstar3_message1,"Wait, the war isn't over! Here they come again!","Περίμενε, ο πόλεμος δεν τελείωσε!"
+mission_xenosstar3_success,"Well, all the aliens are dead. Is that what peace is? \nOh well, whatever works.","Όλοι οι εξωγήινοι είναι νεκροί. \nΌ,τι κι αν πάει."
+mission_xenosstar3_fail,You give in far too easily.,Παραδίδεις πολύ εύκολα.
+mission_lifeprotector1_msg1_1,You wish to join the Brethren of the Holy Hole? \nYour first task is that of the missionary.,Θέλετε να ενταχθείτε στις Αδελφοί της Αγίας Τρύπας; \nΤο πρώτο σου καθήκον είναι το ιεραπόστολο.
+mission_lifeprotector1_msg1_2,Convert this small planet by showing you can protect it. \nGo find it now.,Μετατρέψτε αυτόν τον μικρό πλανήτη δείχνοντας ότι μπορείτε να τον προστατεύσετε. \nΠήγαινε να το βρεις τώρα.
+mission_lifeprotector1_msg2_1,"Protect that planet, brother star! \nShow it why it should trust you!","Προστατεύστε τον πλανήτη, αδελφέ αστέρι! \nΔείξε του γιατί πρέπει να σε εμπιστεύεται!"
+mission_lifeprotector1_success,You have shown why your way is the righteous way. \nMany a planet will flock to you!,Έδειξες γιατί ο δρόμος σου είναι ο δρόμος της δικαιοσύνης. \nΠολλοί πλανήτες θα πλημμυρίσουν σε σας!
+mission_lifeprotector1_fail,"That is not how you show strength, brother...","Δεν δείχνεις δύναμη έτσι, αδερφέ..."
+mission_lifeprotector1_deadplanet,How can you be trusted with followers if you cannot protect just one?,Πώς μπορείς να έχεις εμπιστοσύνη στους ακόλουθους σου αν δεν μπορείς να προστατέψεις μόνο έναν;
+mission_untouchablestar_msg1_1,You will need to have at least 4 planet followers \nbefore you can start this mission. Collect them now or abort.,"Θα χρειαστεί να έχετε τουλάχιστον 4 ακόλουθους πλανήτης \nΑν δεν τα πάρεις τώρα, θα τα αφήσεις."
+mission_untouchablestar_msg2_1,"Your next test brother star, is that of the pilgrimage. \nYou must travel to far off places and protect your followers.","Το επόμενο τεστ για τον αδελφό σου, είναι το του προσκύνησης. \nΠρέπει να ταξιδέψεις σε μακρινά μέρη και να προστατέψεις τους ακόλουθούς σου."
+mission_untouchablestar_msg2_2,"Don't let any asteroids, planets or stars collide with your system. \nIf you ever have less than 4 planet followers, you will fail.","Μην αφήσετε κανένα αστεροειδή, πλανήτες ή αστέρια να συγκρούσουν με το σύστημά σας. \nΑν έχεις λιγότερους από 4 ακόλουθους πλανήτης, θα αποτύχεις."
+mission_untouchablestar_success,You have protected your followers and made it to the destination. \nYou have done well brother.,Προστάτησες τους ακόλουθούς σου και έφτασες στον προορισμό. \nΤα πήγες καλά αδερφέ.
+mission_untouchablestar_success10,You managed to protect 10 followers! Remarkable! \nThe holy hole has rewarded you by blessing your followers.,Καταφέρατε να προστατέψετε 10 οπαδούς! \nΗ άγρια τρύπα σε ανταμείψε με την ευλογία των οπαδών σου.
+mission_untouchablestar_fail,"You must protect your followers brother, do not let harm come to them!","Πρέπει να προστατεύσεις τους ακόλουθούς σου αδελφέ, μην τους αφήσεις να βγουν κακό!"
+mission_untouchablestar_failmany,Do not attempt to protect more followers than you are able! \nYou are not strong enough to protect so many!,Μην προσπαθείς να προστατεύσεις περισσότερους από αυτούς που ακολουθούν! \nΔεν είσαι αρκετά δυνατός για να προστατέψεις τόσους πολλούς!
+mission_untouchablestar_lostplanet,You need at least 4 followers to complete this mission!,Χρειάζεσαι τουλάχιστον 4 ακόλουθους για να ολοκληρώσεις αυτή την αποστολή!
+mission_stripperstar_message1,You have shown yourself to be worthy. You may now meet the holy hole. \nHonor it by feeding it 6 of your followers. \nYou may need to convert more.,Αποδείξατε ότι είστε άξιοι. \nΤιμήστε το δίνοντας έξι από τους ακόλουθούς σας. \nΊσως χρειαστεί να μετατρέψεις περισσότερα.
+mission_stripperstar_success,"Your sacrifices have been accepted. \nYou have passed all the tests, brother star. Welcome.","Οι θυσίες σου έχουν γίνει δεκτές. \nΠέρασες όλες τις εξετάσεις, αδερφέ αστέρι."
+mission_stripperstar_fail,You dare fail in front of your god? \nFor shame...,Τολμάς να αποτύχεις μπροστά στον Θεό σου; \nΓια ντροπή...
+mission_stripperstar_fail_hole,........................................................... \n............................................................ \n..............................................................,........................................................... \n............................................................ \n..............................................................
+mission_stripperstar_fail_suck,Do not get too close to our god! His power will consume you!,Μην πλησιάζεις πολύ τον Θεό μας!
+mission_stripperstar_popup,Sacrifices:,Θυσίες:
+mission_planetstealer1_msg1_1,I'm planning a big heist and I need you to get something for me. \nA guard has a security swipe card planet that we need.,Σχεδιάζω μια μεγάλη ληστεία και θέλω να μου φέρεις κάτι. \nΈνας φύλακας έχει ένα πλανήτη ασφαλείας που χρειαζόμαστε.
+mission_planetstealer1_msg1_2,You'll need to take the swipe card planet quickly. \nAs soon as you take it they'll send in backup.,Θα πρέπει να πάρετε τον πλανήτη των καρτών γρήγορα. \nΜόλις το πάρεις θα στείλουν ενισχύσεις.
+mission_planetstealer1_msg2_1,Yes! Now quickly bring it to our scanning facility!,Τώρα γρήγορα φέρε το στο κέντρο σάρωσης!
+mission_planetstealer1_msg3_1,"Well, you've destroyed all the security. \nNow hurry up!","Λοιπόν, κατέστρεψες όλη την ασφάλεια. \nΤώρα βιαστείτε!"
+mission_planetstealer1_success,"Great work, we have what we needed. \nWe'll be in touch.","Ωραία δουλειά, έχουμε ό,τι χρειαζόμασταν. \nΘα επικοινωνήσουμε."
+mission_planetstealer1_fail_dead,"Oh well, at least replacing you will be easy.",Τουλάχιστον η αντικατάσταση σου θα είναι εύκολη.
+mission_planetstealer1_fail_swipe,You see that thing that you did just there... \nDon't do it again...,Βλέπεις αυτό που έκανες εκεί... \nΜην το ξανακάνεις...
+mission_planetstealer1_fail_lost,Be careful with it! You must have it in orbit!,Πρέπει να το έχεις σε τροχιά!
+mission_planetstealer1_fail_lostcom,"Where is it? You don't have it.... \nLook, just get another swipe card later...","Δεν το έχεις. \nΚοίτα, απλά πάρε άλλη μια κάρτα μετά..."
+mission_planetstealer2_msg1_1,That swipe card planet has given us access to the security center. \nWe will need those passwords and instructions to get any further.,Αυτός ο πλανήτης των καρτών μας έδωσε πρόσβαση στο κέντρο ασφαλείας. \nΘα χρειαζόμαστε αυτά τα κωδικα πρόσβασης και τις οδηγίες για να προχωρήσουμε.
+mission_planetstealer2_msg1_2,Planets orbiting stars around here have some sort of security mainframe. \nGet any 3 stolen planets in orbit and we'll have all the data we need.,Οι πλανήτες που περιστρέφονται γύρω από τα αστέρια έχουν κάποιο είδος ασφαλείας. \nΒάλε τρείς κλεμμένους πλανήτες σε τροχιά και θα έχουμε όλα τα δεδομένα που χρειαζόμαστε.
+mission_planetstealer2_success,"Excellent, that's what we needed. The team is all clear to go. \nWe'll need you again soon when we need to escape.","Αυτό χρειαζόμασταν, η ομάδα είναι έτοιμη να φύγει. \nΘα σε χρειαζόμαστε ξανά σύντομα όταν χρειαστεί να δραπετεύσουμε."
+mission_planetstealer2_fail_dead,You've let the team down.,- Απογοήτευσες την ομάδα.
+mission_planetstealer2_popup,Stolen Planets:,Κλεμμένοι Πλανήτες:
+mission_getaway_message1,"Target has been successfully secured, but this place is alarmed. \nThe police will get here fast, so you'll need to evade them. \nDon't get lost or destroyed!","Ο στόχος έχει εξασφαλιστεί με επιτυχία, αλλά αυτό το μέρος είναι ανησυχητικό. \nΗ αστυνομία θα έρθει γρήγορα, οπότε θα πρέπει να τους αποφύγετε. \nΜην χαθείς ή να καταστραφείς!"
+mission_getaway_success,That's it! We've escaped!! \nWE DID IT DUDE!!!! WE DID IT!!!!!!,Αυτό είναι! \nΤο κάναμε αυτό!!!! Το κάναμε αυτό!!!!!!
+mission_getaway_fail,Great.... we've been caught and arrested.... \nIn a few billion years when we've served our jail time we'll try again...,"Ωραία... μας έπιασαν και μας συνέλαβαν... \nΣε λίγα δισεκατομμύρια χρόνια, όταν περάσουμε την φυλακή μας, θα προσπαθήσουμε ξανά..."
+mission_getaway_offroad,"You've evaded them, I guess, but now we're totally lost. \n.........","Τους απέφυγες, υποθέτω, αλλά τώρα είμαστε τελείως χαμένοι. \n........."
+mission_finalbossmessage_message1,"Well bugger me, you've done all my tasks.","Λοιπόν, με ενοχλείς, έχεις κάνει όλες τις εργασίες μου."
+mission_finalbossmessage_message2,As a reward I can give you special god powers!,Ως ανταμοιβή μπορώ να σου δώσω ειδικές θεϊκές δυνάμεις!
+mission_finalbossmessage_message3,Just step on over to my office and I'll sort you out.,Απλά πήγαινε στο γραφείο μου και θα σε κανονίσω.
+mission_finalbossmessage_message4,You'll need to be a star first though. \nOnly works for stars.,Θα πρέπει να γίνεις πρώτος σταρ. \nΔουλεύει μόνο για τα αστέρια.
+mission_finalboss_msg1_1,Yeah.... Turns out giving you special god powers is a lot of paperwork...... \nInstead I'll just destroy you. Easier for us both I'd say.,Ναι... αποδεικνύεται ότι το να σου δίνεις ειδικές δυνάμεις είναι πολύ χαρτογράφημα... \nΑντίθετα θα σε καταστρέψω.
+mission_finalboss_msg2_1,"Ha, you won't get anywhere doing that!",Δεν θα πας πουθενά κάνοντας αυτό!
+mission_finalboss_msg2_2,"Pfft, I didn't even need that star. It was holding me back.","Δεν χρειαζόμουν ούτε το αστέρι, με κρατούσε πίσω."
+mission_finalboss_msg2_3,sif,Σιφ
+mission_finalboss_msg2_4,"Hey, look over there! Squirrel nuggets!","Κοίτα εκεί, κουταλάκια σκίουρων!"
+mission_finalboss_msg2_5,Stop that!,Σταμάτα! Σταμάτα!
+mission_finalboss_msg2_6,Uh oh.,"- Ναι, ναι."
+mission_finalboss_fail,"Sorry, my office isn't open to the dead.","Συγγνώμη, το γραφείο μου δεν είναι ανοιχτό για τους νεκρούς."
+mission_finalboss_fail2,Running away scared are we? Ha ha ha ha.,- Τρομάξαμε να φύγουμε;
+mission_finalboss_abort,Lame.,- Απασχολούμενος.
+mission_finalboss_cheat,No cheating!,- Όχι απάτη!
+challenges_title,Challenge Missions:,Αποστολές Προκλήσεις:
+challenges_secondtitle,Previous Challenge:,Προηγούμενη πρόκληση:
+challenges_asteroid,Asteroid Challenges,Προκλήσεις Αστεροειδών
+challenges_planet,Planet Challenges,Προκλήσεις για τον Πλανήτη
+challenges_star,Star Challenges,Οι Αστροφορίες
+challenges_multistar,Multi-Star Challenges,Δύσκολες Πολλές Αστέρες
+challenges_blackhole,Black Hole Challenges,Οι Προκλήσεις της Μαύρης Τρύπας
+challenges_god,God Challenges,Οι Προκλήσεις του Θεού
+challenges_dark,???? Challenges,Ασχολήσεις
+challenges_asteroid_lock,You need to have played as an asteroid first.,Πρέπει να παίξεις ως αστεροειδής πρώτα.
+challenges_planet_lock,You need to have played as a planet first.,Πρέπει να παίξεις σαν πλανήτης πρώτα.
+challenges_star_lock,You need to have played as a star first.,Πρέπει να παίξεις πρώτος σταρ.
+challenges_multistar_lock,You need to have played as a multi-star first.,Πρέπει να παίξεις πρώτος ως πολυάστρο.
+challenges_blackhole_lock,You need to have played as a black hole first.,Πρέπει να έπαιξες πρώτος ως μαύρη τρύπα.
+challenges_god_lock,You need to unlock god options first.,Πρέπει να ξεκλειδώσεις τις επιλογές του Θεού πρώτα.
+challenges_dark_lock,You need to beat the story missions without god options first.,Πρέπει να νικήσεις τις αποστολές χωρίς επιλογές Θεού πρώτα.
+challenges_asteroid_title,Asteroid Challenges:,Προκλήσεις Αστεροειδών:
+challenges_planet_title,Planet Challenges:,Προκλήσεις για τον Πλανήτη:
+challenges_star_title,Star Challenges:,Οι Αστροφορίες:
+challenges_multistar_title,Multi-Star Challenges:,Πολλαπλές Προκλήσεις:
+challenges_blackhole_title,Black Hole Challenges:,Προκλήσεις των Μαύρων Τρύπων:
+challenges_god_title,God Challenges:,Οι Προκλήσεις του Θεού:
+challenges_dark_title,Dark Matter Challenges:,Προκλήσεις της Σκοτεινής Πνεύσης:
+challenges_description,Challenges are special scenarios with custom starting systems. \nYou will respawn back as your original system when done. \nGod Options will be ignored.,"Οι προκλήσεις είναι ειδικά σενάρια με προσαρμοσμένα αρχικά συστήματα. \nΌταν τελειώσετε, θα επανεμφανιστείτε στο αρχικό σας σύστημα. \nΟι θεϊκές επιλογές αγνοούνται."
+challenges_easy,Easy:,Εύκολο:
+challenges_medium,Medium:,Μέση:
+challenges_hard,Hard:,Δύσκολο:
+challenges_best,Best:,Το καλύτερο:
+challenges_incomplete,Incomplete,Ατελείωτες
+challenges_popup,\nAre you sure you want to start this challenge?,\nΕίσαι σίγουρος ότι θέλεις να ξεκινήσεις αυτή την πρόκληση;
+challenges_alreadyinmission,You are already playing a mission! \nFinish or abort it first! (See 'Controls').,"Παίζεις ήδη μια αποστολή! \nΤελειώστε ή διακόψτε το πρώτα! (βλ. ""Ελέγχους"")."
+challenges_denied,Cannot play challenge missions at this time.,Δεν μπορώ να παίξω αποστολές ανάκλησης αυτή τη στιγμή.
+challenges_triedtosetphysicspopup,Cannot adjust god options during a Challenge Mission.,Δεν μπορώ να προσαρμόσω τις επιλογές του Θεού κατά τη διάρκεια μιας αποστολής προκλήσεις.
+challenges_newhighscore,New High Score!,Νέος υψηλός βαθμός!
+challenges_latestscore,Latest Score:,Τελευταία βαθμολογία:
+challenges_latestfail,Fail,Αποτυχία
+challenges_abort,Challenge mission aborted. \nRespawning to original player state.,Αποκοπή αποστολής. \nΑναφορά στην αρχική κατάσταση του παίκτη.
+challenges_respawn,Manual respawn activated. \nChallenge mission aborted.,Ενεργοποιήθηκε η χειροκίνητη αναπαραγωγή. \nΑποκοπή αποστολής.
+challenges_destroyed,Player destroyed. Mission failed.,"Ο παίκτης καταστράφηκε, η αποστολή απέτυχε."
+challenges_controlchange,No cheating! Stay as the object you started as.,"Μην απατάς, μείνε ως το αντικείμενο που ξεκίνησες."
+challenges_pass,Challenge mission passed!,Η αποστολή της πρόκλησης πέρασε!
+challenge_units_hits,Hits,Πλημμύρες
+challenge_units_stolen,Stolen,Κλεμμένα
+challenge_units_time,Time,Ο χρόνος
+challenge_units_timeleft,Time Left,Εμεινε χρόνος
+challenge_units_kills,Kills,Σκοτώνει
+challenge_units_damage,Damage,Ελαττώσεις
+challenge_units_collisions,Collisions,Συγκρούσεις
+challenge_units_points,Points,Σημεία
+challenge_cantleavecircle,You can't leave the circle! Mission failed.,Δεν μπορείς να φύγεις από τον κύκλο!
+challenge_concertencore_name,Concert Encore,Κόρκερτ Άλλη φορά
+challenge_concertencore_description,The fans demand an encore! Try and take as few hits as possible!,"Οι θαυμαστές ζητούν ένα βίζ, και να παίξετε όσο το δυνατόν λιγότερες επιτυχίες."
+challenge_concertencore_unlock,Beat the story mission 'Concert' to unlock this challenge!,"Πιάστε την αποστολή της ιστορίας ""Κόρκερτ"" για να ξεκλειδώσετε αυτή την πρόκληση!"
+challenge_planetsurvival_name,Planet Survival,Η Επιβίωση του Πλανήτη
+challenge_planetsurvival_description,Get as many nomad kills as you can in 60 seconds!,Σκοτώστε όσο περισσότερους νομάδες μπορείτε σε 60 δευτερόλεπτα!
+challenge_stayyoung_name,Stay Young,Μείνετε Νέοι
+challenge_stayyoung_description,Don't grow into a planet for as long as possible! \nDon't leave the circle!,Μην μεγαλώσεις σε πλανήτη όσο το δυνατόν περισσότερο! \nΜην φύγετε από τον κύκλο!
+challenge_planetstealer_name,Planet Stealer,Κλέφτης πλανητών
+challenge_planetstealer_description,"Explore and steal as many planets as you can from other stars. \nAs soon as you lose a stolen planet, challenge over. \nNo collision damage.","Εξερευνήστε και κλέψτε όσο περισσότερα πλανήτες μπορείτε από άλλα άστρα. \nΜόλις χάσεις έναν κλεμμένο πλανήτη, σταματήστε την πρόκληση. \nΔεν έχει ζημιές από σύγκρουση."
+challenge_getawayagain_name,Getaway Again,Ξανά να φύγεις
+challenge_getawayagain_description,Getaway time again! Try to take as little damage as possible!,Προσπάθησε να κάνεις όσο το δυνατόν λιγότερες ζημιές.
+challenge_getawayagain_unlock,Beat the story mission 'Heist' to unlock this challenge!,"Πιάστε την αποστολή ""Heist"" για να ξεκλειδώσετε την πρόκληση!"
+challenge_darkdodger_name,Dark Dodger,Ντάκ Ντότζερ
+challenge_darkdodger_description,Avoid the dark matter asteroids for as long as possible. \nDon't leave the circle!,Αποφύγετε τους αστεροειδείς σκοτεινής ύλης για όσο το δυνατόν περισσότερο. \nΜην φύγετε από τον κύκλο!
+challenge_atom_name,Atom,Ατομικό
+challenge_atom_description,Knock the red planets out of the circle. \nKeep the blue planets in the circle. \nNo collision damage.,Βγάλτε τους κόκκινους πλανήτες από τον κύκλο. \nΚρατήστε τους γαλάζους πλανήτες σε κύκλο. \nΔεν έχει ζημιές από σύγκρουση.
+challenge_atom_fail,Don't let the blue planet out of the circle!,Μην αφήσετε τον γαλάζιο πλανήτη έξω από τον κύκλο!
+challenge_slingshot_name,Slingshot,Σλιγκσότ
+challenge_slingshot_description,Travel outwards through a sea of black holes.,Ταξιδέψτε προς τα έξω μέσα από μια θάλασσα μαύρων τρυπών.
+challenge_starduel_name,Chaos Duel,Δύναμη Χάος
+challenge_starduel_description,A duel of epic proportions. \nDestroy the opposing system in the fastest possible time.,Ένα μονομαχικό με επικές διαστάσεις. \nΚαταστρέψτε το αντίπαλο σύστημα το ταχύτερο δυνατό.
+challenge_geometry_name,Zombie Geometry,Γεωμετρία ζόμπι
+challenge_geometry_description,Survive as long as you can.,Να επιβιώσεις όσο μπορείς.
+challenge_snowfight_name,Snowball Fight,Παλέμα με Χιονόμπαλα
+challenge_snowfight_description,Gain a point by hitting the enemy star with an ice planet. \nLose a point if you get hit by an ice planet! \nFinishes when either star loses all their planets.,Κερδίστε έναν πόντο χτυπώντας το εχθρικό άστρο με έναν παγωμένο πλανήτη. \nΧάνετε έναν πόντο αν σας χτυπήσει παγωμένος πλανήτης! \nΤο παιχνίδι τελειώνει όταν ένα από τα άστρα χάσει όλους τους πλανήτες του.
+challenge_snowfight_run,Don't run away!,Μην το σκάσεις!
+challenge_snowfight_destroy,That's just not sporting now is it.,Αυτό δεν είναι αθλητικό τώρα.
+objective_supremacy_name,Supremacy,Η υπεροχή
+objective_supremacy_description,As a star have an orbiting life planet with 100 kills.,"Ως αστέρι, έχουν έναν τροχιακό πλανήτη ζωής με 100 θανάτους."
+objective_asteroidnursery_name,Asteroid Nursery,Αστεροειδές Νεοτροφείο
+objective_asteroidnursery_description,Have 15 asteroid moons around your planet.,Να έχετε 15 αστεροειδείς φεγγάρια γύρω από τον πλανήτη σας.
+objective_bigcrunch_name,Big Crunch,Μεγάλη Κράνακ
+objective_bigcrunch_description,Grow so large you absorb the whole universe.,Μεγαλώνεις τόσο πολύ ώστε να απορροφείς όλο το σύμπαν.
+objective_betrayal_name,Betrayal,Απάτη
+objective_betrayal_description,Grow to a black hole from a multi star system.,Μεγάλωσα σε μαύρη τρύπα από ένα πολυεστρικό σύστημα.
+objective_entity_name,The Entity,Η Οντότητα
+objective_entity_description,What is the entity?,Τι είναι η οντότητα;
+objective_superclock_name,Super Clock,Σούπερ ρολόι
+objective_superclock_description,Get 10 planets in your system orbiting clockwise.,Να έχετε 10 πλανήτες στο σύστημά σας σε τροχιά με κατεύθυνση ρολογιού.
+objective_overcrowding_name,Overcrowding,Υπερπληθυσμός
+objective_overcrowding_description,Get the maximum possible life in your system.,Πάρτε το μέγιστο δυνατό ζωή στο σώμα σας.
+objective_elite_name,Elite,Ελίτ
+objective_elite_description,Make a 6 star system.,Φτιάξε ένα σύστημα 6 αστέρων.
+objective_speedcycle_name,Speed Cycle,Γρήγορος κύκλος
+objective_speedcycle_description,Go from Big Bang to Big Crunch in under 20 minutes. No god options or respawning in a menu.,Να πας από το Big Bang στο Big Crunch σε λιγότερο από 20 λεπτά.
+objective_flyingblind_name,Flying Blind,Πετώντας τυφλός
+objective_flyingblind_description,Go from a brand new black hole to Big Crunch without dying or respawning. No god options.,Να μεταβούμε από μια καινούργια μαύρη τρύπα στο Big Crunch χωρίς να πεθάνουμε ή να αναπτυχθούμε.
+objective_gentle_name,Gentle But Firm,Επικίνδυνη αλλά σταθερή
+objective_gentle_description,"Complete the 2nd part of the ""Fine Art"" mission without dying and without evolved life on your planet or god options.","Συμπληρώστε το 2ο μέρος της αποστολής ""Φιν Άρτ"" χωρίς να πεθάνετε και χωρίς εξελισσμένη ζωή στον πλανήτη σας ή επιλογές θεών."
+objective_ninja_name,Ninja,Νίντζα
+objective_ninja_description,"Complete each of the ""Assassin"" mission parts without dying and no god options.","Συμπληρώστε κάθε μέρος της αποστολής ""Ασφαλοφόρος"" χωρίς να πεθάνετε και χωρίς επιλογές θεών."
+objective_igotthis_name,I Got This,Το έχω
+objective_igotthis_description,"Kill all the attacking ships in the first part of the ""Heist"" mission before completing it. No god options.","Σκοτώστε όλα τα επιτιθέμενα πλοία στο πρώτο μέρος της αποστολής ""Καταπάτηση"" πριν την ολοκληρώσετε."
+objective_hoboStar_name,Hobo Star,Περιπλανώμενο άστρο
+objective_hoboStar_description,"Start the 3rd part of the ""Duel"" mission as a single star, no planets, no god options and beat it in under 3 minutes.","Ξεκινήστε το τρίτο μέρος της αποστολής ""Duel"" ως ένα μόνο αστέρι, χωρίς πλανήτες, χωρίς επιλογές θεών και να το νικήσει σε λιγότερο από 3 λεπτά."
+objective_imlate_name,I'm Late!,- Αργώ!
+objective_imlate_description,"Complete the first part of the ""Concert"" mission in under 1 minute and with no god options.","Τελείωσε το πρώτο μέρος της αποστολής ""Κόρκερτ"" σε λιγότερο από 1 λεπτό και χωρίς επιλογές θεού."
+objective_phantom_name,Planetary Soloist,Πλανητική Σόλο
+objective_phantom_description,"Complete the second part of the ""Concert"" mission with no evolved life on your planet and with no god options.","Συμπληρώστε το δεύτερο μέρος της αποστολής ""Κόρκερτ"" χωρίς εξελισσμένη ζωή στον πλανήτη σας και χωρίς θεούς επιλογές."
+objective_kitties_name,Why did you kill me?,Γιατί με σκότωσες;
+objective_kitties_description,Why?,- Γιατί; - Γιατί;
+objective_lost_name,Get Lost,Να χαθείς
+objective_lost_description,Get Lost.,- Φύγε.
+objective_grindstar_name,Grind Star,Άστρο της επιμονής
+objective_grindstar_description,Make a 40 star system.,Φτιάξε ένα σύστημα 40 αστέρων.
+objective_idontsuck_name,"Dude, I Don't Suck!","Φίλε, δεν είμαι χάλια!"
+objective_idontsuck_description,Beat all the missions without using God options.,Να νικήσεις όλες τις αποστολές χωρίς να χρησιμοποιήσεις τις επιλογές του Θεού.
+objective_darkchampion_name,Dark Champion,Ο Δάσκαλος των Σκοτεινών
+objective_darkchampion_description,Beat the final boss as a dark matter star. No god options.,Πιάσε τον τελευταίο αφεντικό σαν αστέρι σκοτεινής ύλης.
+objective_masterthief_name,Master Thief,Διοικητής Κλέφτης
+objective_masterthief_description,"Steal 10 planets on the ""Planet Stealer"" challenge mission.",Κλέψτε 10 πλανήτες στην αποστολή πρόκλησης «Κλέφτης πλανητών».
+objective_challengenovice_name,Challenge Novice,Προκλητική Νέος
+objective_challengenovice_description,Complete every challenge mission with any score.,Συμπληρώστε κάθε αποστολή πρόκλησης με οποιαδήποτε βαθμολογία.
+objective_challengepro_name,Challenge Pro,Προκλητική
+objective_challengepro_description,Complete every challenge mission with a hard level score.,Συμπληρώστε κάθε αποστολή πρόκλησης με βαθμό σκληρού επιπέδου.
+objective_snowfight_name,Snowflake Star,Άστρο της νιφάδας
+objective_snowfight_description,"Get 4 points in the star challenge mission ""Snowball Fight"".","Κερδίστε 4 βαθμούς στην αποστολή ""Σκοτεινή Μάχη""."
+stat_time_name,Play Time,Χρόνος παιχνιδιού
+stat_traveldistance_name,Distance Travelled,Απόσταση που ταξιδεύτηκε
+stat_asteroidsdestroyed_name,Asteroids Destroyed,Καταστράφηκαν τα Αστεροειδή
+stat_planetsdestroyed_name,Planets Destroyed,Οι Πλανήτες Καταστράφηκαν
+stat_starsdestroyed_name,Stars Destroyed,Τα Αστέρια Καταστράφηκαν
+stat_shipsdestroyedbyyourlife_name,Ships Destroyed by Your Life,Τα πλοία που καταστράφηκαν από τη ζωή σας
+stat_mostasteroidsaroundplanet_name,Most Asteroids Around your Planet,Οι περισσότεροι αστεροειδείς γύρω από τον πλανήτη σας
+stat_fastestspeedcycle_name,Fastest Speed Cycle Time,Ο πιο γρήγορος χρόνος στρογγυλικής ταχύτητας
+stat_largestMultiStarSystem_name,Largest Multi-Star System,Μεγάλο Πολυαστρικό Σύστημα

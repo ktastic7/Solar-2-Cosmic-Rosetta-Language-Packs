@@ -1,0 +1,570 @@
+key,english,translation
+menu_back,Back,Takaisin
+menu_okay,OK,OK
+menu_confirm,Confirm,Vahvista
+menu_cancel,Cancel,Peruuta
+menu_complete,Complete,Valmis
+menu_incomplete,Incomplete,Kesken
+menu_continue,Continue,Jatka
+menu_exit,Exit,Poistu
+menu_applyandexit,Apply Settings and Exit,Käytä asetuksia ja poistu
+menu_notdemo,Not available in demo.,Ei saatavilla demossa.
+menu_start,Start,Aloita
+message_select,<Enter> -,<Enter> -
+message_cancel,<Esc> -,<Esc> -
+message_selectx,<A> -,<A> -
+message_cancelx,<B> -,<B> -
+message_selectt,Tap -,Napauta -
+message_cancelt,Tap -,Napauta -
+message_demosave,Progress cannot be saved in the demo version.,Edistymistä ei voi tallentaa demoversiossa.
+missions_timeremaining,Time Remaining:,Aikaa jäljellä:
+missions_distancetravelled,Distance Travelled:,Kuljettu matka:
+missions_timepopup_over,Mission Time:,Tehtävän aika:
+missions_timepopup_under,{0} mins {1} secs,{0} min {1} s
+missions_speedcycle_over,Speed Cycle Time:,Nopeusjakson aika:
+missions_introcutscene,"If you wish to make an apple pie from scratch, \nyou must first invent the universe. \n                                                                   - Carl Sagan","Jos haluat tehdä omenapiirakan alusta asti, \nsinun täytyy ensin keksiä maailmankaikkeus. \n- Carl Sagan"
+missions_godmodeunlocked_1_1,God Options are now fully unlocked.,Jumala-asetukset on nyt avattu kokonaan.
+missions_godmodeunlocked_1_2,God Options are now almost fully unlocked. \nTo unlock Dark Matter beat the game without god options!,Jumala-asetukset on nyt melkein kokonaan avattu. \nAvaa pimeä aine läpäisemällä peli ilman jumala-asetuksia!
+missions_godmodeunlocked_2,Need something to do? Try to get all the achievements. \nSee how large you can grow a multi-star system! \nPlenty of Challenge Missions to beat!,"Eikö ole tekemistä? Yritä saada kaikki saavutukset. \nKatso, kuinka suureksi voit kasvattaa monitähtijärjestelmän! \nHaastetehtäviä riittää!"
+missions_godmodeunlocked_2x,Need something to do? Try to get all the awards. Some are very tough. \nSee how large you can grow a multi-star system! \nPlenty of Challenge Missions to beat!,"Eikö ole tekemistä? Yritä saada kaikki palkinnot. Jotkin ovat vaikeita. \nKatso, kuinka suureksi voit kasvattaa monitähtijärjestelmän! \nHaastetehtäviä riittää!"
+missions_godmodeunlocked_cheat,Try completing all the missions without god options! \nThen you'll unlock dark matter in the God Options menu.,Yritä suorittaa kaikki tehtävät ilman jumala-asetuksia! \nSilloin avaat pimeän aineen jumala-asetusten valikossa.
+missions_godmodeunlocked_cheatbeaten,Dark Matter now unlocked in God Options.,Pimeä aine on nyt avattu jumala-asetuksissa.
+missions_bigcrunch,"You haven't finished you know, I still have tasks for you to do. \nDo you still want to be a god like me? Prove it. Beat my missions.","Et ole vielä valmis, minulla on sinulle lisää tehtäviä. \nHaluatko yhä jumalaksi kuten minä? Todista se. Suorita tehtäväni."
+splash_pc,Press <ENTER> or <START>,Paina <ENTER> tai <START>
+splash_xbox,Press <START>,Paina <START>
+splash_tablet,Tap to START,Aloita napauttamalla
+splash_tabletdemo,Tap to START Demo,Aloita demo napauttamalla
+safemode_message,"Safe Mode: \nIf the game crashed after the title screen, use safe mode. \nIt will reduce performance, but is otherwise is no different from normal mode.","Vikasietotila: \nJos peli kaatui aloitusruudun jälkeen, käytä vikasietotilaa. \nSe heikentää suorituskykyä, mutta toimii muuten kuten normaalitila."
+safemode_activate,Activate Safe Mode,Ota vikasietotila käyttöön
+safemode_deactivate,Deactivate Safe Mode,Poista vikasietotila käytöstä
+safemode_on,Safe Mode: On,Vikasietotila: päällä
+safemode_off,Safe Mode: Off,Vikasietotila: pois
+safemode_description,Game not working? Tap here,Eikö peli toimi? Napauta tästä
+pause_return,Return To Game,Palaa peliin
+pause_missions,Missions - Story,Tehtävät - Tarina
+pause_challenge,Missions - Challenges,Tehtävät - Haasteet
+pause_savedsystems,Saved Systems,Tallennetut järjestelmät
+pause_basicrespawn,Basic Respawn,Perusuudelleensyntyminen
+pause_objectives,Achievements,Saavutukset
+pause_objectivesx,Awards,Palkinnot
+pause_purchase,Get Full Version,Hanki täysversio
+pause_controls,Controls,Ohjaimet
+pause_physics,God Options,Jumala-asetukset
+pause_options,Options,Asetukset
+pause_exit,Save and Exit,Tallenna ja poistu
+pause_save,Save Progress,Tallenna edistyminen
+pause_stats,Stats:,Tilastot:
+pause_statstime,{0} hours {1} mins,{0} h {1} min
+pause_godon,God Options are Active,Jumala-asetukset ovat käytössä
+pause_darkon,Dark Matter is Active,Pimeä aine on käytössä
+pause_credits1,Created and Developed by:,Luonut ja kehittänyt:
+pause_credits2,Music and Sounds by:,Musiikki ja äänet:
+pause_cannotrespawn,Cannot respawn at this time.,Et voi syntyä uudelleen juuri nyt.
+pause_areyousure,Are you sure you want to exit? \nYour current system will be saved.,Haluatko varmasti poistua? \nNykyinen järjestelmäsi tallennetaan.
+pause_saveandexit,Save and Exit,Tallenna ja poistu
+pause_saveprogress,Progress has been saved. \nYou can now exit the game.,Edistyminen on tallennettu. \nVoit nyt poistua pelistä.
+pause_areyouxboxnoprofile,You need to sign back into your account on this controller to save. \nYou can either exit without saving or sign in.,Kirjaudu uudelleen tilillesi tällä ohjaimella tallentaaksesi. \nVoit poistua tallentamatta tai kirjautua sisään.
+pause_exittrial,Progress is not saved during the demo version. \nAre you sure you want to exit?,Edistymistä ei tallenneta demoversiossa. \nHaluatko varmasti poistua?
+pause_savetrial,Progress is not saved during the demo version.,Edistymistä ei tallenneta demoversiossa.
+pause_exitnosave,Exit without Saving,Poistu tallentamatta
+pause_xboxtrialfail,You must be signed in to Xbox LIVE \nand be allowed to purchase games.,Sinun on oltava kirjautunut Xbox LIVEen \nja sinulla on oltava lupa ostaa pelejä.
+pause_xboxsignin,Sign In,Kirjaudu sisään
+basicrespawn_title,Select an Object to respawn as:,"Valitse objekti, jona synnyt uudelleen:"
+basicrespawn_needunlock,You must play as the object ingame to unlock it.,Avaa objekti pelaamalla sillä pelissä.
+controls_title,Controls:,Ohjaimet:
+controls_movement,Movement:,Liikkuminen:
+controls_absorb,Absorb Smallest Object:,Absorboi pienin objekti:
+controls_asteroid,Absorb All Asteroids:,Absorboi kaikki asteroidit:
+controls_planet,Absorb Selected Planet:,Absorboi valittu planeetta:
+controls_toggleinterface,Toggle Interface:,Näytä tai piilota käyttöliittymä:
+controls_interfaceup,Cycle Interface Up:,Siirry käyttöliittymässä ylös:
+controls_interfacedown,Cycle Interface Down:,Siirry käyttöliittymässä alas:
+controls_abort,Abort Mission:,Keskeytä tehtävä:
+options_title,Options:,Asetukset:
+options_fullscreen,Fullscreen,Koko näyttö
+options_windowed,Windowed,Ikkuna
+options_borderless,Borderless Windowed,Reunaton ikkuna
+options_resolution,Resolution,Resoluutio
+options_displaymode,Display Mode,Näyttötila
+options_musicvolume,Music Volume,Musiikin voimakkuus
+options_soundvolume,Effects Volume,Äänitehosteiden voimakkuus
+options_rumble,Controller Rumble,Ohjaimen värinä
+options_language,Language,Kieli
+options_tutorials,Reset Tutorials,Palauta opastukset
+options_clearall,Clear All Data,Poista kaikki tiedot
+options_clearmissions,Clear All Story Mission Progress,Poista tarinatehtävien edistyminen
+options_god,Special Options,Erikoisasetukset
+options_relative,Virtual Gamepad,Virtuaalinen peliohjain
+options_orientation,Orientation,Suunta
+options_scaling,Interface Scaling,Käyttöliittymän skaalaus
+options_rumble1,On,Päällä
+options_rumble2,Off,Pois
+options_relative0,None,Ei mitään
+options_relative1,Left,Vasen
+options_relative2,Right,Oikea
+options_resolution_description,Automatic will set the resolution to your current monitor resolution. \nThis is the recommended setting unless you are having performance issues.,"Automaattinen asettaa resoluution vastaamaan näytön nykyistä resoluutiota. \nTätä asetusta suositellaan, ellei suorituskyvyssä ole ongelmia."
+options_displaymode_description,,
+options_musicvolume_description,,
+options_soundvolume_description,,
+options_rumble_description,,
+options_language_description,Choose from currently installed languages. \nYou may need to save and exit then restart the game.,"Valitse asennetuista kielistä. \nSaatat joutua tallentamaan, poistumaan ja käynnistämään pelin uudelleen."
+options_tutorials_description,Select this option if you want to replay all of the ingame tutorials.,"Valitse tämä vaihtoehto, jos haluat pelata kaikki peliopetukset uudelleen."
+options_clearall_description,Clear all of the saved game data and restarts the game.,Poista kaikki tallennettu pelin tiedot ja käynnistä peli uudelleen.
+options_clearmissions_description,Clears all progress on story missions. This does not clear things unlocked through missions.,Tämä ei ratkaise tehtävien avulla avattuja asioita.
+options_god_description,,
+options_scaling_description,,
+options_relative_description,Use a virtual gamepad instead of touch anywhere. \nSee controls for more instructions.,Käytä virtuaalista peliohjainta näytön koskettamisen sijaan. \nKatso lisäohjeet ohjaimista.
+options_clearareyousure,Are you sure you want to clear all game data? \nIt will be like you just started playing.,Haluatko varmasti poistaa kaikki pelin tiedot? \n-Tuo on kuin aloittaisit juuri.
+options_clearmissionsareyousure,Are you sure you want to clear all mission progress? \nThis will not clear anything unlocked through missions.,Haluatko selvittää tehtävän edistymisen? \nTämä ei saa mitään lukkojen läpi.
+options_cleartutorialsareyousure,Are you sure you want to reset the tutorials?,Haluatko varmasti asentaa opetukset uudelleen?
+options_orientation_description,Set the Landscape Orientation,Aseta maiseman suuntaus
+options_orientation0,Sensor,Sensori
+options_orientation1,Forced Left,Pakotettu vasemmisto
+options_orientation2,Forced Right,Pakotettu oikeisto
+god_title,Special Options:,Erityiset vaihtoehdot:
+god_physics,God Options:,Jumala valitsee:
+god_gravfactor,Gravity Factor,Painovoima- tekijä
+god_collisiondamage,Collision Damage Factor,Kohtaantumisen vahinko
+god_playerspeed,Player Speed Factor,Pelaajan nopeusfaaktorin
+god_lifebuild,Life Build Time Factor,Elämä rakentaa aikaa
+god_lifeships,Life Extra Ships,Elämän lisälaivat
+god_lifeturrets,Life Extra Turrets,Elämä Ylimääräiset torni
+god_shipspeed,Ships Speed Factor,Alusten nopeusfaaktorin
+god_clearboss,Clear Boss Mission Progress,Päällikön tehtävä edistyy selvästi
+god_starcolor,Star Color Mode,Tähtivärinä
+god_spawnmode,Instant Spawn Menu,Hetkinen ruokakunta
+god_actionmode,Action Mode,Toimintatapa
+god_darkmatter,Dark Matter,Pimeä aine
+god_default,Reset to Default,Palauta oletus
+god_unlock,Unlocks when you first reach {0} % story mission completion.,"- Kun pääset päälle, avaa. {0} % tarinan tehtävän suorittaminen."
+god_unlock2,Unlocks when you complete all story missions.,"- Se avautuu, kun olet suorittanut kaikki tarinan tehtävät."
+god_unlock3,Unlocks when you complete all story missions with no cheating.,"Se avautuu, kun suoritat kaikki tarinan tehtävät ilman huijausta."
+god_gravfactor_description,Gravity Multiplier Factor. \n1 is normal gravity. 2 is double strength gravity. Negative values will repel instead of attract.,"Painovoiman kerroin. \n1 on normaali painovoima, 2 on kaksinkertainen. Negatiiviset arvot hylkivät vetämisen sijaan."
+god_collisiondamage_description,Collision Damage Multiplier Factor. \n1 is normal damage. 2 is double damage in collisions. 0 is no damage during collisions.,"Kohtauksen vahinkojen lisääntymisfaktorin. \n1 on normaali vahinko, 2 on kaksoisvahinko törmäyksissä, 0 ei vahinko törmäyksissä."
+god_playerspeed_description,Player Speed Multiplier Factor. \n1 is normal player speed. 2 is double player speed.,Pelaajan nopeusmuutos. \n1 on normaali pelaajan nopeus. 2 on kaksoispelaajan nopeus.
+god_lifebuild_description,Life Build Time Multiplier Factor. \n1 is normal build time. 0 is no build times (instant).,Elämän rakentaminen - aika- lisääntävä tekijä. \n1 on normaali rakenteellinen aika. 0 on ei rakenteellinen aika (hetkinen).
+god_lifeships_description,Extra Ship Slots. \nAllows life to build extra ships.,Lisälaatikko. \nSen avulla elämä voi rakentaa lisää laivoja.
+god_lifeturrets_description,Extra Turret Slots. \nAllows life to build extra turrets.,Lisätornakohteet. \nSen avulla elämä voi rakentaa ylimääräisiä torniä.
+god_shipspeed_description,Ship Speed Factor. \n1 is normal speed. 2 is double speed.,- Aluksen nopeus. \nYksi on normaali nopeus. Toinen on kaksinkertainen nopeus.
+god_clearboss_description,Clear progress on the boss mission so you can replay it.,"Päällikön tehtävä on selvällä edistyksellä, jotta voit pelata sen uudelleen."
+god_default_description,Resets all the variables to their default state.,Laittaa kaikki muuttujat oletustilaan.
+god_starcolor_description,Graphical options for stars.,Graafiset vaihtoehdot tähtiin.
+god_spawnmode_description,Activate the spawn buttons. Use {0} to cycle through the options. \nUse:{1} and Left Click to spawn.,Ota luontipainikkeet käyttöön. Vaihda vaihtoehtoa painamalla {0}. \nLuo objekteja käyttämällä {1} ja hiiren vasenta painiketta.
+god_spawnmode_descriptiont,"Activate the spawn buttons. \nWith ""Shoot At"" and ""Place At"" use double tap. \nIf the menu overlaps with the virtual gamepad reduce interface scaling in options.","Aktivoida synnytyksen nappit. \n""Ammu"" ja ""Plaase At"" -laitteissa käytetään kaksoiskapua. \nJos menuu ylituu virtuaalipelipuheeseen, vähentä käyttöliittymän mittakaavoja vaihtoehdoissa."
+god_darkmatter_description,Select to respawn as a dark matter asteroid and enter a dangerous new universe.,Valitsekaa synnytyksen pimeän aineen asteroidina ja pääsette vaaralliseen uuteen maailmankaikkeuteen.
+god_actionmode_description,'Absorb' is normal action. \n'Shoot Outwards' shoots orbiting things when absorb pressed.,"”Absorboi” on normaali toiminto. \n”Ammu ulospäin” ampuu kiertävät kohteet ulospäin, kun painat absorbointia."
+god_defaultareyousure,Are you sure you want to reset all the values?,Haluatko varmasti asettaa kaikki arvot uudelleen?
+god_darkmatterareyousure,Are you sure you want to spawn as a dark matter asteroid? \nYou will lose your current system.,Haluatko varmasti synnyttää pimeän aineen asteroidin? \nMenetät nykyisen järjestelmänne.
+god_clearbossareyousure,Are you sure you want to clear progress on the boss mission? \nGod mode will remain unlocked.,Haluatko varmasti poistaa pomotehtävän edistymisen? \nJumalatila pysyy avattuna.
+god_starcolor0,Normal,- Normaalinen
+god_starcolor1,Cycling Slow,Pyöräily hitaasti
+god_starcolor2,Cycling Fast,Pyöräily nopea
+god_starcolor3,On Speed,Nopeudella
+god_spawnmode0,Off,- Häivytetään
+god_spawnmode1,Nearby,Lähi-alueella
+god_spawnmode2,Shoot,Ammu
+god_spawnmode3,Place At,Paikka
+god_spawnmode4,Shoot At,Ammu
+god_spawntitle0,None,Ei mitään
+god_spawntitle1,Asteroid,Asteroidi
+god_spawntitle2,Dark Matter,Pimeä aine
+god_spawntitle3,Planet,Planeetta
+god_spawntitle4,Star,Tähti
+god_spawntitle5,Black Hole,Musta aukko
+god_actionmode0,Absorb,Absorboi
+god_actionmode1,Shoot Outwards,Ammu ulos
+objectivesscreen_instructions,Achievements are passive and can be completed in your own time.,Saavutukset voi suorittaa omaan tahtiin.
+objectivesscreen_instructionsx,Awards are passive and can be completed in your own time.,Palkinnot voi ansaita omaan tahtiin.
+slots_title,Saved Systems:,Pelastettu järjestelmät:
+slots_description,You can save your current system and respawn later. \nYour current system is saved and loaded automatically when you quit and reload the game.,"Voit tallentaa nykyisen järjestelmäsi ja syntyä uudelleen sen kanssa myöhemmin. \nJärjestelmä tallennetaan ja ladataan automaattisesti, kun poistut pelistä ja käynnistät sen uudelleen."
+slots_empty,Empty,Tyhjäksi
+slots_planet,Planet,Planeetti
+slots_planets,Planets,Planeetat
+slots_stars,Stars,Tähdet
+slots_asteroid,Asteroid,Asteroidi
+slots_asteroids,Asteroids,Asteroidit
+slots_savecurrent,Save Current System,Säästä nykyjärjestelmä
+slots_respawn,Respawn as this System,Tämä järjestelmä
+slots_nosystemtosave,You have no system to save!,Sinulla ei ole mitään pelastettavaa!
+slots_override,Are you sure you want to override this slot? \nYou can't undo this change.,Haluatko varmasti korvata tämän tallennuspaikan? \nMuutosta ei voi perua.
+slots_loadempty,You need to save a system into this slot first!,Sinun täytyy ensin tallentaa järjestelmä tähän ruokkaan!
+slots_challenge,You cannot save a system during a challenge mission!,Et voi pelastaa järjestelmää haasteellisessa tehtävässä!
+missionscreen_title,Story Missions Progress:,Tarinan tehtävien edistyminen:
+missionscreen_description,Play missions by following mission arrows ingame (turn on the interface). \nSelect a completed mission here to replay it. \nComplete without God Options for green completion!,Pelaa tehtäviä seuraamalla niiden nuolia pelissä (ota käyttöliittymä käyttöön). \nValitse suoritettu tehtävä pelataksesi sen uudelleen. \nSuorita ilman jumala-asetuksia saadaksesi vihreän merkinnän!
+missionscreen_asteroid_title,Asteroid,Asteroidi
+missionscreen_planet_title,Planet,Planeetti
+missionscreen_star_title,Star,Tähti
+missionscreen_asteroidtree1,Assassin,Tappaja
+missionscreen_asteroidtree2,Fun and Games,Vihja ja leikit
+missionscreen_asteroidtree3,Extinction,Kuolemantuo
+missionscreen_asteroidtree4,Best Friend,Paras ystävä
+missionscreen_planettree1,Nomad Love,Nomadi rakkaus
+missionscreen_planettree2,Experiment,Kokeilu
+missionscreen_planettree3,Fine Art,Kauniita taidetta
+missionscreen_planettree4,Concert,Konsertti
+missionscreen_startree1,Duel,Duelli
+missionscreen_startree2,Invaders,Hyökkäyjät
+missionscreen_startree3,Brethren,Veljet
+missionscreen_startree4,Heist,Ryöstö
+missionscreen_areyousure,Are you sure you want to clear progress for this mission?,Haluatko selvittää tehtävän edistymistä?
+missionscreen_wrongbody1,You have to be playing as an asteroid first!,Sinun täytyy ensin pelata asteroidi!
+missionscreen_wrongbody2,You have to be playing as a planet first!,Sinun täytyy ensin pelata planeetta!
+missionscreen_wrongbody3,You have to be playing as a star first!,Sinun täytyy ensin olla tähti.
+missionscreen_notcompleted,You have to find and beat the mission first before you can replay it! \nTurn on the interface and follow the arrows!,"Sinun täytyy löytää ja voittaa tehtävä ensin, ennen kuin voit pelata sen uudelleen! \nKäynnistä käyttöliittymä ja seuraa nuoleja!"
+missionscreen_challenge,Can't start a mission while a challenge mission is active.,"Ei voi aloittaa tehtävää, kun haaste on aktiivinen."
+missionscreen_no,Can't start a mission right now.,En voi aloittaa tehtävää nyt.
+planet_small,Small Planet,Pieni planeetta
+planet_life,Life Planet,Elävä planeetta
+star_small,Small Star,Pieni tähti
+star_medium,Medium Star,Keskikokoinen tähti
+star_large,Large Star,Suuri tähti
+star_neutron,Neutron Star,Neutronitähti
+asteroid,Asteroid,Asteroidi
+black_hole,Black Hole,Musta aukko
+interface_mass,Mass:,Massa:
+interface_progress,Progress:,Edistyminen:
+interface_shield,Shield:,Kilpi:
+interface_evolution,Evolution:,Evoluutio:
+interface_xp,Exp:,Kokemus:
+interface_kills,Kills:,Tapot:
+interface_planets,Planets:,Planeetat:
+interface_to,To,Kohteeseen
+interface_missionapi_presscontinue_pc,Press <ENTER> to continue,Paina <ENTER> jatketaan
+interface_missionapi_presscontinue_xbox,Press <X> to continue,Paina <X> jatketaan
+interface_missionapi_presscontinue_tablet,Tap text to continue,Napsauta tekstiä jatkamaan
+interface_missionapi_yesorno_pc,<Y>: OK     <N>: Cancel,<Y>Hyvä on .     <N>Perustetaan
+interface_missionapi_yesorno_xbox,<X>: OK     <Y>: Cancel,<X>Hyvä on .     <Y>Perustetaan
+interface_menu,Menu,Valikko
+interface_showinterface,Show Interface,Näytä käyttöliittymä
+interface_hideinterface,Hide Interface,Piilota käyttöliittymä
+interface_abort,Abort Mission,Keskeytä tehtävä
+mission_intro_message1,Welcome to the Universe.,Tervetuloa universumiin.
+mission_intro_message2,"First things first, a tutorial. \nUse the <ARROW KEYS> or <WASD> to move.",Ensin opastus. \nLiiku näppäimillä <ARROW KEYS> tai <WASD>.
+mission_intro_message2x,"First things first, a tutorial. \nUse the {0} to move.",Ensin opettelu. \nKäytä {0} - Liikkumaan.
+mission_intro_message2t,"First things first, a tutorial. Touch the screen and hold to move. \nA virtual gamepad is also available in the Options menu.","- Tututtoria, koskettele näyttöä ja pidä liikkumista. \nVirtuaalinen pelipuhe on myös käytettävissä vaihtoehtojen menussa."
+mission_intro_message4,Press {0} to toggle the interface and monitor your progress. \nYou can also use <Middle Mouse Button>.,Paina {0} - Vaihdetaan käyttöliittymää ja tarkkaillaan edistymistä. \nVoit myös käyttää <Middle Mouse Button>.
+mission_intro_message4x,Use {2} to toggle the interface on or off.\nOr press {0} or {1} to turn it on. \nPress both at the same time to turn it off.,Käyttö {2} vaihtaa käyttöliittymää päälle tai pois.\nTai painetaan {0} tai {1} - Voisin laittaa sen päälle. \nPaina molemmat samanaikaisesti sammutaksesi sen.
+mission_intro_message4t,Tap the 'Show/Hide Interface' button above to monitor your progress.,"Napsauta yläpuolella olevaa ""näytä/piilottele käyttöliittymää"" -painiketta, jotta voit seurata edistymistäsi."
+mission_intro_message5,Press <ESC> to pause and bring up the menu. Some useful things there.,Paina <ESC> - Pysähdy ja tuoda menuja.
+mission_intro_message5x,Press <START> to pause and bring up the menu. Some useful things there.,Paina <START> - Pysähdy ja tuoda menuja.
+mission_intro_message5t,Tap the 'Menu' button above to pause the game and bring up the game menu. \nYou can respawn to a different object in the Basic Respawn menu.,"Napsauta yläpuolella olevaa ""menua""-painiketta, jotta voit pysäyttää pelin ja tuoda pelimenun ylös. \nVoit siirtyä toiseen kohteeseen perusvaihteisen menuun."
+mission_intro_message3,"Want to grow? Try smashing hard into other asteroids. \nDo it now, I'll wait.","Yritä murtaa muita asteroideja. \nTee se nyt, minä odotan."
+mission_intro_message6,I have many missions for you to do for me. \nJust follow the arrows while the interface is visible.,"Minulla on paljon tehtäviä. \nSeuraa nuolia, kun käyttöliittymä on näkyvissä."
+mission_intro_message7,You can abort a mission with {0}.,Voit keskeyttää tehtävän {0}.
+mission_intro_message7x,You can abort a mission with {0}.,Voit keskeyttää tehtävän {0}.
+mission_intro_message7t,"To abort a mission you are currently in, tap the 'Abort Mission' button above. \nYou can also abort tutorials, but I don't recommend it!","Keskeytä nykyinen tehtävä napauttamalla yllä olevaa ”Keskeytä tehtävä” -painiketta. \nVoit keskeyttää myös opastukset, mutta en suosittele sitä!"
+mission_intro_message8,"That should be all the info you need for now! \nFeel free to explore, grow or do my missions. \nBeat all my missions and I'll have a reward for you.","Se on kaikki tarvitsemasi tiedot. \nVoit tutkia, kasvaa tai tehdä tehtäviäni. \nVoittaa kaikki tehtävät, ja saan palkkion."
+mission_intro_demo1,If you were playing the full version I'd have missions for you. \nOh well... I'll just sit here twiddling my thumbs...,"Jos pelaisit täyden version, minulla olisi tehtävät sinulle. \nIstun tässä ja pyörin peukaloitani."
+mission_intro_demo2,twiddle twiddle \nFeel free to explore around and grow though.,- Kyllylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylylyly \nVoit tutkia ympärilläsi ja kasvaa.
+mission_trial_message1,"The demo version is okay.... if you like that sort of thing. \nI'm sure you don't though, you're too handsome for that.","Demo-versio sopii, jos pidät siitä. \nOlet varmasti liian komea siihen."
+mission_trial_message2,New polls are in! Cool people have the full version. \nAre you cool? You could be.,Hienoilla ihmisillä on täydellinen versio. \n- Voisit olla.
+mission_trial_message3,"Demo demo demo demo demo demo demo demo demo demo. \nStill doesn't feel right, no matter how much I say it.","Demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo demo \nSe ei tunnu oikealta, vaikka sanon kuinka paljon."
+mission_trial_message4,The full version has 150% more awesome. \nHow can you live knowing you aren't fully awesome?,"Täysversio on 150 prosenttia hienoimpaa. \nMiten voit elää, jos tiedät, ettet ole täydellinen?"
+mission_trial_message5,"Fine then, be that way. \nI'd love you forever if you got the full version, but no... \n... Meanie.","Hyvä on, niin olkoon. \nRakastisin sinua ikuisesti, jos saat täydellisen version, mutta ei... \n- Niin."
+mission_trial_message6,:(,:(
+mission_trial_triedlevelup,"Sorry, you can't grow above a blue star in the demo. \nI'd fix it for you, but I'm far too underpaid...","- Anteeksi, mutta et voi kasvaa sinistä tähdistä demo-ohjelmassa. \nKorjaisin sen sinulle, mutta olen liian alipalkitty."
+mission_introplanet_message1,Planets will lose mass if they collide with things. \nPlanets need to absorb orbiting asteroids to grow.,Planeetat menettävät massaa törmätessään muihin kohteisiin. \nKasvaakseen niiden on absorboitava kiertävät asteroidit.
+mission_introplanet_message2,Move alongside asteroids to bring them into orbit. \nPress {0} to absorb the smallest. \nPress {1} to absorb them all.,Liikene asteroidien rinnalle ja vie ne kiertoradalle. \nPaina {0} - Se on pieniä. \nPaina {1} -Sitten ne kaikki ovat mukana.
+mission_introplanet_message2x,Move alongside asteroids to bring them into orbit. \nPress {0} to absorb the smallest. \nPress {1} to absorb them all.,Liikene asteroidien rinnalle ja vie ne kiertoradalle. \nPaina {0} - Se on pieniä. \nPaina {1} -Sitten ne kaikki ovat mukana.
+mission_introplanet_message2t,Move alongside asteroids to bring them into orbit. \nTap the planet to absorb all asteroids into it.,Liikene asteroidien rinnalle ja vie ne kiertoradalle. \nNapsaudu planeettaan ja imeytäkää kaikki asteroidit.
+mission_introlife_message1,"Life grows on large enough planets. \nHowever you can't control it, it'll just do its own thing.","Elämää syntyy riittävän suurilla planeetoilla. \nEt kuitenkaan voi hallita sitä, vaan se toimii itsenäisesti."
+mission_introlife_message2,Nuture it and grow it and you'll find it's a helpful ally. \nSome times though it'll just be a pest.,"Syö sitä ja kasvattaa sitä, ja huomaat sen olevan hyödyllinen liittolainen. \nJoskus se vain on haava."
+mission_introstar_message1,Move across a planet to pull it into orbit. Takes a bit of practice. \nPress {0} to absorb the smallest object in your system.,Se vaatii vähän harjoitusta. \nPaina {0} - Se imee pienin elimistön.
+mission_introstar_message1x,Move across a planet to pull it into orbit. Takes a bit of practice. \nPress {0} to absorb the smallest object in your system.,Se vaatii vähän harjoitusta. \nPaina {0} - Se imee pienin elimistön.
+mission_introstar_message1t,Move across a planet to pull it into orbit. Takes a bit of practice. \nYou can drag a planet into your star to absorb it. \nOr Double tap it!,Se vaatii vähän harjoitusta. \nVoit vetää planeetan tähdillesi imeytymiseksi. \nTai napsauta kahdesti!
+mission_introstar_message2,Press {0} to absorb all the asteroids in your system. \nThat way you won't accidentally absorb a planet.,Paina {0} -Se imee kaikki asteroidit. \nNäin et saa satunnaisesti imeä planeettaa.
+mission_introstar_message2x,Press {0} to absorb all the asteroids in your system. \nThat way you won't accidentally absorb a planet.,Paina {0} -Se imee kaikki asteroidit. \nNäin et saa satunnaisesti imeä planeettaa.
+mission_introstar_message2t,Tap your star to absorb all asteroids in your system. \nTap a planet to absorb all its asteroids.,"Napsaudu tähdeesi, jotta absorboit kaikki järjestelmäsi asteroidit. \nKärsi planeetta, jotta se imeytyy asteroideistaan."
+mission_introstar_message3,Use {0} and {1} to cycle through your system. \nPress {2} to absorb the currently selected planet.,Käyttö {0} ja {1} -Kurssilla järjestelmäänne. \nPaina {2} - Se on nyt valittu planeetta.
+mission_introstar_message3x,Use {0} and {1} to cycle through your system. \nPress {2} to absorb the currently selected planet.,Käyttö {0} ja {1} -Kurssilla järjestelmäänne. \nPaina {2} - Se on nyt valittu planeetta.
+mission_introstar_message3t,Tap the interface in the top left to cycle through your system. \nOr just tap an object to select it.,Napsauta linkällä yläosassa olevaa käyttöliittymää pyörittääkseen järjestelmääsi läpi. \nTai vain napsauta kohteeseen valitsemalla sen.
+mission_introstar_message4,You can also use <Left Mouse Click> to select an object. \n<Right Mouse Click> on an object to absorb all asteroids or a planet!,"Voit myös käyttää <Left Mouse Click> - Jos haluat valita esine. \n<Right Mouse Click> - Se on kohteen, joka imeytyy asteroideihin tai planeettoihin."
+mission_introrespawn_message1,If you are destroyed during a mission I'll respawn you to how you were \nwhen you started the mission. I'm nice like that.,"Jos tuhoat tehtävän aikana, palaan sinut takaisin. \n- Olen niin kiltti."
+mission_introsaved_message1,That's a nice system you got there. \nBe a shame if anything were to happen to it...,"Sinulla on mukava järjestelmä. \nOlisi sääli, jos hänelle tapahtuisi jotain..."
+mission_introsaved_message2,"You should pause and go to ""Saved Systems"" in the menu. \nThere you can save and reload systems any time! Neat!","Pysähdy menuun ""Saved Systems"". \nSiellä voit tallentaa ja latautua milloin tahansa."
+mission_introblackhole_message1,The only thing that can defeat a black hole is an even bigger black hole! \nBlack holes larger than you will be notified with red arrows.,Ainoa mustan aukon voittava asia on vielä suurempi musta aukko! \nSinua suuremmat mustat aukot merkitään punaisilla nuolilla.
+mission_assassin1_message1,I need you to do a bit of dirty work for me. \nSome rogue ships need to be brought down. Here's the first one.,Sinun pitää tehdä likainen työ. \nJoitain rikollisia laivoja pitää kaataa.
+mission_assassin1_success,"Good, good. I'll be in touch.","Hyvä on, otan yhteyttä."
+mission_assassin1_dead,"Don't worry, I won't punish you for that. \nJust get back in there and finish the job. \nYou may not be able to kill it directly.","Älä huoli, en rankaise sinua siitä. \nMene takaisin ja tee työsi loppuun. \nEt ehkä pysty tappamaan sitä suoraan."
+mission_assassin2_message1,You may need to get a bit more creative this time. \nDestroy this ship any way you can.,Sinun on ehkä oltava hieman luova tällä kertaa. \nTuhoa tämä alus miten vain.
+mission_assassin2_success,Great work. I think you're ready for the big leagues.,Olet valmis suurille legioille.
+mission_assassin2_dead,You may need to lure this ship into danger such as enemy ships. \nGet back in there!,Sinun täytyy houkutella aluksen vaaraan. \nMene takaisin!
+mission_assassin3_message1,This is the hard one. Use what you have learned. \nDestroy this miserable little ship.,Tämä on vaikeinta. \nTuhoa tämä kurja laiva.
+mission_assassin3_success,"Excellent, you have done well. \nBut you have outlived your usefulness here.",Hyvin tehty. \nMutta olet elänyt yli hyödyllisyytesi täällä.
+mission_assassin3_dead,Very unprofessional. But I am a patient individual. \nGet back in there and kill that ship.,Olen kärsivällinen henkilö. \nMene takaisin ja tapa se alus.
+mission_missileavoider1_message1,"I've thought up a fun little game for you to play. \nIt's called ""don't die when I spawn missiles either side of you in a few seconds"".","Olen keksinyt hauskan pelin, jota voit pelata. \nSe on ""Älä kuole, kun minä laitan ohjuksia molemmille puolellesi muutamassa sekunnissa""."
+mission_missileavoider1_success,That was fun wasn't it!,Se oli hauskaa.
+mission_missileavoider1_fail,"No no no, that's not how you play!","Ei, ei, ei niin pelata!"
+mission_missileavoider1_popup,Missiles Left:,Vasemmisto ohjuksia:
+mission_missileavoider2_message1,"So, that was fun with a few missiles to avoid. \nSo in theory, it'll be HEAPS more fun with HEAPS more missiles! \nLets try.","Oli hauskaa, kun vältettiin raketteja. \nTeoreettisesti se on hauskempaa, jos raketit ovat enemmän. \n- Yritetään."
+mission_missileavoider2_success,Great! I'll think up how to make it even more fun.,Keksin miten tehdä siitä vielä hauskemman.
+mission_missileavoider2_fail,Well that was heaps more fun for me at least.,Se oli minulle ainakin hauskempaa.
+mission_stardodger_message1,"Bigger is better, we all know that. \nSo instead of throwing missiles at you, I'll throw stars at you! \nFlawless logic.","Suuru on parempi, tiedämme sen. \nSen sijaan, että heittäisin ohjuksia, heitin tähtiä. \n- Hyvin logiikka."
+mission_stardodger_success,"Well, until I figure out how to throw universes at you, \nI think we're done here.","Kunnes saan selville, miten heittää universumit päällesi, \nLuulen, että olemme valmiita."
+mission_stardodger_fail,Most fun ever.,- Se oli hauska.
+mission_kamikaze1_msg1_1,"Oh god, the dinosaurs on that planet have discovered space travel. \nDinosaurs in space? Yeah, we're screwed.",Dinosaurit ovat löytäneet avaruusmatkan. \n- Dinosaurit avaruudessa?
+mission_kamikaze1_msg1_2,"But wait, there is hope! Their shields are vulnerable to asteroids! \nCrash into that planet and save the universe! Timing is everything.",Heidän kilpeensä ovat haavoittuvia asteroideille. \n- Aika on tärkeintä.
+mission_kamikaze1_msg2_1,"Heh, looks like they weren't so tough after all. \nBut oh no, another dinosaur planet! Quick, crash into it!","He eivät olleetkaan kovia. \nMutta ei, toinen dinosauruksen planeetta!"
+mission_kamikaze1_success,"The universe is safe once again. \nOn behalf of the 10 quadrillion life forms that live here, thank you.",Maailmankaikkeus on jälleen turvassa. \nKiitos täällä elävien 10 biljardin elämänmuodon puolesta.
+mission_kamikaze1_dead,This mission is too important to punish you for death! \nNow get in there and crash into that planet! Timing is everything.,Tämä tehtävä on liian tärkeä rangaistamaan sinut kuolemaan! \nMene sinne ja törmä planetalle!
+mission_kamikaze2_msg1_1,It turns out the dinosaur planet you destroyed before was just a scout. \nWe have now located the dinosaur home system.,"Ilmeisesti dinosauruplaneetta, jonka tulitte, oli vain etsintäkuuluja. \nOlemme nyt löytäneet dinosauruksen kodin."
+mission_kamikaze2_msg1_2,Head over to the forward command post. \nI'll have more instructions for you when you get there.,"- Pääsee eteenpäin. \nMinulla on sinulle ohjeita, kun olet siellä."
+mission_kamikaze2_msg2_1,"I'll send in the troops to distract the enemy. \nUse our secret weapon, a dark matter asteroid, to destroy the system.","Lähetän joukot häiritsemään vihollisen. \nKäytä salaista aseamme, pimeän aineen asteroidi, tuhoamaan järjestelmän."
+mission_kamikaze2_msg2_2,"Be careful, it will destroy anything near it when it is destroyed. \nDestroy the dinosaurs, then return to base.","Varokaa, se tuhoavat kaiken lähellä. \nTuhoa dinosaurukset ja palaa tukikohtaan."
+mission_kamikaze2_msg3_1,"That's it! Now, back to the command post!",Palaa nyt komentajaksi!
+mission_kamikaze2_success,"It's over, it's finally over. \nNever will the dinosaurs terrorize asteroid kind again.",Se on lopussa. \nDinosaurit eivät enää terrorisoi asteroideja.
+mission_kamikaze2_dead,This mission is too important to tolerate death. \nCome back when you are ready.,"Tämä tehtävä on liian tärkeä, jotta kuolema ei siedetä. \nTule takaisin, kun olet valmis."
+mission_bestfriend_message1,Your bestest friend asteroid in the whole wide world is back in town! \nBut they need your help!,Paras ystäväsi asteroidi on takaisin kaupunkiin! \nMutta he tarvitsevat apuasi!
+mission_bestfriend_message2,Help your friend become a planet. \nIt's the least you can do after all they've done for you in the past.,"Auta ystäväsi muuttumaan planeetalta. \nSe on vähintä mitä voit tehdä, sen jälkeen, mitä he ovat tehneet."
+mission_bestfriend_success,You are a true friend.,Olet oikea ystävä.
+mission_bestfriend_dead,"You've let your bestest friend down. \nBut worse, you've let yourself down...","Olet petänyt paras ystäväsi. \nMutta pahempaa, olet pettänyt itsesi."
+mission_bestfriend_fail2,They trusted you and that is how you repay them... \nYou sir are a monster.,He luottavat sinuun ja näin voit maksaa heille. \nOlet hirviö.
+mission_bestfriend_popup,Best Friend Mass:,Paras ystävä messu:
+mission_xenosplanet1_message1,Looks like a group of those pesky white nomads are after you. \nDefend yourself!,"Näyttää siltä, että joukko tylsäätä valkoista nomadeja jahtaa sinua. \n- Puolusta itseäsi!"
+mission_xenosplanet1_success,You have such sexy beaches. \nNo wonder they want to 'settle' on you...,"Sinulla on niin seksikäs rannat. \nEi ihme, että he haluavat ""säästää"" sinut..."
+mission_xenosplanet1_fail,Looks like they're too rough for you!,"Näyttää siltä, että ne ovat liian raakaita sinulle!"
+mission_xenosplanet2_message1,Looks like those ships didn't get the message before. \nWatch out!,"Näyttää siltä, että alukset eivät saaneet viestiä aiemmin. \n- Ole varovainen!"
+mission_xenosplanet2_success,"Look at you, flaunting your huge... mountains. \nThey can't help it!","Katso itseäsi, kun haukut valtavat vuoret. \nHe eivät voi sille mitään!"
+mission_xenosplanet2_fail,More self-defense classes for you I think!,Lisää itsepuolustusta sinulle.
+mission_xenosplanet3_message1,"Uh oh, those ships are making one last try! \nMake it known that you're already taken!","- Ne alukset yrittävät vielä kerran. \nIlmoita, että olet jo kiinni!"
+mission_xenosplanet3_success,You're a strong independent planet in a star's world! \nNo one's gonna get you down! Well done!,Olet vahva itsenäinen planeetta tähtien maailmassa! \nKukaan ei saa sinua alas.
+mission_xenosplanet3_fail,"Annnnd... now you're pregnant. \n... Wait, what?",Anna... nyt olet raskaana. \n- Mitä?
+mission_duelplanet1_message1,Here is a planet full of skunks. \nI need you to exterminate it.,Täällä on planeetta täynnä huorikoita. \nSinun on tuhottava se.
+mission_duelplanet1_success,"And they're dead. \nWhat if I told you that there were no skunks, just cute kitties? \nWould you have still killed them?","Ja he ovat kuolleet. \nEntä jos kertoisin, ettei ole skunkkejä, vain söpöjä kissanpoikia? \nOlisitko silti tappanut heidät?"
+mission_duelplanet1_fail,"Oh boy, their stench really got to you.",Heidän hajuunsa todella kosketti sinua.
+mission_duelplanet1_run,"No need to run, they don't smell that bad.","Ei tarvitse juosta, ne eivät haise niin pahalta."
+mission_duelplanet2_message1,"Here's a cute kitty star system. But are they really? \nYou have a choice, destroy the planets or run away.","Tässä on söpö kissa-tähtijärjestelmä. \nVoit päättää, tuhoat planeetat tai pakenet."
+mission_duelplanet2_msgdestroy,"Did you hear that? What was that? \nSounded like a foul, disgusting skunk dying.","- Kuuntelitko tuon? \nKuulostaa kuin paskiainen, ällöttävä skunk kuolee."
+mission_duelplanet2_success,"Can you see what the life actually is? I can't. \nIt's whatever you want it to be I guess, you can never find out at this scale. \nExperiment passed.","- Näetkö, mikä elämä on? \nEi ole mitään, mitä haluat, mutta et saa tietää. \nKokeilu meni läpi."
+mission_duelplanet2_fail,Experimental Findings: Inconclusive.,Kokeilujen tulokset: Epäselvä.
+mission_duelplanet2_save,"You have saved them! \nWell done, you passed the test.","Sinä pelastit heidät! \nHyvä homma, läpäisit testin."
+mission_pruning1_message1,This solar system sculpture is over 150 trillion years old. \nIt is a divine example of neo-cosmological design.,Tämä aurinkokuntaveistos on yli 150 biljoonaa vuotta vanha. \nSe on jumalallinen esimerkki neokosmologisesta suunnittelusta.
+mission_pruning1_message2,"Clear all the dirty asteroid moons from this piece. \nBut do not touch anything else, not even slightly.",Puhdista kaikki likaiset asteroidikuvat tästä kappaleesta. \nMutta älä koske mihinkään muuhun.
+mission_pruning1_success,"Ahh, a priceless piece restored to perfection. \nThe eyes of many will thank you.","Arvokas kappale, joka palautettiin täydelliseksi. \nMonet kiittivät sinua."
+mission_pruning1_fail,"Now is not the time for your ""suicide"" performance art!",Nyt ei ole aika itsemurhanne!
+mission_pruning1_fail_destroyed,How could you? Do you have any idea what the restoration bill will be?,"Tiedätkö, mikä palautuslasku on?"
+mission_orbitfixer_message1,I accidentally set up this avant-garde piece wrong. \nAll the orbits need to be going anti-clockwise! Please fix it! \nNo punishment for destroying yourself.,Järjestin tämän avantgardin väärin. \nKaikki kiertorat ovat kellojen vastaisia! \nEi rangaistusta itsesi tuhoamisesta.
+mission_orbitfixer_success,Interactive art at its finest. \nThank you for participating.,Interaktiivinen taide parhaimmillaan. \nKiitos osallistumisestanne.
+mission_orbitfixer_fail,The world has lost its finest beauty at the hands of an oaf.,Maailma on menettänyt kauneutensa kuoren kädestä.
+mission_pruning2_message1,"Sigh, some philistine lifeforms are at it again. \nThey have taken residence in one of my finest sculptures.",Filistinen elämänmuoto on taas mukana. \nHe ovat asuneet eräänä parhaista veistoksistani.
+mission_pruning2_message2,"Quickly, reduce the mass on those planets so no life can live there! \nBut don't destroy or lose anything! This art is irreplaceable!",Vähittele pian niiden massa niin ettei siellä voi elää elämää! \nMutta älä tuhoa tai menetä mitään.
+mission_pruning2_success,"Ah, simply divine, the work of the gods!","Voi jumalallista, jumalien teko!"
+mission_pruning2_fail,How droll.,Miten hauskaa.
+mission_pruning2_fail2,You're one of them aren't you! Fiend! \nAway with you!,"Olet yksi heistä, vai mitä? \n- Häivy!"
+mission_untouchableplanet_message1,"Good news dude, I've found an audition for you!","Hyvä uutinen, olen löytänyt koe-esiintymisen sinulle!"
+mission_untouchableplanet_message2,"But be careful, don't touch anything or your equipment will break! \nDon't worry about ships though, those scorch marks clean easy.","Mutta ole varovainen, älä koske mihinkään tai laitteesi rikkoo! \nÄlä huoli laivoista, ne polttojäljet puhdistavat helposti."
+mission_untouchableplanet_success,"Alright! You got the gig! You're going to be.... the stage! \nYeah, I know, not the best job, but oh well, better than nothing.","Sinulla on esitys, sinä olet... \n- Tiedän, ei paras työ, mutta parempi kuin ei mitään."
+mission_untouchableplanet_fail,"Come on, we can't present you like that!",Emme voi esitellä sinua noin.
+mission_planetdodger_message1,"Right! All is ready, finish reading this message and start the show! \nWatch out for crazy fans though, they might want to get on the stage!","Kaikki on valmis, lue tämä viesti ja aloita esitys! \nVaro hullua faneja, he haluavat tulla näyttämölle."
+mission_planetdodger_success,"Man, that was so awesome. What a great show. \nNice work.",Se oli mahtavaa. \n- Hyvä työ.
+mission_planetdodger_fail,"Oh come on, it was just getting good! It's ruined now...",Se oli juuri tulossa hyvältä.
+mission_duelstar2_message1,"Okay kid, think you can be the champ? \nTake down this star system. Lets see what you can do.","Voisitko olla mestari? \n-Voin nähdä, mitä pystyt tekemään."
+mission_duelstar2_success,"You have your first victory. But don't get cocky, long road ahead.","Sinulla on ensimmäinen voitosi, mutta älä ole ylpeä."
+mission_duelstar2_fail,That's what I thought.,- Niin minäkin ajattelin.
+mission_duelstar2_run,You'll never become the champ by running kid.,Et tule mestariksi juoksulla.
+mission_duelstar3_message1,"Time to go pro, here's your first professional bout. \nMake me proud kid.",Nyt on aika mennä ammattilaisiksi. \n- Tee minusta ylpeä.
+mission_duelstar3_success,"Well, you've nearly topped the charts in your weight division. \nNearly...",Olet melkein huipput painosarjoissa. \n- Melkein...
+mission_duelstar3_fail,"Eh, don't worry about it kid. \nNo one can see your failure in the black.",Älä huoli siitä. \nKukaan ei näe epäonnistumistasi.
+mission_duelstar3_run,"Yeah, go on, keep running... coward.",Jatka juoksemista.
+mission_duelstar4_message1,"Well kid, this is it. Fighting the champion. \nYou think you got what it takes?","Nyt on lopussa, kun taistelet mestarin kanssa. \nLuuletko, että sait sen?"
+mission_duelstar4_success,All hail the new champion!,Kaikki tervehtivät uutta mestaria!
+mission_duelstar4_fail,You were never gonna win kid. Glad I put money on the other guy.,"- Hyvä, että panasin toisen miehen rahoihin."
+mission_duelstar4_run,You are a disgrace to the sport. \nWinners don't run.,Olet häpeä urheiluun. \nVoittajat eivät juokse.
+mission_xenosstar1_message1,"Watch out, ALIENS!!!!!!!","Varo, ulkomaalaiset!!!"
+mission_xenosstar1_success,"Phew, that was close. Are they even aliens? I dunno.",- Ovatko he edes avaruusolentoja?
+mission_xenosstar1_fail,They got you.,He saivat sinut kiinni.
+mission_xenosstar2_message1,More aliens! They're probably after your resources!,He kai etsivät resurssejasi.
+mission_xenosstar2_success,Mission Accomplished.,Tehtävä suoritettu.
+mission_xenosstar2_fail,Looks like those missiles got to you.,"Näyttää siltä, että nuo ohjukset osuivat sinuun."
+mission_xenosstar3_message1,"Wait, the war isn't over! Here they come again!","-Todella, sota ei ole ohi!"
+mission_xenosstar3_success,"Well, all the aliens are dead. Is that what peace is? \nOh well, whatever works.",Kaikki avaruusolennot ovat kuolleet. \n- Mitä vain.
+mission_xenosstar3_fail,You give in far too easily.,Sinä luovut liian helposti.
+mission_lifeprotector1_msg1_1,You wish to join the Brethren of the Holy Hole? \nYour first task is that of the missionary.,Haluatko liittyä Pyhän aukon veljeksille? \nEnsimmäinen tehtäväsi on lähetystyöntekijä.
+mission_lifeprotector1_msg1_2,Convert this small planet by showing you can protect it. \nGo find it now.,"Muutta tämä pieni planeetta osoittamalla, että pystyt suojelemaan sitä. \nMene etsimään se nyt."
+mission_lifeprotector1_msg2_1,"Protect that planet, brother star! \nShow it why it should trust you!","Suojelkaa tuota planeettaa, veljeni tähti! \nNäytä sille, miksi se pitäisi luottaa sinuun!"
+mission_lifeprotector1_success,You have shown why your way is the righteous way. \nMany a planet will flock to you!,"Olet osoittanut, miksi sinun tiesi on vanhurskainen tie. \nMonet planeetat tulevat tuonne!"
+mission_lifeprotector1_fail,"That is not how you show strength, brother...",-Siten ei näytä voimaa.
+mission_lifeprotector1_deadplanet,How can you be trusted with followers if you cannot protect just one?,"Miten voit luottaa seuraajisi, jos et voi suojella vain yhtä?"
+mission_untouchablestar_msg1_1,You will need to have at least 4 planet followers \nbefore you can start this mission. Collect them now or abort.,Sinun täytyy olla vähintään neljä seuraajaa . \nKerää ne nyt tai lopeta.
+mission_untouchablestar_msg2_1,"Your next test brother star, is that of the pilgrimage. \nYou must travel to far off places and protect your followers.",Seuraava testti on pyhiinvaellus. \nSinun täytyy matkustaa kaukaisiin paikkoihin suojella seuraajasi.
+mission_untouchablestar_msg2_2,"Don't let any asteroids, planets or stars collide with your system. \nIf you ever have less than 4 planet followers, you will fail.","Älkää antako asteroideja, planeettoja tai tähtiä törmätä järjestelmänne. \nJos sinulla on vähemmän kuin neljä seuraajaa, epäonnistut."
+mission_untouchablestar_success,You have protected your followers and made it to the destination. \nYou have done well brother.,Olet suojellut seuraajasi ja päässyt kohteellesi. \nOlet pärjännyt hyvin.
+mission_untouchablestar_success10,You managed to protect 10 followers! Remarkable! \nThe holy hole has rewarded you by blessing your followers.,- Suolit suojella kymmenen seuraajaa. \nPyhä aukko on palkittu siunaamalla seuraajasi.
+mission_untouchablestar_fail,"You must protect your followers brother, do not let harm come to them!","Sinun täytyy suojella seuraajasi, veljeni, älä anna heidän sattua!"
+mission_untouchablestar_failmany,Do not attempt to protect more followers than you are able! \nYou are not strong enough to protect so many!,Älä yritä suojella enemmän seuraajia kuin pystyt! \nEt ole tarpeeksi vahva suojelemaan niin monia!
+mission_untouchablestar_lostplanet,You need at least 4 followers to complete this mission!,Tarvitset vähintään 4 seuraajaa tehtävän suorittamiseksi!
+mission_stripperstar_message1,You have shown yourself to be worthy. You may now meet the holy hole. \nHonor it by feeding it 6 of your followers. \nYou may need to convert more.,Olet osoittanut olevansi arvollinen. \nKunnioita sitä ruokittamalla sitä kuusi seuraajasi. \nSinun on ehkä muutettava lisää.
+mission_stripperstar_success,"Your sacrifices have been accepted. \nYou have passed all the tests, brother star. Welcome.","Uhrauksesi ovat hyväksytty. \nOlet läpäissyt kokeet, veljeni tähti."
+mission_stripperstar_fail,You dare fail in front of your god? \nFor shame...,Uskallatko epäonnistua jumalasi edessä? \nHäpeäksi...
+mission_stripperstar_fail_hole,........................................................... \n............................................................ \n..............................................................,........................................................... \n............................................................ \n..............................................................
+mission_stripperstar_fail_suck,Do not get too close to our god! His power will consume you!,"Älä lähesty Jumalamme liian läheltä, hänen voimansa syö sinut."
+mission_stripperstar_popup,Sacrifices:,Uhrit:
+mission_planetstealer1_msg1_1,I'm planning a big heist and I need you to get something for me. \nA guard has a security swipe card planet that we need.,"Aion ryöstää jotain. \nVartiolla on turvallisuuskortti planeetta, jota tarvitsemme."
+mission_planetstealer1_msg1_2,You'll need to take the swipe card planet quickly. \nAs soon as you take it they'll send in backup.,"Sinun täytyy ottaa nopeasti kartti planeetta. \nKun otat sen, he lähettävät apua."
+mission_planetstealer1_msg2_1,Yes! Now quickly bring it to our scanning facility!,Tuo se skaneeintilaitoksemme!
+mission_planetstealer1_msg3_1,"Well, you've destroyed all the security. \nNow hurry up!",Tuhoit kaikki turva. \nNyt kiirehdi!
+mission_planetstealer1_success,"Great work, we have what we needed. \nWe'll be in touch.","Hyvä työ, meillä on tarvitsemamme. \n-Olemme yhteydessä."
+mission_planetstealer1_fail_dead,"Oh well, at least replacing you will be easy.",Ainakin sinun korvaajan on helppoa.
+mission_planetstealer1_fail_swipe,You see that thing that you did just there... \nDon't do it again...,"Näetkö sen, mitä juuri teit? \nÄlä tee sitä enää."
+mission_planetstealer1_fail_lost,Be careful with it! You must have it in orbit!,"- Varokaa sitä, sillä se on oltava kiertoradalla."
+mission_planetstealer1_fail_lostcom,"Where is it? You don't have it.... \nLook, just get another swipe card later...",- Missä se on? \n- Ota toinen kortti myöhemmin.
+mission_planetstealer2_msg1_1,That swipe card planet has given us access to the security center. \nWe will need those passwords and instructions to get any further.,Se kortti planeetta on antanut meille pääsyn turvakeskukseen. \nTarvitsemme salasanoja ja ohjeita.
+mission_planetstealer2_msg1_2,Planets orbiting stars around here have some sort of security mainframe. \nGet any 3 stolen planets in orbit and we'll have all the data we need.,Tähtien ympärillä olevilla planeetoilla on tietoturva. \nSaamme kaikki varastetut planeetat kiertoradalle.
+mission_planetstealer2_success,"Excellent, that's what we needed. The team is all clear to go. \nWe'll need you again soon when we need to escape.","-Meitä tarvitaan, joukkue on valmis lähtemään. \nTarvitsemme sinut pian, kun pakenemme."
+mission_planetstealer2_fail_dead,You've let the team down.,Olet pettänyt joukkueen.
+mission_planetstealer2_popup,Stolen Planets:,Varastettuja planeettoja:
+mission_getaway_message1,"Target has been successfully secured, but this place is alarmed. \nThe police will get here fast, so you'll need to evade them. \nDon't get lost or destroyed!","Kohde on onnistunut, mutta paikka on huolestunut. \nPoliisi tulee pian, joten sinun on vältettävä heitä. \nÄlä eksy tai hävitä!"
+mission_getaway_success,That's it! We've escaped!! \nWE DID IT DUDE!!!! WE DID IT!!!!!!,Olemme karanneet! \nMe tehtiin se!
+mission_getaway_fail,Great.... we've been caught and arrested.... \nIn a few billion years when we've served our jail time we'll try again...,"Hyvä... meidät on pidätty ja pidätetty... \nKun olemme suorittaneet vankilasta, yritämme vielä kerran..."
+mission_getaway_offroad,"You've evaded them, I guess, but now we're totally lost. \n.........","Olet vältellyt heitä, mutta olemme täysin eksyneet. \n........."
+mission_finalbossmessage_message1,"Well bugger me, you've done all my tasks.",- Olet tehnyt kaikki tehtävät.
+mission_finalbossmessage_message2,As a reward I can give you special god powers!,Palkkiona voin antaa sinulle erityisiä jumalavoimia!
+mission_finalbossmessage_message3,Just step on over to my office and I'll sort you out.,Mene toimistooni ja minä järjestän asian.
+mission_finalbossmessage_message4,You'll need to be a star first though. \nOnly works for stars.,Sinun täytyy ensin olla tähti. \nSe toimii vain tähtien kanssa.
+mission_finalboss_msg1_1,Yeah.... Turns out giving you special god powers is a lot of paperwork...... \nInstead I'll just destroy you. Easier for us both I'd say.,-Onhan sinulle paljon paperia antaa erityisiä jumalavoimia. \nSen sijaan minä vain tuhon sinut.
+mission_finalboss_msg2_1,"Ha, you won't get anywhere doing that!",Et pääse mihinkään tekemällä niin!
+mission_finalboss_msg2_2,"Pfft, I didn't even need that star. It was holding me back.","En edes tarvinnut tähdä, se pidättää minua."
+mission_finalboss_msg2_3,sif,siff
+mission_finalboss_msg2_4,"Hey, look over there! Squirrel nuggets!","Katsokaa tuolla, veitseriput."
+mission_finalboss_msg2_5,Stop that!,Lopeta tuo!
+mission_finalboss_msg2_6,Uh oh.,-Mitä?
+mission_finalboss_fail,"Sorry, my office isn't open to the dead.","- Anteeksi, mutta toimistoni ei ole avoin kuolleille."
+mission_finalboss_fail2,Running away scared are we? Ha ha ha ha.,- Pelkäämmekö karata?
+mission_finalboss_abort,Lame.,-Hälyttävä.
+mission_finalboss_cheat,No cheating!,Ei huijausta!
+challenges_title,Challenge Missions:,Haasteet tehtävät:
+challenges_secondtitle,Previous Challenge:,Edellinen haaste:
+challenges_asteroid,Asteroid Challenges,Asteroidien haasteet
+challenges_planet,Planet Challenges,Planetan haasteet
+challenges_star,Star Challenges,Tähtien haasteet
+challenges_multistar,Multi-Star Challenges,Monista tähtiä koskeva haaste
+challenges_blackhole,Black Hole Challenges,Musta aukko on haasteellinen
+challenges_god,God Challenges,Jumala haastaa
+challenges_dark,???? Challenges,? Haasteet
+challenges_asteroid_lock,You need to have played as an asteroid first.,Sinun täytyy olla pelaamassa asteroidi ensin.
+challenges_planet_lock,You need to have played as a planet first.,Sinun täytyy ensin olla pelaamassa planeetan roolissa.
+challenges_star_lock,You need to have played as a star first.,Sinun täytyy olla ensin tähti.
+challenges_multistar_lock,You need to have played as a multi-star first.,Sinun täytyy olla pelaamassa ennen.
+challenges_blackhole_lock,You need to have played as a black hole first.,Sinun täytyy olla ensin mustana aukona.
+challenges_god_lock,You need to unlock god options first.,Sinun täytyy avaa Jumalan vaihtoehdot ensin.
+challenges_dark_lock,You need to beat the story missions without god options first.,Sinun täytyy ensin voittaa tarinan tehtävät ilman Jumalan vaihtoehtoja.
+challenges_asteroid_title,Asteroid Challenges:,Asteroidihaasteet:
+challenges_planet_title,Planet Challenges:,Planetin haasteet:
+challenges_star_title,Star Challenges:,Tähtien haasteet:
+challenges_multistar_title,Multi-Star Challenges:,Monista tähtiä koskeva haaste:
+challenges_blackhole_title,Black Hole Challenges:,Musta aukko - haasteet:
+challenges_god_title,God Challenges:,Jumalan haasteet:
+challenges_dark_title,Dark Matter Challenges:,Pimeän aineen haasteet:
+challenges_description,Challenges are special scenarios with custom starting systems. \nYou will respawn back as your original system when done. \nGod Options will be ignored.,"Haasteet ovat erikoisskenaarioita, joissa on omat aloitusjärjestelmänsä. \nKun lopetat, palaat alkuperäiseen järjestelmääsi. \nJumala-asetukset ohitetaan."
+challenges_easy,Easy:,-Haluan:
+challenges_medium,Medium:,Keskimääräinen:
+challenges_hard,Hard:,- Vaikea:
+challenges_best,Best:,Parhaat:
+challenges_incomplete,Incomplete,Täydettömät
+challenges_popup,\nAre you sure you want to start this challenge?,"\nOletko varma, että haluat aloittaa haasteen?"
+challenges_alreadyinmission,You are already playing a mission! \nFinish or abort it first! (See 'Controls').,Te pelaatte jo tehtävää! \nLopeta tai peruuta se ensin!
+challenges_denied,Cannot play challenge missions at this time.,En voi pelata haasteita tällä hetkellä.
+challenges_triedtosetphysicspopup,Cannot adjust god options during a Challenge Mission.,- Ei voi muuttaa Jumalan valintoja.
+challenges_newhighscore,New High Score!,Uusi korkeampi piste!
+challenges_latestscore,Latest Score:,Viimeisin piste:
+challenges_latestfail,Fail,Epäonnistuminen
+challenges_abort,Challenge mission aborted. \nRespawning to original player state.,- Haastelemisoperaatio lopetettiin. \n- Se on alkuperäisen pelaajan tilaa.
+challenges_respawn,Manual respawn activated. \nChallenge mission aborted.,Käsitys aktivoitu. \n- Haastelemisoperaatio lopetettiin.
+challenges_destroyed,Player destroyed. Mission failed.,"Pelaaja tuhottiin, tehtävä epäonnistui."
+challenges_controlchange,No cheating! Stay as the object you started as.,"Pysy kohteena, jolla aloit."
+challenges_pass,Challenge mission passed!,Haasteellinen tehtävä on ohi!
+challenge_units_hits,Hits,Hitit
+challenge_units_stolen,Stolen,Varastettu
+challenge_units_time,Time,Aika
+challenge_units_timeleft,Time Left,Aika jäljellä
+challenge_units_kills,Kills,Tappaa
+challenge_units_damage,Damage,Vaurioita
+challenge_units_collisions,Collisions,Kohdatukset
+challenge_units_points,Points,Näitä pisteitä
+challenge_cantleavecircle,You can't leave the circle! Mission failed.,Et voi lähteä sirkkelista.
+challenge_concertencore_name,Concert Encore,Konsertti vielä
+challenge_concertencore_description,The fans demand an encore! Try and take as few hits as possible!,Fanssit vaativat bissiä.
+challenge_concertencore_unlock,Beat the story mission 'Concert' to unlock this challenge!,"Voittaa tarinan tehtävän ""Konsertti"" avaamaan haaste!"
+challenge_planetsurvival_name,Planet Survival,Planetin selviytyminen
+challenge_planetsurvival_description,Get as many nomad kills as you can in 60 seconds!,Tappaa niin monta nomadia kuin pystyt 60 sekunnissa!
+challenge_stayyoung_name,Stay Young,Pysy nuori
+challenge_stayyoung_description,Don't grow into a planet for as long as possible! \nDon't leave the circle!,Älä kasva planeettaksi niin kauan kuin mahdollista! \nÄlä lähde!
+challenge_planetstealer_name,Planet Stealer,Planeettavaras
+challenge_planetstealer_description,"Explore and steal as many planets as you can from other stars. \nAs soon as you lose a stolen planet, challenge over. \nNo collision damage.","Tutki ja varasta niin monta planeetta kuin voit muista tähdistä. \nKun menetät varastetun planeetan, haasta. \nEi törmäysvahinkoja."
+challenge_getawayagain_name,Getaway Again,Päästäkää taas pois
+challenge_getawayagain_description,Getaway time again! Try to take as little damage as possible!,Yritä tehdä mahdollisimman vähän vahinkoa.
+challenge_getawayagain_unlock,Beat the story mission 'Heist' to unlock this challenge!,"Voittaa tarinan tehtävän ""Heist"" avaamaan haasteen!"
+challenge_darkdodger_name,Dark Dodger,- Pimeä Dodger
+challenge_darkdodger_description,Avoid the dark matter asteroids for as long as possible. \nDon't leave the circle!,Vältä pimeän aineen asteroideja niin kauan kuin mahdollista. \nÄlä lähde!
+challenge_atom_name,Atom,Atom
+challenge_atom_description,Knock the red planets out of the circle. \nKeep the blue planets in the circle. \nNo collision damage.,- Heitä punaiset planeetat pois. \nPidä siniset planeetat pyörässä. \nEi törmäysvahinkoja.
+challenge_atom_fail,Don't let the blue planet out of the circle!,Älkää päästäkö sinistä planeettaa pois!
+challenge_slingshot_name,Slingshot,Pistelö
+challenge_slingshot_description,Travel outwards through a sea of black holes.,Matkustakaa ulkona mustien aukkojen merellä.
+challenge_starduel_name,Chaos Duel,Kaos-Duelli
+challenge_starduel_description,A duel of epic proportions. \nDestroy the opposing system in the fastest possible time.,Epäelämänneinen kaksintaisto. \nTuhoa vastustava järjestelmä mahdollisimman pian.
+challenge_geometry_name,Zombie Geometry,Zombien geometria
+challenge_geometry_description,Survive as long as you can.,Selviydy niin kauan kuin voit.
+challenge_snowfight_name,Snowball Fight,Lämmäys
+challenge_snowfight_description,Gain a point by hitting the enemy star with an ice planet. \nLose a point if you get hit by an ice planet! \nFinishes when either star loses all their planets.,"Saat pisteen osumalla vihollisen tähteen jääplaneetalla. \nMenetät pisteen, jos jääplaneetta osuu sinuun! \nPeli päättyy, kun toinen tähdistä menettää kaikki planeettansa."
+challenge_snowfight_run,Don't run away!,Älä juokse pois!
+challenge_snowfight_destroy,That's just not sporting now is it.,Se ei ole nyt urheilua.
+objective_supremacy_name,Supremacy,Korkeus
+objective_supremacy_description,As a star have an orbiting life planet with 100 kills.,"Tähdenä on kiertävä elämän planeetta, jossa on 100 kuolemaa."
+objective_asteroidnursery_name,Asteroid Nursery,Asteroidien lastenhoito
+objective_asteroidnursery_description,Have 15 asteroid moons around your planet.,- 15 asteroidien kuuta planeetallanne.
+objective_bigcrunch_name,Big Crunch,Suuri Crunch
+objective_bigcrunch_description,Grow so large you absorb the whole universe.,"Kasvaa niin suureksi, että imeytät koko maailmankaikkeuden."
+objective_betrayal_name,Betrayal,Petos
+objective_betrayal_description,Grow to a black hole from a multi star system.,Kasvaa musta aukko monista tähtijärjestelmistä.
+objective_entity_name,The Entity,Henkilö
+objective_entity_description,What is the entity?,Mikä se on?
+objective_superclock_name,Super Clock,Super kellon
+objective_superclock_description,Get 10 planets in your system orbiting clockwise.,Saatte 10 planeetta järjestelmänne kiertoradalla kellojuoksulla.
+objective_overcrowding_name,Overcrowding,Yliväestö
+objective_overcrowding_description,Get the maximum possible life in your system.,Saatte mahdollisimman paljon elämää elimessänne.
+objective_elite_name,Elite,Eliitti
+objective_elite_description,Make a 6 star system.,Tee kuusi tähden järjestelmä.
+objective_speedcycle_name,Speed Cycle,Vauhdin sykli
+objective_speedcycle_description,Go from Big Bang to Big Crunch in under 20 minutes. No god options or respawning in a menu.,Menetään Big Bangista Big Crunchin alle 20 minuutin kuluttua.
+objective_flyingblind_name,Flying Blind,Lentoa sokea
+objective_flyingblind_description,Go from a brand new black hole to Big Crunch without dying or respawning. No god options.,Menkää uudesta musta aukosta Big Crunchin - kuolematta tai synnyttämättä.
+objective_gentle_name,Gentle But Firm,Hämmällinen mutta vahva
+objective_gentle_description,"Complete the 2nd part of the ""Fine Art"" mission without dying and without evolved life on your planet or god options.","Täytä ""Pieni taide"" -operaation toinen osa - kuolematta ja ilman evoluutioita planeettasi tai jumalien vaihtoehdoissa."
+objective_ninja_name,Ninja,Ninja
+objective_ninja_description,"Complete each of the ""Assassin"" mission parts without dying and no god options.","Täytyy suorittaa kaikki ""Assassin"" -operaatioiden osat - kuolematta ja ilman jumalavalinta."
+objective_igotthis_name,I Got This,- Minä sain tämän
+objective_igotthis_description,"Kill all the attacking ships in the first part of the ""Heist"" mission before completing it. No god options.",Tappaa kaikki hyökkäävät alukset ennen kuin pääset loppuun.
+objective_hoboStar_name,Hobo Star,Kulkuri
+objective_hoboStar_description,"Start the 3rd part of the ""Duel"" mission as a single star, no planets, no god options and beat it in under 3 minutes.","Aloita Duelin tehtävän kolmas osa yhdellä tähdenä, ilman planeettoja, ilman jumalia ja voittaa sen alle 3 minuutissa."
+objective_imlate_name,I'm Late!,Olen myöhässä!
+objective_imlate_description,"Complete the first part of the ""Concert"" mission in under 1 minute and with no god options.","Kokeile ensin ""konsertti"" -operaation alle minuutissa."
+objective_phantom_name,Planetary Soloist,Planeettinen solisti
+objective_phantom_description,"Complete the second part of the ""Concert"" mission with no evolved life on your planet and with no god options.",Täyttää Concert-operaation toinen osa ilman evoluutioita planeetallasi ja ilman jumalia.
+objective_kitties_name,Why did you kill me?,Miksi tapoit minut?
+objective_kitties_description,Why?,- Miksi? - En tiedä.
+objective_lost_name,Get Lost,Häviä
+objective_lost_description,Get Lost.,Häivy.
+objective_grindstar_name,Grind Star,Jauhamistähti
+objective_grindstar_description,Make a 40 star system.,Tee 40 tähden järjestelmä.
+objective_idontsuck_name,"Dude, I Don't Suck!",En ole paskaa!
+objective_idontsuck_description,Beat all the missions without using God options.,Voittaa kaikki tehtävät käyttämättä Jumalan vaihtoehtoja.
+objective_darkchampion_name,Dark Champion,- Pimeän mestari
+objective_darkchampion_description,Beat the final boss as a dark matter star. No god options.,Voittaa viimeinen pomo pimeän aineen tähdenä.
+objective_masterthief_name,Master Thief,Mestari varkaana
+objective_masterthief_description,"Steal 10 planets on the ""Planet Stealer"" challenge mission.",Varasta 10 planeettaa ”Planeettavaras”-haastetehtävässä.
+objective_challengenovice_name,Challenge Novice,Haasteen aloittelija
+objective_challengenovice_description,Complete every challenge mission with any score.,Täytä jokainen haaste tehtävän minkä tahansa pisteen kanssa.
+objective_challengepro_name,Challenge Pro,Haaste Pro
+objective_challengepro_description,Complete every challenge mission with a hard level score.,Täytä jokainen haaste tehtävä vaikealla tasolla.
+objective_snowfight_name,Snowflake Star,Lumihiutaletähti
+objective_snowfight_description,"Get 4 points in the star challenge mission ""Snowball Fight"".","Saatte 4 pistettä ""Snowball Fight"" -tähdestyksessä."
+stat_time_name,Play Time,Leikki-aika
+stat_traveldistance_name,Distance Travelled,Matkustettu etäisyys
+stat_asteroidsdestroyed_name,Asteroids Destroyed,Asteroidit tuhoutuivat
+stat_planetsdestroyed_name,Planets Destroyed,Planeetat tuhoutuivat
+stat_starsdestroyed_name,Stars Destroyed,Tähdet tuhoutuivat
+stat_shipsdestroyedbyyourlife_name,Ships Destroyed by Your Life,Sinun elämäsi tuhoavat laivat
+stat_mostasteroidsaroundplanet_name,Most Asteroids Around your Planet,Suurin osa asteroideista planeetallasi
+stat_fastestspeedcycle_name,Fastest Speed Cycle Time,nopein pyöräaika
+stat_largestMultiStarSystem_name,Largest Multi-Star System,Suurin monitä tähtiä sisältävä järjestelmä

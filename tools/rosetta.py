@@ -21,7 +21,7 @@ import zipfile
 
 REFERENCE_COUNT = 569
 REFERENCE_DIGEST = "205badad9ae8a1954f1eb2cc33fdf61bbb16c88d0a42277a8781042a7431ccc3"
-MODES = {"direct", "arabic-visual", "bengali-word-atlas", "chinese-font", "indic-word-atlas", "glyph-font"}
+MODES = {"direct", "arabic-visual", "bengali-word-atlas", "chinese-font", "indic-word-atlas", "thai-word-atlas", "glyph-font"}
 TOKEN = re.compile(r"\{[^{}]+\}|<[^<>]+>")
 KEY = re.compile(r"[A-Za-z0-9_]+")
 LOCALE = re.compile(r"[A-Za-z]{2,8}(?:-[A-Za-z0-9]{1,8})*")
@@ -29,6 +29,8 @@ PREFIX = re.compile(r"Solar2-[A-Za-z0-9]+(?:-[A-Za-z0-9]+)*")
 VERSION = re.compile(r"v\d{3}")
 ROOT = Path(__file__).resolve().parent.parent
 FONT_BYTES_MAX = 100 * 1024 * 1024
+REGIONAL_CODES = {"pt-PT": "pt-PT", "es-ES": "es-ES"}
+WORD_ATLAS_MODES = {"bengali-word-atlas", "indic-word-atlas", "thai-word-atlas"}
 
 
 class ValidationError(ValueError):
@@ -155,6 +157,19 @@ def load_reference(root: Path, registry: dict) -> dict[str, str]:
     return reference
 
 
+def check_game_code(entry: Locale) -> None:
+    """Keep legacy two-letter codes and allow only the audited regional selectors."""
+    if entry.locale in REGIONAL_CODES:
+        if entry.game_code != REGIONAL_CODES[entry.locale] or entry.build_mode != "direct":
+            fail(f"{entry.locale}: this locale requires its exact regional code and direct text mode")
+    elif not re.fullmatch(r"(?!en)[a-z]{2}", entry.game_code):
+        fail(f"{entry.locale}: invalid game code")
+    if (entry.locale == "th" or entry.game_code == "th" or entry.build_mode == "thai-word-atlas") and (
+        entry.locale, entry.game_code, entry.build_mode
+    ) != ("th", "th", "thai-word-atlas"):
+        fail(f"{entry.locale}: Thai requires the th locale, th game code and thai-word-atlas mode")
+
+
 def load_registry(root: Path) -> tuple[dict[str, str], list[Locale]]:
     registry = read_json(regular_file(root, "source-registry.json"))
     if not isinstance(registry, dict) or registry.get("schema_version") != 1:
@@ -175,8 +190,7 @@ def load_registry(root: Path) -> tuple[dict[str, str], list[Locale]]:
             fail(f"Invalid or duplicate locale {entry.locale!r}")
         if entry.source_path != f"languages/{entry.locale}/TRANSLATIONS.csv":
             fail(f"{entry.locale}: source path must stay inside its locale directory")
-        if not re.fullmatch(r"(?!en)[a-z]{2}", entry.game_code):
-            fail(f"{entry.locale}: invalid game code")
+        check_game_code(entry)
         if entry.build_mode not in MODES:
             fail(f"{entry.locale}: unknown build mode {entry.build_mode}")
         if not PREFIX.fullmatch(entry.archive_prefix) or entry.archive_prefix.casefold() in seen_prefixes:
@@ -325,7 +339,7 @@ def prepared_assets(prepared: Path, entry: Locale, reference: dict[str, str], va
     code = entry.game_code
     rel = f"Content/Languages/strung.{code}.txt"
     text = regular_file(prepared, rel)
-    actual = read_game_text(text, reference, allow_pua=entry.build_mode in {"bengali-word-atlas", "indic-word-atlas"})
+    actual = read_game_text(text, reference, allow_pua=entry.build_mode in WORD_ATLAS_MODES)
     evidence: dict[str, str] = {}
     if entry.build_mode == "arabic-visual":
         visual = prepared / "Visual-Source"
@@ -337,8 +351,8 @@ def prepared_assets(prepared: Path, entry: Locale, reference: dict[str, str], va
         if all(values[k] == actual[k] for k in values):
             fail("Arabic native script: unchanged logical text is not a shaped visual payload")
         evidence.update({f"Visual-Source/part-{i}.txt": sha256(regular_file(visual, f"part-{i}.txt")) for i in range(3)})
-    elif entry.build_mode in {"bengali-word-atlas", "indic-word-atlas"}:
-        script_class = {"bn-BD": r"\u0980-\u09FF", "hi": r"\u0900-\u097F", "gu": r"\u0A80-\u0AFF"}.get(entry.locale)
+    elif entry.build_mode in WORD_ATLAS_MODES:
+        script_class = {"bn-BD": r"\u0980-\u09FF", "hi": r"\u0900-\u097F", "gu": r"\u0A80-\u0AFF", "th": r"\u0E00-\u0E7F"}.get(entry.locale)
         if not script_class:
             fail("Unsupported word-atlas script")
         map_path = regular_file(prepared, "word-map.json")
@@ -353,7 +367,8 @@ def prepared_assets(prepared: Path, entry: Locale, reference: dict[str, str], va
             n = int(cp, 16)
             if not 0xE000 <= n <= 0xF8FF or not word or word in seen or chr(n) in decode:
                 fail("Invalid/duplicate Word atlas map entry")
-            if not re.fullmatch(rf"[\u0964\u0965{script_class}\u200C\u200D]+", word):
+            punctuation = r"\u0964\u0965" if entry.locale != "th" else ""
+            if not re.fullmatch(rf"[{punctuation}{script_class}\u200C\u200D]+", word):
                 fail("Word atlas map contains an unexpected word")
             decode[chr(n)] = word
             seen.add(word)
@@ -379,6 +394,22 @@ def prepared_assets(prepared: Path, entry: Locale, reference: dict[str, str], va
         path = regular_file(prepared, rel)
         inspect_xnb(path)
         files[rel] = path
+        if entry.build_mode == "thai-word-atlas":
+            # The worker exports a glyph inventory per atlas. Require it, cover all
+            # encoded characters, and bind it to the maintainer attestation.
+            # This is evidence metadata, not a renderer or a full XNB glyph audit.
+            inventory_rel = f"Venus_{size}.glyphs.txt"
+            inventory = regular_file(prepared, inventory_rel)
+            parts = inventory.read_text(encoding="utf-8-sig").strip().split(",")
+            if any(not re.fullmatch(r"[0-9]{1,7}", part) for part in parts):
+                fail(f"{inventory_rel}: malformed glyph inventory")
+            points = [int(part) for part in parts]
+            if any(point > 0x10FFFF for point in points) or len(points) != len(set(points)):
+                fail(f"{inventory_rel}: invalid or duplicate glyph codepoint")
+            required = {ord(c) for value in actual.values() for c in value}
+            if not required.issubset(points):
+                fail(f"{inventory_rel}: glyph inventory lacks encoded Thai text characters")
+            evidence[inventory_rel] = sha256(inventory)
     return files, evidence
 
 
@@ -431,6 +462,7 @@ def archive_filename(prefix: str, version: str) -> str:
 
 def create_zip(root: Path, entry: Locale, reference: dict[str, str], values: dict[str, str],
                version: str, output: Path, prepared: Path | None) -> Path:
+    check_game_code(entry)
     if not VERSION.fullmatch(version) or int(version[1:]) <= int(entry.current_version[1:]):
         fail(f"{entry.locale}: use version v### newer than published {entry.current_version}")
     if entry.build_mode == "direct":

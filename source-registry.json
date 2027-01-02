@@ -282,6 +282,78 @@
       "build_mode": "glyph-font",
       "archive_prefix": "Solar2-Tieng-Viet",
       "current_version": "v001"
+    },
+    {
+      "locale": "bg",
+      "source_path": "languages/bg/TRANSLATIONS.csv",
+      "game_code": "bg",
+      "build_mode": "direct",
+      "archive_prefix": "Solar2-Balgarski",
+      "current_version": "v001"
+    },
+    {
+      "locale": "da",
+      "source_path": "languages/da/TRANSLATIONS.csv",
+      "game_code": "da",
+      "build_mode": "direct",
+      "archive_prefix": "Solar2-Dansk",
+      "current_version": "v001"
+    },
+    {
+      "locale": "fi",
+      "source_path": "languages/fi/TRANSLATIONS.csv",
+      "game_code": "fi",
+      "build_mode": "direct",
+      "archive_prefix": "Solar2-Suomi",
+      "current_version": "v001"
+    },
+    {
+      "locale": "el",
+      "source_path": "languages/el/TRANSLATIONS.csv",
+      "game_code": "el",
+      "build_mode": "direct",
+      "archive_prefix": "Solar2-Ellinika",
+      "current_version": "v001"
+    },
+    {
+      "locale": "nb",
+      "source_path": "languages/nb/TRANSLATIONS.csv",
+      "game_code": "nb",
+      "build_mode": "direct",
+      "archive_prefix": "Solar2-Norsk-Bokmal",
+      "current_version": "v001"
+    },
+    {
+      "locale": "pt-PT",
+      "source_path": "languages/pt-PT/TRANSLATIONS.csv",
+      "game_code": "pt-PT",
+      "build_mode": "direct",
+      "archive_prefix": "Solar2-Portugues-Portugal",
+      "current_version": "v001"
+    },
+    {
+      "locale": "es-ES",
+      "source_path": "languages/es-ES/TRANSLATIONS.csv",
+      "game_code": "es-ES",
+      "build_mode": "direct",
+      "archive_prefix": "Solar2-Espanol-Espana",
+      "current_version": "v001"
+    },
+    {
+      "locale": "sv",
+      "source_path": "languages/sv/TRANSLATIONS.csv",
+      "game_code": "sv",
+      "build_mode": "direct",
+      "archive_prefix": "Solar2-Svenska",
+      "current_version": "v001"
+    },
+    {
+      "locale": "th",
+      "source_path": "languages/th/TRANSLATIONS.csv",
+      "game_code": "th",
+      "build_mode": "thai-word-atlas",
+      "archive_prefix": "Solar2-Thai",
+      "current_version": "v001"
     }
   ]
 }

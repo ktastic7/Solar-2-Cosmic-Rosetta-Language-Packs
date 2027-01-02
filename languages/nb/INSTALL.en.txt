@@ -1,0 +1,20 @@
+Solar 2: Cosmic Rosetta — Norwegian Bokmål v001
+Installation instructions (English)
+
+Unofficial community preview for an existing Solar 2 installation, not a standalone game. These translated strings passed structural checks. Comprehensive native-speaker, visual in-game, all-platform and all multi-pack combination testing remain outstanding.
+
+Install
+1. Close Solar 2. Back up Documents/My Games/Solar2/config.txt (the Documents folder may be redirected) and any existing Content/Languages/strung.nb.txt.
+2. Extract the ZIP to a temporary folder. Merge its Content folder with the game folder's existing Content next to Solar2.exe. Keep Content/Languages/strung.en.txt and the exact filename strung.nb.txt.
+3. Add nb to the existing AvailableLanguages line in config.txt. Retain en and other compatible codes; separate them with commas. Example: AvailableLanguages=en, fr, nb. Do not add a second setting or duplicate codes.
+4. Start Solar 2, select Norwegian Bokmål in the settings and apply. If necessary, close the game, set Language=nb in config.txt, save and restart.
+
+Compatibility
+This text-only pack does not replace the Venus fonts; original fonts are recommended. Do not stack other font-replacing packs, and restore the original font files before switching between those packs.
+
+Uninstall or switch
+Close the game, set Language=en (or another installed compatible language), and remove nb from AvailableLanguages only if you no longer use it. Remove only Content/Languages/strung.nb.txt or restore its backup. Keep en, other compatible codes and the English language file. Save the configuration and restart.
+
+Report mistranslations, missing glyphs and clipping on GitHub with package version, game version, OS and a screenshot if available. Native speakers and bilingual volunteers are welcome to contribute; no programming experience is required.
+
+Project: https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs

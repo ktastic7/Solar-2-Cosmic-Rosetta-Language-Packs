@@ -1,0 +1,570 @@
+key,english,translation
+menu_back,Back,กลับ
+menu_okay,OK,ตกลง
+menu_confirm,Confirm,ยืนยัน
+menu_cancel,Cancel,ยกเลิก
+menu_complete,Complete,สำเร็จ
+menu_incomplete,Incomplete,ไม่สมบูรณ์
+menu_continue,Continue,ดำเนินการต่อ
+menu_exit,Exit,ออก
+menu_applyandexit,Apply Settings and Exit,ใช้การตั้งค่าและออก
+menu_notdemo,Not available in demo.,ไม่มีในเวอร์ชันสาธิต
+menu_start,Start,เริ่ม
+message_select,<Enter> -,<Enter> -
+message_cancel,<Esc> -,<Esc> -
+message_selectx,<A> -,<A> -
+message_cancelx,<B> -,<B> -
+message_selectt,Tap -,แตะ -
+message_cancelt,Tap -,แตะ -
+message_demosave,Progress cannot be saved in the demo version.,ไม่สามารถบันทึกความคืบหน้าในเวอร์ชันสาธิตได้
+missions_timeremaining,Time Remaining:,เวลาที่เหลือ:
+missions_distancetravelled,Distance Travelled:,ระยะทางที่เดินทาง:
+missions_timepopup_over,Mission Time:,เวลาภารกิจ:
+missions_timepopup_under,{0} mins {1} secs,{0} นาที {1} วินาที
+missions_speedcycle_over,Speed Cycle Time:,เวลารอบความเร็ว:
+missions_introcutscene,"If you wish to make an apple pie from scratch, \nyou must first invent the universe. \n                                                                   - Carl Sagan",หากคุณอยากทำพายแอปเปิลตั้งแต่ต้น \nคุณต้องสร้างจักรวาลขึ้นมาก่อน \n- คาร์ล เซแกน
+missions_godmodeunlocked_1_1,God Options are now fully unlocked.,ปลดล็อกตัวเลือกเทพทั้งหมดแล้ว
+missions_godmodeunlocked_1_2,God Options are now almost fully unlocked. \nTo unlock Dark Matter beat the game without god options!,ปลดล็อกตัวเลือกเทพเกือบทั้งหมดแล้ว \nหากต้องการปลดล็อกสสารมืด ให้เล่นเกมจนจบโดยไม่ใช้ตัวเลือกเทพ!
+missions_godmodeunlocked_2,Need something to do? Try to get all the achievements. \nSee how large you can grow a multi-star system! \nPlenty of Challenge Missions to beat!,ไม่มีอะไรทำใช่ไหม? ลองเก็บความสำเร็จทั้งหมดดูสิ \nดูว่าคุณจะสร้างระบบดาวหลายดวงให้ใหญ่ได้แค่ไหน! \nมีภารกิจท้าทายอีกมากให้พิชิต!
+missions_godmodeunlocked_2x,Need something to do? Try to get all the awards. Some are very tough. \nSee how large you can grow a multi-star system! \nPlenty of Challenge Missions to beat!,ไม่มีอะไรทำใช่ไหม? ลองเก็บรางวัลทั้งหมดดูสิ บางรางวัลยากมาก \nดูว่าคุณจะสร้างระบบดาวหลายดวงให้ใหญ่ได้แค่ไหน! \nมีภารกิจท้าทายอีกมากให้พิชิต!
+missions_godmodeunlocked_cheat,Try completing all the missions without god options! \nThen you'll unlock dark matter in the God Options menu.,ลองทำภารกิจทั้งหมดให้สำเร็จโดยไม่ใช้ตัวเลือกเทพ! \nจากนั้นคุณจะปลดล็อกสสารมืดในเมนูตัวเลือกเทพ
+missions_godmodeunlocked_cheatbeaten,Dark Matter now unlocked in God Options.,ปลดล็อกสสารมืดในตัวเลือกเทพแล้ว
+missions_bigcrunch,"You haven't finished you know, I still have tasks for you to do. \nDo you still want to be a god like me? Prove it. Beat my missions.",คุณยังไม่เสร็จนะ ฉันยังมีงานให้คุณทำอีก \nยังอยากเป็นเทพเหมือนฉันอยู่ไหม? พิสูจน์สิ ทำภารกิจของฉันให้สำเร็จ
+splash_pc,Press <ENTER> or <START>,กด <ENTER> หรือ <START>
+splash_xbox,Press <START>,กด <START>
+splash_tablet,Tap to START,แตะเพื่อเริ่ม
+splash_tabletdemo,Tap to START Demo,แตะเพื่อเริ่มสาธิต
+safemode_message,"Safe Mode: \nIf the game crashed after the title screen, use safe mode. \nIt will reduce performance, but is otherwise is no different from normal mode.",โหมดปลอดภัย: \nหากเกมขัดข้องหลังหน้าชื่อเกม ให้ใช้โหมดปลอดภัย \nโหมดนี้จะลดประสิทธิภาพ แต่ด้านอื่นเหมือนโหมดปกติ
+safemode_activate,Activate Safe Mode,เปิดโหมดปลอดภัย
+safemode_deactivate,Deactivate Safe Mode,ปิดโหมดปลอดภัย
+safemode_on,Safe Mode: On,โหมดปลอดภัย: เปิด
+safemode_off,Safe Mode: Off,โหมดปลอดภัย: ปิด
+safemode_description,Game not working? Tap here,เกมไม่ทำงานใช่ไหม? แตะที่นี่
+pause_return,Return To Game,กลับสู่เกม
+pause_missions,Missions - Story,ภารกิจ - เนื้อเรื่อง
+pause_challenge,Missions - Challenges,ภารกิจ - ความท้าทาย
+pause_savedsystems,Saved Systems,ระบบที่บันทึกไว้
+pause_basicrespawn,Basic Respawn,เกิดใหม่พื้นฐาน
+pause_objectives,Achievements,ความสำเร็จ
+pause_objectivesx,Awards,รางวัล
+pause_purchase,Get Full Version,รับเวอร์ชันเต็ม
+pause_controls,Controls,การควบคุม
+pause_physics,God Options,ตัวเลือกเทพ
+pause_options,Options,ตัวเลือก
+pause_exit,Save and Exit,บันทึกและออก
+pause_save,Save Progress,บันทึกความคืบหน้า
+pause_stats,Stats:,สถิติ:
+pause_statstime,{0} hours {1} mins,{0} ชั่วโมง {1} นาที
+pause_godon,God Options are Active,ตัวเลือกเทพทำงานอยู่
+pause_darkon,Dark Matter is Active,สสารมืดทำงานอยู่
+pause_credits1,Created and Developed by:,สร้างและพัฒนาโดย:
+pause_credits2,Music and Sounds by:,ดนตรีและเสียงโดย:
+pause_cannotrespawn,Cannot respawn at this time.,ไม่สามารถเกิดใหม่ได้ในขณะนี้
+pause_areyousure,Are you sure you want to exit? \nYour current system will be saved.,คุณแน่ใจหรือไม่ว่าต้องการออก? \nระบบปัจจุบันของคุณจะถูกบันทึก
+pause_saveandexit,Save and Exit,บันทึกและออก
+pause_saveprogress,Progress has been saved. \nYou can now exit the game.,บันทึกความคืบหน้าแล้ว \nตอนนี้คุณออกจากเกมได้
+pause_areyouxboxnoprofile,You need to sign back into your account on this controller to save. \nYou can either exit without saving or sign in.,คุณต้องเข้าสู่บัญชีอีกครั้งด้วยตัวควบคุมนี้เพื่อบันทึก \nคุณสามารถออกโดยไม่บันทึกหรือเข้าสู่บัญชีได้
+pause_exittrial,Progress is not saved during the demo version. \nAre you sure you want to exit?,เวอร์ชันสาธิตไม่บันทึกความคืบหน้า \nคุณแน่ใจหรือไม่ว่าต้องการออก?
+pause_savetrial,Progress is not saved during the demo version.,เวอร์ชันสาธิตไม่บันทึกความคืบหน้า
+pause_exitnosave,Exit without Saving,ออกโดยไม่บันทึก
+pause_xboxtrialfail,You must be signed in to Xbox LIVE \nand be allowed to purchase games.,คุณต้องเข้าสู่ระบบ Xbox LIVE \nและได้รับอนุญาตให้ซื้อเกม
+pause_xboxsignin,Sign In,เข้าสู่ระบบ
+basicrespawn_title,Select an Object to respawn as:,เลือกวัตถุที่จะเกิดใหม่เป็น:
+basicrespawn_needunlock,You must play as the object ingame to unlock it.,คุณต้องเล่นเป็นวัตถุนั้นในเกมเพื่อปลดล็อก
+controls_title,Controls:,การควบคุม:
+controls_movement,Movement:,การเคลื่อนที่:
+controls_absorb,Absorb Smallest Object:,ดูดกลืนวัตถุที่เล็กที่สุด:
+controls_asteroid,Absorb All Asteroids:,ดูดกลืนดาวเคราะห์น้อยทั้งหมด:
+controls_planet,Absorb Selected Planet:,ดูดกลืนดาวเคราะห์ที่เลือก:
+controls_toggleinterface,Toggle Interface:,แสดงหรือซ่อนส่วนติดต่อ:
+controls_interfaceup,Cycle Interface Up:,เลื่อนส่วนติดต่อขึ้น:
+controls_interfacedown,Cycle Interface Down:,เลื่อนส่วนติดต่อลง:
+controls_abort,Abort Mission:,ยกเลิกภารกิจ:
+options_title,Options:,ตัวเลือก:
+options_fullscreen,Fullscreen,เต็มหน้าจอ
+options_windowed,Windowed,แบบหน้าต่าง
+options_borderless,Borderless Windowed,หน้าต่างไร้ขอบ
+options_resolution,Resolution,ความละเอียด
+options_displaymode,Display Mode,โหมดแสดงผล
+options_musicvolume,Music Volume,ระดับเสียงดนตรี
+options_soundvolume,Effects Volume,ระดับเสียงเอฟเฟกต์
+options_rumble,Controller Rumble,การสั่นของตัวควบคุม
+options_language,Language,ภาษา
+options_tutorials,Reset Tutorials,รีเซ็ตบทสอน
+options_clearall,Clear All Data,ลบข้อมูลทั้งหมด
+options_clearmissions,Clear All Story Mission Progress,ลบความคืบหน้าภารกิจเนื้อเรื่องทั้งหมด
+options_god,Special Options,ตัวเลือกพิเศษ
+options_relative,Virtual Gamepad,เกมแพดเสมือน
+options_orientation,Orientation,การวางแนว
+options_scaling,Interface Scaling,ขนาดส่วนติดต่อ
+options_rumble1,On,เปิด
+options_rumble2,Off,ปิด
+options_relative0,None,ไม่มี
+options_relative1,Left,ขวา
+options_relative2,Right,ใช่
+options_resolution_description,Automatic will set the resolution to your current monitor resolution. \nThis is the recommended setting unless you are having performance issues.,โหมดอัตโนมัติจะตั้งความละเอียดให้ตรงกับความละเอียดปัจจุบันของจอภาพ \nแนะนำให้ใช้การตั้งค่านี้ เว้นแต่จะมีปัญหาด้านประสิทธิภาพ
+options_displaymode_description,,
+options_musicvolume_description,,
+options_soundvolume_description,,
+options_rumble_description,,
+options_language_description,Choose from currently installed languages. \nYou may need to save and exit then restart the game.,เลือกจากภาษาที่ติดตั้งไว้ \nคุณอาจต้องบันทึก ออก และเริ่มเกมใหม่
+options_tutorials_description,Select this option if you want to replay all of the ingame tutorials.,เลือกตัวเลือกนี้ถ้าคุณต้องการเล่นบทเรียนทั้งหมดในเกม
+options_clearall_description,Clear all of the saved game data and restarts the game.,ยกข้อมูลเกมทั้งหมด และเริ่มเกมใหม่
+options_clearmissions_description,Clears all progress on story missions. This does not clear things unlocked through missions.,ทําให้ความคืบหน้าของภารกิจเรื่องราวหมด แต่มันไม่ได้ช่วยให้สิ่งต่างๆ ที่เปิดผ่านภารกิจ
+options_god_description,,
+options_scaling_description,,
+options_relative_description,Use a virtual gamepad instead of touch anywhere. \nSee controls for more instructions.,ใช้เกมแพดเสมือนแทนการแตะหน้าจอโดยตรง \nดูการควบคุมเพื่ออ่านคำแนะนำเพิ่มเติม
+options_clearareyousure,Are you sure you want to clear all game data? \nIt will be like you just started playing.,คุณแน่ใจนะว่าอยากลบข้อมูลเกมทั้งหมดไหม \nมันจะเป็นเหมือนคุณเพิ่งเริ่มเล่น
+options_clearmissionsareyousure,Are you sure you want to clear all mission progress? \nThis will not clear anything unlocked through missions.,คุณแน่ใจนะว่าอยากทําความสําเร็จทั้งหมดของภารกิจ? \nนี่จะไม่ช่วยแก้ปัญหาอะไรที่เปิดผ่านการปฏิบัติงาน
+options_cleartutorialsareyousure,Are you sure you want to reset the tutorials?,คุณแน่ใจนะว่าอยากรีเซ็ตบทเรียน?
+options_orientation_description,Set the Landscape Orientation,กําหนด การ ชี้ แจง สถานที่
+options_orientation0,Sensor,สensor
+options_orientation1,Forced Left,ขวาดัน
+options_orientation2,Forced Right,การบังคับ
+god_title,Special Options:,ตัวเลือกพิเศษ:
+god_physics,God Options:,พระเจ้าเลือก:
+god_gravfactor,Gravity Factor,ปัจจัยแรงดึงดูด
+god_collisiondamage,Collision Damage Factor,ปัจจัยความเสียหายจากการชน
+god_playerspeed,Player Speed Factor,ปัจจัยความเร็วของนักเล่น
+god_lifebuild,Life Build Time Factor,ชีวิต สร้าง ช่วงเวลา
+god_lifeships,Life Extra Ships,เรือเสริมชีวิต
+god_lifeturrets,Life Extra Turrets,ชีวิต บุญปราสาท
+god_shipspeed,Ships Speed Factor,ปัจจัยความเร็วของเรือ
+god_clearboss,Clear Boss Mission Progress,การ เดินหน้า ใน ภารกิจ ของ ผู้นํา
+god_starcolor,Star Color Mode,รูปสีดาว
+god_spawnmode,Instant Spawn Menu,เมนูสปาออนทันที
+god_actionmode,Action Mode,รูปแบบการกระทํา
+god_darkmatter,Dark Matter,สสารมืด
+god_default,Reset to Default,คืนค่าเริ่มต้น
+god_unlock,Unlocks when you first reach {0} % story mission completion.,เปิดเมื่อคุณถึงครั้งแรก {0} % เรื่องราวสําเร็จการปฏิบัติงาน
+god_unlock2,Unlocks when you complete all story missions.,เปิดเมื่อคุณทําหน้าที่เรื่องทั้งหมด
+god_unlock3,Unlocks when you complete all story missions with no cheating.,เปิดเมื่อคุณทําหน้าที่เรื่องทั้งหมดโดยไม่ต้องโกง
+god_gravfactor_description,Gravity Multiplier Factor. \n1 is normal gravity. 2 is double strength gravity. Negative values will repel instead of attract.,ตัวคูณแรงโน้มถ่วง \n1 คือแรงโน้มถ่วงปกติ 2 คือแรงสองเท่า ค่าลบจะผลักแทนที่จะดึงดูด
+god_collisiondamage_description,Collision Damage Multiplier Factor. \n1 is normal damage. 2 is double damage in collisions. 0 is no damage during collisions.,ปัจจัยการบาดเจ็บจากการชน \n1 คือความเสียหายปกติ 2 คือความเสียหายสองเท่าจากการชน 0 คือความเสียหายที่เกิดขึ้นจากการชน
+god_playerspeed_description,Player Speed Multiplier Factor. \n1 is normal player speed. 2 is double player speed.,นักเล่นตัวคูณความเร็ว \n1 คือความเร็วของผู้เล่นปกติ 2 คือความเร็วของผู้เล่นคู่
+god_lifebuild_description,Life Build Time Multiplier Factor. \n1 is normal build time. 0 is no build times (instant).,ปัจจัยการคูณเวลา \n1 คือเวลาสร้างปกติ 0 คือเวลาสร้างไม่มี (ทันที)
+god_lifeships_description,Extra Ship Slots. \nAllows life to build extra ships.,สล็อตเรือเพิ่มเติม \nให้ชีวิตสร้างเรือเพิ่มเติม
+god_lifeturrets_description,Extra Turret Slots. \nAllows life to build extra turrets.,สล็อตเว็บไซต์เพิ่มเติม \nให้ชีวิตสร้างหอคอยเพิ่มเติม
+god_shipspeed_description,Ship Speed Factor. \n1 is normal speed. 2 is double speed.,ปัจจัยความเร็วของเรือ \n1 คือความเร็วปกติ 2 คือความเร็วสองเท่า
+god_clearboss_description,Clear progress on the boss mission so you can replay it.,การดําเนินงานของเจ้านายได้ชัดเจน เพื่อให้คุณสามารถเล่นมันอีกครั้ง
+god_default_description,Resets all the variables to their default state.,กําหนดให้สลับตัวแปรทั้งหมดสู่สถานการณ์ตามปกติ
+god_starcolor_description,Graphical options for stars.,ตัวเลือกกราฟิกสําหรับดวงดาว
+god_spawnmode_description,Activate the spawn buttons. Use {0} to cycle through the options. \nUse:{1} and Left Click to spawn.,เปิดใช้ปุ่มสร้าง ใช้ {0} เพื่อสลับตัวเลือก \nใช้ {1} และคลิกซ้ายเพื่อสร้างวัตถุ
+god_spawnmode_descriptiont,"Activate the spawn buttons. \nWith ""Shoot At"" and ""Place At"" use double tap. \nIf the menu overlaps with the virtual gamepad reduce interface scaling in options.","กิจกรรมปุ่มสอด \nกับ ""ยิง"" และ ""วาง"" ใช้การท็อปสองครั้ง \nถ้าเมนูหมุนกับเกมพีดเวอร์ทู่อลดการปรับขนาดของอินเตอร์เฟสในตัวเลือก"
+god_darkmatter_description,Select to respawn as a dark matter asteroid and enter a dangerous new universe.,เลือกที่จะกลับมาเป็นดาวเคราะห์ของสารดํา และเข้าไปในจักรวาลอันตรายใหม่
+god_actionmode_description,'Absorb' is normal action. \n'Shoot Outwards' shoots orbiting things when absorb pressed.,การดูดตัวเป็นกิจกรรมปกติ \n'ยิงออก' ยิงรอบของเมื่อดูดดดัน
+god_defaultareyousure,Are you sure you want to reset all the values?,คุณแน่ใจนะว่าอยากรีเซ็ตค่าทั้งหมด
+god_darkmatterareyousure,Are you sure you want to spawn as a dark matter asteroid? \nYou will lose your current system.,คุณแน่ใจนะว่าอยากเกิดเป็นดาวเคราะห์ที่มีสารดํา \nคุณจะสูญเสียระบบปัจจุบันของคุณ
+god_clearbossareyousure,Are you sure you want to clear progress on the boss mission? \nGod mode will remain unlocked.,คุณแน่ใจนะว่าอยากเห็นความก้าวหน้าในภารกิจเจ้านาย? \nรูปแบบพระเจ้าจะยังคงไม่ปิด
+god_starcolor0,Normal,ปกติ
+god_starcolor1,Cycling Slow,จักรยานช้า
+god_starcolor2,Cycling Fast,จักรยาน รวดเร็ว
+god_starcolor3,On Speed,ใน ความ รวดเร็ว
+god_spawnmode0,Off,ออกไป
+god_spawnmode1,Nearby,ใกล้ๆ
+god_spawnmode2,Shoot,ยิง
+god_spawnmode3,Place At,ที่ตั้งที่
+god_spawnmode4,Shoot At,ยิงไป
+god_spawntitle0,None,ไม่มีใคร
+god_spawntitle1,Asteroid,ดาวเคราะห์น้อย
+god_spawntitle2,Dark Matter,สสารมืด
+god_spawntitle3,Planet,ดาวเคราะห์
+god_spawntitle4,Star,ดาวฤกษ์
+god_spawntitle5,Black Hole,หลุมดำ
+god_actionmode0,Absorb,ดูดกลืน
+god_actionmode1,Shoot Outwards,ยิงไปข้างนอก
+objectivesscreen_instructions,Achievements are passive and can be completed in your own time.,ผลงานได้เป็นผลงานที่ไม่เป็นผลงาน และสามารถเสร็จสิ้นได้ในเวลาของคุณเอง
+objectivesscreen_instructionsx,Awards are passive and can be completed in your own time.,การประกาศรางวัลเป็นเรื่องที่ไม่เป็นไป และสามารถเสร็จสิ้นได้ในเวลาของคุณเอง
+slots_title,Saved Systems:,ระบบที่เก็บไว้:
+slots_description,You can save your current system and respawn later. \nYour current system is saved and loaded automatically when you quit and reload the game.,คุณสามารถเก็บระบบปัจจุบันของคุณและการก่อสร้างใหม่ในภายหลัง \nระบบปัจจุบันของคุณถูกบันทึกและโหลดโดยอัตโนมัติเมื่อคุณหยุดและโหลดเกมใหม่
+slots_empty,Empty,เบาๆ
+slots_planet,Planet,ดาวเคราะห์
+slots_planets,Planets,ดาวเคราะห์
+slots_stars,Stars,ดาว
+slots_asteroid,Asteroid,แอสเตโรอิด
+slots_asteroids,Asteroids,แอสเตโรอิด
+slots_savecurrent,Save Current System,Save ปัจจุบันระบบ
+slots_respawn,Respawn as this System,การสร้างใหม่ในระบบนี้
+slots_nosystemtosave,You have no system to save!,คุณไม่มีระบบที่จะช่วย
+slots_override,Are you sure you want to override this slot? \nYou can't undo this change.,คุณแน่ใจนะว่าอยากข้ามช่องนี้? \nคุณไม่สามารถแก้ไขการเปลี่ยนแปลงนี้ได้
+slots_loadempty,You need to save a system into this slot first!,คุณต้องเก็บระบบไว้ในช่องนี้ก่อน
+slots_challenge,You cannot save a system during a challenge mission!,คุณไม่สามารถช่วยระบบได้ในระหว่างภารกิจที่ท้าทาย
+missionscreen_title,Story Missions Progress:,เรื่องราวการดําเนินงาน:
+missionscreen_description,Play missions by following mission arrows ingame (turn on the interface). \nSelect a completed mission here to replay it. \nComplete without God Options for green completion!,เล่นภารกิจโดยตามลูกศรในเกม (เปิดส่วนติดต่อ) \nเลือกภารกิจที่สำเร็จแล้วเพื่อเล่นอีกครั้ง \nทำให้สำเร็จโดยไม่ใช้ตัวเลือกเทพเพื่อรับเครื่องหมายสีเขียว!
+missionscreen_asteroid_title,Asteroid,แอสเตโรอิด
+missionscreen_planet_title,Planet,ดาวเคราะห์
+missionscreen_star_title,Star,ดาว
+missionscreen_asteroidtree1,Assassin,ผู้ฆ่า
+missionscreen_asteroidtree2,Fun and Games,ความ สนุก และ เกม
+missionscreen_asteroidtree3,Extinction,การสูญพันธุ์
+missionscreen_asteroidtree4,Best Friend,เพื่อนที่ดีที่สุด
+missionscreen_planettree1,Nomad Love,ความรักคนเลื่อน
+missionscreen_planettree2,Experiment,การทดลอง
+missionscreen_planettree3,Fine Art,ศิลปะดี
+missionscreen_planettree4,Concert,คอนเสิร์ต
+missionscreen_startree1,Duel,การต่อสู้
+missionscreen_startree2,Invaders,ผู้รุก
+missionscreen_startree3,Brethren,พี่น้อง
+missionscreen_startree4,Heist,การขโมย
+missionscreen_areyousure,Are you sure you want to clear progress for this mission?,คุณแน่ใจนะว่าอยากทําความสําเร็จในภารกิจนี้
+missionscreen_wrongbody1,You have to be playing as an asteroid first!,คุณต้องเล่นเป็นดาวเคราะห์ก่อน
+missionscreen_wrongbody2,You have to be playing as a planet first!,คุณต้องเล่นเป็นดาวดาวแรก!
+missionscreen_wrongbody3,You have to be playing as a star first!,คุณต้องเล่นเป็นดาวดวงก่อน!
+missionscreen_notcompleted,You have to find and beat the mission first before you can replay it! \nTurn on the interface and follow the arrows!,คุณต้องหาและเอาชนะภารกิจก่อนที่จะสามารถเล่นมันได้ \nเปิดอินเตอร์เฟอชั่นและตามลูกศร
+missionscreen_challenge,Can't start a mission while a challenge mission is active.,ไม่สามารถเริ่มงานได้ ขณะที่งานท้าทายกําลังทํางาน
+missionscreen_no,Can't start a mission right now.,เราเริ่มภารกิจไม่ได้ตอนนี้
+planet_small,Small Planet,ดาวเคราะห์ขนาดเล็ก
+planet_life,Life Planet,ดาวเคราะห์ที่มีชีวิต
+star_small,Small Star,ดาวฤกษ์ขนาดเล็ก
+star_medium,Medium Star,ดาวฤกษ์ขนาดกลาง
+star_large,Large Star,ดาวฤกษ์ขนาดใหญ่
+star_neutron,Neutron Star,ดาวนิวตรอน
+asteroid,Asteroid,ดาวเคราะห์น้อย
+black_hole,Black Hole,หลุมดำ
+interface_mass,Mass:,มวล:
+interface_progress,Progress:,ความคืบหน้า:
+interface_shield,Shield:,เกราะป้องกัน:
+interface_evolution,Evolution:,วิวัฒนาการ:
+interface_xp,Exp:,ประสบการณ์:
+interface_kills,Kills:,การสังหาร:
+interface_planets,Planets:,ดาวเคราะห์:
+interface_to,To,ไปยัง
+interface_missionapi_presscontinue_pc,Press <ENTER> to continue,กด <ENTER> ต่อไป
+interface_missionapi_presscontinue_xbox,Press <X> to continue,กด <X> ต่อไป
+interface_missionapi_presscontinue_tablet,Tap text to continue,กดข้อความเพื่อต่อ
+interface_missionapi_yesorno_pc,<Y>: OK     <N>: Cancel,<Y>: โอเค     <N>: ยกเลิก
+interface_missionapi_yesorno_xbox,<X>: OK     <Y>: Cancel,<X>: โอเค     <Y>: ยกเลิก
+interface_menu,Menu,เมนู
+interface_showinterface,Show Interface,แสดงส่วนติดต่อ
+interface_hideinterface,Hide Interface,ซ่อนส่วนติดต่อ
+interface_abort,Abort Mission,ยกเลิกภารกิจ
+mission_intro_message1,Welcome to the Universe.,ยินดีต้อนรับสู่จักรวาล
+mission_intro_message2,"First things first, a tutorial. \nUse the <ARROW KEYS> or <WASD> to move.",เริ่มด้วยบทสอน \nใช้ <ARROW KEYS> หรือ <WASD> เพื่อเคลื่อนที่
+mission_intro_message2x,"First things first, a tutorial. \nUse the {0} to move.",สิ่งแรกแรกแรก การสอน \nใช้ {0} ไปย้าย
+mission_intro_message2t,"First things first, a tutorial. Touch the screen and hold to move. \nA virtual gamepad is also available in the Options menu.",สิ่งแรกแรกคือการสอน การสัมผัสจอและยึดถือเพื่อเคลื่อนไหว \nเกมพีดเวอร์ชั่นยังมีอยู่ในเมนูตัวเลือก
+mission_intro_message4,Press {0} to toggle the interface and monitor your progress. \nYou can also use <Middle Mouse Button>.,กด {0} เพื่อเปลี่ยนอินเตอร์เฟอชั่น และติดตามความก้าวหน้าของคุณ \nคุณยังสามารถใช้ <Middle Mouse Button>.
+mission_intro_message4x,Use {2} to toggle the interface on or off.\nOr press {0} or {1} to turn it on. \nPress both at the same time to turn it off.,ใช้งาน {2} เพื่อเปลี่ยนอินเตอร์เฟอชั่นเข้าหรือปิด\nหรือกด {0} หรือ {1} เพื่อเปิดมัน \nกดทั้งคู่พร้อมกัน เพื่อปิดมัน
+mission_intro_message4t,Tap the 'Show/Hide Interface' button above to monitor your progress.,กดปุ่ม 'แสดง / ปิดอินเตอร์เฟส' ที่ด้านบน เพื่อติดตามความก้าวหน้าของคุณ
+mission_intro_message5,Press <ESC> to pause and bring up the menu. Some useful things there.,กด <ESC> เพื่อหยุดและนําเมนูมา
+mission_intro_message5x,Press <START> to pause and bring up the menu. Some useful things there.,กด <START> เพื่อหยุดและนําเมนูมา
+mission_intro_message5t,Tap the 'Menu' button above to pause the game and bring up the game menu. \nYou can respawn to a different object in the Basic Respawn menu.,กดปุ่ม 'เมนู' ที่บน เพื่อหยุดเล่นและนําเมนูเกมออกมา \nคุณสามารถรีสปาว์ไปยังวัตถุที่แตกต่างกันในเมนูรีสปาว์เบสิก
+mission_intro_message3,"Want to grow? Try smashing hard into other asteroids. \nDo it now, I'll wait.",อยากเติบโต ลองบุกไปแทงดาวเคราะห์อื่นๆ \nทําตอนนี้ ฉันจะรอ
+mission_intro_message6,I have many missions for you to do for me. \nJust follow the arrows while the interface is visible.,ฉันมีภารกิจให้แกทําให้ข้า \nแค่ตามลูกศรให้เห็นระหว่างที่อินเตอร์เฟซเห็นได้
+mission_intro_message7,You can abort a mission with {0}.,คุณสามารถยกเลิกภารกิจได้ด้วย {0}.
+mission_intro_message7x,You can abort a mission with {0}.,คุณสามารถยกเลิกภารกิจได้ด้วย {0}.
+mission_intro_message7t,"To abort a mission you are currently in, tap the 'Abort Mission' button above. \nYou can also abort tutorials, but I don't recommend it!","เพื่อเลิกงานที่คุณกําลังอยู่ในตอนนี้ กดปุ่ม ""งานเลิกงาน"" ที่ด้านบน \nคุณยังสามารถยกเลิกการสอนได้ แต่ฉันไม่แนะนํา"
+mission_intro_message8,"That should be all the info you need for now! \nFeel free to explore, grow or do my missions. \nBeat all my missions and I'll have a reward for you.",นั่นคงเป็นข้อมูลทั้งหมดที่คุณต้องการในขณะนี้! \nคุณรู้สึกอิสระที่จะสํารวจ การเติบโต หรือทําภารกิจของฉัน \nเอาชนะทุกภารกิจของฉัน และฉันจะได้รับรางวัลสําหรับคุณ
+mission_intro_demo1,If you were playing the full version I'd have missions for you. \nOh well... I'll just sit here twiddling my thumbs...,ถ้าเธอเล่นฉากเต็ม ฉันมีภารกิจให้เธอ \nโอ้ เอ่อ... ฉันจะนั่งตรงนี้และสั่นนิ้วมือ
+mission_intro_demo2,twiddle twiddle \nFeel free to explore around and grow though.,หมุนไหลหมุนไหล \nแต่ก็ต้องไปค้นหาและเติบโต
+mission_trial_message1,"The demo version is okay.... if you like that sort of thing. \nI'm sure you don't though, you're too handsome for that.",รูปแบบทดลองก็โอเค ถ้าคุณชอบเรื่องแบบนั้น \nฉันแน่ใจว่าคุณไม่อยากได้ แต่คุณดูดีเกินไปสําหรับเรื่องนั้น
+mission_trial_message2,New polls are in! Cool people have the full version. \nAre you cool? You could be.,การสํารวจใหม่มาแล้ว คนเก๋งมีฉบับเต็ม \nคุณโอเคไหม คุณอาจโอเค
+mission_trial_message3,"Demo demo demo demo demo demo demo demo demo demo. \nStill doesn't feel right, no matter how much I say it.",รายการประจําการประจําการประจําการประจําการประจําการประจําการ \nยังคงไม่รู้สึกดี ไม่ว่าผมพูดยังไง
+mission_trial_message4,The full version has 150% more awesome. \nHow can you live knowing you aren't fully awesome?,รุ่นเต็มมี 150% สวยกว่า \nคุณจะมีชีวิตอยู่อย่างไรที่รู้ว่าคุณไม่ได้เป็นสิ่งที่ดีที่สุด?
+mission_trial_message5,"Fine then, be that way. \nI'd love you forever if you got the full version, but no... \n... Meanie.",ก็ได้ งั้นก็เป็นอย่างนั้น \nฉันรักเธอตลอดกาล ถ้าเธอได้ฉากเต็ม แต่ไม่ \n... แซ่ๆ
+mission_trial_message6,:(,:(
+mission_trial_triedlevelup,"Sorry, you can't grow above a blue star in the demo. \nI'd fix it for you, but I'm far too underpaid...",ขอโทษนะ คุณไม่สามารถโตขึ้นเหนือดาวฟ้าในโครงการแสดง \nฉันแก้ไขมันให้กับคุณ แต่ฉันมีเงินเดือนน้อยเกินไป
+mission_introplanet_message1,Planets will lose mass if they collide with things. \nPlanets need to absorb orbiting asteroids to grow.,ดาวเคราะห์จะเสียมวลเมื่อชนวัตถุอื่น \nหากต้องการเติบโต ต้องดูดกลืนดาวเคราะห์น้อยที่โคจรอยู่
+mission_introplanet_message2,Move alongside asteroids to bring them into orbit. \nPress {0} to absorb the smallest. \nPress {1} to absorb them all.,เดินไปข้างเคราะห์ดาวเทียม เพื่อนําพวกมันเข้าท้องฟ้า \nกด {0} เพื่อดูดตัวเล็กที่สุด \nกด {1} เพื่อดูดตัวพวกเขาทั้งหมด
+mission_introplanet_message2x,Move alongside asteroids to bring them into orbit. \nPress {0} to absorb the smallest. \nPress {1} to absorb them all.,เดินไปข้างเคราะห์ดาวเทียม เพื่อนําพวกมันเข้าท้องฟ้า \nกด {0} เพื่อดูดตัวเล็กที่สุด \nกด {1} เพื่อดูดตัวพวกเขาทั้งหมด
+mission_introplanet_message2t,Move alongside asteroids to bring them into orbit. \nTap the planet to absorb all asteroids into it.,เดินไปข้างเคราะห์ดาวเทียม เพื่อนําพวกมันเข้าท้องฟ้า \nกดดาวเคราะห์เพื่อดูดดาวเคราะห์ทั้งหมดเข้าไปในนั้น
+mission_introlife_message1,"Life grows on large enough planets. \nHowever you can't control it, it'll just do its own thing.",สิ่งมีชีวิตเกิดขึ้นบนดาวเคราะห์ที่ใหญ่พอ \nแต่คุณควบคุมมันไม่ได้ มันจะทำตามวิถีของมันเอง
+mission_introlife_message2,Nuture it and grow it and you'll find it's a helpful ally. \nSome times though it'll just be a pest.,ให้มันกินและเติบโต และคุณจะพบว่ามันเป็นพันธมิตรที่ช่วย \nบางครั้งมันอาจเป็นแค่แมลง
+mission_introstar_message1,Move across a planet to pull it into orbit. Takes a bit of practice. \nPress {0} to absorb the smallest object in your system.,ขยับข้ามดาวเคราะห์ เพื่อดึงมันเข้าท้องฟ้า ต้องฝึกซ้อมหน่อย \nกด {0} เพื่อดูดตัวเล็กที่สุดในระบบของคุณ
+mission_introstar_message1x,Move across a planet to pull it into orbit. Takes a bit of practice. \nPress {0} to absorb the smallest object in your system.,ขยับข้ามดาวเคราะห์ เพื่อดึงมันเข้าท้องฟ้า ต้องฝึกซ้อมหน่อย \nกด {0} เพื่อดูดตัวเล็กที่สุดในระบบของคุณ
+mission_introstar_message1t,Move across a planet to pull it into orbit. Takes a bit of practice. \nYou can drag a planet into your star to absorb it. \nOr Double tap it!,ขยับข้ามดาวเคราะห์ เพื่อดึงมันเข้าท้องฟ้า ต้องฝึกซ้อมหน่อย \nคุณสามารถดึงดาวเคราะห์เข้าไปในดวงดาวของคุณ เพื่อดูดมัน \nหรือบดบดบดบดบดบดบดบดบดบดบดบดบดบดบดบดบดบดบดบดบดบดบดบดบดบดบดบดบดบดบดบดบดบดบดบดบดบดบดบดบดบดบดบดบดบดบดบดบดบดบดบดบดบดบดบดบดบดบดบดบดบดบดบดบดบดบดบดบดบดบดบดบดบดบดบดบดบดบดบดบดบดบดบดบด
+mission_introstar_message2,Press {0} to absorb all the asteroids in your system. \nThat way you won't accidentally absorb a planet.,กด {0} เพื่อดูดดูดดาวเคราะห์ทั้งหมดในระบบของคุณ \nคุณจะไม่สูญเสียดาวเคราะห์โดยบังเอิญ
+mission_introstar_message2x,Press {0} to absorb all the asteroids in your system. \nThat way you won't accidentally absorb a planet.,กด {0} เพื่อดูดดูดดาวเคราะห์ทั้งหมดในระบบของคุณ \nคุณจะไม่สูญเสียดาวเคราะห์โดยบังเอิญ
+mission_introstar_message2t,Tap your star to absorb all asteroids in your system. \nTap a planet to absorb all its asteroids.,กดดาวของคุณ เพื่อดูดดาวเคราะห์ทั้งหมดในระบบของคุณ \nกดดาวเคราะห์เพื่อดูดดาวเคราะห์ทั้งหมด
+mission_introstar_message3,Use {0} and {1} to cycle through your system. \nPress {2} to absorb the currently selected planet.,ใช้งาน {0} และ {1} เพื่อนําไปรอบในระบบของคุณ \nกด {2} เพื่อดูดดวงดาวเคราะห์ที่คัดเลือกอยู่
+mission_introstar_message3x,Use {0} and {1} to cycle through your system. \nPress {2} to absorb the currently selected planet.,ใช้งาน {0} และ {1} เพื่อนําไปรอบในระบบของคุณ \nกด {2} เพื่อดูดดวงดาวเคราะห์ที่คัดเลือกอยู่
+mission_introstar_message3t,Tap the interface in the top left to cycle through your system. \nOr just tap an object to select it.,กดอินเตอร์เฟสด้านบนซ้าย เพื่อใช้สไคล์ผ่านระบบ \nหรือแค่แตะปุ่มโครงการเพื่อเลือกมัน
+mission_introstar_message4,You can also use <Left Mouse Click> to select an object. \n<Right Mouse Click> on an object to absorb all asteroids or a planet!,คุณยังสามารถใช้ <Left Mouse Click> เพื่อเลือกวัตถุ \n<Right Mouse Click> บนวัตถุที่สามารถดูดดวงดาวเคราะห์หรือดาวเคราะห์ทั้งหมด
+mission_introrespawn_message1,If you are destroyed during a mission I'll respawn you to how you were \nwhen you started the mission. I'm nice like that.,ถ้าคุณถูกทําลายในระหว่างภารกิจ ฉันจะนําคุณกลับไปยังสิ่งที่คุณเคยเป็น \nตอนที่คุณเริ่มภารกิจ ฉันเป็นคนดี
+mission_introsaved_message1,That's a nice system you got there. \nBe a shame if anything were to happen to it...,คุณมีระบบที่ดีมาก \nมันน่าเสียดายถ้าเกิดอะไรกับมัน
+mission_introsaved_message2,"You should pause and go to ""Saved Systems"" in the menu. \nThere you can save and reload systems any time! Neat!","คุณควรหยุดและไป ""ระบบที่ได้รับการบันทึก"" ในเมนู \nคุณสามารถเก็บและชาร์จระบบได้ตลอดเวลา"
+mission_introblackhole_message1,The only thing that can defeat a black hole is an even bigger black hole! \nBlack holes larger than you will be notified with red arrows.,สิ่งเดียวที่เอาชนะหลุมดำได้คือหลุมดำที่ใหญ่กว่า! \nหลุมดำที่ใหญ่กว่าคุณจะมีลูกศรสีแดงกำกับ
+mission_assassin1_message1,I need you to do a bit of dirty work for me. \nSome rogue ships need to be brought down. Here's the first one.,ฉันต้องการให้คุณทํางานที่สกปรกให้ฉัน \nเรือเลวบางต้องถูกทําลาย นี่คือแรก
+mission_assassin1_success,"Good, good. I'll be in touch.",ดีมาก ฉันจะติดต่อ
+mission_assassin1_dead,"Don't worry, I won't punish you for that. \nJust get back in there and finish the job. \nYou may not be able to kill it directly.",ไม่ต้องห่วง ฉันไม่จะลงโทษคุณ \nแค่กลับไปทํางานซะ \nคุณอาจไม่สามารถฆ่ามันได้โดยตรง
+mission_assassin2_message1,You may need to get a bit more creative this time. \nDestroy this ship any way you can.,คุณอาจจะต้องสร้างสรรค์มากขึ้นในครั้งนี้ \nทําลายยานนี้ได้ทุกทาง
+mission_assassin2_success,Great work. I think you're ready for the big leagues.,งานดีแล้ว ฉันคิดว่าคุณพร้อมสําหรับลีกใหญ่
+mission_assassin2_dead,You may need to lure this ship into danger such as enemy ships. \nGet back in there!,คุณอาจจะต้องล่อเรือนี้เข้าสู่ความอันตราย เช่นเรือศัตรู \nกลับเข้าไป!
+mission_assassin3_message1,This is the hard one. Use what you have learned. \nDestroy this miserable little ship.,นี่คือเรื่องที่ยากที่สุด ใช้สิ่งที่คุณได้เรียนรู้ \nทําลายเรือเล็กๆนี้
+mission_assassin3_success,"Excellent, you have done well. \nBut you have outlived your usefulness here.",ดีมาก คุณทําดี \nแต่คุณได้รอดชีวิตความเป็นประโยชน์ของคุณที่นี่
+mission_assassin3_dead,Very unprofessional. But I am a patient individual. \nGet back in there and kill that ship.,ไม่เป็นมืออาชีพมาก แต่ฉันเป็นคนอดทน \nกลับเข้าไป แล้วฆ่ายานนั่น
+mission_missileavoider1_message1,"I've thought up a fun little game for you to play. \nIt's called ""don't die when I spawn missiles either side of you in a few seconds"".","ฉันคิดออกเกมสนุกๆให้ลูกเล่น \nมันเรียกว่า ""อย่าตาย เมื่อฉันปล่อยลูกรังออกข้างข้างสองข้างในไม่กี่วินาที"""
+mission_missileavoider1_success,That was fun wasn't it!,มันสนุกมากใช่มั้ย
+mission_missileavoider1_fail,"No no no, that's not how you play!",ไม่ ไม่ ไม่ ไม่ ไม่ ไม่ ไม่เป็นวิธีการเล่นของคุณ!
+mission_missileavoider1_popup,Missiles Left:,โครงการทหารทหาร:
+mission_missileavoider2_message1,"So, that was fun with a few missiles to avoid. \nSo in theory, it'll be HEAPS more fun with HEAPS more missiles! \nLets try.",มันสนุกมากด้วยการหลีกเลี่ยงลูกริด \nดังนั้นในทฤษฎี มันจะเป็นเรื่องสนุกกว่ากับการใช้ทุบกระสุนมากกว่า \nลองดูสิ
+mission_missileavoider2_success,Great! I'll think up how to make it even more fun.,ดีมาก ฉันจะคิดวิธีที่จะทําให้มันสนุกขึ้น
+mission_missileavoider2_fail,Well that was heaps more fun for me at least.,อย่างน้อยนั่นก็สนุกกว่าสําหรับฉัน
+mission_stardodger_message1,"Bigger is better, we all know that. \nSo instead of throwing missiles at you, I'll throw stars at you! \nFlawless logic.",ยิ่งใหญ่ก็ดีกว่า เราทุกคนรู้ \nดังนั้นแทนที่จะโยนลูกรังไปยังเธอ ฉันจะโยนดาวไปยังเธอ \nสติธรรมที่ไม่มีข้อจํา
+mission_stardodger_success,"Well, until I figure out how to throw universes at you, \nI think we're done here.",จนกว่าจะรู้ว่าจะโยนจักรวาลไปหาคุณ \nฉันคิดว่าเราจบแล้ว
+mission_stardodger_fail,Most fun ever.,มันสนุกมากที่สุด
+mission_kamikaze1_msg1_1,"Oh god, the dinosaurs on that planet have discovered space travel. \nDinosaurs in space? Yeah, we're screwed.",โอ้พระเจ้า ดินโนเสาร์บนดาวเคราะห์นั้นได้ค้นพบการเดินทางอวกาศ \nไดโนเสาร์ในอวกาศ ใช่ เราล้มเหลว
+mission_kamikaze1_msg1_2,"But wait, there is hope! Their shields are vulnerable to asteroids! \nCrash into that planet and save the universe! Timing is everything.",แต่รอสิ มีความหวัง มีโล่ของพวกเขาเปราะบางกับดาวเคราะห์ \nจับกับดาวเคราะห์นั่น และช่วยจักรวาล
+mission_kamikaze1_msg2_1,"Heh, looks like they weren't so tough after all. \nBut oh no, another dinosaur planet! Quick, crash into it!",ดูเหมือนว่าพวกเขามีความแข็งแรงไม่มาก \nแต่ไม่อีกดาวไดโนเสาร์ เร็วเข้า
+mission_kamikaze1_success,"The universe is safe once again. \nOn behalf of the 10 quadrillion life forms that live here, thank you.","จักรวาลปลอดภัยอีกครั้งแล้ว \nขอบคุณในนามของสิ่งมีชีวิต 10,000 ล้านล้านตนที่อาศัยอยู่ที่นี่"
+mission_kamikaze1_dead,This mission is too important to punish you for death! \nNow get in there and crash into that planet! Timing is everything.,ภารกิจนี้สําคัญเกินไปที่จะลงโทษคุณให้ตาย \nตอนนี้เข้าไปในนั้น และชนกับดาวเคราะห์นั้น เวลาคือทุกอย่าง
+mission_kamikaze2_msg1_1,It turns out the dinosaur planet you destroyed before was just a scout. \nWe have now located the dinosaur home system.,ปรากฏว่าดาวไดโนเสาร์ที่คุณทําลายก่อนหน้านั้น เป็นแค่นักสกาว \nเราได้ค้นพบระบบบ้านไดโนเสาร์
+mission_kamikaze2_msg1_2,Head over to the forward command post. \nI'll have more instructions for you when you get there.,ไปยังสถานีบัญชาการหน้า \nฉันจะมีคําแนะนําเพิ่มเติมสําหรับคุณเมื่อคุณไปถึง
+mission_kamikaze2_msg2_1,"I'll send in the troops to distract the enemy. \nUse our secret weapon, a dark matter asteroid, to destroy the system.",ฉันจะส่งทหารไปให้หันเหงือกศัตรู \nใช้อาวุธลับของเรา แอสเตโรไดของสารมืด เพื่อทําลายระบบ
+mission_kamikaze2_msg2_2,"Be careful, it will destroy anything near it when it is destroyed. \nDestroy the dinosaurs, then return to base.",ระวังนะ มันจะทําลายทุกอย่างที่ใกล้มัน เมื่อมันถูกทําลาย \nทําลายไดโนเสาร์ แล้วกลับไปที่ฐาน
+mission_kamikaze2_msg3_1,"That's it! Now, back to the command post!",นั่นแหละ ตอนนี้กลับไปที่สถานีบัญชาการ
+mission_kamikaze2_success,"It's over, it's finally over. \nNever will the dinosaurs terrorize asteroid kind again.",มันจบแล้ว มันจบแล้ว \nไดโนเสาร์จะไม่ทําให้พวกดาวเคราะห์ตกใจอีก
+mission_kamikaze2_dead,This mission is too important to tolerate death. \nCome back when you are ready.,ภารกิจนี้สําคัญเกินไปที่จะยอมรับความตาย \nกลับมาเมื่อคุณพร้อม
+mission_bestfriend_message1,Your bestest friend asteroid in the whole wide world is back in town! \nBut they need your help!,แอสเตโรอิดเพื่อนที่ดีที่สุดของคุณในโลกทั้งหมดที่ใหญ่กลับมาในเมือง! \nแต่พวกเขาต้องการความช่วยเหลือของคุณ!
+mission_bestfriend_message2,Help your friend become a planet. \nIt's the least you can do after all they've done for you in the past.,ช่วยเพื่อนของคุณให้กลายเป็นดาว \nมันคือสิ่งที่น้อยที่สุดที่คุณสามารถทํา หลังจากที่พวกเขาได้ทําเพื่อคุณในอดีต
+mission_bestfriend_success,You are a true friend.,คุณเป็นเพื่อนจริง
+mission_bestfriend_dead,"You've let your bestest friend down. \nBut worse, you've let yourself down...",คุณทําให้เพื่อนที่ดีที่สุดของคุณผิดหวัง \nแต่ที่แย่กว่านั้น คุณทําให้ตัวเองผิดหวัง
+mission_bestfriend_fail2,They trusted you and that is how you repay them... \nYou sir are a monster.,พวกเขาเชื่อใจคุณ และนั่นคือวิธีที่คุณตอบแทนพวกเขา ... \nคุณเป็นสัตว์ร้าย
+mission_bestfriend_popup,Best Friend Mass:,มัสสต์เพื่อนที่ดีที่สุด:
+mission_xenosplanet1_message1,Looks like a group of those pesky white nomads are after you. \nDefend yourself!,ดูเหมือนพวกขาวท่าท่าจะตามล่าคุณ \nป้องกันตัวเอง!
+mission_xenosplanet1_success,You have such sexy beaches. \nNo wonder they want to 'settle' on you...,มีชายหาดที่น่ารักมาก \nไม่แปลกที่พวกเขากําลังอยาก 'ลงนาม'กับคุณ
+mission_xenosplanet1_fail,Looks like they're too rough for you!,ดูเหมือนพวกเขาจะหยาบเกินไปสําหรับคุณ!
+mission_xenosplanet2_message1,Looks like those ships didn't get the message before. \nWatch out!,ดูเหมือนว่าเรือเหล่านั้นไม่ได้รับข้อความมาก่อน \nระวังตัว
+mission_xenosplanet2_success,"Look at you, flaunting your huge... mountains. \nThey can't help it!",ดูตัวเธอสิ เธอจีบกว้างๆ \nพวกเขาไม่สามารถช่วยได้!
+mission_xenosplanet2_fail,More self-defense classes for you I think!,ฉันว่ามีบทเรียนป้องกันตัวเพิ่มขึ้นสําหรับคุณ
+mission_xenosplanet3_message1,"Uh oh, those ships are making one last try! \nMake it known that you're already taken!",เรือพวกนั้นพยายามครั้งสุดท้าย \nให้ทุกคนทราบว่าคุณถูกจับแล้ว
+mission_xenosplanet3_success,You're a strong independent planet in a star's world! \nNo one's gonna get you down! Well done!,คุณเป็นดาวเคราะห์ที่แข็งแรงและอิสระ ในโลกของดาว! \nไม่มีใครจะทําให้คุณตกใจ
+mission_xenosplanet3_fail,"Annnnd... now you're pregnant. \n... Wait, what?",ออนนด์... ตอนนี้เธอตั้งครรภ์แล้ว \n...รอสิ อะไร?
+mission_duelplanet1_message1,Here is a planet full of skunks. \nI need you to exterminate it.,นี่คือดาวเคราะห์ที่เต็มไปด้วยคนโง่ \nฉันต้องการให้คุณฆ่ามัน
+mission_duelplanet1_success,"And they're dead. \nWhat if I told you that there were no skunks, just cute kitties? \nWould you have still killed them?",และพวกเขาตาย \nถ้าฉันบอกคุณว่าไม่มีพวกสกุนก์ แค่แมวน่ารัก \nคุณยังคงฆ่าพวกเขาได้มั้ย
+mission_duelplanet1_fail,"Oh boy, their stench really got to you.",โอ้โห กลิ่นของพวกมันเล่นงานคุณเข้าเต็ม ๆ
+mission_duelplanet1_run,"No need to run, they don't smell that bad.",ไม่ต้องวิ่งหรอก มันกลิ่นไม่แย่
+mission_duelplanet2_message1,"Here's a cute kitty star system. But are they really? \nYou have a choice, destroy the planets or run away.",นี่คือระบบดาราแมวน่ารัก แต่มันจริงเหรอ \nคุณมีทางเลือก ทําลายดาวเคราะห์ หรือหนี
+mission_duelplanet2_msgdestroy,"Did you hear that? What was that? \nSounded like a foul, disgusting skunk dying.",ได้ยินมั้ย นั่นอะไร \nเสียงเหมือนคนโง่ๆ เสียชีวิต
+mission_duelplanet2_success,"Can you see what the life actually is? I can't. \nIt's whatever you want it to be I guess, you can never find out at this scale. \nExperiment passed.",คุณเห็นชีวิตเป็นอย่างไรจริงๆเหรอ? \nไม่ว่าอะไรก็ตามที่คุณต้องการ มันคงจะไม่มีทางรู้ได้ในขนาดนี้ \nการทดลองผ่านไป
+mission_duelplanet2_fail,Experimental Findings: Inconclusive.,ผลการทดลอง: ไม่เห็นข้อสรุป
+mission_duelplanet2_save,"You have saved them! \nWell done, you passed the test.",คุณช่วยพวกเขาแล้ว! \nทําดีแล้ว คุณผ่านการสอบ
+mission_pruning1_message1,This solar system sculpture is over 150 trillion years old. \nIt is a divine example of neo-cosmological design.,ประติมากรรมระบบสุริยะนี้มีอายุกว่า 150 ล้านล้านปี \nเป็นตัวอย่างอันยอดเยี่ยมของการออกแบบเชิงจักรวาลวิทยาใหม่
+mission_pruning1_message2,"Clear all the dirty asteroid moons from this piece. \nBut do not touch anything else, not even slightly.",สะอาดดาวเคราะห์จันทร์ที่สกปรกทั้งหมดจากชิ้นนี้ \nแต่อย่าแตะอะไรอีกด้วย ไม่แตะอะไรเล็กน้อย
+mission_pruning1_success,"Ahh, a priceless piece restored to perfection. \nThe eyes of many will thank you.",อ่า ชิ้นที่ไม่มีค่าใช้จ่ายถูกฟื้นฟูให้สมบูรณ์แบบ \nมองของหลายคนจะขอบคุณคุณ
+mission_pruning1_fail,"Now is not the time for your ""suicide"" performance art!","ตอนนี้ไม่ใช่เวลาสําหรับการแสดง ""การฆ่าตัวตาย"" ของคุณ!"
+mission_pruning1_fail_destroyed,How could you? Do you have any idea what the restoration bill will be?,คุณรู้ไหมว่าค่าคืนคืนนี้จะเป็นยังไง
+mission_orbitfixer_message1,I accidentally set up this avant-garde piece wrong. \nAll the orbits need to be going anti-clockwise! Please fix it! \nNo punishment for destroying yourself.,ฉันตั้งอุปกรณ์อานวานการ์ดนี้ผิดพลาด \nทุกวงโคจรต้องไปตรงทางทางทางนาฬิกา ได้โปรดแก้ไขมัน \nไม่มีการลงโทษสําหรับการทําลายตัวเอง
+mission_orbitfixer_success,Interactive art at its finest. \nThank you for participating.,ศิลปะประสานงานที่ดีที่สุด \nขอบคุณที่เข้าร่วม
+mission_orbitfixer_fail,The world has lost its finest beauty at the hands of an oaf.,โลกสูญเสียความงามสุดยอดของตัวเอง ในมือของคนหูหนวก
+mission_pruning2_message1,"Sigh, some philistine lifeforms are at it again. \nThey have taken residence in one of my finest sculptures.",สายใจ บางรูปแบบชีวิตของฟิลิสตินส์กําลังทํามันอีกครั้ง \nพวกเขาได้ตั้งอยู่ในหนึ่งของรูปปั้นที่ดีที่สุดของฉัน
+mission_pruning2_message2,"Quickly, reduce the mass on those planets so no life can live there! \nBut don't destroy or lose anything! This art is irreplaceable!",เร็วๆ ลดน้ําหนักบนดาวเคราะห์เหล่านั้น เพื่อไม่มีชีวิตที่สามารถอยู่ได้ \nแต่อย่าทําลายหรือสูญเสียอะไรเลย ศิลปะนี้ไม่มีทางเปลี่ยนได้
+mission_pruning2_success,"Ah, simply divine, the work of the gods!",อ่า อัศจรรย์จริงๆ งานของพระเจ้า
+mission_pruning2_fail,How droll.,น่ารักจัง
+mission_pruning2_fail2,You're one of them aren't you! Fiend! \nAway with you!,นายเป็นหนึ่งในพวกนั้นใช่มั้ย ไอ้บ้า \nไปซะ!
+mission_untouchableplanet_message1,"Good news dude, I've found an audition for you!",ข่าวดีเพื่อน ฉันเจอการสอบให้คุณ
+mission_untouchableplanet_message2,"But be careful, don't touch anything or your equipment will break! \nDon't worry about ships though, those scorch marks clean easy.",แต่ระวัง อย่าแตะอะไรเลย อุปกรณ์ของคุณจะแตก \nอย่าห่วงเรือหรอก แผลไหม้จะสะอาดง่ายๆ
+mission_untouchableplanet_success,"Alright! You got the gig! You're going to be.... the stage! \nYeah, I know, not the best job, but oh well, better than nothing.",โอเค คุณมีงาน คุณจะเป็น... \nใช่ ฉันรู้ว่าไม่ใช่งานที่ดีที่สุด แต่โอ้ ดีกว่าไม่มีอะไร
+mission_untouchableplanet_fail,"Come on, we can't present you like that!",มาเถอะ เราไม่สามารถนําเสนอคุณแบบนั้นได้
+mission_planetdodger_message1,"Right! All is ready, finish reading this message and start the show! \nWatch out for crazy fans though, they might want to get on the stage!",โอเค ทุกอย่างพร้อมแล้ว จบอ่านข้อความนี้ และเริ่มแสดง \nระวังแฟนบอลบ้าๆนะ พวกเขาอาจจะอยากขึ้นเวที
+mission_planetdodger_success,"Man, that was so awesome. What a great show. \nNice work.",เพื่อน นั่นมันสุดยอดมาก อะไรคือรายการที่ดี \nงานดีมาก
+mission_planetdodger_fail,"Oh come on, it was just getting good! It's ruined now...",โอ้ววววว มันเริ่มดีขึ้นแล้ว มันเสียหายแล้ว
+mission_duelstar2_message1,"Okay kid, think you can be the champ? \nTake down this star system. Lets see what you can do.",โอเค เด็กคิดว่าคุณสามารถเป็นแชมป์ได้หรือไม่ \nเอาดาวเคราะห์นี้ลง แล้วดูว่าจะทํายังไง
+mission_duelstar2_success,"You have your first victory. But don't get cocky, long road ahead.",นายชนะครั้งแรก แต่อย่ายุ่งหน้า
+mission_duelstar2_fail,That's what I thought.,นั่นแหละที่ฉันคิด
+mission_duelstar2_run,You'll never become the champ by running kid.,คุณจะไม่กลายเป็นแชมป์โดยการวิ่งเด็ก
+mission_duelstar3_message1,"Time to go pro, here's your first professional bout. \nMake me proud kid.",เวลาที่จะเป็นมืออาชีพ นี่เกมมืออาชีพแรกของคุณ \nทําให้ฉันภูมิใจเด็ก
+mission_duelstar3_success,"Well, you've nearly topped the charts in your weight division. \nNearly...",คุณเกือบจะขึ้นนําในแผนที่ในส่วนน้ําหนักของคุณ \nเกือบ...
+mission_duelstar3_fail,"Eh, don't worry about it kid. \nNo one can see your failure in the black.",ไม่ต้องห่วงหรอก เด็ก \nไม่มีใครเห็นความล้มเหลวของคุณในสีดํา
+mission_duelstar3_run,"Yeah, go on, keep running... coward.",ใช่ ไปเรื่อยๆ วิ่งไป... ช่างขี้ขลาด
+mission_duelstar4_message1,"Well kid, this is it. Fighting the champion. \nYou think you got what it takes?",เด็กน้อย นี่ไง การต่อสู้กับแชมป์ \nคุณคิดว่าคุณมีสิ่งที่มันต้องการ?
+mission_duelstar4_success,All hail the new champion!,ทุกคน ยกเชิญแชมป์คนใหม่
+mission_duelstar4_fail,You were never gonna win kid. Glad I put money on the other guy.,คุณไม่เคยชนะ เด็กดีที่ฉันวางเงินกับผู้ชายคนอื่น
+mission_duelstar4_run,You are a disgrace to the sport. \nWinners don't run.,คุณเป็นความอับอายสําหรับกีฬา \nผู้ชนะไม่วิ่ง
+mission_xenosstar1_message1,"Watch out, ALIENS!!!!!!!",ระวังกันนะ ALIENS!!!!!!!
+mission_xenosstar1_success,"Phew, that was close. Are they even aliens? I dunno.",นั่นใกล้แล้ว พวกนั้นเป็นต่างด้าวหรือเปล่า
+mission_xenosstar1_fail,They got you.,พวกมันจับคุณได้แล้ว
+mission_xenosstar2_message1,More aliens! They're probably after your resources!,มีคนต่างด้าวอีกแล้ว พวกเขาคงตามหาทรัพยากรของคุณ
+mission_xenosstar2_success,Mission Accomplished.,ภารกิจสําเร็จ
+mission_xenosstar2_fail,Looks like those missiles got to you.,ดูเหมือนขีปนาวุธเหล่านั้นจะโดนคุณ
+mission_xenosstar3_message1,"Wait, the war isn't over! Here they come again!",เดี๋ยวสงครามยังไม่จบแล้ว พวกเขากลับมาอีกแล้ว
+mission_xenosstar3_success,"Well, all the aliens are dead. Is that what peace is? \nOh well, whatever works.",อืม อินทรานส์ทุกคนตายแล้ว นั่นคือความสงบเหรอ \nโอ้ ก็ตามที่ทํางาน
+mission_xenosstar3_fail,You give in far too easily.,คุณยอมแพ้ง่ายเกินไป
+mission_lifeprotector1_msg1_1,You wish to join the Brethren of the Holy Hole? \nYour first task is that of the missionary.,คุณอยากเข้าร่วมกับพี่น้องแห่งหลุมศักดิ์สิทธิ์เหรอ \nงานแรกคือการเป็นทูต
+mission_lifeprotector1_msg1_2,Convert this small planet by showing you can protect it. \nGo find it now.,เปลี่ยนโลกเล็กๆ นี้ให้เป็นปัจจัยที่แสดงให้เห็นว่า คุณสามารถปกป้องมันได้ \nไปหามันตอนนี้
+mission_lifeprotector1_msg2_1,"Protect that planet, brother star! \nShow it why it should trust you!",ป้องกันดาวเคราะห์นั้น พี่ดาว! \nแสดงให้มันเห็นว่าทําไมมันถึงไว้ใจคุณ
+mission_lifeprotector1_success,You have shown why your way is the righteous way. \nMany a planet will flock to you!,เจ้าได้แสดงให้เห็นว่าทําไมทางของเจ้าจึงเป็นทางที่เที่ยงธรรม \nโลกหลายดาวจะมาหาคุณ
+mission_lifeprotector1_fail,"That is not how you show strength, brother...",นั่นไม่ใช่วิธีที่นายแสดงความแข็งแรง
+mission_lifeprotector1_deadplanet,How can you be trusted with followers if you cannot protect just one?,คุณสามารถเชื่อใจผู้ตามได้อย่างไร ถ้าคุณไม่สามารถปกป้องเพียงผู้ตามเดียว
+mission_untouchablestar_msg1_1,You will need to have at least 4 planet followers \nbefore you can start this mission. Collect them now or abort.,คุณจะต้องมีผู้ตามดาวเคราะห์อย่างน้อย 4 คน \nก่อนที่คุณจะเริ่มภารกิจนี้ รวบพวกเขาตอนนี้ หรือเลิก
+mission_untouchablestar_msg2_1,"Your next test brother star, is that of the pilgrimage. \nYou must travel to far off places and protect your followers.",ดาวขั้นตอนต่อไปของพี่ชายของคุณคือการเดินทาง \nคุณต้องเดินทางไปที่ไกลๆ และปกป้องผู้ตามของคุณ
+mission_untouchablestar_msg2_2,"Don't let any asteroids, planets or stars collide with your system. \nIf you ever have less than 4 planet followers, you will fail.",อย่าให้ดาวเคราะห์ดาวเคราะห์ดาวเคราะห์ดาวเคราะห์ดาวเคราะห์ดาวเคราะห์ดาวเคราะห์ดาวเคราะห์ดาวเคราะห์ดาวเคราะห์ดาวเคราะห์ดาวเคราะห์ดาวเคราะห์ดาวเคราะห์ดาวเคราะห์ดาวเคราะห์ดาวเคราะห์ดาวเคราะห์ดาวเคราะห์ดาวเคราะห์ดาวเคราะห์ดาวเคราะห์ดาวเคราะห์ดาวเคราะห์ดาวเคราะห์ดาวเคราะห์ดาวเคราะห์ดาวเคราะห์ดาวเคราะห์ดาวเคราะห์ดาวเคราะห์ดาวเคราะห์ดาวเคราะห์ดาวเคราะห์ดาวเคราะห์ดาวเคราะห์ดาวเคราะห์ดาวเคราะห์ดาวเคราะห์ดาวเคราะห์ดาวเคราะห์ดาวเคราะห์ดาวเคราะห์ดาวเคราะห์ดาวเคราะห์ดาวเคราะห์ดาวเคราะห์ดาวเคราะห์ดาวเคราะห์ดาวเคราะห์ดาวเคราะห์ดาวเคราะห์ดาวเคราะห์ \nถ้ามีผู้ตามดาวเคราะห์น้อยกว่า 4 คน คุณจะล้มเหลว
+mission_untouchablestar_success,You have protected your followers and made it to the destination. \nYou have done well brother.,คุณปกป้องผู้ตามของคุณ และได้ถึงจุดหมาย \nคุณทําดีแล้วพี่
+mission_untouchablestar_success10,You managed to protect 10 followers! Remarkable! \nThe holy hole has rewarded you by blessing your followers.,คุณปกป้องผู้ตาม 10 คนได้ดีมาก \nหัวหินศักดิ์สิทธิ์ได้ชําระคุณด้วยการบารมีผู้ตามของคุณ
+mission_untouchablestar_fail,"You must protect your followers brother, do not let harm come to them!",คุณต้องปกป้องผู้ตามของคุณ พี่ชาย อย่าให้ความเสียหายมาถึงพวกเขา!
+mission_untouchablestar_failmany,Do not attempt to protect more followers than you are able! \nYou are not strong enough to protect so many!,อย่าพยายามปกป้องผู้ตามมากกว่าที่คุณสามารถ! \nคุณไม่แข็งแรงพอที่จะปกป้องคนมากมาย!
+mission_untouchablestar_lostplanet,You need at least 4 followers to complete this mission!,คุณต้องการผู้ตามอย่างน้อย 4 คนเพื่อเสร็จภารกิจนี้
+mission_stripperstar_message1,You have shown yourself to be worthy. You may now meet the holy hole. \nHonor it by feeding it 6 of your followers. \nYou may need to convert more.,คุณได้แสดงให้เห็นว่า คุณสมควร คุณอาจพบกับรูที่บริสุทธิ์ \nให้เกียรติกับมัน โดยให้อาหารให้กับ 6 คนจากพวกเธอ \nคุณอาจจะต้องเปลี่ยนตัวมากขึ้น
+mission_stripperstar_success,"Your sacrifices have been accepted. \nYou have passed all the tests, brother star. Welcome.",การเสียสละของคุณได้รับการยอมรับ \nคุณผ่านการทดสอบทั้งหมด พี่ดาว ยินดีต้อนรับ
+mission_stripperstar_fail,You dare fail in front of your god? \nFor shame...,คุณกล้าล้มเหลวในหน้าพระเจ้าของคุณ? \nเพื่อความละอาย...
+mission_stripperstar_fail_hole,........................................................... \n............................................................ \n..............................................................,........................................................... \n............................................................ \n..............................................................
+mission_stripperstar_fail_suck,Do not get too close to our god! His power will consume you!,อย่าใกล้พระเจ้าของเรามากเกินไป ความแข็งแรงของเขาจะกินคุณ
+mission_stripperstar_popup,Sacrifices:,ภัตถุบริจาค:
+mission_planetstealer1_msg1_1,I'm planning a big heist and I need you to get something for me. \nA guard has a security swipe card planet that we need.,ฉันวางแผนโจรสลากใหญ่ และฉันต้องการให้คุณหาอะไรมาให้ฉัน \nมีคนรักษาความปลอดภัยมีดาวเคราะห์การ์ดที่เราต้องการ
+mission_planetstealer1_msg1_2,You'll need to take the swipe card planet quickly. \nAs soon as you take it they'll send in backup.,คุณจะต้องเอาดาวบัตรสวิปไปเร็ว \nเมื่อคุณเอาไป พวกเขาจะส่งกําลังเสริม
+mission_planetstealer1_msg2_1,Yes! Now quickly bring it to our scanning facility!,ใช่ ตอนนี้เอามันไปยังสถานที่สแกนของเรา
+mission_planetstealer1_msg3_1,"Well, you've destroyed all the security. \nNow hurry up!",คุณทําลายความปลอดภัยทั้งหมด \nตอนนี้รีบ!
+mission_planetstealer1_success,"Great work, we have what we needed. \nWe'll be in touch.",งานดีมาก เรามีสิ่งที่เราต้องการ \nเราติดต่อกัน
+mission_planetstealer1_fail_dead,"Oh well, at least replacing you will be easy.",อ้อ เอ่อ อย่างน้อยการเปลี่ยนคุณก็จะง่าย
+mission_planetstealer1_fail_swipe,You see that thing that you did just there... \nDon't do it again...,เห็นสิ่งที่คุณทําอยู่ตรงนั้น \nอย่าทําอีกแล้ว
+mission_planetstealer1_fail_lost,Be careful with it! You must have it in orbit!,ระวังมันนะ คุณต้องมีมันอยู่ในวงโคจร
+mission_planetstealer1_fail_lostcom,"Where is it? You don't have it.... \nLook, just get another swipe card later...",มันอยู่ไหน คุณไม่มีมัน \nฟังนะ รอมาเอาบัตรสวิปอีกแล้ว
+mission_planetstealer2_msg1_1,That swipe card planet has given us access to the security center. \nWe will need those passwords and instructions to get any further.,ดาวเคราะห์บัตรสวิปนั่นทําให้เราเข้าถึงศูนย์รักษาความปลอดภัย \nเราต้องการปัสผ่านและคําแนะนํา เพื่อไปไกลกว่านี้
+mission_planetstealer2_msg1_2,Planets orbiting stars around here have some sort of security mainframe. \nGet any 3 stolen planets in orbit and we'll have all the data we need.,ดาวดาวที่หมุนรอบดาวรอบๆที่นี่ มีระบบหลักการรักษาความปลอดภัย \nเอาดาวเคราะห์ที่ขโมยไปในโคจร 3 ดาว แล้วเราจะได้ข้อมูลทั้งหมดที่เราต้องการ
+mission_planetstealer2_success,"Excellent, that's what we needed. The team is all clear to go. \nWe'll need you again soon when we need to escape.",ดีมาก นั่นคือสิ่งที่เราต้องการ ทีมทั้งหมดพร้อมที่จะไป \nเราต้องการคุณอีกไม่นาน เมื่อเราต้องการหนี
+mission_planetstealer2_fail_dead,You've let the team down.,คุณทําให้ทีมล้มเหลว
+mission_planetstealer2_popup,Stolen Planets:,ดาวเคราะห์ที่ถูกขโมย:
+mission_getaway_message1,"Target has been successfully secured, but this place is alarmed. \nThe police will get here fast, so you'll need to evade them. \nDon't get lost or destroyed!",เป้าหมายถูกรักษาไว้ได้สําเร็จ แต่ที่นี้เป็นอันตราย \nตํารวจจะมาถึงที่นี่เร็ว ดังนั้นคุณจะต้องหลบหนีพวกเขา \nอย่าหลงทางหรือถูกทําลาย
+mission_getaway_success,That's it! We've escaped!! \nWE DID IT DUDE!!!! WE DID IT!!!!!!,นั่นแหละ เราหนีไปแล้ว \nเราทํามันดี!!!! เราทํามันดี!!!!!!
+mission_getaway_fail,Great.... we've been caught and arrested.... \nIn a few billion years when we've served our jail time we'll try again...,ดีมาก.. เราถูกจับและจับกุม... \nในอีกไม่กี่พันล้านปี เมื่อเราผ่านการจําคุก เราจะพยายามอีกครั้ง
+mission_getaway_offroad,"You've evaded them, I guess, but now we're totally lost. \n.........",คุณหลบหนีพวกเขาแล้วนะ แต่ตอนนี้เราหายไปหมดแล้ว \n.........
+mission_finalbossmessage_message1,"Well bugger me, you've done all my tasks.",คุณทําหน้าที่ของฉันแล้ว
+mission_finalbossmessage_message2,As a reward I can give you special god powers!,ในรางวัลนี้ ฉันสามารถให้พลังเทพพิเศษ
+mission_finalbossmessage_message3,Just step on over to my office and I'll sort you out.,แค่เดินไปที่ออฟฟิศของฉัน แล้วฉันจะจัดการกับคุณ
+mission_finalbossmessage_message4,You'll need to be a star first though. \nOnly works for stars.,แต่ก่อนหน้านี้คุณต้องเป็นดารา \nมันใช้ได้แค่ดาว
+mission_finalboss_msg1_1,Yeah.... Turns out giving you special god powers is a lot of paperwork...... \nInstead I'll just destroy you. Easier for us both I'd say.,ใช่... ปรากฏว่า การให้พลังพระเจ้าพิเศษ เป็นการทํางานที่ต้องเอกสาร \nแทนนั้น ฉันจะทําลายคุณเอง ฉันบอกว่ามันง่ายกว่าสําหรับเราสองคน
+mission_finalboss_msg2_1,"Ha, you won't get anywhere doing that!","ฮา, คุณจะไม่ไปไหนกับมัน!"
+mission_finalboss_msg2_2,"Pfft, I didn't even need that star. It was holding me back.",ฉันไม่ต้องการดาวนั่น มันกดฉันไว้
+mission_finalboss_msg2_3,sif,สีฟ
+mission_finalboss_msg2_4,"Hey, look over there! Squirrel nuggets!",เฮ้ ดูสิสิ!
+mission_finalboss_msg2_5,Stop that!,หยุด!
+mission_finalboss_msg2_6,Uh oh.,อ้อ อ้อ
+mission_finalboss_fail,"Sorry, my office isn't open to the dead.",ขอโทษนะ สํานักงานฉันไม่เปิดให้คนตาย
+mission_finalboss_fail2,Running away scared are we? Ha ha ha ha.,เราหนีกลัวเหรอ?
+mission_finalboss_abort,Lame.,- หนุ่มหนุ่ม
+mission_finalboss_cheat,No cheating!,ไม่โกง!
+challenges_title,Challenge Missions:,ภารกิจโจทย์:
+challenges_secondtitle,Previous Challenge:,ปัญหาก่อนหน้านี้:
+challenges_asteroid,Asteroid Challenges,ปัญหา ของ แอสเตโริด
+challenges_planet,Planet Challenges,ปัญหา ของ โลก
+challenges_star,Star Challenges,ความ สงสัย ของ ดาว
+challenges_multistar,Multi-Star Challenges,ความ สู้ ที่ มี หลาย ดาว
+challenges_blackhole,Black Hole Challenges,ปัญหา ของ หัวหิน ดํา
+challenges_god,God Challenges,ความ สงสัย ของ พระเจ้า
+challenges_dark,???? Challenges,? ปัญหา
+challenges_asteroid_lock,You need to have played as an asteroid first.,คุณต้องเล่นเป็นดาวเคราะห์ก่อน
+challenges_planet_lock,You need to have played as a planet first.,คุณต้องเล่นเป็นดาวดาวก่อน
+challenges_star_lock,You need to have played as a star first.,คุณต้องเล่นเป็นดาวดวงก่อน
+challenges_multistar_lock,You need to have played as a multi-star first.,คุณต้องเล่นเป็นนักแสดงหลายดาวก่อน
+challenges_blackhole_lock,You need to have played as a black hole first.,คุณต้องเล่นเป็นรูดําก่อน
+challenges_god_lock,You need to unlock god options first.,นายต้องเปิดตัวเลือกพระเจ้าก่อน
+challenges_dark_lock,You need to beat the story missions without god options first.,คุณต้องเอาชนะภารกิจเรื่องโดยไม่มีตัวเลือกของพระเจ้าก่อน
+challenges_asteroid_title,Asteroid Challenges:,การท้าทายของดาวเคราะห์:
+challenges_planet_title,Planet Challenges:,ปัญหาดาวเคราะห์:
+challenges_star_title,Star Challenges:,การท้าทายดาว:
+challenges_multistar_title,Multi-Star Challenges:,การท้าทายหลายดาว:
+challenges_blackhole_title,Black Hole Challenges:,ความท้าทายของรูดํา:
+challenges_god_title,God Challenges:,ความ สงสัย ของ พระเจ้า:
+challenges_dark_title,Dark Matter Challenges:,ปัญหา เรื่อง แมตเตอร์ ดาร์ค:
+challenges_description,Challenges are special scenarios with custom starting systems. \nYou will respawn back as your original system when done. \nGod Options will be ignored.,ความท้าทายคือสถานการณ์พิเศษที่มีระบบเริ่มต้นเฉพาะ \nเมื่อจบแล้ว คุณจะกลับไปเกิดในระบบเดิม \nตัวเลือกเทพจะไม่มีผล
+challenges_easy,Easy:,ง่ายๆ:
+challenges_medium,Medium:,กลาง:
+challenges_hard,Hard:,ยาก:
+challenges_best,Best:,ดีที่สุด:
+challenges_incomplete,Incomplete,ไม่สมบูรณ์
+challenges_popup,\nAre you sure you want to start this challenge?,\nคุณแน่ใจนะว่าอยากเริ่มต้นโจทย์นี้
+challenges_alreadyinmission,You are already playing a mission! \nFinish or abort it first! (See 'Controls').,คุณกําลังเล่นภารกิจแล้ว \nจบหรือเลิกก่อน! (ดู 'การควบคุม')
+challenges_denied,Cannot play challenge missions at this time.,ไม่สามารถเล่นงานท้าทายในขณะนี้
+challenges_triedtosetphysicspopup,Cannot adjust god options during a Challenge Mission.,ไม่สามารถปรับตัวเลือกของพระเจ้าได้ในช่วงภารกิจท้าทาย
+challenges_newhighscore,New High Score!,สกอร์สูงใหม่
+challenges_latestscore,Latest Score:,ผลการล่าสุด:
+challenges_latestfail,Fail,ความล้มเหลว
+challenges_abort,Challenge mission aborted. \nRespawning to original player state.,ภารกิจท้าทายถูกยกเลิก \nการสลับตัวเข้าสู่สภาพเดิมของนักเตะ
+challenges_respawn,Manual respawn activated. \nChallenge mission aborted.,การเปิดตัวมือใหม่ \nภารกิจท้าทายถูกยกเลิก
+challenges_destroyed,Player destroyed. Mission failed.,นักเตะถูกทําลาย ภารกิจล้มเหลว
+challenges_controlchange,No cheating! Stay as the object you started as.,ไม่โกง อยู่เหมือนสิ่งที่คุณเริ่มต้น
+challenges_pass,Challenge mission passed!,ภารกิจท้าทายผ่านไป
+challenge_units_hits,Hits,บท
+challenge_units_stolen,Stolen,ถูกขโมย
+challenge_units_time,Time,เวลา
+challenge_units_timeleft,Time Left,เวลา เหลือ
+challenge_units_kills,Kills,สูญเสียชีวิต
+challenge_units_damage,Damage,ความเสียหาย
+challenge_units_collisions,Collisions,การชน
+challenge_units_points,Points,จุด
+challenge_cantleavecircle,You can't leave the circle! Mission failed.,คุณไม่สามารถออกจากวงศ์! ภารกิจล้มเหลว
+challenge_concertencore_name,Concert Encore,คอนเสิร์ตอีก
+challenge_concertencore_description,The fans demand an encore! Try and take as few hits as possible!,แฟนต้องการให้มีบีส ลองทําบีสน้อยที่สุด
+challenge_concertencore_unlock,Beat the story mission 'Concert' to unlock this challenge!,"แพ้ภารกิจเรื่อง ""คอนเสิร์ต"" เพื่อเปิดโจทย์นี้"
+challenge_planetsurvival_name,Planet Survival,การรอดชีวิตของดาวเคราะห์
+challenge_planetsurvival_description,Get as many nomad kills as you can in 60 seconds!,ทําให้คนเลื่อนฆ่าได้มากที่สุดใน 60 วินาที
+challenge_stayyoung_name,Stay Young,อยู่ เยาวชน
+challenge_stayyoung_description,Don't grow into a planet for as long as possible! \nDon't leave the circle!,อย่าเติบโตเป็นดาวดวงได้นานที่สุดเท่าที่ทําได้ \nอย่าออกจากวงกลม!
+challenge_planetstealer_name,Planet Stealer,นักขโมยดาว
+challenge_planetstealer_description,"Explore and steal as many planets as you can from other stars. \nAs soon as you lose a stolen planet, challenge over. \nNo collision damage.",ค้นหาและขโมยดาวเคราะห์จํานวนมากที่สุดที่คุณสามารถจากดาวอื่น ๆ \nเมื่อคุณสูญเสียดาวซอกไปแล้ว ก็ต้องต่อสู้ \nไม่มีความเสียหายจากการชน
+challenge_getawayagain_name,Getaway Again,ออกไปอีกครั้ง
+challenge_getawayagain_description,Getaway time again! Try to take as little damage as possible!,หนีไปอีกแล้ว ลองทําความเสียหายน้อยที่สุด
+challenge_getawayagain_unlock,Beat the story mission 'Heist' to unlock this challenge!,"เอาชนะภารกิจเรื่อง ""การขโมย"" เพื่อเปิดโจทย์นี้!"
+challenge_darkdodger_name,Dark Dodger,ดาวดจ์ดเกอร์
+challenge_darkdodger_description,Avoid the dark matter asteroids for as long as possible. \nDon't leave the circle!,หลีกเลี่ยงดาวเคราะห์ที่มีสารดําได้นานที่สุดเท่าที่ทําได้ \nอย่าออกจากวงกลม!
+challenge_atom_name,Atom,โอะตอม
+challenge_atom_description,Knock the red planets out of the circle. \nKeep the blue planets in the circle. \nNo collision damage.,พักดาวแดงออกจากวงกลม \nจัดดาวฟ้าไว้ในวงกลม \nไม่มีความเสียหายจากการชน
+challenge_atom_fail,Don't let the blue planet out of the circle!,อย่าปล่อยดาวฟ้าออกจากวงกลม!
+challenge_slingshot_name,Slingshot,สลิงชอต
+challenge_slingshot_description,Travel outwards through a sea of black holes.,เดินทางออกผ่านทะเลของรูดํา
+challenge_starduel_name,Chaos Duel,คู่กันความโกรธ
+challenge_starduel_description,A duel of epic proportions. \nDestroy the opposing system in the fastest possible time.,การต่อสู้ที่ใหญ่หลวง \nทําลายระบบที่ต่อต้านในเวลาที่เร็วที่สุด
+challenge_geometry_name,Zombie Geometry,กิอเมตรยูมบี
+challenge_geometry_description,Survive as long as you can.,อยู่รอดได้นานเท่าที่ทําได้
+challenge_snowfight_name,Snowball Fight,การต่อสู้กับบอลหิมะ
+challenge_snowfight_description,Gain a point by hitting the enemy star with an ice planet. \nLose a point if you get hit by an ice planet! \nFinishes when either star loses all their planets.,ได้หนึ่งคะแนนเมื่อชนดาวฤกษ์ศัตรูด้วยดาวเคราะห์น้ำแข็ง \nเสียหนึ่งคะแนนหากถูกดาวเคราะห์น้ำแข็งชน! \nเกมจบเมื่อดาวฤกษ์ดวงใดดวงหนึ่งเสียดาวเคราะห์ทั้งหมด
+challenge_snowfight_run,Don't run away!,อย่าหนีไป!
+challenge_snowfight_destroy,That's just not sporting now is it.,นั่นไม่ใช่เรื่องกีฬาแล้ว
+objective_supremacy_name,Supremacy,ความสูงสุด
+objective_supremacy_description,As a star have an orbiting life planet with 100 kills.,เป็นดาวมีดาวเคราะห์ชีวิตในรอบด้วยการฆ่า 100 คน
+objective_asteroidnursery_name,Asteroid Nursery,โรงเรียนอนุบาลดาวเคราะห์
+objective_asteroidnursery_description,Have 15 asteroid moons around your planet.,มีดาวเคราะห์ดาวเคราะห์ 15 รายรอบดาวเคราะห์ของคุณ
+objective_bigcrunch_name,Big Crunch,โครงการใหญ่
+objective_bigcrunch_description,Grow so large you absorb the whole universe.,ขยายขนาดใหญ่จนดูดดูดดูดโลกทั้งมวล
+objective_betrayal_name,Betrayal,การทรยศ
+objective_betrayal_description,Grow to a black hole from a multi star system.,ปรับปรุงเป็นรูดํา จากระบบดวงหลายดาว
+objective_entity_name,The Entity,สินค้า
+objective_entity_description,What is the entity?,สัตว์นั้นคืออะไร?
+objective_superclock_name,Super Clock,ซุปเปอร์วอช
+objective_superclock_description,Get 10 planets in your system orbiting clockwise.,ให้ดาวเคราะห์ 10 ดาวในระบบของคุณ ทิศทางวัดนาฬิกา
+objective_overcrowding_name,Overcrowding,ความเต็มไปด้วยคน
+objective_overcrowding_description,Get the maximum possible life in your system.,ให้ชีวิตได้สูงสุดในระบบของคุณ
+objective_elite_name,Elite,เอลิท
+objective_elite_description,Make a 6 star system.,ทําระบบ 6 ดาว
+objective_speedcycle_name,Speed Cycle,รถจักรความเร็ว
+objective_speedcycle_description,Go from Big Bang to Big Crunch in under 20 minutes. No god options or respawning in a menu.,ไปจาก Big Bang ไป Big Crunch ในไม่ถึง 20 นาที ไม่มีทางเลือกของพระเจ้า หรือการกลับมาในเมนู
+objective_flyingblind_name,Flying Blind,พาผาบิน
+objective_flyingblind_description,Go from a brand new black hole to Big Crunch without dying or respawning. No god options.,จากรูดําใหม่ไป Big Crunch โดยไม่ตายหรือเกิดใหม่ ไม่มีทางเลือกของพระเจ้า
+objective_gentle_name,Gentle But Firm,หนุ่มนวล แต่แข็งแรง
+objective_gentle_description,"Complete the 2nd part of the ""Fine Art"" mission without dying and without evolved life on your planet or god options.","จบส่วนที่ 2 ของภารกิจ ""ศิลปะดี"" โดยไม่ตาย และโดยไม่มีชีวิตที่พัฒนาบนดาวเคราะห์ของคุณ หรือพระเจ้า"
+objective_ninja_name,Ninja,นินจา
+objective_ninja_description,"Complete each of the ""Assassin"" mission parts without dying and no god options.","จบละครละครละคร ""ฆาตกร"" โดยไม่ตาย และไม่มีตัวเลือกของพระเจ้า"
+objective_igotthis_name,I Got This,ฉันเข้าใจแล้ว
+objective_igotthis_description,"Kill all the attacking ships in the first part of the ""Heist"" mission before completing it. No god options.","ตายเรือโจมตีทั้งหมดในส่วนแรกของภารกิจ ""โจมตี"" ก่อนที่จะเสร็จสิ้นมัน ไม่มีทางเลือกพระเจ้า"
+objective_hoboStar_name,Hobo Star,ดาวฮ็อบอี้
+objective_hoboStar_description,"Start the 3rd part of the ""Duel"" mission as a single star, no planets, no god options and beat it in under 3 minutes.","เริ่มตอนที่ 3 ของภารกิจ ""คู่"" เป็นดวงดาวเดียว ไม่มีดาวเคราะห์ ไม่มีพระเจ้าเลือก และชนะมันในไม่ถึง 3 นาที"
+objective_imlate_name,I'm Late!,ฉันสายแล้ว!
+objective_imlate_description,"Complete the first part of the ""Concert"" mission in under 1 minute and with no god options.","จบส่วนแรกของภารกิจ ""คอนเสิร์ต"" ในเวลาไม่เกิน 1 นาที และไม่มีทางเลือกของพระเจ้า"
+objective_phantom_name,Planetary Soloist,นักร้องเดี่ยวดาว
+objective_phantom_description,"Complete the second part of the ""Concert"" mission with no evolved life on your planet and with no god options.","จบส่วนที่สองของภารกิจ ""คอนเสิร์ต"" โดยไม่มีชีวิตที่พัฒนาบนดาวเคราะห์ของคุณ และไม่มีตัวเลือกของพระเจ้า"
+objective_kitties_name,Why did you kill me?,ทําไมคุณถึงฆ่าฉัน?
+objective_kitties_description,Why?,ทําไมล่ะ?
+objective_lost_name,Get Lost,หายไป
+objective_lost_description,Get Lost.,หายไป
+objective_grindstar_name,Grind Star,ดาวกด
+objective_grindstar_description,Make a 40 star system.,ทําระบบ 40 ดาว
+objective_idontsuck_name,"Dude, I Don't Suck!",เพื่อนฉันไม่เหม็น!
+objective_idontsuck_description,Beat all the missions without using God options.,เอาชนะทุกภารกิจ โดยไม่ใช้ตัวเลือกของพระเจ้า
+objective_darkchampion_name,Dark Champion,แชมป์ดงม
+objective_darkchampion_description,Beat the final boss as a dark matter star. No god options.,เอาชนะเจ้านายสุดท้ายเป็นดาวของสารมืด ไม่มีทางเลือกของพระเจ้า
+objective_masterthief_name,Master Thief,เจ้าชายขโมย
+objective_masterthief_description,"Steal 10 planets on the ""Planet Stealer"" challenge mission.","ขโมยดาวเคราะห์ 10 ดาว ในภารกิจโจทย์ ""ดาวเคราะห์ขโมย"""
+objective_challengenovice_name,Challenge Novice,การ สนุกใจ นัก เริ่มต้น
+objective_challengenovice_description,Complete every challenge mission with any score.,ทํางานทุกภารกิจที่ท้าทายได้ทุกสกอร์
+objective_challengepro_name,Challenge Pro,โปร Challenge
+objective_challengepro_description,Complete every challenge mission with a hard level score.,จบทุกภารกิจท้าทายด้วยคะแนนที่ยาก
+objective_snowfight_name,Snowflake Star,ดาวเกล็ดหิมะ
+objective_snowfight_description,"Get 4 points in the star challenge mission ""Snowball Fight"".","ได้ 4 แต้มในภารกิจการท้าทายดาว ""การต่อสู้กับสโนว์บอล"""
+stat_time_name,Play Time,เวลาเล่น
+stat_traveldistance_name,Distance Travelled,ระยะทางที่เดินทาง
+stat_asteroidsdestroyed_name,Asteroids Destroyed,แอสเตโรอิดถูกทําลาย
+stat_planetsdestroyed_name,Planets Destroyed,ดาวเคราะห์ ถูก ทําลาย
+stat_starsdestroyed_name,Stars Destroyed,ดาว ถูก ทําลาย
+stat_shipsdestroyedbyyourlife_name,Ships Destroyed by Your Life,เรือ ที่ ชีวิต ของ คุณ ทําลาย
+stat_mostasteroidsaroundplanet_name,Most Asteroids Around your Planet,ดาวเทียมส่วนใหญ่รอบดาวเคราะห์ของคุณ
+stat_fastestspeedcycle_name,Fastest Speed Cycle Time,เวลา รถจักรยานความเร็วที่สุด
+stat_largestMultiStarSystem_name,Largest Multi-Star System,ระบบหลายดาวใหญ่ที่สุด

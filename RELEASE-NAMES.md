@@ -62,3 +62,19 @@ The 26 new packs use localized ASCII filenames and native display labels from th
 | Solar2-Urdu-v001.zip | Solar2-Urdu-v001.zip | اردو |
 | Solar2-Uzbek-v001.zip | Solar2-Ozbekcha-v001.zip | Oʻzbekcha |
 | Solar2-Vietnamese-v001.zip | Solar2-Tieng-Viet-v001.zip | Tiếng Việt |
+
+## v0.4.0 intake to public asset mapping
+
+| Intake file | Release asset | Native display label |
+| --- | --- | --- |
+| Solar2-Bulgarian-v001.zip | Solar2-Balgarski-v001.zip | Български |
+| Solar2-Danish-v001.zip | Solar2-Dansk-v001.zip | Dansk |
+| Solar2-Finnish-v001.zip | Solar2-Suomi-v001.zip | Suomi |
+| Solar2-Greek-v001.zip | Solar2-Ellinika-v001.zip | Ελληνικά |
+| Solar2-Norwegian-Bokmal-v001.zip | Solar2-Norsk-Bokmal-v001.zip | Norsk bokmål |
+| Solar2-Portuguese-Regional-v001.zip | Solar2-Portugues-Portugal-v001.zip | Português europeu |
+| Solar2-Spanish-Spain-v001.zip | Solar2-Espanol-Espana-v001.zip | Español de España |
+| Solar2-Swedish-v001.zip | Solar2-Svenska-v001.zip | Svenska |
+| Solar2-Thai-v001.zip | Solar2-Thai-v001.zip | ภาษาไทย |
+
+The Portuguese regional input contained an unchanged Brazilian translation and selector; the European Portuguese ZIP contains only the European translation, while the Brazilian pack remains at its existing URL. Selector source is separate and is not included in release assets.

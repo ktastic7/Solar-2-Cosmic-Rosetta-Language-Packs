@@ -51,10 +51,19 @@ The published packs are previews; native-speaker review and full visual in-game 
 | Urdu | `ur` | [TRANSLATIONS.csv](languages/ur/TRANSLATIONS.csv) |
 | Uzbek | `uz` | [TRANSLATIONS.csv](languages/uz/TRANSLATIONS.csv) |
 | Vietnamese | `vi` | [TRANSLATIONS.csv](languages/vi/TRANSLATIONS.csv) |
+| Bulgarian | `bg` | [TRANSLATIONS.csv](languages/bg/TRANSLATIONS.csv) |
+| Danish | `da` | [TRANSLATIONS.csv](languages/da/TRANSLATIONS.csv) |
+| Finnish | `fi` | [TRANSLATIONS.csv](languages/fi/TRANSLATIONS.csv) |
+| Greek | `el` | [TRANSLATIONS.csv](languages/el/TRANSLATIONS.csv) |
+| Norwegian Bokmål | `nb` | [TRANSLATIONS.csv](languages/nb/TRANSLATIONS.csv) |
+| Portuguese (Portugal) | `pt-PT` | [TRANSLATIONS.csv](languages/pt-PT/TRANSLATIONS.csv) |
+| Spanish (Spain) | `es-ES` | [TRANSLATIONS.csv](languages/es-ES/TRANSLATIONS.csv) |
+| Swedish | `sv` | [TRANSLATIONS.csv](languages/sv/TRANSLATIONS.csv) |
+| Thai | `th` | [TRANSLATIONS.csv](languages/th/TRANSLATIONS.csv) |
 
 The [English reference](reference/English/STRINGS.csv) is the comparison baseline. The [source registry](source-registry.json) records each editable source file and its build mode. The [language registry](language-registry.json) identifies the current published packs and documentation.
 
-The folder locale identifies the precise language, script or regional variant. Solar 2's internal game codes may be shared: the two Arabic packs use `ar`, and the two Spanish packs use `es`, and both Chinese packs use `zh`. Make changes in the correct locale folder.
+The folder locale identifies the precise language, script or regional variant. Solar 2's internal game codes may be shared: the two Arabic packs use `ar`, and Mexican and Puerto Rican Spanish use `es`, and both Chinese packs use `zh`. Spain Spanish and European Portuguese use full codes and require the separate [experimental regional selector](regional-selector/README.md). Make changes in the correct locale folder.
 
 ## Edit a translation
 
@@ -91,10 +100,10 @@ The editable CSVs contain natural, logical translation text; they are not files 
 | --- | --- |
 | All text-only locales (23 packs) | Direct conversion to the game's language file |
 | Arabic script, Persian, Urdu | Logical source; build performs visual shaping and reordering |
-| Bengali, Hindi, Gujarati | Logical source; build generates the word-atlas representation and associated font data |
+| Bengali, Hindi, Gujarati, Thai | Logical source; build generates the word-atlas representation and associated font data |
 | Simplified and Traditional Chinese, Amharic, Japanese, Korean, Vietnamese | Logical source with extended font coverage |
 
-The twelve font-replacing packs share the same original Venus font files. Never stack them; restore the original fonts before installing another. Font generation and verification are separate from language review, and may require the maintainer's compatible local development environment and lawfully obtained game/font input files. Those inputs are not distributed as part of the editable source. Bengali's encoded word-glyph output and Arabic's reordered visual strings are not human-editable translation sources.
+The thirteen font-replacing packs share the same original Venus font files. Never stack them; restore the original fonts before installing another. Font generation and verification are separate from language review, and may require the maintainer's compatible local development environment and lawfully obtained game/font input files. Those inputs are not distributed as part of the editable source. Bengali's encoded word-glyph output and Arabic's reordered visual strings are not human-editable translation sources.
 
 Each locale contains `INSTALL.txt` and `INSTALL.en.txt` corresponding to the current pack version; repository guides for earlier packs may include newer compatibility guidance while historic ZIP bytes remain unchanged. Package builds use those instructions alongside the generated translation and any required fonts. If an installation instruction needs a change, propose a separate documentation update. Old v0.1.0 and v0.2.0 collections, ZIPs, archive paths and checksums remain available for existing link compatibility; new installable ZIPs will be distributed as versioned [GitHub Release assets](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/releases), rather than committed as additional duplicate ZIP files.
 

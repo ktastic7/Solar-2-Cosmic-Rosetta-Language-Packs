@@ -1,6 +1,7 @@
 """Pure standard-library tests: no game files, Windows, or credentials needed."""
 from pathlib import Path
 import csv
+from dataclasses import replace
 import struct
 import tempfile
 import unittest
@@ -98,6 +99,39 @@ class SourceTests(unittest.TestCase):
             r.create_zip(*args, self.root / "out3", self.root / "payload")
         with self.assertRaises(FileExistsError):
             r.create_zip(*args, self.root / "out1", None)
+
+    def test_regional_codes_and_separate_selector(self):
+        for locale in ("pt-PT", "es-ES"):
+            entry = replace(self.entry, locale=locale, game_code=locale,
+                            source_path=f"languages/{locale}/TRANSLATIONS.csv")
+            r.check_game_code(entry)
+            with self.assertRaises(r.ValidationError):
+                r.check_game_code(replace(entry, game_code=locale[:2]))
+            with self.assertRaises(r.ValidationError):
+                r.check_game_code(replace(entry, build_mode="glyph-font"))
+            directory = self.root / "languages" / locale
+            directory.mkdir()
+            for suffix in ("INSTALL.txt", "INSTALL.en.txt"):
+                (directory / suffix).write_text("Solar 2 v001", encoding="utf-8")
+            selector = self.root / "regional-selector"
+            selector.mkdir(exist_ok=True)
+            (selector / "Install-Regional-Selector.ps1").write_text("# dummy", encoding="utf-8")
+            archive = r.create_zip(self.root, entry, self.reference, {"key": "Test {0}", "blank": ""},
+                                   "v002", self.root / locale, None)
+            with zipfile.ZipFile(archive) as z:
+                self.assertEqual(set(z.namelist()), {f"Content/Languages/strung.{locale}.txt",
+                                                    "INSTALL.txt", "INSTALL.en.txt"})
+            for bad in ("../pt-PT", "pt-br", "en", "ES-es", locale+"-x"):
+                with self.assertRaises(r.ValidationError):
+                    r.check_game_code(replace(entry, game_code=bad))
+        with self.assertRaises(r.ValidationError):
+            r.check_game_code(replace(self.entry, game_code="pt-PT"))
+        r.check_game_code(replace(self.entry, locale="pt-BR", game_code="pt"))
+        for example in (replace(self.entry, locale="th", game_code="th"),
+                        replace(self.entry, game_code="th"),
+                        replace(self.entry, build_mode="thai-word-atlas")):
+            with self.assertRaises(r.ValidationError):
+                r.check_game_code(example)
 
     def test_prepared_font_modes_fail_closed(self):
         entry = r.Locale("zh-Hans", "languages/zh-Hans/TRANSLATIONS.csv", "zh", "chinese-font", "Solar2-Zh", "v001")

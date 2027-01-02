@@ -4,7 +4,7 @@ Solar 2 한국어 패치는 우주 탐험 게임 Solar 2의 메뉴, 임무, 천�
 
 **한국어 · v001 · `ko`**
 
-- [Solar2-Hangugeo-v001.zip](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/releases/download/v0.3.0/Solar2-Hangugeo-v001.zip)
+- [![Solar2-Hangugeo-v001.zip — downloads](https://img.shields.io/github/downloads/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/v0.3.0/Solar2-Hangugeo-v001.zip?label=Downloads&logo=github)](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/releases/download/v0.3.0/Solar2-Hangugeo-v001.zip)
 - [INSTALL.txt](INSTALL.txt) · [Installation (English)](INSTALL.en.txt)
 - [TRANSLATIONS.csv](TRANSLATIONS.csv)
 

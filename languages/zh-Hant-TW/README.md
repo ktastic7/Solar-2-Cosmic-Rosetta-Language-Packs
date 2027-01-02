@@ -4,7 +4,7 @@ Solar 2 繁體中文（臺灣）語言包提供遊戲選單、操作提示、任
 
 **繁體中文（臺灣） · v001 · `zh`**
 
-- [Solar2-Fanti-Zhongwen-Taiwan-v001.zip](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/releases/download/v0.3.0/Solar2-Fanti-Zhongwen-Taiwan-v001.zip)
+- [![Solar2-Fanti-Zhongwen-Taiwan-v001.zip — downloads](https://img.shields.io/github/downloads/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/v0.3.0/Solar2-Fanti-Zhongwen-Taiwan-v001.zip?label=Downloads&logo=github)](https://github.com/ktastic7/Solar-2-Cosmic-Rosetta-Language-Packs/releases/download/v0.3.0/Solar2-Fanti-Zhongwen-Taiwan-v001.zip)
 - [INSTALL.txt](INSTALL.txt) · [Installation (English)](INSTALL.en.txt)
 - [TRANSLATIONS.csv](TRANSLATIONS.csv)
 
